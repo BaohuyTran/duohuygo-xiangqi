@@ -152,7 +152,11 @@ check pool cannot hold `play` / `review` tasks. (3) The tables follow the b09 ru
 where the opponent threatens a gain, ≤ 40 % of the moves accepted; five Black ones colour-swapped from Red self-play
 positions and one Red one from a Black position) and the turning-point decisions (any safe move is better than the game's, so 30+ moves are accepted there; G2
 and G0 lesson items only) accept guard + `no-hanging` + ≥ 0 at depth 4; conversion decisions accept exactly the moves that
-keep the forced mate against every defence. The review games are safe-sparring(1) self-play games with one inserted
+keep the forced mate against every defence. Fix round 1 (content review): an accepted move must also be > −1 at depth 6
+(6 plies counting the move, as `searchMove`; a −½ trade is tolerated), an authored `error` that passes the guard loses
+≥ 1 there and a −½ move is an authored `dubious` (`b10.r.trade`); the pilot test's depth-6 check had counted 7 plies.
+b10l1-05 now accepts only e2-c4 (`alternatives: false`), b10-c06 accepts e5-d5 and e5-b5 (−½), b10l1-07's b4-b9 is a
+trade. The review games are safe-sparring(1) self-play games with one inserted
 allowed loss; their other learner moves carry no Basic signal (the validator's top-turning-point rule).
 §5.7 (`npx tsx scripts/verify-practical.ts b10 --runs 20`): see "Practical tasks" below.
 

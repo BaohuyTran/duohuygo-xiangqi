@@ -5096,8 +5096,8 @@ export const messages = {
     vi: 'Trong ván cờ, nước tiếp theo đã làm mất quân. Hãy đi một nước tốt hơn ở đây.',
   },
   'b10.p.guided': {
-    en: 'Play a game with a coach. For the first moves the coach asks the safety questions; then you play on alone. Each move: bring a Horse or a Chariot into play and leave nothing hanging.',
-    vi: 'Hãy chơi một ván có người hướng dẫn. Ở những nước đầu, người hướng dẫn đặt các câu hỏi an toàn; sau đó bạn tự chơi tiếp. Mỗi nước: đưa một quân Mã hoặc Xe vào cuộc và không để quân nào bị bỏ ngỏ.',
+    en: 'Play a game with a coach. For the first moves the coach asks the safety questions; then you usually play on alone. Each move: bring a Horse or a Chariot into play and leave nothing hanging.',
+    vi: 'Hãy chơi một ván có người hướng dẫn. Ở những nước đầu, người hướng dẫn đặt các câu hỏi an toàn; sau đó, thường thì bạn tự chơi tiếp. Mỗi nước: đưa một quân Mã hoặc Xe vào cuộc và không để quân nào bị bỏ ngỏ.',
   },
   'b10.p.spot': {
     en: 'A position from a finished game. Which of these moves keeps all your pieces safe?',
@@ -5280,8 +5280,8 @@ export const messages = {
     vi: 'Bạn đang hơn rất nhiều quân, nhưng đối phương cũng đang đe dọa. Hãy kết thúc ván cờ bằng nước chiếu bí trong vòng sáu nước, và giữ an toàn cho các quân trên đường đi.',
   },
   'b10-g4.p': {
-    en: 'Look back at this game. Find the move where you lost material, play a better move there, and say what went wrong.',
-    vi: 'Hãy xem lại ván cờ này. Tìm nước bạn đã mất quân, đi một nước tốt hơn ở đó, và cho biết điều gì đã sai.',
+    en: 'Look back at this game. Find the move where material was lost, play a better move there, and say what went wrong.',
+    vi: 'Hãy xem lại ván cờ này. Tìm nước đã làm mất quân, đi một nước tốt hơn ở đó, và cho biết điều gì đã sai.',
   },
   'b10-g4.tp': {
     en: 'Here a piece was put where the opponent could take it for free: an allowed loss.',

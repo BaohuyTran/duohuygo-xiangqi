@@ -35,14 +35,18 @@ const d4 = (p: Position, key: string) => {
   expect(r.complete, key).toBe(true);
   return -r.score - materialBalance(p.board, p.turn);
 };
-/** Depth-6 null-window facts after `key` for the mover: loses ≥ 1, keeps the material (≥ 0), or a smaller loss. */
+/**
+ * Depth-6 null-window facts for the mover (6 plies counting `key`, the same as `searchMove` at depth 6): loses ≥ 1,
+ * keeps the material (≥ 0), or a smaller loss (a −½ trade). Fix round 1: this used 7 plies, where the −½ trade b4-b9 of
+ * b10l1-07 already counted as a loss of 1.5.
+ */
 const d6 = (p: Position, key: string) => {
   const a = makeMove(p, mv(p, key));
   const bal = materialBalance(p.board, p.turn);
-  const lose = searchAtLeast(a, -bal + 1, { depth: 6, maxNodes: 5e8 });
+  const lose = searchAtLeast(a, -bal + 1, { depth: 5, maxNodes: 5e8 });
   expect(lose.complete, key).toBe(true);
   if (lose.value) return 'lose1';
-  const small = searchAtLeast(a, -bal + 1e-6, { depth: 6, maxNodes: 5e8 });
+  const small = searchAtLeast(a, -bal + 1e-6, { depth: 5, maxNodes: 5e8 });
   expect(small.complete, key).toBe(true);
   return small.value ? 'small' : 'keep';
 };
@@ -76,6 +80,8 @@ function checkTable(id: string, p: Position, rows: readonly MoveTableEntry[], pr
       expect(guardOk(id, p, row.move), tag).toBe(true);
       expect(d4(p, row.move), tag).toBeGreaterThanOrEqual(0);
       expect(meets(pred, p, row.move), tag).toBe(true);
+      // Fix round 1: no accepted move loses ≥ 1 at depth 6 (a −½ trade is tolerated).
+      expect(d6(p, row.move), tag).not.toBe('lose1');
     } else if (row.class === 'error') {
       if (row.source === 'computed' || !guardOk(id, p, row.move)) expect(guardOk(id, p, row.move), tag).toBe(false);
       else expect(d6(p, row.move), tag).toBe('lose1');
@@ -231,6 +237,7 @@ describe('unit b10 (S3.3.c)', () => {
         if (o.correct) {
           expect(guardOk(id, p, o.move!), tag).toBe(true);
           expect(d4(p, o.move!), tag).toBeGreaterThanOrEqual(0);
+          expect(d6(p, o.move!), tag).not.toBe('lose1');
           expect(meets(SAFE as unknown as Predicate, p, o.move!), tag).toBe(true);
         } else {
           expect(guardOk(id, p, o.move!), tag).toBe(false);

@@ -1706,6 +1706,7 @@
           "objective": {
             "kind": "no-hanging"
           },
+          "alternatives": false,
           "feedback": {
             "purpose": "b10.fb.safe.purpose",
             "keyReply": "b10.fb.safe.key",
@@ -1773,15 +1774,15 @@
             },
             {
               "move": "c2-b0",
-              "class": "target",
+              "class": "error",
               "source": "authored",
-              "reason": "b10.r.safe"
+              "reason": "b10.r.later"
             },
             {
               "move": "c2-e3",
-              "class": "target",
+              "class": "error",
               "source": "authored",
-              "reason": "b10.r.safe"
+              "reason": "b10.r.later"
             },
             {
               "move": "e2-g0",
@@ -1797,9 +1798,9 @@
             },
             {
               "move": "i2-g1",
-              "class": "target",
+              "class": "error",
               "source": "authored",
-              "reason": "b10.r.safe"
+              "reason": "b10.r.later"
             },
             {
               "move": "a3-a4",
@@ -2356,9 +2357,9 @@
             },
             {
               "move": "b4-b9",
-              "class": "error",
+              "class": "dubious",
               "source": "authored",
-              "reason": "b10.r.later"
+              "reason": "b10.r.trade"
             },
             {
               "move": "b4-b3",

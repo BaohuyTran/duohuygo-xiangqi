@@ -1135,9 +1135,9 @@
         },
         {
           "move": "e5-c5",
-          "class": "target",
+          "class": "error",
           "source": "authored",
-          "reason": "b10.r.safe"
+          "reason": "b10.r.later"
         },
         {
           "move": "e5-b5",
