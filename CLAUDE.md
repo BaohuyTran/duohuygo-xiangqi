@@ -540,8 +540,13 @@ Tests live next to the code as `*.test.ts(x)`. Component tests start with
   cards of the misconception; no hearts, works at 0 hearts) → retake.
 - Placement voids: items keep their fixed share of the total (no practical inflation); more than a quarter of a strand
   voided (any in a strand of < 4), a voided critical item or a still-voided practical task = "could not be assessed".
-- Jump-ahead: legacy tracks keep the old jump test (05 P5). New-course tracks: J2 when the served pools build a form,
-  else the old jump test; never inside Master; J1 from the "jump to <level>" banner when a form exists. Pass → skipped
+- Jump-ahead: legacy tracks keep the old jump test (05 P5). New-course tracks: J2 when the served pools build a form;
+  never inside Master; J1 from the "jump to <level>" banner when a form exists. J2 assembly (O1, D17; `assembleJ2`):
+  unexposed placement items of the skipped units (one per unit first), then exposed placement items (≤ half the form),
+  then the fewest unexposed check-pool items of the skipped units (`j2TopUp`); check items are never served exposed and
+  every skipped unit needs ≥ 1 placement item in the form. Without a form, a published level (`gatedLevels`) shows
+  "test-out unavailable" (`JumpInfo` `unavailable`, `placement.unavailable`), never the old jump test; unpublished
+  levels (the preview) still fall back to it. Topped-up items are marked exposed like any answer. Pass → skipped
   lessons completed (`placement`), covered units mastered (`placement`), the practical task's `equivalentOf` applied
   (`via: placement`, `equivalentOf` = the placement task). One attempt per target per local day (counted at Start;
   "could not be assessed" releases it).

@@ -6,6 +6,7 @@ import {
   assembleJ2,
   coveredUnits,
   j2Length,
+  j2TopUp,
   localDay,
   placementAvailableToday,
   placementCannotPass,
@@ -18,6 +19,7 @@ import {
   type PlacementForm,
   type PracticalOutcome,
 } from './placement';
+import { assembleCheckForm } from './checks';
 import { choiceItem } from './test-fixtures';
 
 const STRANDS: Strand[] = ['RS', 'TC', 'OD', 'PA', 'DE'];
@@ -283,5 +285,91 @@ describe('one attempt per target per local day (03 §7.4)', () => {
     const cna = scorePlacement(form, answersFor(form), run(0, { voided: true, voidedRuns: 2 }));
     expect(placementAvailableToday('J1', 'intermediate', [start, placementEndRecord(form, cna, now.toISOString(), false)], now)).toBe(true);
     expect(localDay(new Date(2026, 0, 5, 23, 59))).toBe('2026-01-05');
+  });
+});
+
+describe('J2 top-up (owner decision O1, D17; pilot/review.md §6)', () => {
+  const placementPool = (unit: string, n: number) => Array.from({ length: n }, (_, k) => choiceItem({ id: `pb-${unit}-${k}`, unit, strand: k % 2 ? 'OD' : 'TC', point: k }));
+  /** A 16-item check pool whose items all meet the b09 check constraints, so only exposure limits the forms. */
+  const checkPool = (unit: string) =>
+    Array.from({ length: 16 }, (_, k) =>
+      choiceItem({ id: `${unit}-c${String(k + 1).padStart(2, '0')}`, unit, objective: `${unit}l${(k % 3) + 1}`, strand: 'OD', side: 'black', nature: 'quiet', critical: true, point: k }),
+    );
+  /** Interleaving candidates of an earlier unit (plenty, so they never limit the b09 checks). */
+  const earlier = Array.from({ length: 40 }, (_, k) => choiceItem({ id: `b07-c${k}`, unit: 'b07', strand: 'OD', point: k }));
+  const isCheck = (id: string) => /-c\d/.test(id);
+  const j2 = (exposed: Set<string>, over: Partial<Parameters<typeof assembleJ2>[0]> = {}) =>
+    assembleJ2({ target: 'b10l1', level: 'basics', skippedUnits: ['b09'], placement: placementPool('b09', 6), check: checkPool('b09'), practical: [], mastered: new Set(), exposed, seed: 5, ...over });
+  /** Unit-check attempts a learner gets from this exposure: forms are built (and exposed) until none can be. */
+  function checkAttemptsLeft(exposed: ReadonlySet<string>): number {
+    const seen = new Set(exposed);
+    let attempts = 0;
+    for (; attempts < 10; attempts++) {
+      const r = assembleCheckForm({ unit: 'b09', objectives: ['b09l1', 'b09l2', 'b09l3'], primaryStrand: 'OD', poolId: 'b09-check', assessmentVersion: 1, own: checkPool('b09'), earlier, exposed: seen, seed: 11 + attempts });
+      if (!r.ok) break;
+      for (const i of r.form.items) seen.add(i.id!);
+    }
+    return attempts;
+  }
+
+  it('reproduces the attempts table: failed single-unit J2s take 4, then 5, then 5 check items; checks left 3, 2, 1, 1', () => {
+    const exposed = new Set<string>();
+    const rows: { failed: number; checkExposed: number; unexposedOwn: number; attempts: number }[] = [];
+    const topUps: number[] = [];
+    for (let failed = 0; failed <= 3; failed++) {
+      const checkExposed = [...exposed].filter(isCheck).length;
+      rows.push({ failed, checkExposed, unexposedOwn: 16 - checkExposed, attempts: checkAttemptsLeft(exposed) });
+      const r = j2(exposed);
+      // After three failed attempts only 2 check items are fresh: a fourth J2 cannot be built (unavailable).
+      if (failed === 3) {
+        expect(r).toEqual({ ok: false, reason: 'cannot-build' });
+        break;
+      }
+      expect(r.ok).toBe(true);
+      if (!r.ok) return;
+      expect(r.form.items).toHaveLength(10);
+      const ids = r.form.items.map((i) => i.id!);
+      topUps.push(ids.filter(isCheck).length);
+      // Check items are never served exposed; at most half the form is exposed (placement items only).
+      expect(ids.filter((id) => isCheck(id) && exposed.has(id))).toEqual([]);
+      expect(ids.filter((id) => exposed.has(id)).length).toBeLessThanOrEqual(5);
+      // Every answer marks its item exposed (App: onRecord → markExposed), topped-up items included.
+      for (const id of ids) exposed.add(id);
+    }
+    expect(topUps.slice(0, 3)).toEqual([4, 5, 5]);
+    expect(rows).toEqual([
+      { failed: 0, checkExposed: 0, unexposedOwn: 16, attempts: 3 },
+      { failed: 1, checkExposed: 4, unexposedOwn: 12, attempts: 2 },
+      { failed: 2, checkExposed: 9, unexposedOwn: 7, attempts: 1 },
+      { failed: 3, checkExposed: 14, unexposedOwn: 2, attempts: 1 },
+    ]);
+  });
+
+  it('the fewest check items: none with enough placement items; a two-unit retake takes 2 fresh + 5 exposed placement + 3 check', () => {
+    expect([j2TopUp(10, 6, 0), j2TopUp(10, 0, 6), j2TopUp(10, 2, 10), j2TopUp(12, 12, 0), j2TopUp(10, 8, 4)]).toEqual([4, 5, 3, 0, 0]);
+    const two = (exposed: Set<string>) =>
+      j2(exposed, { skippedUnits: ['b08', 'b09'], placement: [...placementPool('b08', 6), ...placementPool('b09', 6)], check: [...checkPool('b08'), ...checkPool('b09')] });
+    const first = two(new Set());
+    expect(first.ok && first.form.items.every((i) => i.id!.startsWith('pb-'))).toBe(true);
+    const exposed = new Set(first.ok ? first.form.items.map((i) => i.id!) : []);
+    const retake = two(exposed);
+    expect(retake.ok).toBe(true);
+    if (!retake.ok) return;
+    const ids = retake.form.items.map((i) => i.id!);
+    expect(ids.filter((id) => id.startsWith('pb-') && !exposed.has(id))).toHaveLength(2);
+    expect(ids.filter((id) => exposed.has(id))).toHaveLength(5);
+    expect(ids.filter(isCheck)).toHaveLength(3);
+  });
+
+  it('only the skipped units’ unexposed check items top up; no J2 from check items alone; no form → cannot-build', () => {
+    const r = j2(new Set(), { check: [...checkPool('b09'), ...checkPool('b08')] });
+    expect(r.ok && r.form.items.filter((i) => isCheck(i.id!)).every((i) => i.unit === 'b09')).toBe(true);
+    // No placement item for a skipped unit: no J2, even with 16 fresh check items.
+    expect(j2(new Set(), { placement: [] })).toEqual({ ok: false, reason: 'cannot-build' });
+    // Every check item exposed and placement items alone cannot fill half the form: unavailable.
+    const allChecks = new Set([...checkPool('b09').map((i) => i.id!), ...placementPool('b09', 6).map((i) => i.id!)]);
+    expect(j2(allChecks)).toEqual({ ok: false, reason: 'cannot-build' });
+    // Without a check pool the old rule stands: 6 placement items cannot fill a 10-item form.
+    expect(j2(new Set(), { check: [] })).toEqual({ ok: false, reason: 'cannot-build' });
   });
 });

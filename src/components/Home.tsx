@@ -68,9 +68,15 @@ export interface LevelPanel {
 
 /**
  * `legacy`: today's jump test; `J2`: the unit test-out of 03 §7 (`usedToday`: one attempt per target per day);
- * `master`: no test-out inside Master; `closed`: the level entry gate (PD-35) is shut, reached by J1 or the previous level.
+ * `master`: no test-out inside Master; `closed`: the level entry gate (PD-35) is shut, reached by J1 or the previous level;
+ * `unavailable`: a published level whose served pools build no J2 form (O1, D17: no fallback to the old jump test).
  */
-export type JumpInfo = { kind: 'legacy' } | { kind: 'J2'; questions: number; practical: boolean; usedToday: boolean } | { kind: 'master' } | { kind: 'closed' };
+export type JumpInfo =
+  | { kind: 'legacy' }
+  | { kind: 'J2'; questions: number; practical: boolean; usedToday: boolean }
+  | { kind: 'master' }
+  | { kind: 'closed' }
+  | { kind: 'unavailable' };
 
 export function Home({
   units,
@@ -361,7 +367,9 @@ function JumpDialog({
         ? t('placement.master')
         : info.kind === 'closed'
           ? t('placement.closed')
-          : t('jump.dialog.body', { skipped, questions, lives: JUMP_TEST_LIVES });
+          : info.kind === 'unavailable'
+            ? t('placement.unavailable')
+            : t('jump.dialog.body', { skipped, questions, lives: JUMP_TEST_LIVES });
   const canStart = info.kind === 'legacy' || (info.kind === 'J2' && !info.usedToday);
   return (
     <div className="safe-px fixed inset-0 z-30 flex items-end justify-center bg-black/40 sm:items-center" onClick={onCancel}>

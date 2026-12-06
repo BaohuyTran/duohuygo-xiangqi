@@ -214,11 +214,14 @@ function buildPlacement(ctx: RunContext, t: PlacementTarget): BuiltPlacement | n
   const unit = ctx.units.find((u) => u.lessons.some((l) => l.id === t.target));
   if (!unit || skipped.length === 0) return null;
   const level = unit.track ?? 'basics';
+  const skippedUnits = unitsOfLessons(ctx.units, skipped).map((u) => u.id);
   const built = assembleJ2({
     target: t.target,
     level,
-    skippedUnits: unitsOfLessons(ctx.units, skipped).map((u) => u.id),
+    skippedUnits,
     placement: itemsOf(poolsOf(ctx.pools, 'placement', { level })),
+    // O1 (D17): the skipped units' served check pools top the form up when the placement items run short.
+    check: skippedUnits.flatMap((u) => itemsOf(poolsOf(ctx.pools, 'check', { unit: u }))),
     practical: itemsOf(poolsOf(ctx.pools, 'placement-practical', { level })),
     mastered,
     exposed,

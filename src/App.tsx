@@ -209,8 +209,9 @@ function Screens({
   const runCtx: RunContext = { units: course, pools, learning, completed: readCompleted, markDone, now, seed: sessionSeed, regime: PARTNER_REGIME };
   const unitOfLesson = (id: string) => course.find((u) => u.lessons.some((l) => l.id === id));
   // How a jump to a locked lesson works (03 §7, PD-35, 05 P5): legacy tracks keep today's jump test; new-course tracks
-  // use the J2 test-out when the served pools can build a form (else today's jump test, as before any pool exists);
-  // none inside Master or into a level the entry gate keeps closed.
+  // use the J2 test-out when the served pools can build a form; none inside Master or into a level the entry gate keeps
+  // closed. Without a form, a published level offers no test-out (O1, D17: never the old jump test of practice items);
+  // an unpublished level (the course preview) still falls back to today's jump test.
   const jumpInfo = (lessonId: string): JumpInfo => {
     const unit = unitOfLesson(lessonId);
     if (!unit || !isNewCourseUnitId(unit.id)) return { kind: 'legacy' };
@@ -218,7 +219,8 @@ function Screens({
     if (track === 'master') return { kind: 'master' };
     if (!levelOpen(course, track, completed, gatedLevels)) return { kind: 'closed' };
     const offer = placementOffer(runCtx, { kind: 'J2', target: lessonId }, learning.attempts());
-    return offer.available ? { kind: 'J2', questions: offer.questions, practical: offer.practical, usedToday: offer.usedToday } : { kind: 'legacy' };
+    if (offer.available) return { kind: 'J2', questions: offer.questions, practical: offer.practical, usedToday: offer.usedToday };
+    return gatedLevels.has(track) ? { kind: 'unavailable' } : { kind: 'legacy' };
   };
   const lesson = lessonId ? course.flatMap((u) => u.lessons).find((l) => l.id === lessonId) : undefined;
   const puzzle = puzzleId ? findPuzzle(puzzleId) : undefined;

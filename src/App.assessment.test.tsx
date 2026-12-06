@@ -112,6 +112,49 @@ describe('J2 test-out in the app', () => {
   });
 });
 
+describe('J2 top-up and no legacy fallback in published levels (O1, D17)', () => {
+  const b09only = [course[1]];
+  const pb6: AssessmentPool = {
+    id: 'pb',
+    kind: 'placement',
+    level: 'basics',
+    version: 1,
+    items: Array.from({ length: 6 }, (_, i) => choiceItem({ id: `pb-0${i + 1}`, unit: 'b09', objective: 'b09l1', strand: i < 3 ? 'TC' : 'OD', point: 40 + i })),
+  };
+  const unavailable = 'There is no test to skip these lessons right now: not enough new questions are left. Work through the lessons, or take the level placement test when the home screen offers it.';
+
+  it('a published level without a J2 form offers no test-out (no old jump test), with the reason', () => {
+    render(<App store={createMemoryStore()} course={b09only} pools={[]} gatedLevels={new Set(['basics'])} now={now} />);
+    expect(screen.queryByRole('button', { name: 'Jump here' })).toBeNull();
+    press('The Chariot (locked)');
+    expect(screen.getByRole('dialog').textContent).toContain(unavailable);
+    expect(screen.queryByRole('button', { name: 'Start the test' })).toBeNull();
+  });
+
+  it('an unpublished level (the course preview) still falls back to the old jump test', () => {
+    render(<App store={createMemoryStore()} course={b09only} pools={[]} now={now} />);
+    press('The Chariot (locked)');
+    expect(screen.getByRole('dialog').textContent).not.toContain(unavailable);
+    expect(screen.getByRole('button', { name: 'Start the test' })).toBeTruthy();
+  });
+
+  it('6 placement items + 4 topped-up check items; every answered item, topped-up ones included, is marked exposed', () => {
+    const store = createMemoryStore();
+    render(<App store={store} course={b09only} pools={[pb6, b09CheckPool()]} gatedLevels={new Set(['basics'])} now={now} />);
+    press('The Chariot (locked)');
+    expect(screen.getByRole('dialog').textContent).toContain('Pass a test of 10 questions');
+    press('Start the test');
+    press('Start');
+    answerAll(10);
+    expect(screen.getByTestId('assessment-title').textContent).toBe('Placement passed');
+    const learning = createLearningRepository(store);
+    const exposed = learning.records().exposed;
+    expect(exposed.filter((id) => id.startsWith('pb-')).sort()).toEqual(pb6.items.map((i) => i.id).sort());
+    expect(exposed.filter((id) => id.startsWith('b09-c'))).toHaveLength(4);
+    expect(learning.attempts().filter((r) => r.mode === 'placement' && r.form !== true && r.itemId.startsWith('b09-c'))).toHaveLength(4);
+  });
+});
+
 describe('"more practice" (05 MU1)', () => {
   it('a unit with an extra-practice pool offers it; answers are logged as practice; no XP, no completion', () => {
     const poolItem = { ...choiceItem({ id: 'b09-p01', unit: 'b09', point: 31 }) } as unknown as Exercise;

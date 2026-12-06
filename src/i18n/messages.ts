@@ -112,6 +112,10 @@ export const messages = {
   'placement.dialog.bodyPractical': { en: 'Pass a test of {questions} tasks, the last one a game, to unlock it (lessons skipped: {skipped}). No hints, no hearts used: each task is answered once. You need 90 out of 100.', vi: 'Vượt qua bài kiểm tra {questions} nhiệm vụ, nhiệm vụ cuối là một ván cờ, để mở bài này (số bài được bỏ qua: {skipped}). Không gợi ý, không trừ tim: mỗi nhiệm vụ chỉ làm một lần. Bạn cần đạt 90/100.' },
   'placement.master': { en: 'Master lessons open one after another. There is no test to skip lessons inside Master.', vi: 'Các bài Kiện tướng mở lần lượt. Trong cấp Kiện tướng không có bài kiểm tra để bỏ qua bài.' },
   'placement.closed': { en: 'This level opens when you complete the previous level or pass its placement test.', vi: 'Cấp độ này mở khi bạn hoàn thành cấp độ trước hoặc vượt qua bài xếp lớp.' },
+  'placement.unavailable': {
+    en: 'There is no test to skip these lessons right now: not enough new questions are left. Work through the lessons, or take the level placement test when the home screen offers it.',
+    vi: 'Hiện chưa có bài kiểm tra để bỏ qua các bài này: không còn đủ câu hỏi mới. Hãy học lần lượt các bài, hoặc làm bài xếp lớp của cấp độ khi màn hình chính có đề nghị.',
+  },
   'assess.check.title': { en: 'Unit check', vi: 'Kiểm tra chương' },
   'assess.placement.title': { en: 'Placement test', vi: 'Bài xếp lớp' },
   'assess.exam.title': { en: 'Level exam', vi: 'Bài thi cấp độ' },

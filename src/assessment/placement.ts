@@ -8,6 +8,11 @@
 //   the level below the target (into Intermediate → `pb-g*`, …).
 // - J2 (§7.2): n = 4 × skipped units, clamped to 10–20 items, equal weight totalling 100; with a PP-primary unit in
 //   the range the items total 80 and that unit's placement practical task adds 20. No J2 within Master.
+//   Assembly (owner decision O1, D17; pilot/review.md §6): unexposed placement items of the skipped units first (one
+//   per unit before any second); then exposed placement items, at most half the form; only then unexposed check-pool
+//   items of the skipped units (the top-up), as few as the size needs. Check items are never served exposed. Every
+//   skipped unit is sampled by at least one placement item, so a J2 never rests on check items alone. No form →
+//   'cannot-build' (the app then shows "test-out unavailable" in a published level, never the old jump test).
 // - Units already mastered are excluded (the form shrinks within the clamps).
 // - Pass (§7.3): exact total ≥ 90 (integer arithmetic, the screen shows it rounded DOWN), per-strand minimum (≥ 4
 //   items: ≥ 75 % of the strand's points; fewer: all correct), all critical items correct, the practical task ≥ 75
@@ -159,6 +164,8 @@ export interface J2Input {
   skippedUnits: readonly string[];
   /** Servable items of the level's placement pool. */
   placement: readonly AssessmentItem[];
+  /** Servable items of the skipped units' check pools (the O1 top-up; others are ignored). */
+  check?: readonly AssessmentItem[];
   /** Servable tasks of the level's placement practical pool. */
   practical: readonly AssessmentItem[];
   mastered: ReadonlySet<string>;
@@ -169,6 +176,10 @@ export interface J2Input {
 
 /** J2 length: 4 × units, clamped to 10–20. */
 export const j2Length = (units: number): number => Math.max(J2_MIN_ITEMS, Math.min(J2_MAX_ITEMS, 4 * units));
+
+/** The fewest check-pool items a J2 form needs (O1): what unexposed placement items plus at most half exposed ones leave. */
+export const j2TopUp = (size: number, unexposedPlacement: number, exposedPlacement: number): number =>
+  Math.max(0, size - unexposedPlacement - Math.min(exposedPlacement, Math.floor(size / 2)));
 
 export function assembleJ2(input: J2Input): PlacementFormResult {
   if (input.level === 'master') return { ok: false, reason: 'master' };
@@ -186,11 +197,42 @@ export function assembleJ2(input: J2Input): PlacementFormResult {
     );
     if (!practical) return { ok: false, reason: 'no-practical' };
   }
-  const tagged = input.placement.filter((i) => units.includes(i.unit)).map((item) => ({ item, level: input.level }));
-  const candidates = order(tagged, input.exposed, seed);
-  // Coverage: every skipped unit at least once when the form is long enough (one item per unit before any second).
-  const needs: Need<Tagged>[] = units.length <= size ? units.map((u) => ({ label: `unit:${u}`, min: 1, test: (t: Tagged) => t.item.unit === u })) : [];
-  const picked = pickWithExposure(candidates, size, needs, [], input.exposed);
+  const isExposed = (t: Tagged) => input.exposed.has(t.item.id!);
+  const placementIds = new Set(input.placement.map((i) => i.id!));
+  const isPlacement = (t: Tagged) => placementIds.has(t.item.id!);
+  const placement = order(
+    input.placement.filter((i) => units.includes(i.unit)).map((item) => ({ item, level: input.level })),
+    input.exposed,
+    seed,
+  );
+  const freshPlacement = placement.filter((t) => !isExposed(t));
+  const exposedPlacement = placement.filter(isExposed);
+  // Top-up candidates: unexposed check items of the skipped units only (check items are never served exposed).
+  const check = spreadBy(
+    seededShuffle(
+      (input.check ?? []).filter((i) => units.includes(i.unit) && !input.exposed.has(i.id!) && !placementIds.has(i.id!)).map((item) => ({ item, level: input.level })),
+      seed + 3,
+    ),
+    (t) => t.item.unit,
+  );
+  // Preference order: fresh placement, then (as far as the cap allows) fresh check items, then exposed placement.
+  const candidates = [...freshPlacement, ...check, ...exposedPlacement];
+  // Coverage: every skipped unit by at least one placement item (one item per unit before any second).
+  const needs: Need<Tagged>[] = units.map((u) => ({ label: `unit:${u}`, min: 1, test: (t: Tagged) => isPlacement(t) && t.item.unit === u }));
+  const half = Math.floor(size / 2);
+  const first = j2TopUp(size, freshPlacement.length, exposedPlacement.length);
+  let picked: Tagged[] | null = null;
+  // The fewest check items first: exposed placement items (≤ half) come before any further check item (O1 rule 3).
+  for (let topUp = first; !picked && topUp <= Math.min(size, check.length); topUp++) {
+    picked = pickForm(candidates, {
+      size,
+      needs,
+      caps: [
+        { label: 'exposed', max: half, test: isExposed },
+        { label: 'top-up', max: topUp, test: (t) => !isPlacement(t) },
+      ],
+    });
+  }
   if (!picked) return { ok: false, reason: 'cannot-build' };
   return {
     ok: true,

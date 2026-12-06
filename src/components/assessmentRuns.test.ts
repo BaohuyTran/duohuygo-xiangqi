@@ -3,7 +3,7 @@ import { allUnits } from '../content';
 import { allPools, servablePools } from '../content/pools';
 import { coursePath, CURRENT_RELEASE, RELEASE_STATES } from '../content/release';
 import { createLearningRepository, createMemoryStore } from '../storage';
-import { checkOffer, checkRun, unitBefore, type RunContext } from './assessmentRuns';
+import { checkOffer, checkRun, placementOffer, placementRun, unitBefore, type RunContext } from './assessmentRuns';
 
 const state = RELEASE_STATES[CURRENT_RELEASE];
 
@@ -63,5 +63,27 @@ describe('checkRun with the shipped preview pools (S2.19 W1)', () => {
     const offer = checkOffer(ctx, a03, []);
     expect(offer.kind).not.toBe('unavailable');
     expect(offer.kind).not.toBe('none');
+  });
+});
+
+describe('J2 top-up with the shipped preview pools (O1, D17)', () => {
+  it('a first J2 over a03 uses the 10 pa items; once they are exposed, a retake takes 5 of them + 5 fresh a03 check items', () => {
+    const ctx = previewContext();
+    const target = { kind: 'J2', target: 'a07l4' } as const;
+    const first = placementRun(ctx, target);
+    expect(first).not.toBeNull();
+    const firstIds = first!.items.map((i) => i.id!);
+    expect(firstIds).toHaveLength(10);
+    expect(firstIds.every((id) => id.startsWith('pa-'))).toBe(true);
+    ctx.learning.markExposed(firstIds);
+    expect(placementOffer(ctx, target, [])).toMatchObject({ available: true, questions: 10 });
+    const retake = placementRun(ctx, target)!.items.map((i) => i.id!);
+    expect(retake.filter((id) => id.startsWith('pa-'))).toHaveLength(5);
+    const topUp = retake.filter((id) => id.startsWith('a03-c'));
+    expect(topUp).toHaveLength(5);
+    // The run annotates topped-up answers like any other (strand, unit, form id); App marks them exposed on record.
+    const run = placementRun(ctx, target)!;
+    const annotated = run.annotate!({ itemId: topUp[0], credit: 1, at: '2026-11-11T10:00:00.000Z', mode: 'placement' } as never);
+    expect(annotated).toMatchObject({ unit: 'a03', formId: run.id });
   });
 });
