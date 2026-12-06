@@ -1,0 +1,1153 @@
+{
+  "unit": "b10",
+  "records": [
+    {
+      "id": "b10l1-01",
+      "version": 1,
+      "contentHash": "5ce9f6b581a68341670bc09c6ea0ac89212460b29ea38813ee2d573a0af44d9d",
+      "author": "implementer-S3.3.c",
+      "checks": [
+        {
+          "name": "content validator + pool validator + release test + pilot-b10; verify-practical b10 (20 seeds)",
+          "tool": "npx vitest run src/content; npx tsx scripts/verify-practical.ts b10 --runs 20",
+          "result": "pass",
+          "at": "2026-11-27"
+        }
+      ],
+      "reviews": [
+        {
+          "role": "content-reviewer",
+          "by": "content-reviewer-S3.3.c",
+          "at": "2026-12-06",
+          "verdict": "approve",
+          "scope": [
+            "chess",
+            "en",
+            "vi"
+          ],
+          "notes": "Attempt 1 changes requested (accepted rows losing 1 at 6 plies in b10l1-05 and c06; b10l1-07 half-point error). Fix round 1 approved: accepted rows > -1 at 6 plies, errors lose >= 1, trade rows -1/2, guided-game wording, b10-g3 mate necessary, section 5.7 passes at 20 seeds."
+        }
+      ]
+    },
+    {
+      "id": "b10l1-02",
+      "version": 1,
+      "contentHash": "390bcdea6c9ac9b52c705a565bf0e4941e534a968a6c7dbb47e5468441e6efa1",
+      "author": "implementer-S3.3.c",
+      "checks": [
+        {
+          "name": "content validator + pool validator + release test + pilot-b10; verify-practical b10 (20 seeds)",
+          "tool": "npx vitest run src/content; npx tsx scripts/verify-practical.ts b10 --runs 20",
+          "result": "pass",
+          "at": "2026-11-27"
+        }
+      ],
+      "reviews": [
+        {
+          "role": "content-reviewer",
+          "by": "content-reviewer-S3.3.c",
+          "at": "2026-12-06",
+          "verdict": "approve",
+          "scope": [
+            "chess",
+            "en",
+            "vi"
+          ],
+          "notes": "Attempt 1 changes requested (accepted rows losing 1 at 6 plies in b10l1-05 and c06; b10l1-07 half-point error). Fix round 1 approved: accepted rows > -1 at 6 plies, errors lose >= 1, trade rows -1/2, guided-game wording, b10-g3 mate necessary, section 5.7 passes at 20 seeds."
+        }
+      ]
+    },
+    {
+      "id": "b10l1-03",
+      "version": 1,
+      "contentHash": "2e0623049e08ca7a084dc2cb25e3b9f895e8846c5c0dcbcb7f02a1dfb964347a",
+      "author": "implementer-S3.3.c",
+      "checks": [
+        {
+          "name": "content validator + pool validator + release test + pilot-b10; verify-practical b10 (20 seeds)",
+          "tool": "npx vitest run src/content; npx tsx scripts/verify-practical.ts b10 --runs 20",
+          "result": "pass",
+          "at": "2026-11-27"
+        }
+      ],
+      "reviews": [
+        {
+          "role": "content-reviewer",
+          "by": "content-reviewer-S3.3.c",
+          "at": "2026-12-06",
+          "verdict": "approve",
+          "scope": [
+            "chess",
+            "en",
+            "vi"
+          ],
+          "notes": "Attempt 1 changes requested (accepted rows losing 1 at 6 plies in b10l1-05 and c06; b10l1-07 half-point error). Fix round 1 approved: accepted rows > -1 at 6 plies, errors lose >= 1, trade rows -1/2, guided-game wording, b10-g3 mate necessary, section 5.7 passes at 20 seeds."
+        }
+      ]
+    },
+    {
+      "id": "b10l1-04",
+      "version": 1,
+      "contentHash": "6b825c40736457a65e5a98f9c18b2aee26e88a447c0ce3b3a908bc400e2055e8",
+      "author": "implementer-S3.3.c",
+      "checks": [
+        {
+          "name": "content validator + pool validator + release test + pilot-b10; verify-practical b10 (20 seeds)",
+          "tool": "npx vitest run src/content; npx tsx scripts/verify-practical.ts b10 --runs 20",
+          "result": "pass",
+          "at": "2026-11-27"
+        }
+      ],
+      "reviews": [
+        {
+          "role": "content-reviewer",
+          "by": "content-reviewer-S3.3.c",
+          "at": "2026-12-06",
+          "verdict": "approve",
+          "scope": [
+            "chess",
+            "en",
+            "vi"
+          ],
+          "notes": "Attempt 1 changes requested (accepted rows losing 1 at 6 plies in b10l1-05 and c06; b10l1-07 half-point error). Fix round 1 approved: accepted rows > -1 at 6 plies, errors lose >= 1, trade rows -1/2, guided-game wording, b10-g3 mate necessary, section 5.7 passes at 20 seeds."
+        }
+      ]
+    },
+    {
+      "id": "b10l1-05",
+      "version": 1,
+      "contentHash": "08e035b47cf52e2090643be8df415a689eaea5ebac6a53cc9f5c3935f31c8158",
+      "author": "implementer-S3.3.c",
+      "checks": [
+        {
+          "name": "content validator + pool validator + release test + pilot-b10; verify-practical b10 (20 seeds)",
+          "tool": "npx vitest run src/content; npx tsx scripts/verify-practical.ts b10 --runs 20",
+          "result": "pass",
+          "at": "2026-11-27"
+        }
+      ],
+      "reviews": [
+        {
+          "role": "content-reviewer",
+          "by": "content-reviewer-S3.3.c",
+          "at": "2026-12-06",
+          "verdict": "approve",
+          "scope": [
+            "chess",
+            "en",
+            "vi"
+          ],
+          "notes": "Attempt 1 changes requested (accepted rows losing 1 at 6 plies in b10l1-05 and c06; b10l1-07 half-point error). Fix round 1 approved: accepted rows > -1 at 6 plies, errors lose >= 1, trade rows -1/2, guided-game wording, b10-g3 mate necessary, section 5.7 passes at 20 seeds."
+        }
+      ]
+    },
+    {
+      "id": "b10l1-06",
+      "version": 1,
+      "contentHash": "cbb76a51a90e932ad017f704281cf34d560282fe0dcd457672fdb211116cd387",
+      "author": "implementer-S3.3.c",
+      "checks": [
+        {
+          "name": "content validator + pool validator + release test + pilot-b10; verify-practical b10 (20 seeds)",
+          "tool": "npx vitest run src/content; npx tsx scripts/verify-practical.ts b10 --runs 20",
+          "result": "pass",
+          "at": "2026-11-27"
+        }
+      ],
+      "reviews": [
+        {
+          "role": "content-reviewer",
+          "by": "content-reviewer-S3.3.c",
+          "at": "2026-12-06",
+          "verdict": "approve",
+          "scope": [
+            "chess",
+            "en",
+            "vi"
+          ],
+          "notes": "Attempt 1 changes requested (accepted rows losing 1 at 6 plies in b10l1-05 and c06; b10l1-07 half-point error). Fix round 1 approved: accepted rows > -1 at 6 plies, errors lose >= 1, trade rows -1/2, guided-game wording, b10-g3 mate necessary, section 5.7 passes at 20 seeds."
+        }
+      ]
+    },
+    {
+      "id": "b10l1-07",
+      "version": 1,
+      "contentHash": "00e10b78496f80d055ee62cb06d0affae73a6711f31dd8cc7c28503892964b3f",
+      "author": "implementer-S3.3.c",
+      "checks": [
+        {
+          "name": "content validator + pool validator + release test + pilot-b10; verify-practical b10 (20 seeds)",
+          "tool": "npx vitest run src/content; npx tsx scripts/verify-practical.ts b10 --runs 20",
+          "result": "pass",
+          "at": "2026-11-27"
+        }
+      ],
+      "reviews": [
+        {
+          "role": "content-reviewer",
+          "by": "content-reviewer-S3.3.c",
+          "at": "2026-12-06",
+          "verdict": "approve",
+          "scope": [
+            "chess",
+            "en",
+            "vi"
+          ],
+          "notes": "Attempt 1 changes requested (accepted rows losing 1 at 6 plies in b10l1-05 and c06; b10l1-07 half-point error). Fix round 1 approved: accepted rows > -1 at 6 plies, errors lose >= 1, trade rows -1/2, guided-game wording, b10-g3 mate necessary, section 5.7 passes at 20 seeds."
+        }
+      ]
+    },
+    {
+      "id": "b10-g1",
+      "version": 1,
+      "contentHash": "7b0c11c330e76180bdcdb320828131bcc97c130573ec5255f5366cf88eac84f4",
+      "author": "implementer-S3.3.c",
+      "checks": [
+        {
+          "name": "content validator + pool validator + release test + pilot-b10; verify-practical b10 (20 seeds)",
+          "tool": "npx vitest run src/content; npx tsx scripts/verify-practical.ts b10 --runs 20",
+          "result": "pass",
+          "at": "2026-11-27"
+        }
+      ],
+      "reviews": [
+        {
+          "role": "content-reviewer",
+          "by": "content-reviewer-S3.3.c",
+          "at": "2026-12-06",
+          "verdict": "approve",
+          "scope": [
+            "chess",
+            "en",
+            "vi"
+          ],
+          "notes": "Attempt 1 changes requested (accepted rows losing 1 at 6 plies in b10l1-05 and c06; b10l1-07 half-point error). Fix round 1 approved: accepted rows > -1 at 6 plies, errors lose >= 1, trade rows -1/2, guided-game wording, b10-g3 mate necessary, section 5.7 passes at 20 seeds."
+        }
+      ]
+    },
+    {
+      "id": "b10l2-01",
+      "version": 1,
+      "contentHash": "bded00001fa48f576fb69fb983c748a4f758a6583cc982c60c172caff51f54bf",
+      "author": "implementer-S3.3.c",
+      "checks": [
+        {
+          "name": "content validator + pool validator + release test + pilot-b10; verify-practical b10 (20 seeds)",
+          "tool": "npx vitest run src/content; npx tsx scripts/verify-practical.ts b10 --runs 20",
+          "result": "pass",
+          "at": "2026-11-27"
+        }
+      ],
+      "reviews": [
+        {
+          "role": "content-reviewer",
+          "by": "content-reviewer-S3.3.c",
+          "at": "2026-12-06",
+          "verdict": "approve",
+          "scope": [
+            "chess",
+            "en",
+            "vi"
+          ],
+          "notes": "Attempt 1 changes requested (accepted rows losing 1 at 6 plies in b10l1-05 and c06; b10l1-07 half-point error). Fix round 1 approved: accepted rows > -1 at 6 plies, errors lose >= 1, trade rows -1/2, guided-game wording, b10-g3 mate necessary, section 5.7 passes at 20 seeds."
+        }
+      ]
+    },
+    {
+      "id": "b10l2-02",
+      "version": 1,
+      "contentHash": "6bee5522f9fed77498498ad983a2b19ca689c262e63e46ecc72cbfad00e66672",
+      "author": "implementer-S3.3.c",
+      "checks": [
+        {
+          "name": "content validator + pool validator + release test + pilot-b10; verify-practical b10 (20 seeds)",
+          "tool": "npx vitest run src/content; npx tsx scripts/verify-practical.ts b10 --runs 20",
+          "result": "pass",
+          "at": "2026-11-27"
+        }
+      ],
+      "reviews": [
+        {
+          "role": "content-reviewer",
+          "by": "content-reviewer-S3.3.c",
+          "at": "2026-12-06",
+          "verdict": "approve",
+          "scope": [
+            "chess",
+            "en",
+            "vi"
+          ],
+          "notes": "Attempt 1 changes requested (accepted rows losing 1 at 6 plies in b10l1-05 and c06; b10l1-07 half-point error). Fix round 1 approved: accepted rows > -1 at 6 plies, errors lose >= 1, trade rows -1/2, guided-game wording, b10-g3 mate necessary, section 5.7 passes at 20 seeds."
+        }
+      ]
+    },
+    {
+      "id": "b10l2-03",
+      "version": 1,
+      "contentHash": "6d04f9bbe92242eeb14885c5e2b2beb78343bc880e6573818c0267ef80398df4",
+      "author": "implementer-S3.3.c",
+      "checks": [
+        {
+          "name": "content validator + pool validator + release test + pilot-b10; verify-practical b10 (20 seeds)",
+          "tool": "npx vitest run src/content; npx tsx scripts/verify-practical.ts b10 --runs 20",
+          "result": "pass",
+          "at": "2026-11-27"
+        }
+      ],
+      "reviews": [
+        {
+          "role": "content-reviewer",
+          "by": "content-reviewer-S3.3.c",
+          "at": "2026-12-06",
+          "verdict": "approve",
+          "scope": [
+            "chess",
+            "en",
+            "vi"
+          ],
+          "notes": "Attempt 1 changes requested (accepted rows losing 1 at 6 plies in b10l1-05 and c06; b10l1-07 half-point error). Fix round 1 approved: accepted rows > -1 at 6 plies, errors lose >= 1, trade rows -1/2, guided-game wording, b10-g3 mate necessary, section 5.7 passes at 20 seeds."
+        }
+      ]
+    },
+    {
+      "id": "b10l2-04",
+      "version": 1,
+      "contentHash": "976c9e99fa7fd9fc707fcfb5b1e78c8d79a87fa8611a7b3747d8703db87fdeab",
+      "author": "implementer-S3.3.c",
+      "checks": [
+        {
+          "name": "content validator + pool validator + release test + pilot-b10; verify-practical b10 (20 seeds)",
+          "tool": "npx vitest run src/content; npx tsx scripts/verify-practical.ts b10 --runs 20",
+          "result": "pass",
+          "at": "2026-11-27"
+        }
+      ],
+      "reviews": [
+        {
+          "role": "content-reviewer",
+          "by": "content-reviewer-S3.3.c",
+          "at": "2026-12-06",
+          "verdict": "approve",
+          "scope": [
+            "chess",
+            "en",
+            "vi"
+          ],
+          "notes": "Attempt 1 changes requested (accepted rows losing 1 at 6 plies in b10l1-05 and c06; b10l1-07 half-point error). Fix round 1 approved: accepted rows > -1 at 6 plies, errors lose >= 1, trade rows -1/2, guided-game wording, b10-g3 mate necessary, section 5.7 passes at 20 seeds."
+        }
+      ]
+    },
+    {
+      "id": "b10l2-05",
+      "version": 1,
+      "contentHash": "36bca0547bc4494897a45bbf50536d67202b3dc23178b6e0a84e92bea3406adb",
+      "author": "implementer-S3.3.c",
+      "checks": [
+        {
+          "name": "content validator + pool validator + release test + pilot-b10; verify-practical b10 (20 seeds)",
+          "tool": "npx vitest run src/content; npx tsx scripts/verify-practical.ts b10 --runs 20",
+          "result": "pass",
+          "at": "2026-11-27"
+        }
+      ],
+      "reviews": [
+        {
+          "role": "content-reviewer",
+          "by": "content-reviewer-S3.3.c",
+          "at": "2026-12-06",
+          "verdict": "approve",
+          "scope": [
+            "chess",
+            "en",
+            "vi"
+          ],
+          "notes": "Attempt 1 changes requested (accepted rows losing 1 at 6 plies in b10l1-05 and c06; b10l1-07 half-point error). Fix round 1 approved: accepted rows > -1 at 6 plies, errors lose >= 1, trade rows -1/2, guided-game wording, b10-g3 mate necessary, section 5.7 passes at 20 seeds."
+        }
+      ]
+    },
+    {
+      "id": "b10l2-06",
+      "version": 1,
+      "contentHash": "96aed7e89acda4808db3f1ef13ee12054788378ce6d3d680ccf0fcc2fb123464",
+      "author": "implementer-S3.3.c",
+      "checks": [
+        {
+          "name": "content validator + pool validator + release test + pilot-b10; verify-practical b10 (20 seeds)",
+          "tool": "npx vitest run src/content; npx tsx scripts/verify-practical.ts b10 --runs 20",
+          "result": "pass",
+          "at": "2026-11-27"
+        }
+      ],
+      "reviews": [
+        {
+          "role": "content-reviewer",
+          "by": "content-reviewer-S3.3.c",
+          "at": "2026-12-06",
+          "verdict": "approve",
+          "scope": [
+            "chess",
+            "en",
+            "vi"
+          ],
+          "notes": "Attempt 1 changes requested (accepted rows losing 1 at 6 plies in b10l1-05 and c06; b10l1-07 half-point error). Fix round 1 approved: accepted rows > -1 at 6 plies, errors lose >= 1, trade rows -1/2, guided-game wording, b10-g3 mate necessary, section 5.7 passes at 20 seeds."
+        }
+      ]
+    },
+    {
+      "id": "b10-g2",
+      "version": 1,
+      "contentHash": "4f3ce7176912577c3e2f949ee1b31dcb609630497a76dccbe7bd7231f95865cc",
+      "author": "implementer-S3.3.c",
+      "checks": [
+        {
+          "name": "content validator + pool validator + release test + pilot-b10; verify-practical b10 (20 seeds)",
+          "tool": "npx vitest run src/content; npx tsx scripts/verify-practical.ts b10 --runs 20",
+          "result": "pass",
+          "at": "2026-11-27"
+        }
+      ],
+      "reviews": [
+        {
+          "role": "content-reviewer",
+          "by": "content-reviewer-S3.3.c",
+          "at": "2026-12-06",
+          "verdict": "approve",
+          "scope": [
+            "chess",
+            "en",
+            "vi"
+          ],
+          "notes": "Attempt 1 changes requested (accepted rows losing 1 at 6 plies in b10l1-05 and c06; b10l1-07 half-point error). Fix round 1 approved: accepted rows > -1 at 6 plies, errors lose >= 1, trade rows -1/2, guided-game wording, b10-g3 mate necessary, section 5.7 passes at 20 seeds."
+        }
+      ]
+    },
+    {
+      "id": "b10l3-01",
+      "version": 1,
+      "contentHash": "3fc8996498f616b6a006a2bb7c955b6905662e2e123ed319abdc5cc2957109b5",
+      "author": "implementer-S3.3.c",
+      "checks": [
+        {
+          "name": "content validator + pool validator + release test + pilot-b10; verify-practical b10 (20 seeds)",
+          "tool": "npx vitest run src/content; npx tsx scripts/verify-practical.ts b10 --runs 20",
+          "result": "pass",
+          "at": "2026-11-27"
+        }
+      ],
+      "reviews": [
+        {
+          "role": "content-reviewer",
+          "by": "content-reviewer-S3.3.c",
+          "at": "2026-12-06",
+          "verdict": "approve",
+          "scope": [
+            "chess",
+            "en",
+            "vi"
+          ],
+          "notes": "Attempt 1 changes requested (accepted rows losing 1 at 6 plies in b10l1-05 and c06; b10l1-07 half-point error). Fix round 1 approved: accepted rows > -1 at 6 plies, errors lose >= 1, trade rows -1/2, guided-game wording, b10-g3 mate necessary, section 5.7 passes at 20 seeds."
+        }
+      ]
+    },
+    {
+      "id": "b10l3-02",
+      "version": 1,
+      "contentHash": "17fd20b2b45a2d2915b9808519ddb2a28070144e8d8d8f260bea4f04e3db52df",
+      "author": "implementer-S3.3.c",
+      "checks": [
+        {
+          "name": "content validator + pool validator + release test + pilot-b10; verify-practical b10 (20 seeds)",
+          "tool": "npx vitest run src/content; npx tsx scripts/verify-practical.ts b10 --runs 20",
+          "result": "pass",
+          "at": "2026-11-27"
+        }
+      ],
+      "reviews": [
+        {
+          "role": "content-reviewer",
+          "by": "content-reviewer-S3.3.c",
+          "at": "2026-12-06",
+          "verdict": "approve",
+          "scope": [
+            "chess",
+            "en",
+            "vi"
+          ],
+          "notes": "Attempt 1 changes requested (accepted rows losing 1 at 6 plies in b10l1-05 and c06; b10l1-07 half-point error). Fix round 1 approved: accepted rows > -1 at 6 plies, errors lose >= 1, trade rows -1/2, guided-game wording, b10-g3 mate necessary, section 5.7 passes at 20 seeds."
+        }
+      ]
+    },
+    {
+      "id": "b10l3-03",
+      "version": 1,
+      "contentHash": "d3f6365d3f7acdb741229a1ac40207e4af47d99451985f06eb4f12f318d85816",
+      "author": "implementer-S3.3.c",
+      "checks": [
+        {
+          "name": "content validator + pool validator + release test + pilot-b10; verify-practical b10 (20 seeds)",
+          "tool": "npx vitest run src/content; npx tsx scripts/verify-practical.ts b10 --runs 20",
+          "result": "pass",
+          "at": "2026-11-27"
+        }
+      ],
+      "reviews": [
+        {
+          "role": "content-reviewer",
+          "by": "content-reviewer-S3.3.c",
+          "at": "2026-12-06",
+          "verdict": "approve",
+          "scope": [
+            "chess",
+            "en",
+            "vi"
+          ],
+          "notes": "Attempt 1 changes requested (accepted rows losing 1 at 6 plies in b10l1-05 and c06; b10l1-07 half-point error). Fix round 1 approved: accepted rows > -1 at 6 plies, errors lose >= 1, trade rows -1/2, guided-game wording, b10-g3 mate necessary, section 5.7 passes at 20 seeds."
+        }
+      ]
+    },
+    {
+      "id": "b10l3-04",
+      "version": 1,
+      "contentHash": "e303d0aa6a575662f9562875d63a19ac19652fd1d5978cfcf9d93d76984db56b",
+      "author": "implementer-S3.3.c",
+      "checks": [
+        {
+          "name": "content validator + pool validator + release test + pilot-b10; verify-practical b10 (20 seeds)",
+          "tool": "npx vitest run src/content; npx tsx scripts/verify-practical.ts b10 --runs 20",
+          "result": "pass",
+          "at": "2026-11-27"
+        }
+      ],
+      "reviews": [
+        {
+          "role": "content-reviewer",
+          "by": "content-reviewer-S3.3.c",
+          "at": "2026-12-06",
+          "verdict": "approve",
+          "scope": [
+            "chess",
+            "en",
+            "vi"
+          ],
+          "notes": "Attempt 1 changes requested (accepted rows losing 1 at 6 plies in b10l1-05 and c06; b10l1-07 half-point error). Fix round 1 approved: accepted rows > -1 at 6 plies, errors lose >= 1, trade rows -1/2, guided-game wording, b10-g3 mate necessary, section 5.7 passes at 20 seeds."
+        }
+      ]
+    },
+    {
+      "id": "b10l3-05",
+      "version": 1,
+      "contentHash": "d7d415f98f18d207f8335dceb890aac4e63afe4ce140873b3952c01becd810ae",
+      "author": "implementer-S3.3.c",
+      "checks": [
+        {
+          "name": "content validator + pool validator + release test + pilot-b10; verify-practical b10 (20 seeds)",
+          "tool": "npx vitest run src/content; npx tsx scripts/verify-practical.ts b10 --runs 20",
+          "result": "pass",
+          "at": "2026-11-27"
+        }
+      ],
+      "reviews": [
+        {
+          "role": "content-reviewer",
+          "by": "content-reviewer-S3.3.c",
+          "at": "2026-12-06",
+          "verdict": "approve",
+          "scope": [
+            "chess",
+            "en",
+            "vi"
+          ],
+          "notes": "Attempt 1 changes requested (accepted rows losing 1 at 6 plies in b10l1-05 and c06; b10l1-07 half-point error). Fix round 1 approved: accepted rows > -1 at 6 plies, errors lose >= 1, trade rows -1/2, guided-game wording, b10-g3 mate necessary, section 5.7 passes at 20 seeds."
+        }
+      ]
+    },
+    {
+      "id": "b10l3-06",
+      "version": 1,
+      "contentHash": "08c9debc022f732d33e334fefc4900c190005cceb76a63346b2ef6421d18b983",
+      "author": "implementer-S3.3.c",
+      "checks": [
+        {
+          "name": "content validator + pool validator + release test + pilot-b10; verify-practical b10 (20 seeds)",
+          "tool": "npx vitest run src/content; npx tsx scripts/verify-practical.ts b10 --runs 20",
+          "result": "pass",
+          "at": "2026-11-27"
+        }
+      ],
+      "reviews": [
+        {
+          "role": "content-reviewer",
+          "by": "content-reviewer-S3.3.c",
+          "at": "2026-12-06",
+          "verdict": "approve",
+          "scope": [
+            "chess",
+            "en",
+            "vi"
+          ],
+          "notes": "Attempt 1 changes requested (accepted rows losing 1 at 6 plies in b10l1-05 and c06; b10l1-07 half-point error). Fix round 1 approved: accepted rows > -1 at 6 plies, errors lose >= 1, trade rows -1/2, guided-game wording, b10-g3 mate necessary, section 5.7 passes at 20 seeds."
+        }
+      ]
+    },
+    {
+      "id": "b10-g3",
+      "version": 1,
+      "contentHash": "2ca573c5f4a148b0e9f17d75fd5102fa24788b75e00ead32a2454cdcec09385e",
+      "author": "implementer-S3.3.c",
+      "checks": [
+        {
+          "name": "content validator + pool validator + release test + pilot-b10; verify-practical b10 (20 seeds)",
+          "tool": "npx vitest run src/content; npx tsx scripts/verify-practical.ts b10 --runs 20",
+          "result": "pass",
+          "at": "2026-11-27"
+        }
+      ],
+      "reviews": [
+        {
+          "role": "content-reviewer",
+          "by": "content-reviewer-S3.3.c",
+          "at": "2026-12-06",
+          "verdict": "approve",
+          "scope": [
+            "chess",
+            "en",
+            "vi"
+          ],
+          "notes": "Attempt 1 changes requested (accepted rows losing 1 at 6 plies in b10l1-05 and c06; b10l1-07 half-point error). Fix round 1 approved: accepted rows > -1 at 6 plies, errors lose >= 1, trade rows -1/2, guided-game wording, b10-g3 mate necessary, section 5.7 passes at 20 seeds."
+        }
+      ]
+    },
+    {
+      "id": "b10l4-01",
+      "version": 1,
+      "contentHash": "1c9a4d37b358ce2a93c1b2300d28bec359460026625f2e95ce1bdc7d0cc11f2c",
+      "author": "implementer-S3.3.c",
+      "checks": [
+        {
+          "name": "content validator + pool validator + release test + pilot-b10; verify-practical b10 (20 seeds)",
+          "tool": "npx vitest run src/content; npx tsx scripts/verify-practical.ts b10 --runs 20",
+          "result": "pass",
+          "at": "2026-11-27"
+        }
+      ],
+      "reviews": [
+        {
+          "role": "content-reviewer",
+          "by": "content-reviewer-S3.3.c",
+          "at": "2026-12-06",
+          "verdict": "approve",
+          "scope": [
+            "chess",
+            "en",
+            "vi"
+          ],
+          "notes": "Attempt 1 changes requested (accepted rows losing 1 at 6 plies in b10l1-05 and c06; b10l1-07 half-point error). Fix round 1 approved: accepted rows > -1 at 6 plies, errors lose >= 1, trade rows -1/2, guided-game wording, b10-g3 mate necessary, section 5.7 passes at 20 seeds."
+        }
+      ]
+    },
+    {
+      "id": "b10l4-02",
+      "version": 1,
+      "contentHash": "798cb20a2334395ac0ee338f7bab2b2f1a05655db9de8ab916f0600f55b4cde9",
+      "author": "implementer-S3.3.c",
+      "checks": [
+        {
+          "name": "content validator + pool validator + release test + pilot-b10; verify-practical b10 (20 seeds)",
+          "tool": "npx vitest run src/content; npx tsx scripts/verify-practical.ts b10 --runs 20",
+          "result": "pass",
+          "at": "2026-11-27"
+        }
+      ],
+      "reviews": [
+        {
+          "role": "content-reviewer",
+          "by": "content-reviewer-S3.3.c",
+          "at": "2026-12-06",
+          "verdict": "approve",
+          "scope": [
+            "chess",
+            "en",
+            "vi"
+          ],
+          "notes": "Attempt 1 changes requested (accepted rows losing 1 at 6 plies in b10l1-05 and c06; b10l1-07 half-point error). Fix round 1 approved: accepted rows > -1 at 6 plies, errors lose >= 1, trade rows -1/2, guided-game wording, b10-g3 mate necessary, section 5.7 passes at 20 seeds."
+        }
+      ]
+    },
+    {
+      "id": "b10l4-03",
+      "version": 1,
+      "contentHash": "f6fb22a920c2f60267aad16c797a23cef433963651dac66d2374f265bdfad47c",
+      "author": "implementer-S3.3.c",
+      "checks": [
+        {
+          "name": "content validator + pool validator + release test + pilot-b10; verify-practical b10 (20 seeds)",
+          "tool": "npx vitest run src/content; npx tsx scripts/verify-practical.ts b10 --runs 20",
+          "result": "pass",
+          "at": "2026-11-27"
+        }
+      ],
+      "reviews": [
+        {
+          "role": "content-reviewer",
+          "by": "content-reviewer-S3.3.c",
+          "at": "2026-12-06",
+          "verdict": "approve",
+          "scope": [
+            "chess",
+            "en",
+            "vi"
+          ],
+          "notes": "Attempt 1 changes requested (accepted rows losing 1 at 6 plies in b10l1-05 and c06; b10l1-07 half-point error). Fix round 1 approved: accepted rows > -1 at 6 plies, errors lose >= 1, trade rows -1/2, guided-game wording, b10-g3 mate necessary, section 5.7 passes at 20 seeds."
+        }
+      ]
+    },
+    {
+      "id": "b10l4-04",
+      "version": 1,
+      "contentHash": "1682230f355d7edfd8b299561ded4872596a1a6dd69632e343807b691cfa27f5",
+      "author": "implementer-S3.3.c",
+      "checks": [
+        {
+          "name": "content validator + pool validator + release test + pilot-b10; verify-practical b10 (20 seeds)",
+          "tool": "npx vitest run src/content; npx tsx scripts/verify-practical.ts b10 --runs 20",
+          "result": "pass",
+          "at": "2026-11-27"
+        }
+      ],
+      "reviews": [
+        {
+          "role": "content-reviewer",
+          "by": "content-reviewer-S3.3.c",
+          "at": "2026-12-06",
+          "verdict": "approve",
+          "scope": [
+            "chess",
+            "en",
+            "vi"
+          ],
+          "notes": "Attempt 1 changes requested (accepted rows losing 1 at 6 plies in b10l1-05 and c06; b10l1-07 half-point error). Fix round 1 approved: accepted rows > -1 at 6 plies, errors lose >= 1, trade rows -1/2, guided-game wording, b10-g3 mate necessary, section 5.7 passes at 20 seeds."
+        }
+      ]
+    },
+    {
+      "id": "b10l4-05",
+      "version": 1,
+      "contentHash": "a3cd23219ca9e273cb0b7b51d8412416e5f18a36d354d0d95af7bd3fd6e3aeea",
+      "author": "implementer-S3.3.c",
+      "checks": [
+        {
+          "name": "content validator + pool validator + release test + pilot-b10; verify-practical b10 (20 seeds)",
+          "tool": "npx vitest run src/content; npx tsx scripts/verify-practical.ts b10 --runs 20",
+          "result": "pass",
+          "at": "2026-11-27"
+        }
+      ],
+      "reviews": [
+        {
+          "role": "content-reviewer",
+          "by": "content-reviewer-S3.3.c",
+          "at": "2026-12-06",
+          "verdict": "approve",
+          "scope": [
+            "chess",
+            "en",
+            "vi"
+          ],
+          "notes": "Attempt 1 changes requested (accepted rows losing 1 at 6 plies in b10l1-05 and c06; b10l1-07 half-point error). Fix round 1 approved: accepted rows > -1 at 6 plies, errors lose >= 1, trade rows -1/2, guided-game wording, b10-g3 mate necessary, section 5.7 passes at 20 seeds."
+        }
+      ]
+    },
+    {
+      "id": "b10l4-06",
+      "version": 1,
+      "contentHash": "05421b349e13cc4105ed0812fbf8bf404dd3bf4bee2a3ec03b197b8b056ab30c",
+      "author": "implementer-S3.3.c",
+      "checks": [
+        {
+          "name": "content validator + pool validator + release test + pilot-b10; verify-practical b10 (20 seeds)",
+          "tool": "npx vitest run src/content; npx tsx scripts/verify-practical.ts b10 --runs 20",
+          "result": "pass",
+          "at": "2026-11-27"
+        }
+      ],
+      "reviews": [
+        {
+          "role": "content-reviewer",
+          "by": "content-reviewer-S3.3.c",
+          "at": "2026-12-06",
+          "verdict": "approve",
+          "scope": [
+            "chess",
+            "en",
+            "vi"
+          ],
+          "notes": "Attempt 1 changes requested (accepted rows losing 1 at 6 plies in b10l1-05 and c06; b10l1-07 half-point error). Fix round 1 approved: accepted rows > -1 at 6 plies, errors lose >= 1, trade rows -1/2, guided-game wording, b10-g3 mate necessary, section 5.7 passes at 20 seeds."
+        }
+      ]
+    },
+    {
+      "id": "b10-g4",
+      "version": 1,
+      "contentHash": "770acf7a7385cd8b460612099c25fc47491c611540c66fe731b5a1092f4047ce",
+      "author": "implementer-S3.3.c",
+      "checks": [
+        {
+          "name": "content validator + pool validator + release test + pilot-b10; verify-practical b10 (20 seeds)",
+          "tool": "npx vitest run src/content; npx tsx scripts/verify-practical.ts b10 --runs 20",
+          "result": "pass",
+          "at": "2026-11-27"
+        }
+      ],
+      "reviews": [
+        {
+          "role": "content-reviewer",
+          "by": "content-reviewer-S3.3.c",
+          "at": "2026-12-06",
+          "verdict": "approve",
+          "scope": [
+            "chess",
+            "en",
+            "vi"
+          ],
+          "notes": "Attempt 1 changes requested (accepted rows losing 1 at 6 plies in b10l1-05 and c06; b10l1-07 half-point error). Fix round 1 approved: accepted rows > -1 at 6 plies, errors lose >= 1, trade rows -1/2, guided-game wording, b10-g3 mate necessary, section 5.7 passes at 20 seeds."
+        }
+      ]
+    },
+    {
+      "id": "b10-c01",
+      "version": 1,
+      "contentHash": "92ddb82523a1fc8d3f37a9d6713ea42cd7d76b7b0ddce1159f8257782c8838b4",
+      "author": "implementer-S3.3.c",
+      "checks": [
+        {
+          "name": "content validator + pool validator + release test + pilot-b10; verify-practical b10 (20 seeds)",
+          "tool": "npx vitest run src/content; npx tsx scripts/verify-practical.ts b10 --runs 20",
+          "result": "pass",
+          "at": "2026-11-27"
+        }
+      ],
+      "reviews": [
+        {
+          "role": "content-reviewer",
+          "by": "content-reviewer-S3.3.c",
+          "at": "2026-12-06",
+          "verdict": "approve",
+          "scope": [
+            "chess",
+            "en",
+            "vi"
+          ],
+          "notes": "Attempt 1 changes requested (accepted rows losing 1 at 6 plies in b10l1-05 and c06; b10l1-07 half-point error). Fix round 1 approved: accepted rows > -1 at 6 plies, errors lose >= 1, trade rows -1/2, guided-game wording, b10-g3 mate necessary, section 5.7 passes at 20 seeds."
+        }
+      ]
+    },
+    {
+      "id": "b10-c02",
+      "version": 1,
+      "contentHash": "b780d301e7a3a383e915c6d4918c3f4b95ea236224b3eaa76d0a1722c104db60",
+      "author": "implementer-S3.3.c",
+      "checks": [
+        {
+          "name": "content validator + pool validator + release test + pilot-b10; verify-practical b10 (20 seeds)",
+          "tool": "npx vitest run src/content; npx tsx scripts/verify-practical.ts b10 --runs 20",
+          "result": "pass",
+          "at": "2026-11-27"
+        }
+      ],
+      "reviews": [
+        {
+          "role": "content-reviewer",
+          "by": "content-reviewer-S3.3.c",
+          "at": "2026-12-06",
+          "verdict": "approve",
+          "scope": [
+            "chess",
+            "en",
+            "vi"
+          ],
+          "notes": "Attempt 1 changes requested (accepted rows losing 1 at 6 plies in b10l1-05 and c06; b10l1-07 half-point error). Fix round 1 approved: accepted rows > -1 at 6 plies, errors lose >= 1, trade rows -1/2, guided-game wording, b10-g3 mate necessary, section 5.7 passes at 20 seeds."
+        }
+      ]
+    },
+    {
+      "id": "b10-c03",
+      "version": 1,
+      "contentHash": "1a0ef713b07ebe604e51671591e98a434d4fe99b0bd5d4fa1cfe4110512ff0b2",
+      "author": "implementer-S3.3.c",
+      "checks": [
+        {
+          "name": "content validator + pool validator + release test + pilot-b10; verify-practical b10 (20 seeds)",
+          "tool": "npx vitest run src/content; npx tsx scripts/verify-practical.ts b10 --runs 20",
+          "result": "pass",
+          "at": "2026-11-27"
+        }
+      ],
+      "reviews": [
+        {
+          "role": "content-reviewer",
+          "by": "content-reviewer-S3.3.c",
+          "at": "2026-12-06",
+          "verdict": "approve",
+          "scope": [
+            "chess",
+            "en",
+            "vi"
+          ],
+          "notes": "Attempt 1 changes requested (accepted rows losing 1 at 6 plies in b10l1-05 and c06; b10l1-07 half-point error). Fix round 1 approved: accepted rows > -1 at 6 plies, errors lose >= 1, trade rows -1/2, guided-game wording, b10-g3 mate necessary, section 5.7 passes at 20 seeds."
+        }
+      ]
+    },
+    {
+      "id": "b10-c04",
+      "version": 1,
+      "contentHash": "ab9053a620eff10ab44445c665b763f3483eecb8d6ee68379aa56b17d2e06ccd",
+      "author": "implementer-S3.3.c",
+      "checks": [
+        {
+          "name": "content validator + pool validator + release test + pilot-b10; verify-practical b10 (20 seeds)",
+          "tool": "npx vitest run src/content; npx tsx scripts/verify-practical.ts b10 --runs 20",
+          "result": "pass",
+          "at": "2026-11-27"
+        }
+      ],
+      "reviews": [
+        {
+          "role": "content-reviewer",
+          "by": "content-reviewer-S3.3.c",
+          "at": "2026-12-06",
+          "verdict": "approve",
+          "scope": [
+            "chess",
+            "en",
+            "vi"
+          ],
+          "notes": "Attempt 1 changes requested (accepted rows losing 1 at 6 plies in b10l1-05 and c06; b10l1-07 half-point error). Fix round 1 approved: accepted rows > -1 at 6 plies, errors lose >= 1, trade rows -1/2, guided-game wording, b10-g3 mate necessary, section 5.7 passes at 20 seeds."
+        }
+      ]
+    },
+    {
+      "id": "b10-c05",
+      "version": 1,
+      "contentHash": "56fc10e18f25dfe28cafb2d01228818253a8e0d74807f969ebab32e34bfd5bfa",
+      "author": "implementer-S3.3.c",
+      "checks": [
+        {
+          "name": "content validator + pool validator + release test + pilot-b10; verify-practical b10 (20 seeds)",
+          "tool": "npx vitest run src/content; npx tsx scripts/verify-practical.ts b10 --runs 20",
+          "result": "pass",
+          "at": "2026-11-27"
+        }
+      ],
+      "reviews": [
+        {
+          "role": "content-reviewer",
+          "by": "content-reviewer-S3.3.c",
+          "at": "2026-12-06",
+          "verdict": "approve",
+          "scope": [
+            "chess",
+            "en",
+            "vi"
+          ],
+          "notes": "Attempt 1 changes requested (accepted rows losing 1 at 6 plies in b10l1-05 and c06; b10l1-07 half-point error). Fix round 1 approved: accepted rows > -1 at 6 plies, errors lose >= 1, trade rows -1/2, guided-game wording, b10-g3 mate necessary, section 5.7 passes at 20 seeds."
+        }
+      ]
+    },
+    {
+      "id": "b10-c06",
+      "version": 1,
+      "contentHash": "4561268d1f20a8c8752f1ebf918d724df8033090fdad5b44905f289e1b0a934f",
+      "author": "implementer-S3.3.c",
+      "checks": [
+        {
+          "name": "content validator + pool validator + release test + pilot-b10; verify-practical b10 (20 seeds)",
+          "tool": "npx vitest run src/content; npx tsx scripts/verify-practical.ts b10 --runs 20",
+          "result": "pass",
+          "at": "2026-11-27"
+        }
+      ],
+      "reviews": [
+        {
+          "role": "content-reviewer",
+          "by": "content-reviewer-S3.3.c",
+          "at": "2026-12-06",
+          "verdict": "approve",
+          "scope": [
+            "chess",
+            "en",
+            "vi"
+          ],
+          "notes": "Attempt 1 changes requested (accepted rows losing 1 at 6 plies in b10l1-05 and c06; b10l1-07 half-point error). Fix round 1 approved: accepted rows > -1 at 6 plies, errors lose >= 1, trade rows -1/2, guided-game wording, b10-g3 mate necessary, section 5.7 passes at 20 seeds."
+        }
+      ]
+    },
+    {
+      "id": "b10-c07",
+      "version": 1,
+      "contentHash": "bca1d5a4c59c95c1b7916ad590ab484e877ec0c3c2ed924dc297fd098ff1c154",
+      "author": "implementer-S3.3.c",
+      "checks": [
+        {
+          "name": "content validator + pool validator + release test + pilot-b10; verify-practical b10 (20 seeds)",
+          "tool": "npx vitest run src/content; npx tsx scripts/verify-practical.ts b10 --runs 20",
+          "result": "pass",
+          "at": "2026-11-27"
+        }
+      ],
+      "reviews": [
+        {
+          "role": "content-reviewer",
+          "by": "content-reviewer-S3.3.c",
+          "at": "2026-12-06",
+          "verdict": "approve",
+          "scope": [
+            "chess",
+            "en",
+            "vi"
+          ],
+          "notes": "Attempt 1 changes requested (accepted rows losing 1 at 6 plies in b10l1-05 and c06; b10l1-07 half-point error). Fix round 1 approved: accepted rows > -1 at 6 plies, errors lose >= 1, trade rows -1/2, guided-game wording, b10-g3 mate necessary, section 5.7 passes at 20 seeds."
+        }
+      ]
+    },
+    {
+      "id": "b10-c08",
+      "version": 1,
+      "contentHash": "b7d51b5882e61f7c5b77172f0739be2de28629190bdcd8bff6930fa926794c7d",
+      "author": "implementer-S3.3.c",
+      "checks": [
+        {
+          "name": "content validator + pool validator + release test + pilot-b10; verify-practical b10 (20 seeds)",
+          "tool": "npx vitest run src/content; npx tsx scripts/verify-practical.ts b10 --runs 20",
+          "result": "pass",
+          "at": "2026-11-27"
+        }
+      ],
+      "reviews": [
+        {
+          "role": "content-reviewer",
+          "by": "content-reviewer-S3.3.c",
+          "at": "2026-12-06",
+          "verdict": "approve",
+          "scope": [
+            "chess",
+            "en",
+            "vi"
+          ],
+          "notes": "Attempt 1 changes requested (accepted rows losing 1 at 6 plies in b10l1-05 and c06; b10l1-07 half-point error). Fix round 1 approved: accepted rows > -1 at 6 plies, errors lose >= 1, trade rows -1/2, guided-game wording, b10-g3 mate necessary, section 5.7 passes at 20 seeds."
+        }
+      ]
+    },
+    {
+      "id": "b10-c09",
+      "version": 1,
+      "contentHash": "06051c604799b7e2df207200d73d86dab045b43f5d5234ed52300138a17e8a74",
+      "author": "implementer-S3.3.c",
+      "checks": [
+        {
+          "name": "content validator + pool validator + release test + pilot-b10; verify-practical b10 (20 seeds)",
+          "tool": "npx vitest run src/content; npx tsx scripts/verify-practical.ts b10 --runs 20",
+          "result": "pass",
+          "at": "2026-11-27"
+        }
+      ],
+      "reviews": [
+        {
+          "role": "content-reviewer",
+          "by": "content-reviewer-S3.3.c",
+          "at": "2026-12-06",
+          "verdict": "approve",
+          "scope": [
+            "chess",
+            "en",
+            "vi"
+          ],
+          "notes": "Attempt 1 changes requested (accepted rows losing 1 at 6 plies in b10l1-05 and c06; b10l1-07 half-point error). Fix round 1 approved: accepted rows > -1 at 6 plies, errors lose >= 1, trade rows -1/2, guided-game wording, b10-g3 mate necessary, section 5.7 passes at 20 seeds."
+        }
+      ]
+    },
+    {
+      "id": "b10-c10",
+      "version": 1,
+      "contentHash": "d0e1a7da45bb79ab0d24fc0d70951508a04e148c1da5bdfa3d63c4db14d52a40",
+      "author": "implementer-S3.3.c",
+      "checks": [
+        {
+          "name": "content validator + pool validator + release test + pilot-b10; verify-practical b10 (20 seeds)",
+          "tool": "npx vitest run src/content; npx tsx scripts/verify-practical.ts b10 --runs 20",
+          "result": "pass",
+          "at": "2026-11-27"
+        }
+      ],
+      "reviews": [
+        {
+          "role": "content-reviewer",
+          "by": "content-reviewer-S3.3.c",
+          "at": "2026-12-06",
+          "verdict": "approve",
+          "scope": [
+            "chess",
+            "en",
+            "vi"
+          ],
+          "notes": "Attempt 1 changes requested (accepted rows losing 1 at 6 plies in b10l1-05 and c06; b10l1-07 half-point error). Fix round 1 approved: accepted rows > -1 at 6 plies, errors lose >= 1, trade rows -1/2, guided-game wording, b10-g3 mate necessary, section 5.7 passes at 20 seeds."
+        }
+      ]
+    },
+    {
+      "id": "b10-c11",
+      "version": 1,
+      "contentHash": "5bd822a948c0f75a602f70e81ac39d8f4e7f3fea5f1e5f7b1a9ec835c1a9a2f9",
+      "author": "implementer-S3.3.c",
+      "checks": [
+        {
+          "name": "content validator + pool validator + release test + pilot-b10; verify-practical b10 (20 seeds)",
+          "tool": "npx vitest run src/content; npx tsx scripts/verify-practical.ts b10 --runs 20",
+          "result": "pass",
+          "at": "2026-11-27"
+        }
+      ],
+      "reviews": [
+        {
+          "role": "content-reviewer",
+          "by": "content-reviewer-S3.3.c",
+          "at": "2026-12-06",
+          "verdict": "approve",
+          "scope": [
+            "chess",
+            "en",
+            "vi"
+          ],
+          "notes": "Attempt 1 changes requested (accepted rows losing 1 at 6 plies in b10l1-05 and c06; b10l1-07 half-point error). Fix round 1 approved: accepted rows > -1 at 6 plies, errors lose >= 1, trade rows -1/2, guided-game wording, b10-g3 mate necessary, section 5.7 passes at 20 seeds."
+        }
+      ]
+    },
+    {
+      "id": "b10-c12",
+      "version": 1,
+      "contentHash": "0857addd16c2e42c5706f701ba98931eb7395fde2a45139ee862537dfb3e81c3",
+      "author": "implementer-S3.3.c",
+      "checks": [
+        {
+          "name": "content validator + pool validator + release test + pilot-b10; verify-practical b10 (20 seeds)",
+          "tool": "npx vitest run src/content; npx tsx scripts/verify-practical.ts b10 --runs 20",
+          "result": "pass",
+          "at": "2026-11-27"
+        }
+      ],
+      "reviews": [
+        {
+          "role": "content-reviewer",
+          "by": "content-reviewer-S3.3.c",
+          "at": "2026-12-06",
+          "verdict": "approve",
+          "scope": [
+            "chess",
+            "en",
+            "vi"
+          ],
+          "notes": "Attempt 1 changes requested (accepted rows losing 1 at 6 plies in b10l1-05 and c06; b10l1-07 half-point error). Fix round 1 approved: accepted rows > -1 at 6 plies, errors lose >= 1, trade rows -1/2, guided-game wording, b10-g3 mate necessary, section 5.7 passes at 20 seeds."
+        }
+      ]
+    }
+  ]
+}

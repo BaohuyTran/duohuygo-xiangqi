@@ -5,7 +5,7 @@ Procedure: [DRIVER.md](./DRIVER.md) · Work items: [BACKLOG.md](./BACKLOG.md) ·
 ## Current position
 
 - **Step:** 3 — Curriculum production (step 2 gate passed 2026-11-12; merged into `main`)
-- **Active items:** S3.3 (unit b10); then the step 3 batches in BACKLOG order (S3.3a, S3.3b before REL-1)
+- **Active items:** S3.3a (J2 top-up), S3.3b (lazy-load), then S3.4 REL-1; then the step 3 batches in BACKLOG order (S3.3a, S3.3b before REL-1)
 - **Branch:** `claude/pensive-albattani-i4h0ji` (base `main` @ `f20ea5b`); not merged, not deployed.
 
 ## Agent ownership
@@ -72,6 +72,13 @@ Procedure: [DRIVER.md](./DRIVER.md) · Work items: [BACKLOG.md](./BACKLOG.md) ·
   placement not covered by 07 §4.1 — two unpromoted Black Soldiers on file a in `u13l2#4` — rule
   "one own Soldier per file before the river" proposed (decision D5).
 
+- 2026-12-06 — **S3.3.c done** (unit `b10`, fix round 1): b10l1–b10l4 (guided games as G2 `line`s with fading coach
+  replies + handOver, conversion, first `review`), tasks `b10-g1`/`b10-g2` (full games, F2), `b10-g3` (convert, measured),
+  `b10-g4` (review), `assessment/b10-check.json` (12 items, 6 critical). §5.7: all four pass at 20 seeds after the
+  reference-player fix (`referenceCandidates`: no repetition-win hand-over, level guard, no mate in 2; sim only; code
+  review APPROVE). Content review attempt 1 CHANGES_REQUESTED (accepted rows −1 at 6 plies in b10l1-05, c06; b10l1-07
+  half-point error; pilot depth-6 check searched 7 plies); fix round 1 APPROVE; records `reviews/b10.json` (41). S3.3 done.
+  Follow-ups: re-run `ui:check -- --preview` (answer key uses `referenceLearner`); two weak reference-player tests.
 - 2026-11-26 — **S3.3.b done** (unit `b09`, fix round 1): b09l1, b09l2, b09l4 (3 short `line`s) around the reviewed
   pilot b09l3 + `b09-g1`, and `assessment/b09-check.json` (16 items, 4 critical central-Cannon items). Attempt 1:
   content-reviewer CHANGES_REQUESTED (error rows on half-point Cannon-for-Horse losses; c11 refused b9-c7). Fix: `error`

@@ -24,7 +24,7 @@ PA/OD/DE units, every strand of 02 §9.2 present.
 | b07 | reviewed | 3 | 7 | 16 | 0 | 6 | 0 | 7 | 3 | 0 | 0 | 9 (56 %) | 9 (56 %) | 6 | 6 | 3 | 1 | TC 10, RS 3, PA 3 |
 | b08 | reviewed | 3 | 6 | 16 | 2 | 8 | 0 | 0 | 5 | 0 | 1 | 7 (44 %) | 16 (100 %) | 6 | 6 | 3 | 0 (task `b08-g1`) | RS 10, DE 5, PP 1 |
 | b09 | reviewed (S2.14 pilot + S3.3.b) | 4 | 8 | 22 | 0 | 8 | 0 | 0 | 8 | 4 | 1 | 13 (59 %) | 22 (100 %) | 8 | 8 | 5 | 0 (task `b09-g1`) | OD 22 |
-| b10 | verified (S3.3.c) | 4 | 5 | 24 | 0 | 3 | 0 | 0 | 15 | 2 | 4 | 10 (42 %) | 18 (75 %) | 8 | 8 | 4 | 0 (tasks `b10-g1`–`b10-g4`) | RS 13, DE 6, PP 5 |
+| b10 | reviewed (S3.3.c) | 4 | 5 | 24 | 0 | 3 | 0 | 0 | 15 | 2 | 4 | 10 (42 %) | 18 (75 %) | 8 | 8 | 4 | 0 (tasks `b10-g1`–`b10-g4`) | RS 13, DE 6, PP 5 |
 
 ### Per lesson
 
@@ -138,7 +138,7 @@ of b01, b04, i08 and b09 itself, so against lessons and other pools the rule is 
 corpus; earlier b09 candidates that repeated b01-check, b04l3-02 or i08l3-07 positions were replaced).
 b09 is `reviewed` (S3.3.b, record `reviews/b09.json`) and back in the course preview.
 
-b10 (S3.3.c, `verified`) follows 02 b10 with three deviations for the content reviewer. (1) The guided games (b10l1-04
+b10 (S3.3.c, `reviewed`, record `reviews/b10.json`) follows 02 b10 with three deviations for the content reviewer. (1) The guided games (b10l1-04
 Red, b10l2-03 Black) are G2 `line`s, not `play` tasks: `play` shows no coach prompts, while a `line` shows each authored
 reply's text; the coach's two safety questions ride on the first two replies, then accepted moves without `next` hand over
 to safe-sparring(2, 1.0) for 8 learner moves with no prompts (`handOver`), which is the fading. The validator needs one
@@ -221,7 +221,7 @@ minimums G2 2 · G1 2 · G0 1.
 | b07-check | reviewed | 16 | 6 own + 2 interleaved (3 attempts) | b07l1 5 · b07l2 5 · b07l3 6 | 0 | 6 | 5 | 5 | 0 | 8 | 11 | 0 |
 | b08-check | reviewed | 16 | 6 own + 2 interleaved (3 attempts) | b08l1 5 · b08l2 5 · b08l3 6 | 2 | 7 | 0 | 7 | 0 | 8 | 16 | 5 |
 | b09-check | reviewed | 16 | 6 own + 2 interleaved (3 attempts) | b09l1 4 · b09l2 4 · b09l3 4 · b09l4 4 | 0 | 4 | 0 | 12 | 0 | 9 | 16 | 4 |
-| b10-check | verified | 12 | short: 4 own + 2 interleaved (3 attempts) | b10l1 3 · b10l2 3 · b10l3 3 · b10l4 3 | 0 | 3 | 0 | 9 | 0 | 6 | 9 | 6 |
+| b10-check | reviewed | 12 | short: 4 own + 2 interleaved (3 attempts) | b10l1 3 · b10l2 3 · b10l3 3 · b10l4 3 | 0 | 3 | 0 | 9 | 0 | 6 | 9 | 6 |
 
 b02-check to b08-check are also checked against near duplicates (`src/content/near-duplicate.ts`, test-only: file mirror, colour swap, a shift of
 the whole pattern and one non-General piece added, removed or moved, against every loaded lesson item and the other pool
