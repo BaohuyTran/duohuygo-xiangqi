@@ -15,6 +15,9 @@
 //    two pilot-like positions), is terminated mid-search and restarted (still offline). Fails when
 //    the main-thread part of one request (postMessage + reading the answer) takes over 50 ms or a
 //    long task (> 50 ms) occurs on the main thread meanwhile; prints the Worker times per kind.
+// 5. Lazy content (S3.3b): the entry chunk named by dist/index.html holds no new-course lesson or pool JSON (no item id
+//    of src/content/lessons/[biaem]*.json or src/content/assessment/*.json), and every such file has its own chunk in
+//    the precache list (the course preview and published levels load them on demand, also offline).
 // Fails on any uncaught exception. Screenshots go to --out (default: ui-check-output/offline).
 //
 // Playwright is NOT a project dependency: like scripts/ui-check.mjs, it uses a globally installed
@@ -85,6 +88,38 @@ if (workerFile && !readFileSync(path.join('dist', 'sw.js'), 'utf8').includes(wor
   fail(`${workerFile} is not in the service worker precache list (dist/sw.js)`);
 } else if (workerFile) {
   step(`analysis Worker chunk precached: ${workerFile}`);
+}
+// Lazy content (S3.3b): no new-course JSON in the entry chunk; every new-course unit / pool file precached as its own chunk.
+{
+  const html = readFileSync(path.join('dist', 'index.html'), 'utf8');
+  const entry = /<script[^>]*type="module"[^>]*src="\.?\/?(assets\/[^"]+\.js)"/.exec(html)?.[1];
+  const sw = readFileSync(path.join('dist', 'sw.js'), 'utf8');
+  const assets = readdirSync(path.join('dist', 'assets'));
+  if (!entry) fail('no module entry script in dist/index.html');
+  else {
+    const code = readFileSync(path.join('dist', entry), 'utf8');
+    const files = [
+      ...readdirSync(path.join('src', 'content', 'lessons')).filter((f) => /^[biaem]\d\d-.*\.json$/.test(f)).map((f) => path.join('src', 'content', 'lessons', f)),
+      ...readdirSync(path.join('src', 'content', 'assessment')).filter((f) => f.endsWith('.json')).map((f) => path.join('src', 'content', 'assessment', f)),
+    ];
+    let ids = 0;
+    const leaked = [];
+    for (const file of files) {
+      const json = JSON.parse(readFileSync(file, 'utf8'));
+      const items = json.items ?? [...(json.lessons ?? []).flatMap((l) => l.exercises ?? []), ...(json.pool ?? [])];
+      for (const item of items) {
+        if (typeof item.id !== 'string') continue;
+        ids++;
+        if (['"', "'", '`'].some((q) => code.includes(`${q}${item.id}${q}`))) leaked.push(`${item.id} (${path.basename(file)})`);
+      }
+      const base = path.basename(file, '.json');
+      const chunk = assets.find((a) => a.startsWith(`${base}-`) && a.endsWith('.js'));
+      if (!chunk) fail(`no lazy chunk for ${file}`);
+      else if (!sw.includes(`assets/${chunk}`)) fail(`assets/${chunk} is not in the service worker precache list`);
+    }
+    if (leaked.length) fail(`entry chunk ${entry} contains new-course item ids: ${leaked.slice(0, 5).join(', ')}${leaked.length > 5 ? ' …' : ''}`);
+    else step(`entry chunk ${entry} holds none of the ${ids} new-course item ids; ${files.length} lazy content chunks precached`);
+  }
 }
 // Own process group, so the whole npx -> vite tree can be stopped (also mid-check, to go offline).
 const server = spawn('npx', ['vite', 'preview', '--port', String(PORT), '--strictPort'], { stdio: 'ignore', detached: true });

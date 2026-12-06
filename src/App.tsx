@@ -6,8 +6,8 @@ import { Home, type JumpInfo, type LevelPanel, type UnitPanel } from './componen
 import { LessonPlayer, type LessonEvent } from './components/LessonPlayer';
 import { PuzzleList } from './components/PuzzleList';
 import { PuzzlePlayer } from './components/PuzzlePlayer';
-import { COURSE_PREVIEW, units, type Lesson, type Unit } from './content';
-import { allPools, servablePools } from './content/pools';
+import { COURSE_PREVIEW, loadServedContent, servedContentNow, type ServedContent, type ServedOptions } from './content/served';
+import type { Lesson, Unit } from './content/types';
 import { CURRENT_RELEASE, isNewCourseLessonId, isNewCourseUnitId, RELEASE_STATES, trackOf } from './content/release';
 import type { AssessmentPool, Track } from './content/types';
 import { lastCheckOutcome } from './assessment/checks';
@@ -38,8 +38,37 @@ import {
 /** How often the stats (heart refills, day changes) are re-read while the app is open. */
 const STATS_REFRESH_MS = 30_000;
 
-/** Assessment pools the app may serve: published items (reviewed in the course preview) of the levels the path shows. */
-const DEFAULT_POOLS = servablePools(allPools, { preview: COURSE_PREVIEW, state: RELEASE_STATES[CURRENT_RELEASE] });
+/**
+ * What the app serves by default (S3.3b): legacy units (bundled) plus the new-course units and pools of the served
+ * levels, loaded per level on demand (src/content/served.ts). None in REL-0 / REL-P, so the default build loads nothing.
+ */
+const SERVED: ServedOptions = { preview: COURSE_PREVIEW, state: RELEASE_STATES[CURRENT_RELEASE] };
+
+/** The served content: at once when nothing needs loading, else after the level chunks have loaded (retry on failure). */
+function useServedContent(needed: boolean): { content: ServedContent | null; failed: boolean; retry: () => void } {
+  const [content, setContent] = useState<ServedContent | null>(() => (needed ? servedContentNow(SERVED) : null));
+  const [failed, setFailed] = useState(false);
+  const [attempt, setAttempt] = useState(0);
+  useEffect(() => {
+    if (!needed || content) return;
+    let live = true;
+    loadServedContent(SERVED).then(
+      (c) => live && setContent(c),
+      () => live && setFailed(true),
+    );
+    return () => {
+      live = false;
+    };
+  }, [needed, content, attempt]);
+  return {
+    content,
+    failed,
+    retry: () => {
+      setFailed(false);
+      setAttempt((n) => n + 1);
+    },
+  };
+}
 /** PD-35: the gate applies to published new-course levels only (none in REL-0); legacy tracks keep today's rule. */
 const DEFAULT_GATED: ReadonlySet<Track> = new Set(RELEASE_STATES[CURRENT_RELEASE].published);
 
@@ -48,8 +77,8 @@ export default function App({
   now,
   audio,
   account,
-  course = units,
-  pools = DEFAULT_POOLS,
+  course,
+  pools,
   gatedLevels = DEFAULT_GATED,
 }: {
   store?: KeyValueStore;
@@ -61,9 +90,12 @@ export default function App({
    * `account.store` so local changes get synced. Absent: no account UI, plain local storage.
    */
   account?: AccountService;
-  /** The units Home shows; defaults to the path of src/content (legacy path, or the course preview). Tests inject fixtures. */
+  /**
+   * The units Home shows; defaults to the path of src/content (legacy path, or the course preview), new-course levels
+   * loaded on demand. Tests inject fixtures.
+   */
   course?: readonly Unit[];
-  /** Served assessment pools (default: src/content/assessment filtered by status and level). Tests inject fixtures. */
+  /** Served assessment pools (default: the served levels' pools filtered by status, loaded on demand). Tests inject fixtures. */
   pools?: readonly AssessmentPool[];
   /** Levels behind the level entry gate (PD-35): the published new-course levels of the release state. */
   gatedLevels?: ReadonlySet<Track>;
@@ -79,24 +111,48 @@ export default function App({
     };
   }, [store, now, account]);
   const savedLang = repos.settings.language();
+  const served = useServedContent(course === undefined || pools === undefined);
+  const shownCourse = course ?? served.content?.units;
+  const shownPools = pools ?? served.content?.pools;
 
   return (
     <I18nProvider initial={isLanguage(savedLang) ? savedLang : 'en'} onChange={repos.settings.setLanguage}>
       <SoundProvider initialMuted={repos.settings.muted()} onMutedChange={repos.settings.setMuted} createContext={audio}>
         {account && <SyncedSettings account={account} settings={repos.settings} />}
-        <Screens
-          progress={repos.progress}
-          learning={repos.learning}
-          puzzleProgress={repos.puzzles}
-          game={repos.game}
-          account={account}
-          course={course}
-          pools={pools}
-          gatedLevels={gatedLevels}
-          now={now}
-        />
+        {shownCourse && shownPools ? (
+          <Screens
+            progress={repos.progress}
+            learning={repos.learning}
+            puzzleProgress={repos.puzzles}
+            game={repos.game}
+            account={account}
+            course={shownCourse}
+            pools={shownPools}
+            gatedLevels={gatedLevels}
+            now={now}
+          />
+        ) : (
+          <ContentLoading failed={served.failed} onRetry={served.retry} />
+        )}
       </SoundProvider>
     </I18nProvider>
+  );
+}
+
+/** Shown while the served levels' units and pools load (precached chunks: normally a moment), or when that failed. */
+function ContentLoading({ failed, onRetry }: { failed: boolean; onRetry: () => void }) {
+  const { t } = useI18n();
+  return (
+    <main className="safe-px flex min-h-dvh flex-col items-center justify-center gap-4 bg-stone-50 px-4 text-center text-stone-700" aria-busy={!failed}>
+      <p role="status" className="text-lg font-bold">
+        {t(failed ? 'app.loadFailed' : 'app.loading')}
+      </p>
+      {failed && (
+        <button type="button" onClick={onRetry} className="min-h-12 rounded-2xl bg-violet-600 px-6 text-lg font-bold text-white">
+          {t('app.retry')}
+        </button>
+      )}
+    </main>
   );
 }
 

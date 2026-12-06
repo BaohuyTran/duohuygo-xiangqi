@@ -110,7 +110,9 @@ vite-plugin-pwa (manifest + Workbox service worker, `registerType: 'autoUpdate'`
     │   ├── lessons/*.json  # One file per unit, loaded in track-rank, then file-name order
     │   ├── puzzles/*.json  # mate-in-1 / mate-in-2 / win-material, each ordered by difficulty
     │   ├── assessment/*.json # Assessment pools (check / placement / placement-practical / exam): a03-check, pa (slice), i01-check, b08-check (S2.16)
-    │   ├── pools.ts        # Pool loader (`allPools`), `servablePools` (published, reviewed in the preview; drafts never), `poolsOf`
+    │   ├── pools.ts        # EAGER pool loader (`allPools`; tests/scripts only) + re-exports of pool-select.ts
+    │   ├── pool-select.ts  # `servablePools` (published, reviewed in the preview; drafts never), `poolsOf`, `poolLevel` (no JSON)
+    │   ├── served.ts       # What the APP loads (S3.3b): legacy units bundled, new-course units + pools per level by dynamic import
     │   ├── validate-pools.ts # Pool validator (ids per kind, 03 §4.2 rule 9 metadata, uniqueness corpus). Tests/scripts ONLY
     │   ├── types.ts        # Lesson/exercise JSON format (documented there)
     │   ├── puzzle-types.ts # Puzzle JSON format (documented there)
@@ -123,7 +125,7 @@ vite-plugin-pwa (manifest + Workbox service worker, `registerType: 'autoUpdate'`
     │   ├── release.ts      # Release states REL-0/REL-P/REL-1–5, unit order (track rank, then file name), course path, T1 checks
     │   ├── reviews/        # <unitId>.json review records + hash.ts (contentHash), gate.ts (release test), index.ts (TEST-ONLY loader; never import from app code)
     │   ├── drafts/         # Unreviewed material; never loaded by any glob
-    │   └── index.ts        # Loads the JSON: `allUnits`, `units` (path Home shows), `COURSE_PREVIEW`, `allLessons`, `findLesson`
+    │   └── index.ts        # EAGER loader (tests/scripts only): `allUnits`, `units` (path Home shows), `COURSE_PREVIEW`, `allLessons`, `findLesson`
     ├── lessons/
     │   ├── answers.ts      # Answer checking for every exercise type, via the engine; select-squares queries; attempt records
     │   ├── decision.ts     # `decision` runtime: table lookup, credit, `MoveJudge` over the (lazily loaded) analysis client
@@ -319,6 +321,13 @@ Tests live next to the code as `*.test.ts(x)`. Component tests start with
   level open. Never set it for the deployed build (a test checks the workflows). New-course completion is stored in
   the learning records (`via: lesson`, or `placement` for a passed jump test; `contentVersion` = highest item
   `version` in the lesson), never in the v1 list.
+- Lazy content (S3.3b): the app imports `src/content/served.ts`, never `content/index.ts` or `content/pools.ts` (their
+  eager globs would bundle every unit and pool). Legacy unit files (`NN-…`) are bundled; each new-course unit file
+  (`b01-…`) and pool file is its own chunk, loaded per level (`loadLevel`) for the served levels: every level in the
+  preview, else the published levels (none in REL-0 / REL-P, so the default build loads nothing). App shows
+  `app.loading` (retry on `app.loadFailed`) until they arrive; injected `course` / `pools` (tests) skip loading.
+  `src/content/served.test.ts` proves lazy = eager for every release state and walks the app's static imports;
+  `npm run offline:check` fails when the entry chunk contains a new-course item id or a content chunk is not precached.
 - `npx vitest run src/content` validates all content and plays every exercise through the engine.
 - Units have a `track`, in order: `basics` (files 01–04: 4 short units, 9 lessons, the default),
   `intermediate` (files 07–10, ids u7–u10: cannon mates, horse/chariot mates, tactics, combinations),

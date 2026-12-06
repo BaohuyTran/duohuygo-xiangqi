@@ -3,7 +3,7 @@
 // these into src/components/AssessmentPlayer.tsx. Never touches gamification (03 §9: no XP, no hearts).
 
 import type { AssessmentItem, AssessmentPool, Lesson, PlayExercise, Track, Unit } from '../content/types';
-import { poolsOf } from '../content/pools';
+import { poolsOf } from '../content/pool-select';
 import { isNewCourseUnitId, levelOfId, trackRank } from '../content/release';
 import {
   answerFromRecord,

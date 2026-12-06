@@ -1,5 +1,9 @@
 import { coursePath, CURRENT_RELEASE, orderUnits, RELEASE_STATES } from './release';
+import { COURSE_PREVIEW } from './served';
 import type { Lesson, Unit } from './types';
+
+// EAGER loader of every unit: tests and scripts only (S3.3b). The app loads new-course units per level through
+// src/content/served.ts and must never import this file (src/content/served.test.ts checks its static imports).
 
 // Every unit file in ./lessons (never ./drafts: unreviewed material is not loaded, 07-sourcing.md §6), ordered by
 // track rank (basics < intermediate < advanced < expert < master), then file name (05-migration.md §8.4.1 P3).
@@ -8,11 +12,7 @@ const files = import.meta.glob<Unit>('./lessons/*.json', { eager: true, import: 
 /** Every loaded unit, in course order. Content tests validate all of them. */
 export const allUnits: Unit[] = orderUnits(files);
 
-/**
- * Course preview (VITE_COURSE_PREVIEW=1 at build time; off by default and in the deployed build): Home shows the
- * new-course path (published levels plus the reviewed units of unpublished levels) instead of the legacy path.
- */
-export const COURSE_PREVIEW = import.meta.env.VITE_COURSE_PREVIEW === '1';
+export { COURSE_PREVIEW };
 
 /** The units Home shows: the default learning path of the current release state, or the course preview. */
 export const units: Unit[] = coursePath(allUnits, { preview: COURSE_PREVIEW, state: RELEASE_STATES[CURRENT_RELEASE] });
