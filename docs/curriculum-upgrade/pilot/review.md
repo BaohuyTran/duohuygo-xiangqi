@@ -170,9 +170,9 @@ minimum.
 
 **J2 assembly (written into 03 §7.2).**
 1. Unexposed placement items of the skipped units, one per unit before any second.
-2. Then unexposed check-pool items of the skipped units (the top-up), only as many as the size needs.
-3. If no fresh form exists: at most half the form may be exposed, and those must be exposed **placement** items.
-   Check items are never served exposed in J2.
+2. Then exposed **placement** items, at most half the form. Check items are never served exposed in J2.
+3. Then unexposed check-pool items of the skipped units (the top-up), as few as the size still needs.
+   (Reordered in S3.3a to match the consequences table below and 03 §7.4.)
 4. If even that fails, J2 is unavailable with an explanation (J1 or working through remain). In a published
    new-course level this never falls back to the old jump test. This last-resort rule is option (c)'s fallback. It
    follows from the independence requirement; the driver should confirm it with the decision.

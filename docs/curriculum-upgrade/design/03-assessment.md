@@ -541,9 +541,9 @@ may top up from check pools (§7.2, owner decision O1).
 - **J2 assembly (owner decision O1, 2026-11-11; pilot/review.md §6).** Placement pools hold **≥ 6 items per unit**.
   A J2 form takes, in order:
   1. unexposed placement items of the skipped units, one per unit before any second;
-  2. then, only as far as the size needs, **unexposed check-pool items of the skipped units** (the top-up);
-  3. if no fresh form exists, at most half the form may be exposed, and those must be **placement** items; check items
-     are never served exposed in J2;
+  2. then exposed **placement** items, at most half the form (check items are never served exposed in J2);
+  3. then, only as far as the size still needs, **unexposed check-pool items of the skipped units** (the top-up), as
+     few as possible (`j2TopUp`; this is the order the §6 table and §7.4 assume; S3.3a code review);
   4. if no form can be built, J2 is unavailable with an explanation; in a published new-course level it never falls
      back to the old jump test.
 

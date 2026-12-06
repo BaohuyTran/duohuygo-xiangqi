@@ -215,7 +215,8 @@ export function assembleJ2(input: J2Input): PlacementFormResult {
     ),
     (t) => t.item.unit,
   );
-  // Preference order: fresh placement, then (as far as the cap allows) fresh check items, then exposed placement.
+  // Candidate order: fresh placement, fresh check, exposed placement. The `top-up` cap starts at the fewest check items
+  // (`j2TopUp`), so exposed placement items (≤ half) are used BEFORE any extra check item; do not flip this.
   const candidates = [...freshPlacement, ...check, ...exposedPlacement];
   // Coverage: every skipped unit by at least one placement item (one item per unit before any second).
   const needs: Need<Tagged>[] = units.map((u) => ({ label: `unit:${u}`, min: 1, test: (t: Tagged) => isPlacement(t) && t.item.unit === u }));
