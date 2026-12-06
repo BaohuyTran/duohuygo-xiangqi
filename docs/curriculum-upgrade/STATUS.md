@@ -5,7 +5,7 @@ Procedure: [DRIVER.md](./DRIVER.md) · Work items: [BACKLOG.md](./BACKLOG.md) ·
 ## Current position
 
 - **Step:** 3 — Curriculum production (step 2 gate passed 2026-11-12; merged into `main`)
-- **Active items:** S3.3a (J2 top-up), S3.3b (lazy-load), then S3.4 REL-1; then the step 3 batches in BACKLOG order (S3.3a, S3.3b before REL-1)
+- **Active items:** S3.3b (lazy-load), then S3.4 REL-1; then the step 3 batches in BACKLOG order (S3.3a, S3.3b before REL-1)
 - **Branch:** `claude/pensive-albattani-i4h0ji` (base `main` @ `f20ea5b`); not merged, not deployed.
 
 ## Agent ownership
@@ -72,6 +72,11 @@ Procedure: [DRIVER.md](./DRIVER.md) · Work items: [BACKLOG.md](./BACKLOG.md) ·
   placement not covered by 07 §4.1 — two unpromoted Black Soldiers on file a in `u13l2#4` — rule
   "one own Soldier per file before the river" proposed (decision D5).
 
+- 2026-12-06 — **S3.3a done**: `assembleJ2` + `j2TopUp` (fresh placement, exposed placement ≤ half, then the fewest
+  unexposed check items of the skipped units; ≥ 1 placement item per skipped unit); published levels without a form show
+  `placement.unavailable` (no old jump test). Code review APPROVE; 03 §7.2 and pilot/review.md §6 reworded to the
+  implemented order. Preview walkthrough updated for b01–b10 in the preview (all flows, 5 viewports green; b09-g1 no
+  longer played by it). Basic/Intermediate/Expert need placement pools (≥ 6 items per unit) in S3.4 before publishing.
 - 2026-12-06 — **S3.3.c done** (unit `b10`, fix round 1): b10l1–b10l4 (guided games as G2 `line`s with fading coach
   replies + handOver, conversion, first `review`), tasks `b10-g1`/`b10-g2` (full games, F2), `b10-g3` (convert, measured),
   `b10-g4` (review), `assessment/b10-check.json` (12 items, 6 critical). §5.7: all four pass at 20 seeds after the
