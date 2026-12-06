@@ -132,6 +132,11 @@ export const poolItems = (poolId: string): KeyedItem[] => {
   if (!pool) throw new Error(`pool ${poolId} not found`);
   return pool.items.map((ex) => keyed(ex, poolId));
 };
+/**
+ * Every served check pool's items: the a03 check interleaves from the check pools of all units earlier in course
+ * order (b01–b10, i01, …), so the walkthrough must recognise any of them; answers come from the content as above.
+ */
+export const checkPoolItems = (): KeyedItem[] => pools.filter((p) => p.kind === 'check').flatMap((p) => p.items.map((ex) => keyed(ex, p.id)));
 export const allPreviewItems = (): KeyedItem[] => [
   ...previewUnits.flatMap((u) => u.lessons.flatMap((l) => l.exercises.map((ex) => keyed(ex, l.id)))),
   ...pools.flatMap((p) => p.items.map((ex) => keyed(ex, p.id))),

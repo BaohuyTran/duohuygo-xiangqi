@@ -10,7 +10,7 @@
 // on --port / --fixture-port and drives four flows per viewport in headless Chromium, each in a fresh browser context
 // (fresh learner):
 //
-// - course (real preview): Home → b09l3 (Black lesson, Red task b09-g1) → i08l3 (Red) → a03l1–a03l3 (both colours;
+// - course (real preview): Home → b01l1 (first Basic lesson; b09l3 is locked behind b01–b09) → i08l3 (Red) → a03l1–a03l3 (both colours;
 //   three G1 items answered wrong first, then retried; a03-g1 Black task) → the a03 unit check must be offered (finding
 //   W1, fixed: interleaving from b08 / i01, units outside the path but earlier in course order) → the check cycle
 //   below → a07l4 (Black) whose hold
@@ -45,6 +45,7 @@ import {
   en,
   j1FixtureItems,
   keyed,
+  checkPoolItems,
   lessonItems,
   lineMove,
   lineNodes,
@@ -673,7 +674,8 @@ async function a03Lessons(f: Flow) {
 async function checkCycle(f: Flow) {
   const page = f.page;
   await f.press(page.getByTestId('unit-status-a03').getByRole('button', { name: en('unit.check.start'), exact: true }), 'a03 unit check');
-  const check = [...poolItems('a03-check'), ...poolItems('b08-check'), ...poolItems('i01-check')];
+  // The a03 check interleaves from every earlier unit's check pool (b01–b10 in the path, i01 outside it).
+  const check = checkPoolItems();
   const failed = await f.assessment(check, 'wrong', 'a03-check-1');
   f.record('a03 check 1 failed', failed.title === en('assess.result.notMastered'), failed.title);
   await f.home();
@@ -687,7 +689,9 @@ async function checkCycle(f: Flow) {
 
   // Remediation practice (no hearts): the G1/G0 items not right first time + the misconception cards.
   await f.press(page.getByTestId('unit-status-a03').getByRole('button', { name: en('unit.check.remediation'), exact: true }), 'a03 remediation');
-  const a03Items = previewUnits.find((u) => u.id === 'a03')!.lessons.flatMap((l) => l.exercises.map((ex) => keyed(ex, l.id)));
+  // The misconception cards may come from any unit whose check items were interleaved (b01–b10), so every lesson item
+  // of the path is a candidate.
+  const a03Items = previewUnits.flatMap((u) => u.lessons.flatMap((l) => l.exercises.map((ex) => keyed(ex, l.id))));
   const seen: string[] = [];
   for (;;) {
     const got = await f.waitItem(
@@ -719,9 +723,10 @@ async function courseFlow(f: Flow) {
   await f.home();
   f.record('Home (course preview)', true, undefined, await f.audit('home'));
   const units = previewUnits.map((u) => u.id).join(', ');
-  f.record(`preview path units: ${units}`, units === 'b09, i08, a03, a07');
+  f.record(`preview path units: ${units}`, units === 'b01, b02, b03, b04, b05, b06, b07, b08, b09, b10, i08, a03, a07');
 
-  await f.lesson('b09l3');
+  // The first lesson of each level is open in the preview: b01l1 (Basic, b09l3 is locked behind b01–b09), i08l3, a03l1.
+  await f.lesson('b01l1');
   await f.lesson('i08l3');
   await a03Lessons(f);
   const a03 = await f.unitText('a03');
