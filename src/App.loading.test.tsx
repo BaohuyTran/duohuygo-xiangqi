@@ -45,7 +45,7 @@ describe('App while the served levels load', () => {
     expect(screen.queryByText('The board and the palace')).toBeNull();
     expect(loader.calls).toBe(1);
     await act(async () => loader.next[0].resolve(content));
-    expect(screen.queryByRole('status', { name: /Loading/ })).toBeNull();
+    expect(screen.queryByText('Loading the lessons…')).toBeNull();
     expect(screen.getByText('The board and the palace')).toBeTruthy();
   });
 

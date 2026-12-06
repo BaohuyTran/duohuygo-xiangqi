@@ -5,7 +5,7 @@ Procedure: [DRIVER.md](./DRIVER.md) · Work items: [BACKLOG.md](./BACKLOG.md) ·
 ## Current position
 
 - **Step:** 3 — Curriculum production (step 2 gate passed 2026-11-12; merged into `main`)
-- **Active items:** S3.3b (lazy-load), then S3.4 REL-1; then the step 3 batches in BACKLOG order (S3.3a, S3.3b before REL-1)
+- **Active items:** S3.4 (REL-1); then the step 3 batches in BACKLOG order (S3.3a, S3.3b before REL-1)
 - **Branch:** `claude/pensive-albattani-i4h0ji` (base `main` @ `f20ea5b`); not merged, not deployed.
 
 ## Agent ownership
@@ -72,6 +72,11 @@ Procedure: [DRIVER.md](./DRIVER.md) · Work items: [BACKLOG.md](./BACKLOG.md) ·
   placement not covered by 07 §4.1 — two unpromoted Black Soldiers on file a in `u13l2#4` — rule
   "one own Soldier per file before the river" proposed (decision D5).
 
+- 2026-12-06 — **S3.3b done**: new-course units and pools are lazy chunks per level (`src/content/served.ts`,
+  `pool-select.ts`); default main chunk 1,684 → 953 KB (289 → 236 KB gzip); App loading / failed / retry gate (second
+  failure reloads the page); offline-check asserts no new-course ids in the entry chunk and every content chunk precached.
+  Code review APPROVE. Follow-ups: App tests will go through the loading gate once REL-1 publishes a level; `messages.ts`
+  (all en/vi text) is most of the remaining main chunk; precache includes unpublished chunks (phones unmeasured).
 - 2026-12-06 — **S3.3a done**: `assembleJ2` + `j2TopUp` (fresh placement, exposed placement ≤ half, then the fewest
   unexposed check items of the skipped units; ≥ 1 placement item per skipped unit); published levels without a form show
   `placement.unavailable` (no old jump test). Code review APPROVE; 03 §7.2 and pilot/review.md §6 reworded to the

@@ -113,7 +113,7 @@ if (workerFile && !readFileSync(path.join('dist', 'sw.js'), 'utf8').includes(wor
         if (['"', "'", '`'].some((q) => code.includes(`${q}${item.id}${q}`))) leaked.push(`${item.id} (${path.basename(file)})`);
       }
       const base = path.basename(file, '.json');
-      const chunk = assets.find((a) => a.startsWith(`${base}-`) && a.endsWith('.js'));
+      const chunk = assets.find((a) => new RegExp(`^${base.replace(/[.*+?^${}()|[\]\\]/g, '\\$&')}-[A-Za-z0-9_-]{8}\\.js$`).test(a));
       if (!chunk) fail(`no lazy chunk for ${file}`);
       else if (!sw.includes(`assets/${chunk}`)) fail(`assets/${chunk} is not in the service worker precache list`);
     }

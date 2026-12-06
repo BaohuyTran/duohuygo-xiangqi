@@ -64,6 +64,11 @@ function useServedContent(needed: boolean): { content: ServedContent | null; fai
     content,
     failed,
     retry: () => {
+      // A browser may cache a failed module fetch; after a second failure, reload the page instead.
+      if (attempt >= 1 && typeof window !== 'undefined' && typeof window.location?.reload === 'function') {
+        window.location.reload();
+        return;
+      }
       setFailed(false);
       setAttempt((n) => n + 1);
     },

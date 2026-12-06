@@ -5,7 +5,7 @@ interface ImportMetaEnv {
   readonly VITE_SUPABASE_URL?: string;
   /** Supabase anon (public) key. Optional. */
   readonly VITE_SUPABASE_ANON_KEY?: string;
-  /** "1" = course preview build: Home shows the new-course path (src/content/index.ts). Never set for the deployed build. */
+  /** "1" = course preview build: Home shows the new-course path (src/content/served.ts). Never set for the deployed build. */
   readonly VITE_COURSE_PREVIEW?: string;
 }
 
