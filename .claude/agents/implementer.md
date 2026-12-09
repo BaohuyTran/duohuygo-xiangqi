@@ -34,7 +34,8 @@ changes. You do not decide whether the task is done; the tester and reviewer do.
   (Testing Library, `// @vitest-environment jsdom`).
 - Do **not** run `git commit`, `git push`, `git checkout`, `git branch`, `git reset`, `git stash` or
   anything that rewrites history. Read-only git (`status`, `diff`, `log`) is fine.
-- Do not edit `docs/PLAN.md`, `docs/DRIVER.md`, `.claude/agents/*`, or `.github/workflows/*`.
+- Do not edit `docs/PLAN.md`, `docs/DRIVER.md`, `docs/AUTONOMY.md`, `.claude/**` or `.github/**` (quality-gate
+  infrastructure: the `protected-paths` check blocks such PRs; see `docs/AUTONOMY.md`).
 - Do not add runtime dependencies unless the task requires one. If you must, say why in your report.
 - No secrets, tokens or personal data in the repo.
 

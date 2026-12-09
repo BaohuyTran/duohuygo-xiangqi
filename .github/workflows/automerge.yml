@@ -1,0 +1,30 @@
+name: Auto-merge
+
+# Turns on GitHub auto-merge (squash) for every ready, same-repository PR to main. GitHub then merges it only when every
+# required check of the main ruleset has passed on the latest head (docs/AUTONOMY.md); nothing here bypasses a check.
+# AUTOMATION_TOKEN (not GITHUB_TOKEN) enables it, so the merge commit triggers the push-to-main deployment.
+
+on:
+  pull_request_target:
+    types: [opened, reopened, ready_for_review]
+
+permissions:
+  contents: read
+
+jobs:
+  enable:
+    if: >-
+      github.event.pull_request.head.repo.full_name == github.repository &&
+      github.event.pull_request.base.ref == 'main' &&
+      !github.event.pull_request.draft &&
+      !contains(github.event.pull_request.labels.*.name, 'no-automerge')
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - name: Enable auto-merge (squash)
+        env:
+          GH_TOKEN: ${{ secrets.AUTOMATION_TOKEN }}
+          PR_URL: ${{ github.event.pull_request.html_url }}
+        run: |
+          if [ -z "$GH_TOKEN" ]; then echo "::error::AUTOMATION_TOKEN is not set (docs/AUTONOMY.md, one-time setup)"; exit 1; fi
+          gh pr merge --auto --squash "$PR_URL"

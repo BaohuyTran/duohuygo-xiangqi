@@ -7,15 +7,25 @@ name: Deploy to GitHub Pages
 # places are visible to the build. Without them the app builds without the account feature and the
 # run shows a warning.
 
+# After the deploy, `smoke` checks the live site (.github/scripts/smoke.mjs: the intended version is live, critical
+# resources answer, no runtime errors). If it fails, `rollback` redeploys the last healthy release once (the latest
+# successful run of this workflow on main) and the run stays failed, so the task is not reported as delivered
+# (docs/AUTONOMY.md). A manual run can pass `ref` to deploy a given commit.
+
 on:
   push:
     branches: [main]
   workflow_dispatch:
+    inputs:
+      ref:
+        description: "Commit to deploy (default: the head of main)"
+        required: false
 
 permissions:
   contents: read
   pages: write
   id-token: write
+  actions: read
 
 # Never cancel a deployment that is already running; queue the next one instead.
 concurrency:
@@ -25,12 +35,20 @@ concurrency:
 jobs:
   deploy:
     runs-on: ubuntu-latest
-    timeout-minutes: 15
+    timeout-minutes: 45
+    outputs:
+      sha: ${{ steps.sha.outputs.sha }}
+      url: ${{ steps.deployment.outputs.page_url }}
     environment:
       name: github-pages
       url: ${{ steps.deployment.outputs.page_url }}
     steps:
       - uses: actions/checkout@v4
+        with:
+          ref: ${{ inputs.ref || github.sha }}
+
+      - id: sha
+        run: echo "sha=$(git rev-parse HEAD)" >> "$GITHUB_OUTPUT"
 
       - uses: actions/setup-node@v4
         with:
@@ -62,6 +80,9 @@ jobs:
           VITE_SUPABASE_URL: ${{ vars.VITE_SUPABASE_URL || secrets.VITE_SUPABASE_URL }}
           VITE_SUPABASE_ANON_KEY: ${{ vars.VITE_SUPABASE_ANON_KEY || secrets.VITE_SUPABASE_ANON_KEY }}
 
+      - name: Stamp the release
+        run: printf '{"sha":"%s"}\n' "${{ steps.sha.outputs.sha }}" > dist/version.json
+
       - uses: actions/configure-pages@v5
 
       - uses: actions/upload-pages-artifact@v3
@@ -70,3 +91,65 @@ jobs:
 
       - id: deployment
         uses: actions/deploy-pages@v4
+
+  smoke:
+    needs: deploy
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          sparse-checkout: .github/scripts
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: Install Playwright
+        run: |
+          npm install -g playwright@1.63.0
+          npx -y playwright@1.63.0 install --with-deps chromium
+      - name: Smoke test the live site
+        run: node .github/scripts/smoke.mjs "${{ needs.deploy.outputs.url }}" "${{ needs.deploy.outputs.sha }}"
+
+  rollback:
+    needs: [deploy, smoke]
+    if: failure() && needs.deploy.result == 'success' && !inputs.ref
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    environment:
+      name: github-pages
+    env:
+      GH_TOKEN: ${{ github.token }}
+    steps:
+      - name: Last healthy release
+        id: good
+        run: |
+          sha=$(gh api "repos/$GITHUB_REPOSITORY/actions/workflows/deploy.yml/runs?branch=main&status=success&per_page=20" \
+            --jq "[.workflow_runs[] | select(.head_sha != \"${{ needs.deploy.outputs.sha }}\")][0].head_sha // empty")
+          if [ -z "$sha" ]; then echo "::error::No earlier healthy release to restore."; exit 1; fi
+          echo "sha=$sha" >> "$GITHUB_OUTPUT"
+      - uses: actions/checkout@v4
+        with:
+          ref: ${{ steps.good.outputs.sha }}
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+      - run: npm ci
+      - name: Build the healthy release
+        run: npm run build
+        env:
+          VITE_SUPABASE_URL: ${{ vars.VITE_SUPABASE_URL || secrets.VITE_SUPABASE_URL }}
+          VITE_SUPABASE_ANON_KEY: ${{ vars.VITE_SUPABASE_ANON_KEY || secrets.VITE_SUPABASE_ANON_KEY }}
+      - run: printf '{"sha":"%s"}\n' "${{ steps.good.outputs.sha }}" > dist/version.json
+      - uses: actions/configure-pages@v5
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: dist
+          name: github-pages-rollback
+      - uses: actions/deploy-pages@v4
+        with:
+          artifact_name: github-pages-rollback
+      - name: Report
+        run: |
+          echo "::error title=Deployment rolled back::The release ${{ needs.deploy.outputs.sha }} failed its smoke test; ${{ steps.good.outputs.sha }} is live again."
+          exit 1
