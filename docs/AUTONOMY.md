@@ -97,7 +97,8 @@ ruleset `main-autonomy`. Nothing else external; no new paid service.
   ruleset. Status of each step: see `docs/curriculum-upgrade/STATUS.md`.
 - 2026-12-09: step 1 done (PR #11 squash-merged; CI gates proven on it: lint-typecheck, unit-tests, build-e2e green,
   protected-paths red by design). Step 2 done (owner). The session's proxy refuses repository-settings and ruleset
-  writes, so step 4 is done by the owner in the GitHub UI ("Owner switch-on" below).
+  writes, so step 4 is done by the owner in the GitHub UI ("Owner switch-on" below). Step 4 done by the owner
+  (settings + ruleset `main-autonomy` active); step 3 (test PR #12) in progress.
 
 ## Owner switch-on (GitHub UI, once)
 
