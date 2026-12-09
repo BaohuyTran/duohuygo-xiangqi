@@ -73,9 +73,10 @@ jobs:
           node-version: 22
           cache: npm
       - run: npm ci
-      - name: Production builds (default, preview, account feature on)
+      # The course-preview build is made and checked by `ui:check -- --preview` below; the preview flag itself never
+      # appears in a workflow (release.test.ts "is never set for the deployed build").
+      - name: Production builds (default, account feature on)
         run: |
-          VITE_COURSE_PREVIEW=1 npm run build
           VITE_SUPABASE_URL=https://example.supabase.co VITE_SUPABASE_ANON_KEY=dummy npm run build
           npm run build
       - name: Install Playwright (global, as the scripts expect)
