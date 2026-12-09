@@ -95,3 +95,16 @@ ruleset `main-autonomy`. Nothing else external; no new paid service.
 - Activation steps: (1) infrastructure PR merged by the owner-authorized admin bypass; (2) owner adds the two secrets;
   (3) a test PR proves gates → review → auto-merge → deploy → smoke; (4) the session turns on the settings and the
   ruleset. Status of each step: see `docs/curriculum-upgrade/STATUS.md`.
+- 2026-12-09: step 1 done (PR #11 squash-merged; CI gates proven on it: lint-typecheck, unit-tests, build-e2e green,
+  protected-paths red by design). Step 2 done (owner). The session's proxy refuses repository-settings and ruleset
+  writes, so step 4 is done by the owner in the GitHub UI ("Owner switch-on" below).
+
+## Owner switch-on (GitHub UI, once)
+
+1. Settings → General → Pull Requests: tick **Allow auto-merge** and **Automatically delete head branches**; keep only
+   **Allow squash merging**.
+2. Settings → Rules → Rulesets → New branch ruleset: name `main-autonomy`, enforcement **Active**, target **Default
+   branch**; bypass list: **Repository admin**, mode **For pull requests only**; rules: **Restrict deletions**, **Block
+   force pushes**, **Require a pull request before merging** (0 approvals, allowed merge method: Squash), **Require
+   status checks to pass** with `protected-paths`, `lint-typecheck`, `unit-tests`, `build-e2e`, `ai-review` (leave
+   "require branches to be up to date" off).
