@@ -6,13 +6,18 @@ Must work in desktop and phone browsers and as an installable, offline-capable P
 ## Planning and automated workflow
 
 - **[docs/PLAN.md](docs/PLAN.md)** lists the tasks (goal, acceptance criteria, status, notes). Tasks 1–3 are done.
-- **Work directly on `main`**: no feature branches, no PRs (only the owner and Claude work on this repo, and
-  there are no users yet). Commit and push to `main` once lint, build and tests pass; every push to `main`
-  deploys to GitHub Pages.
+- **Autonomous delivery ([docs/AUTONOMY.md](docs/AUTONOMY.md), owner amendment 2026-12-09)**: work on a branch,
+  open a PR to `main`; required checks (`protected-paths`, `lint-typecheck`, `unit-tests`, `build-e2e`, commit status
+  `ai-review`) gate GitHub auto-merge (squash); the autofix workflow repairs failures (≤ 3 attempts); every merge deploys
+  to GitHub Pages and is smoke-tested (rollback on failure). No human PR approval. Never push to `main` directly, never
+  bypass a required check, never edit `.github/` or `.claude/` in a routine PR (owner-authorized infra changes only).
+  A task is DONE only after merge + deploy + smoke pass, with a delivery report (AUTONOMY.md "Task completion").
 - **[docs/DRIVER.md](docs/DRIVER.md)** is the exact procedure for "do the next task": `implementer` →
-  `tester` → `reviewer` → fix loop (max 3 attempts) → update PLAN.md → commit and push to main → summary.
+  `tester` → `reviewer` → fix loop (max 3 attempts) → update PLAN.md → commit, push the branch, open the PR → wait for
+  auto-merge, deploy and smoke → delivery report.
 - Subagents live in `.claude/agents/` (`implementer`, `tester`, `reviewer`). CI (`.github/workflows/ci.yml`)
-  runs `npm ci`, build and test on pull requests; on `main`, the deploy workflow runs the tests before publishing.
+  runs the quality gates on pull requests; `ai-review.yml` (policy `.github/review/POLICY.md`), `automerge.yml` and
+  `autofix.yml` drive review, merge and repair; on `main`, `deploy.yml` tests, publishes, smoke-tests and rolls back.
 - Never change `src/engine` behavior. If you find an engine bug, stop and report it.
 
 ## Commands

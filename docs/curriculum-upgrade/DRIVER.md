@@ -10,7 +10,7 @@ Main differences from the first phase:
 | | First phase (`docs/DRIVER.md`) | This phase |
 | --- | --- | --- |
 | Work items | `## Task N` in `docs/PLAN.md` | Items in [BACKLOG.md](./BACKLOG.md) (`S<step>.<n>` ids); step 2–4 item text in `design/06-backlog.md` §4–§6 |
-| Branch | directly on `main`, push deploys | the phase branch (below); **never push to `main`, never deploy** |
+| Branch | branch + PR, auto-merged (AUTONOMY.md) | the phase branch (below), delivered by PR + auto-merge (AUTONOMY.md) |
 | Runs | one task per run, then stop | keep going item after item, step after step (PLAN.md "Autonomous orchestration") |
 | State | task notes in `docs/PLAN.md` | [STATUS.md](./STATUS.md), [DECISIONS.md](./DECISIONS.md), [BACKLOG.md](./BACKLOG.md) |
 | Review | `tester` + `reviewer` | the same, plus `content-reviewer` for chess content, assessment logic and pedagogy |
@@ -20,8 +20,11 @@ Main differences from the first phase:
 - Phase branch: **`claude/pensive-albattani-i4h0ji`**, created from `main` at `f20ea5b` (the commit that added
   the phase prompts). All commits of this phase go there and are pushed there
   (`git push -u origin claude/pensive-albattani-i4h0ji`).
-- PLAN.md "Delivery boundary": do not merge into `main`, publish or deploy unless the owner separately
-  authorizes it. Pushing to `main` deploys to GitHub Pages, so it is out of bounds for this phase.
+- Delivery (owner amendment 2026-12-09, [../AUTONOMY.md](../AUTONOMY.md); replaces the PLAN.md "Delivery boundary"):
+  once the autonomous pipeline is active, each finished item (or batch) goes to `main` by PR from the phase branch;
+  GitHub auto-merges it when the required checks and the AI review pass, and the merge deploys. Never push to `main`
+  directly. A squash merge deletes the phase branch: recreate it from the new `main` (same name) and continue.
+  Unpublished levels stay unserved by the release state, so a deploy changes the default build only at a release item.
 - If `main` moves during the phase, merge it into the phase branch (no rebase, no force-push).
 
 ## Agents
@@ -131,7 +134,8 @@ each the item, the implementer and tester reports, `Attempt: k`, `Base: HEAD`.
    git commit -m "Curriculum <item id>: <title>" -m "<3–6 line summary>" -m "<session attribution lines>"
    git push -u origin claude/pensive-albattani-i4h0ji   # on a network error retry up to 4 times: 2s, 4s, 8s, 16s
    ```
-3. Do **not** push to `main` and do not check or trigger a deploy. Go back to step 1 (do not stop).
+3. Open (or update) the PR to `main`; auto-merge, autofix, deploy and smoke run in GitHub Actions. Do not push to
+   `main`. Report delivery after the deploy + smoke pass; keep working on the next item meanwhile (step 1).
 
 ## Step 8 — Out of attempts (or blocked)
 

@@ -28,9 +28,9 @@ starts inside the repository checkout.
 
 ## Absolute rules
 
-- **Work directly on `main`** (the user's decision, 2026-10-21: only the owner and Claude work on this repo and
-  there are no users yet). No task branches and no PRs. Push to `main` only work that passed lint, build and
-  tests. Never force-push and never rewrite published history.
+- **Branch + PR, auto-merged** ([AUTONOMY.md](./AUTONOMY.md), owner amendment 2026-12-09; replaces the 2026-10-21
+  "work directly on `main`" rule). Work on the session's branch, open a PR to `main`; GitHub merges it when the required
+  checks and the AI review pass. Never push to `main`, never force-push, never bypass a required check.
 - **Never change `src/engine` behavior.** If any agent reports `ENGINE BUG`, or the engine guard shows
   modified engine files, **stop** (step 9) and report. Do not patch the engine.
 - Never weaken a check to make it pass: do not edit tests just to make them green, skip tests, or edit CI,
@@ -95,35 +95,33 @@ Always run the reviewer, even when the tester failed, so the next attempt gets a
   numbered list and go back to step 3.
 - Otherwise (3 attempts used): go to step 8.
 
-## Step 7 — Success: commit and push to main, update the plan
+## Step 7 — Success: commit, PR, auto-merge, deploy, update the plan
 
 1. In `docs/PLAN.md`: set the status to `done`, tick the acceptance criteria, and add notes (date, attempts
    used, key decisions, open questions from the reports). If `CLAUDE.md` is stale, fix it now.
-2. Commit everything on `main` and push it (this deploys to GitHub Pages):
-   ```sh
-   git add -A
-   git commit -m "Task <N>: <title>" -m "<3–6 line summary>" -m "<attribution lines required by the session>"
-   git push origin main                   # on a network error, retry up to 4 times: 2s, 4s, 8s, 16s
-   ```
-3. Check that the "Deploy to GitHub Pages" run for that commit succeeds
-   (`gh api "repos/BaohuyTran/duohuygo-xiangqi/actions/runs?head_sha=<sha>"`), then go to step 10.
+2. Commit on the branch, push it, and open a PR to `main` (REST: `gh api repos/BaohuyTran/duohuygo-xiangqi/pulls -f
+   head=<branch> -f base=main -f title=… -f body=…`; the body names the task and its acceptance criteria). Auto-merge
+   is enabled by the `Auto-merge` workflow.
+3. Wait for events (subscribe to the PR), not by polling. CI and AI-review failures are repaired by the `Autofix`
+   workflow (≤ 3 attempts); if it stops (`autofix-exhausted`), go to step 8.
+4. After the merge, check that "Deploy to GitHub Pages" (deploy + smoke) for the merge commit succeeds. A failed smoke
+   test triggers a rollback: the task is NOT done (step 8). Then go to step 10.
 
 ## Step 8 — Out of attempts (or blocked)
 
 Keep the work, but do not present it as finished:
 
 1. In `docs/PLAN.md`, leave the status `in-progress`. Add notes listing the unresolved findings and what was tried.
-2. If lint, build and tests pass, commit as `Task <N> (WIP): <title>` and push to `main`. If they do not,
-   do not push broken code to `main`: push the work to a branch `wip-task-<N>` so it is not lost when the
-   container is reclaimed (the only case where a branch is used), and list the unresolved findings.
+2. Commit as `Task <N> (WIP): <title>` and push the branch; leave the PR open (or open it with the label
+   `no-automerge`) so nothing is lost, and list the unresolved findings.
 3. Go to step 10 and say clearly that the task is **not** done.
 
 ## Step 9 — Engine bug or engine change: stop
 
 1. Do **not** fix or revert anything in `src/engine` yourself.
 2. In `docs/PLAN.md`, leave the status `in-progress` and add a note: `blocked: engine issue — see report`.
-3. Commit the work so far as `Task <N> (blocked): <title>` and push it to a branch `wip-task-<N>` (not to
-   `main`), so nothing is lost when the container is reclaimed.
+3. Commit the work so far as `Task <N> (blocked): <title>` and push the branch (no PR, or a PR labelled
+   `no-automerge`), so nothing is lost when the container is reclaimed.
 4. Report to the user: the FEN, the moves, the expected vs actual behavior (or the modified engine files),
    which agent found it, and stop. Wait for instructions.
 
@@ -133,7 +131,8 @@ Reply with:
 
 ```
 Task <N> — <title>: DONE | NOT DONE (out of attempts) | BLOCKED (engine)
-Commit: <sha> on main · Deploy: <succeeded | failed | not pushed>
+PR: <link> · Merge commit: <sha> · AI review: <PASS/FAIL> · Deploy + smoke: <passed | failed (rolled back) | not merged>
+Production: https://baohuytran.github.io/duohuygo-xiangqi/
 Attempts: <k>/3
 What was built: <3–6 bullets>
 Checks: lint <…>, build <…>, tests <N passed>, ui-check 360px <…>, reviewer <verdict>

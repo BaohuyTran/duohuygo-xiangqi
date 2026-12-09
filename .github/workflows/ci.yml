@@ -1,7 +1,12 @@
 name: CI
 
+# Required quality gates for every pull request to main (docs/AUTONOMY.md). The job names below are the required
+# status checks of the main ruleset; renaming one silently drops it from the gate, so change them only together with
+# the ruleset.
+
 on:
   pull_request:
+    types: [opened, synchronize, reopened, ready_for_review]
 
 permissions:
   contents: read
@@ -11,22 +16,82 @@ concurrency:
   cancel-in-progress: true
 
 jobs:
-  build-and-test:
+  protected-paths:
     runs-on: ubuntu-latest
-    timeout-minutes: 15
+    timeout-minutes: 5
     steps:
       - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - name: No quality-gate infrastructure in routine PRs
+        env:
+          BASE_SHA: ${{ github.event.pull_request.base.sha }}
+        run: |
+          changed=$(git diff --name-only "$BASE_SHA"...HEAD)
+          hits=$(printf '%s\n' "$changed" | grep -E '^(\.github/|\.claude/)' || true)
+          if [ -n "$hits" ]; then
+            echo "::error title=Protected paths::This PR changes quality-gate infrastructure. Routine PRs may not; the owner merges such PRs by hand (docs/AUTONOMY.md)."
+            printf '%s\n' "$hits"
+            exit 1
+          fi
+          echo "No protected paths changed."
 
+  lint-typecheck:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
       - uses: actions/setup-node@v4
         with:
           node-version: 22
           cache: npm
+      - run: npm ci
+      - run: npm run lint
+      - run: npm run typecheck
 
-      - name: Install
-        run: npm ci
+  unit-tests:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+      - run: npm ci
+      - run: npm test
 
-      - name: Build
-        run: npm run build
-
-      - name: Test
-        run: npm test
+  build-e2e:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    env:
+      PLAYWRIGHT_VERSION: 1.63.0
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+      - run: npm ci
+      - name: Production builds (default, preview, account feature on)
+        run: |
+          VITE_COURSE_PREVIEW=1 npm run build
+          VITE_SUPABASE_URL=https://example.supabase.co VITE_SUPABASE_ANON_KEY=dummy npm run build
+          npm run build
+      - name: Install Playwright (global, as the scripts expect)
+        run: |
+          npm install -g "playwright@$PLAYWRIGHT_VERSION"
+          npx -y "playwright@$PLAYWRIGHT_VERSION" install --with-deps chromium
+      - name: Phone-width UI check
+        run: npm run ui:check
+      - name: Course preview walkthrough (all flows, 5 viewports)
+        run: npm run ui:check -- --preview
+      - name: Offline PWA check
+        run: npm run offline:check
+      - name: Keep the UI reports
+        if: failure()
+        uses: actions/upload-artifact@v4
+        with:
+          name: ui-check-output
+          path: ui-check-output/
+          retention-days: 7
