@@ -16,8 +16,8 @@ Requirement → agent implements on a branch → local checks → PR to main
 | Piece | Where | Runs | Authority |
 | --- | --- | --- | --- |
 | Quality gates | `.github/workflows/ci.yml` | every PR push (`pull_request`) | read-only `GITHUB_TOKEN` |
-| AI review | `.github/workflows/ai-review.yml`, policy `.github/review/POLICY.md`, parser `.github/review/verdict.mjs` | every PR push (`pull_request_target`: workflow, policy and parser from **main**) | sets the `ai-review` commit status; reads the PR as data; no write tools |
-| Auto-merge | `.github/workflows/automerge.yml` | PR opened / ready | enables GitHub auto-merge with `AUTOMATION_TOKEN` |
+| AI review | `.github/workflows/ai-review.yml`, policy `.github/review/POLICY.md`, parser `.github/review/verdict.mjs` | every PR push (`workflow_run` when CI starts: workflow, policy and parser from **main**) | sets the `ai-review` commit status; reads the PR as data; no write tools |
+| Auto-merge | `.github/workflows/automerge.yml` | CI starts for a PR (`workflow_run`) | enables GitHub auto-merge with `AUTOMATION_TOKEN` |
 | Autofix loop | `.github/workflows/autofix.yml`, instructions `.github/review/AUTOFIX.md` | CI or AI review failed (`workflow_run`, from main) | pushes fixes to the PR branch with `AUTOMATION_TOKEN` |
 | Deploy + smoke + rollback | `.github/workflows/deploy.yml`, `.github/scripts/smoke.mjs` | push to main | Pages deploy; `version.json` stamp; smoke; one rollback |
 | Merge policy | ruleset `main-autonomy` on `main` (GitHub settings) | always | blocks direct pushes and merges until all required checks pass |
@@ -37,8 +37,9 @@ owner's Claude subscription (no extra paid service).
   `ai-review` status (its token has no commit-status permission) and cannot edit workflows (no workflows permission;
   GitHub refuses the push). The reviewer has read-only tools and no token that writes code; only the trusted step after
   it sets the status. Only GitHub merges, and only when the ruleset is satisfied.
-- **The reviewer cannot be edited by the PR it reviews.** `pull_request_target` runs the workflow, the policy and the
-  verdict parser from main. The PR head is checked out into `pr/` as data and never installed or executed.
+- **The reviewer cannot be edited by the PR it reviews.** `workflow_run` (started when CI starts for the PR) runs the
+  workflow, the policy and the verdict parser from main. (GitHub blocks `pull_request_target` on public repositories by
+  default, so it is not used.) The PR head is checked out into `pr/` as data and never installed or executed.
 - **Fail closed.** Missing token, error, timeout, no verdict block, invalid JSON, or a PASS that lists a blocking
   finding → `failure`; a run that dies leaves `pending`. Both block the merge. Each push starts a new review, and a
   status belongs to one commit, so an old verdict never covers a new head.
@@ -95,3 +96,19 @@ ruleset `main-autonomy`. Nothing else external; no new paid service.
 - Activation steps: (1) infrastructure PR merged by the owner-authorized admin bypass; (2) owner adds the two secrets;
   (3) a test PR proves gates → review → auto-merge → deploy → smoke; (4) the session turns on the settings and the
   ruleset. Status of each step: see `docs/curriculum-upgrade/STATUS.md`.
+- 2026-12-09: step 1 done (PR #11 squash-merged; CI gates proven on it: lint-typecheck, unit-tests, build-e2e green,
+  protected-paths red by design). Step 2 done (owner). The session's proxy refuses repository-settings and ruleset
+  writes, so step 4 is done by the owner in the GitHub UI ("Owner switch-on" below). Step 4 done by the owner
+  (settings + ruleset `main-autonomy` active). Test PR #12: CI green, deploy + smoke of main passed, but the AI review
+  and auto-merge never started: GitHub restricts `pull_request_target` on public repositories by default. Both now run
+  on `workflow_run` (CI requested) instead; no owner setting needed.
+
+## Owner switch-on (GitHub UI, once)
+
+1. Settings → General → Pull Requests: tick **Allow auto-merge** and **Automatically delete head branches**; keep only
+   **Allow squash merging**.
+2. Settings → Rules → Rulesets → New branch ruleset: name `main-autonomy`, enforcement **Active**, target **Default
+   branch**; bypass list: **Repository admin**, mode **For pull requests only**; rules: **Restrict deletions**, **Block
+   force pushes**, **Require a pull request before merging** (0 approvals, allowed merge method: Squash), **Require
+   status checks to pass** with `protected-paths`, `lint-typecheck`, `unit-tests`, `build-e2e`, `ai-review` (leave
+   "require branches to be up to date" off).
