@@ -112,3 +112,5 @@ ruleset `main-autonomy`. Nothing else external; no new paid service.
    force pushes**, **Require a pull request before merging** (0 approvals, allowed merge method: Squash), **Require
    status checks to pass** with `protected-paths`, `lint-typecheck`, `unit-tests`, `build-e2e`, `ai-review` (leave
    "require branches to be up to date" off).
+- 2026-12-10: PR #12 merged (admin bypass, infra). Test PR #13 (this record, docs only) is the first PR through the full
+  chain: CI gates → AI review → auto-merge → deploy → smoke.
