@@ -114,3 +114,6 @@ ruleset `main-autonomy`. Nothing else external; no new paid service.
    "require branches to be up to date" off).
 - 2026-12-10: PR #12 merged (admin bypass, infra). Test PR #13 (this record, docs only) is the first PR through the full
   chain: CI gates → AI review → auto-merge → deploy → smoke.
+- 2026-12-10: PR #13 merged (admin bypass: it also fixed the review workspace, claude-code-action needs a git repository
+  at the root). The two secrets had been saved as github-pages environment secrets; the owner moved them to repository
+  secrets. Test PR #14 (this record) re-runs the full chain.
