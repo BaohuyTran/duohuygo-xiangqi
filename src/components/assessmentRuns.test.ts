@@ -95,10 +95,10 @@ describe('J1 / J2 over Basic with the pb / pb-g pools (S3.4.a; served once revie
     return { ...previewContext(), pools: servablePools(asReviewed, { preview: true, state }) };
   }
 
-  it('pb and pb-g are not served before their review (status verified)', () => {
+  it('pb and pb-g are served in the preview once reviewed (approving records in reviews/pb.json)', () => {
     const ids = previewContext().pools.map((p) => p.id);
-    expect(ids).not.toContain('pb');
-    expect(ids).not.toContain('pb-g');
+    expect(ids).toContain('pb');
+    expect(ids).toContain('pb-g');
   });
 
   it('J2: every locked Basic lesson offers a test-out (6 pb items per skipped unit, topped up from its check pool)', () => {
