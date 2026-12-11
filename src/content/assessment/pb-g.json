@@ -1,0 +1,94 @@
+{
+  "id": "pb-g",
+  "kind": "placement-practical",
+  "level": "basics",
+  "version": 1,
+  "items": [
+    {
+      "type": "play",
+      "id": "pb-g1",
+      "version": 1,
+      "status": "verified",
+      "source": {
+        "kind": "authored"
+      },
+      "side": "red",
+      "strand": "PP",
+      "nature": "quiet",
+      "critical": false,
+      "misconceptions": [
+        "b10.m1",
+        "b10.m2",
+        "b10.m3"
+      ],
+      "fen": "rnbakabnr/9/1c5c1/p1p1p1p1p/9/9/P1P1P1P1P/1C5C1/9/RNBAKABNR w - - 0 1",
+      "prompt": "pb-g1.p",
+      "task": "game",
+      "cap": 80,
+      "rubrics": [
+        {
+          "rubric": "R1",
+          "weight": 60
+        },
+        {
+          "rubric": "R2",
+          "weight": 20
+        },
+        {
+          "rubric": "R0",
+          "weight": 20
+        }
+      ],
+      "development": {
+        "n": 8,
+        "target": 4
+      },
+      "unit": "b10",
+      "objective": "b10l1",
+      "equivalentOf": "b10-g1"
+    },
+    {
+      "type": "play",
+      "id": "pb-g2",
+      "version": 1,
+      "status": "verified",
+      "source": {
+        "kind": "authored"
+      },
+      "side": "black",
+      "strand": "PP",
+      "nature": "quiet",
+      "critical": false,
+      "misconceptions": [
+        "b10.m1",
+        "b10.m2",
+        "b10.m3"
+      ],
+      "fen": "rnbakabnr/9/1c5c1/p1p1p1p1p/9/9/P1P1P1P1P/1C2C4/9/RNBAKABNR b - - 1 1",
+      "prompt": "pb-g2.p",
+      "task": "game",
+      "cap": 80,
+      "rubrics": [
+        {
+          "rubric": "R1",
+          "weight": 60
+        },
+        {
+          "rubric": "R2",
+          "weight": 20
+        },
+        {
+          "rubric": "R0",
+          "weight": 20
+        }
+      ],
+      "development": {
+        "n": 8,
+        "target": 4
+      },
+      "unit": "b10",
+      "objective": "b10l2",
+      "equivalentOf": "b10-g2"
+    }
+  ]
+}
