@@ -5,7 +5,7 @@ Procedure: [DRIVER.md](./DRIVER.md) · Work items: [BACKLOG.md](./BACKLOG.md) ·
 ## Current position
 
 - **Step:** 3 — Curriculum production (step 2 gate passed 2026-11-12; merged into `main`)
-- **Active items:** paused by the owner (next: S3.4 REL-1); autonomous pipeline activation (docs/AUTONOMY.md); then the step 3 batches in BACKLOG order (S3.3a, S3.3b before REL-1)
+- **Active items:** S3.4 REL-1 through the autonomous pipeline (docs/AUTONOMY.md): S3.4.a `pb` / `pb-g` merged and deployed; S3.4.b `xb` in PR; next S3.4.c (release flip)
 - **Branch:** `claude/pensive-albattani-i4h0ji` (base `main` @ `f20ea5b`); not merged, not deployed.
 
 ## Agent ownership
@@ -72,6 +72,11 @@ Procedure: [DRIVER.md](./DRIVER.md) · Work items: [BACKLOG.md](./BACKLOG.md) ·
   placement not covered by 07 §4.1 — two unpromoted Black Soldiers on file a in `u13l2#4` — rule
   "one own Soldier per file before the river" proposed (decision D5).
 
+- 2026-12-11 — **S3.4.b**: Basic level exam pool `xb` (`src/content/assessment/xb.json`, 5 tasks: one full game per
+  colour, two Black hold tasks, one Black R7 review; `reviewed`, records `reviews/xb.json`; content review attempt 2
+  APPROVE). All four play tasks pass §5.7 at 20 seeds. Fixed pool recorded as DECISIONS D18; review-record ids of exam
+  pools (`xb-gN` / `xb-rN`) accepted by `reviews/gate.ts`.
+- 2026-12-11 — **S3.4.a merged and deployed**: Basic placement pools `pb` (60 items) / `pb-g` (2 games), `reviewed`.
 - 2026-12-09 — **Basic units b01–b10 merged to `main`** (fast-forward to 2919ad3, owner request) and deployed; the
   default build still serves the legacy path (REL-P). **Project work paused by the owner** before S3.4 (REL-1): the
   unfinished, unreviewed S3.4.a placement-pool draft was removed from the tree (not committed). **Autonomous delivery
