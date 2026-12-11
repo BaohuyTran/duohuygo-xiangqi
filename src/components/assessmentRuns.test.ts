@@ -87,3 +87,43 @@ describe('J2 top-up with the shipped preview pools (O1, D17)', () => {
     expect(annotated).toMatchObject({ unit: 'a03', formId: run.id });
   });
 });
+
+describe('J1 / J2 over Basic with the pb / pb-g pools (S3.4.a; served once reviewed)', () => {
+  /** The preview context with pb / pb-g served as if their review had approved them (they are `verified` until then). */
+  function reviewedPbContext(): RunContext {
+    const asReviewed = allPools.map((p) => (p.id === 'pb' || p.id === 'pb-g' ? { ...p, items: p.items.map((i) => ({ ...i, status: 'reviewed' as const })) } : p));
+    return { ...previewContext(), pools: servablePools(asReviewed, { preview: true, state }) };
+  }
+
+  it('pb and pb-g are served in the preview once reviewed (approving records in reviews/pb.json)', () => {
+    const ids = previewContext().pools.map((p) => p.id);
+    expect(ids).toContain('pb');
+    expect(ids).toContain('pb-g');
+  });
+
+  it('J2: every locked Basic lesson offers a test-out (6 pb items per skipped unit, topped up from its check pool)', () => {
+    const ctx = reviewedPbContext();
+    const basics = ctx.units.filter((u) => u.track === 'basics');
+    for (const unit of basics.slice(1)) {
+      const target = unit.lessons[0].id;
+      const offer = placementOffer(ctx, { kind: 'J2', target }, []);
+      expect(offer.available, target).toBe(true);
+      const run = placementRun(ctx, { kind: 'J2', target })!;
+      const skipped = basics.indexOf(unit);
+      expect(run.items.filter((i) => i.id!.startsWith('pb-')).length, target).toBe(skipped === 1 ? 6 : Math.max(10, Math.min(20, 4 * skipped)));
+    }
+    // Skipping b01 only: 6 b01 placement items + 4 fresh b01 check items.
+    const one = placementRun(ctx, { kind: 'J2', target: 'b02l1' })!.items.map((i) => i.id!);
+    expect(one.filter((id) => id.startsWith('pb-'))).toHaveLength(6);
+    expect(one.filter((id) => id.startsWith('b01-c'))).toHaveLength(4);
+  });
+
+  it('J1 into Intermediate builds: 20 pb items (4 per strand) + a pb-g placement game', () => {
+    const ctx = reviewedPbContext();
+    const offer = placementOffer(ctx, { kind: 'J1', target: 'intermediate' }, []);
+    expect(offer).toMatchObject({ available: true, questions: 21, practical: true });
+    const run = placementRun(ctx, { kind: 'J1', target: 'intermediate' })!;
+    expect(run.items.filter((i) => i.id!.startsWith('pb-') && !i.id!.startsWith('pb-g'))).toHaveLength(20);
+    expect(run.items.filter((i) => /^pb-g\d$/.test(i.id!))).toHaveLength(1);
+  });
+});

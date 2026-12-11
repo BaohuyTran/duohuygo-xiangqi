@@ -68,8 +68,9 @@ export interface ServedContent {
 const assemble = (units: Record<string, Unit>, pools: Record<string, AssessmentPool>, opts: ServedOptions): ServedContent => ({
   units: coursePath(orderUnits({ ...legacyFiles, ...units }), opts),
   pools: servablePools(
+    // Same order as the eager loader (src/content/pools.ts): by file path, so `pb-g.json` comes before `pb.json`.
     Object.keys(pools)
-      .sort((a, b) => (fileName(a) < fileName(b) ? -1 : fileName(a) > fileName(b) ? 1 : 0))
+      .sort()
       .map((p) => pools[p]),
     opts,
   ),

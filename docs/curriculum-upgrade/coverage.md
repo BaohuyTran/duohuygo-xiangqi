@@ -265,3 +265,51 @@ best score is 73), a counterplay tree with the forced mate in 3 (claims proven b
 with the General's move instead of the Chariot's). §5.7: reference 20/20, N1 20/20, N2 20/20, item 3 n/a by ruling F,
 second plan 20/20: all checks pass. `b10-g4` (`review`, Red): a safe-sparring(1) self-play game with one inserted allowed
 loss (Red's sixth move, the Cannon b4-b7, taken by Black's Cannon); the turning-point table accepts every safe move.
+
+### Placement pools (S3.4.a)
+
+`pb` (`src/content/assessment/pb.json`, 60 items, `verified` until the independent review, not served yet) and `pb-g`
+(`pb-g.json`, 2 tasks). Owner decision O1 (D17): ≥ 6 items per unit, so exactly 6 per unit here. Positions are original:
+seeded random sparse positions (b02–b07, b05 mates), seeded plausible openings (b01 notation, b08 "safe and useful",
+b09, b10 development) and positions from the seeded self-play games already used for b10 (b08 threats, b08 / b10
+safety), each kept only when the engine proves the item (`src/content/pilot-pb.test.ts`) and the position is unique
+against every lesson and pool (pool validator corpus). Texts reuse the reviewed shared keys of b01 / b05 / b07–b10
+where they fit (`b09.p.back`, `b10.p.safe`, `b10.fb.*`, `b09.r.*`, …); the new shared keys are `pb.*` (prompts,
+feedback parts, tempting texts, reasons) plus `pb-04`–`pb-06.prompt` (the written notation moves).
+
+| Unit | Items | Types | Strands | Black | Quiet | Critical |
+| --- | ---: | --- | --- | ---: | ---: | ---: |
+| b01 | 6 | select-squares 3 (missing piece's starting point), decision 3 (notation) | RS 6 | 3 | 6 | 0 |
+| b02 | 6 | select-squares 6 (General / Advisor / Elephant moves; General in check) | RS 4, DE 2 | 3 | 6 | 0 |
+| b03 | 6 | select-squares 4 (Chariot / Horse moves, pieces you can capture), capture 2 | RS 4, TC 2 | 3 | 4 | 0 |
+| b04 | 6 | select-squares 4 (Cannon / Soldier moves, pieces you can capture), capture 2 | RS 4, TC 2 | 3 | 4 | 0 |
+| b05 | 6 | move 5 (3 escapes, goal `safe`; 2 mates in one), decision 1 (win in one) | DE 3, RS 3 | 3 | 3 | 0 |
+| b06 | 6 | select-squares 2 (hanging), capture 2 (free piece), move 2 (save it, goal `safe`) | RS 2, TC 2, DE 2 | 3 | 4 | 0 |
+| b07 | 6 | capture 2 (count the recapture), decision 4 (trade when ahead / not when behind) | TC 2, PA 4 | 3 | 4 | 0 |
+| b08 | 6 | select-squares 2 (what the last move attacks), decision 4 (full board, `fullBoard`) | DE 2, RS 4 | 3 | 6 | 4 |
+| b09 | 6 | decision 6 (`b09.p.back` / `b09.p.char`) | OD 6 | 3 | 6 | 0 |
+| b10 | 6 | decision 6 (safety, mate in 1 / 2, development) | RS 2, DE 2, OD 2 | 3 | 4 | 2 |
+| **pb** | **60** | select-squares 21, decision 24, capture 8, move 7 | RS 29, TC 8, OD 8, PA 4, DE 11 | 30 (50 %) | 47 (78 %) | 6 |
+
+Strands follow 02 §9.2 (TC from b03/b04/b06/b07, OD from b09/b10, PA from b07, DE from b02/b05/b06/b08/b10). PA has 4 items,
+the J1 minimum: with exactly 6 items per unit and PA only in b07 / b09 (02 §9.2), 8 PA would leave b07 without TC or b09
+without enough OD; a J1 retake then reuses the 4 exposed PA items (at most half the form may be exposed). The release
+criterion "4 strands × ≥ 8" is met for RS, TC, OD and DE. PA = 4 is the J1 minimum: every J1 form uses all four PA items (and a
+retake reuses them). The strand tags of pb are deliberately not always those of the lessons (02 §9.2 secondary strands): the
+b03 / b04 / b06 captures are tagged TC (the lessons tag them RS) and the b06 saves DE (the lessons tag them RS), so the
+J1 strand needs are met with exactly 6 items per unit.
+
+Chess rules (as b09 / b10): decision targets are authored, pass the guard, meet the family predicate (none stored: pool
+items carry the lesson id), keep the material at depth 4 and lose < 1 at 6 plies; a guard-passing authored `error` loses ≥ 1
+at 6 plies; a −½ trade is an authored `dubious` (`b10.r.trade` / `b09.r.trade`); captures are the only best capture and
+win ≥ 1 at depth 4, kept at 6 plies; escapes / saves pass the guard and every guard-passing escape keeps the material at
+6 plies; mates in one have exactly one mating move and no stalemating move.
+
+J1 into Intermediate (20 items, 4 per strand, + a `pb-g` game) and a J2 over every Basic unit (6 `pb` items + 4 check
+items for a single unit, `pb` only from two units on) build from these pools (pilot-pb.test.ts; assessmentRuns.test.ts
+with `pb` / `pb-g` served as if reviewed).
+
+`pb-g1` (Red, from the start) ≡ `b10-g1` and `pb-g2` (Black, after Red's central Cannon `h2-e2`; `b10-g2` starts after
+`h2-e2 h9-g7 h0-g2`) ≡ `b10-g2`: full games (F2, safe-sparring(2, 1.0)), R1 60 + R2 20 + R0 20, development 8 / 4. §5.7 at
+20 seeds (2026-12-06, `npx tsx scripts/verify-practical.ts <wrapper unit of the two tasks> --runs 20`): reference 20/20
+for both (scores 90–100), N1 fails 20/20 and 19/19, N2 fails 18/19 and 20/20 (voids 1 each): all checks passed.

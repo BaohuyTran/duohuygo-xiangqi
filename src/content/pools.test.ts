@@ -28,6 +28,15 @@ describe('assessment pool loader', () => {
     expect(validatePools(poolFiles, allUnits)).toEqual([]);
   }, 600_000);
 
+  it('a placement practical task drops its pool metadata before validation; it may not use R3 or a line share (S3.4.a)', () => {
+    const pbg = poolFiles['pb-g'];
+    const b10 = allUnits.filter((u) => u.id === 'b10');
+    expect(validatePools(files(pbg), b10)).toEqual([]);
+    const r3 = { ...pbg.items[0], rubrics: [{ rubric: 'R3', weight: 40 }, { rubric: 'R1', weight: 60 }] } as unknown as AssessmentItem;
+    const problems = validatePools(files(withItems(pbg, [r3])), b10, { shapeOnly: true });
+    expect(problems.some((p) => p.includes('may not use R3 or a line share'))).toBe(true);
+  }, 120_000);
+
   it('serves only published items (reviewed in the preview), only for levels the path shows; drafts never', () => {
     const pool = b09CheckPool();
     pool.items[0] = { ...pool.items[0], status: 'draft' } as AssessmentItem;

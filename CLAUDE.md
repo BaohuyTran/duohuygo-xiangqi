@@ -500,6 +500,12 @@ Tests live next to the code as `*.test.ts(x)`. Component tests start with
   > −1) and every win ≥ T; `a07-g1` is a hold task (R5 90 + R1 10, holding predicate `threat {created}` on any move)
   whose threat tree has narrow hold nodes (every safe move continues) and a selective counterplay node (objective =
   the holding predicate). `src/content/pilot-a07.test.ts`.
+- Placement pools `pb` (S3.4.a; 60 items, 6 per Basic unit, owner decision O1) and `pb-g` (`pb-g1` Red ≡ `b10-g1`,
+  `pb-g2` Black ≡ `b10-g2`, full games F2) are `src/content/assessment/pb.json` / `pb-g.json` (`verified` until review, so
+  not served); `src/content/pilot-pb.test.ts` pins the per-unit counts, strands (RS 29, TC 8, OD 8, PA 4, DE 11), the
+  b09/b10 table rule on every decision, captures / escapes / mates by the engine, and that J1 / J2 over Basic build.
+  A pool `play` task drops its pool metadata (`unit`, lesson `objective`, `equivalentOf`, `slot`) before validation and
+  may not use R3 or a line share (its `objective` is the lesson id). Counts: `docs/curriculum-upgrade/coverage.md`.
 - `verify-practical.ts` reports §5.7 item 3 as `N/A (R6 gate)` instead of FAIL when `narrowPositionsRuling` (ruling A,
   S2.14 content review) holds, or `N/A (ruling D)` for F5 / F2b tasks whose level h ≥ the partner depth (then N2 voids ≤ 1/5
   too; the task text discloses that the continuation partner adds no pressure), or `N/A (ruling F)` (`narrowRulingF`, S2.16)

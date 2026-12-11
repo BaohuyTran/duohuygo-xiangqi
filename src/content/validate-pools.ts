@@ -147,7 +147,19 @@ export function validatePools(files: Readonly<Record<string, unknown>>, units: r
       if (pool.kind === 'exam' && typeof id === 'string' && ((ex.type === 'review') !== /-r\d+$/.test(id))) w('exam reviews are `x<x>-rN`, exam play tasks `x<x>-gN`');
       // An assessment item's `objective` is its lesson id (03 §4.2 rule 9). On a `decision` / `line` that field is the
       // predicate of the computed rows, so a pool decision carries no predicate: every accepted row is authored.
-      const asExercise = (ex.type === 'decision' || ex.type === 'line') && typeof ex.objective === 'string' ? { ...ex, objective: undefined } : ex;
+      let asExercise: unknown = (ex.type === 'decision' || ex.type === 'line') && typeof ex.objective === 'string' ? { ...ex, objective: undefined } : ex;
+      // A pool `play` / `review` task carries the pool metadata (unit, lesson objective, equivalentOf, slot), which are not
+      // task fields: they are dropped before the task is validated. Its `objective` is the lesson id, so (fail closed) it
+      // may not use what needs an R3 objective predicate: the R3 rubric or a line share (default class off the tree).
+      if (ex.type === 'play' || ex.type === 'review') {
+        const { unit: _u, equivalentOf: _e, slot: _s, ...task } = ex;
+        if (typeof task.objective === 'string') delete task.objective;
+        asExercise = task;
+        if (ex.type === 'play' && typeof ex.objective === 'string') {
+          const rubrics = Array.isArray(ex.rubrics) ? (ex.rubrics as Obj[]) : [];
+          if (rubrics.some((r) => r.rubric === 'R3') || ex.lineShare !== undefined) w('a pool `play` task may not use R3 or a line share (its `objective` is the lesson id, not a predicate)');
+        }
+      }
       // Fail closed: a pool line has no predicate, so it cannot class learner moves off the tree.
       if (ex.type === 'line' && ex.handOver !== undefined) w('a pool `line` may not have `handOver` (its `objective` is the lesson id, so moves off the tree cannot be classed)');
       if (!options.shapeOnly) for (const problem of validateItem(asExercise, options)) w(problem);
