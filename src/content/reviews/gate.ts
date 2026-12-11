@@ -67,8 +67,13 @@ const unitItemId = (unit: string): RegExp => new RegExp(`^${unit.replace(/[.*+?^
  */
 const PLACEMENT_FILE = /^p[biae]$/;
 const placementItemId = (pool: string): RegExp => new RegExp(`^${pool}-(\\d\\d|g\\d+)$`);
-/** The id rule of record file `name`: a unit's items, or a placement pool's items. */
-const fileItemId = (name: string): RegExp => (PLACEMENT_FILE.test(name) ? placementItemId(name) : unitItemId(name));
+/** Level exam pools (`xb`, `xi`, `xa`, `xe`, `xm`): records in `reviews/<pool>.json`, items `xb-gN` / `xb-rN` (S3.4.b). */
+const EXAM_FILE = /^x[biaem]$/;
+const examItemId = (pool: string): RegExp => new RegExp(`^${pool}-[gr]\\d+$`);
+/** The id rule of record file `name`: a unit's items, a placement pool's items, or a level exam's items. */
+const fileItemId = (name: string): RegExp =>
+  PLACEMENT_FILE.test(name) ? placementItemId(name) : EXAM_FILE.test(name) ? examItemId(name) : unitItemId(name);
+const fileKind = (name: string): string => (PLACEMENT_FILE.test(name) ? 'placement pool' : EXAM_FILE.test(name) ? 'exam pool' : 'unit');
 
 /** Problems with one record file (`name` = file name without `.json`). Empty means well-formed. */
 export function reviewFileProblems(name: string, file: unknown): string[] {
@@ -82,7 +87,7 @@ export function reviewFileProblems(name: string, file: unknown): string[] {
     const w = `record[${i}]`;
     if (!isObj(r)) return p(`${w} must be an object`);
     if (!isText(r.id)) p(`${w}: "id" is required`);
-    else if (name !== 'puzzles' && !fileItemId(name).test(r.id)) p(`${w}: id "${r.id}" does not belong to ${PLACEMENT_FILE.test(name) ? 'placement pool' : 'unit'} ${name}`);
+    else if (name !== 'puzzles' && !fileItemId(name).test(r.id)) p(`${w}: id "${r.id}" does not belong to ${fileKind(name)} ${name}`);
     if (!(Number.isInteger(r.version) && (r.version as number) >= 1)) p(`${w}: "version" must be an integer ≥ 1`);
     if (typeof r.contentHash !== 'string' || !/^[0-9a-f]{64}$/.test(r.contentHash)) p(`${w}: "contentHash" must be 64 lower-case hex digits`);
     const key = `${String(r.id)}@${String(r.version)}`;

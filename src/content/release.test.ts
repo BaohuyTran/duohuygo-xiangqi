@@ -325,6 +325,14 @@ describe('review records', () => {
     expect(reviewFileProblems('pm', { unit: 'pm', records: [named('pm-01')] }).join('\n')).toMatch(/does not belong to unit pm/);
   });
 
+  it('exam records live in reviews/<pool>.json (xb, xi, xa, xe, xm): tasks xb-gN and reviews xb-rN only (S3.4.b)', () => {
+    const named = (id: string) => ({ ...record(item('b09l1-01', 'reviewed')), id });
+    for (const id of ['xb-g1', 'xb-g4', 'xb-r1', 'xb-r12']) expect(reviewFileProblems('xb', { unit: 'xb', records: [named(id)] }), id).toEqual([]);
+    for (const id of ['xb-01', 'xb-c01', 'xb-p01', 'xb-g', 'xi-g1', 'xbl1-01', 'b10-g1']) {
+      expect(reviewFileProblems('xb', { unit: 'xb', records: [named(id)] }).join('\n'), id).toMatch(/does not belong to exam pool xb/);
+    }
+  });
+
   it('the latest content-reviewer verdict decides: a later reject or changes-requested revokes an approval', () => {
     const base = record(item('b09l1-01', 'reviewed'));
     const approve = base.reviews[0];

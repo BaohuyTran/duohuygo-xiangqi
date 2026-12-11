@@ -313,3 +313,38 @@ with `pb` / `pb-g` served as if reviewed).
 `h2-e2 h9-g7 h0-g2`) ≡ `b10-g2`: full games (F2, safe-sparring(2, 1.0)), R1 60 + R2 20 + R0 20, development 8 / 4. §5.7 at
 20 seeds (2026-12-06, `npx tsx scripts/verify-practical.ts <wrapper unit of the two tasks> --runs 20`): reference 20/20
 for both (scores 90–100), N1 fails 20/20 and 19/19, N2 fails 18/19 and 20/20 (voids 1 each): all checks passed.
+
+### Level exam xb (S3.4.b)
+
+`xb` (`src/content/assessment/xb.json`, exam pool, 5 tasks, `verified` until the independent review, not served yet). The
+active regime is `fallback` (`PARTNER_REGIME`, D16), so the slots are those of 03 §5.2 F3 (`EXAM_SLOTS_UNDER_F.basics`);
+each slot holds exactly its `count` tasks, so every attempt plays the same five (a retake sees the same tasks: the pool has
+no spare and all are exposed after the first attempt; DECISIONS D18). `src/content/pilot-xb.test.ts` pins the slots, colours, rubrics,
+hold trees, the §5.2 reachability and that `examRun` builds once the items are `reviewed`.
+
+| Slot | Item | Colour | Kind | Unit / lesson | Notes |
+| --- | --- | --- | --- | --- | --- |
+| `xb-games` (F2) | `xb-g1` | Red | game | b10 / b10l1 | from the start; rubric of `b10-g1` (R1 60 + R2 20 + R0 20, development 8 / 4, cap 80) |
+| `xb-games` (F2) | `xb-g2` | Black | game | b10 / b10l2 | after Red's `h0-g2`; rubric of `b10-g2`; its position is not `pb-g2`'s (Red opened with a Horse, not the central Cannon) |
+| `xb-F3-hold` (F1) | `xb-g3` | Black | hold | b08 / b08l1 | `3a1k3/9/9/2c6/2Pn3R1/9/1cN6/9/9/3K5 b`; 4 learner nodes, 2 reference lines |
+| `xb-F3-hold` (F1) | `xb-g4` | Black | hold | b08 / b08l2 | `9/4k4/9/8r/R2c5/n8/9/4C4/3N5/5K3 b`; 7 learner nodes, 2 reference lines |
+| `xb-review` | `xb-r1` | Black | review (R7) | b10 / b10l4 | a seeded Basic self-play game (Black), one allowed-loss turning point at Black's 5th move; starts after Red's first move (a Black review needs Black to move at its start) |
+
+Hold tasks (built like `a07-g1`, scaled to the Basic guard h = 1, k = 1, T = 2): R5 90 + R1 10, holding predicate "the move
+creates a threat" (`threat {h 1, k 1, T 1, created}`, any move; T = 1 because a Basic counter-threat is a win of a Soldier
+or more), cap 4, `resistance`. Positions are small random positions (≤ 9 pieces) generated and filtered by the engine
+(opponent threat at the start, ≤ 3 or ≤ 20 % guard-passing moves, no move winning ≥ 2), then a tree built by search: every
+learner node has 1–2 accepted moves (guard + keeps the material at depth 4 and loses < 1 at 6 plies), every authored reply
+is sound for its side (depth 4), prefers a threat or check and never undoes the last move, a leaf only at a selective
+counterplay node (≤ 1/3 of the guard-passing moves credited) after ≥ 3 narrow positions on every line. The two hold tasks are
+both Black: the Red candidates of the same search either failed the §5.7 N2 rate or item 5 (no partner threat on the reference line).
+
+§5.7 at 20 seeds (2026-12-11, `npx tsx scripts/verify-practical.ts <wrapper unit of the tasks> --runs 20`): `xb-g1`
+reference 20/20 (90–100), N1 fails 20/20, N2 fails 18/19 (1 void); `xb-g2` reference 20/20 (90–100), N1 20/20, N2 20/20;
+`xb-g3` reference 20/20 (100), N1 20/20, N2 20/20, 3 narrow positions, partner threat, second plan 20/20; `xb-g4`
+reference 20/20 (100), N1 20/20, N2 20/20, 4 narrow positions, partner threat, second plan 20/20. All checks passed; void
+rate 0 except the one void of `xb-g1`'s N2.
+
+03 §5.2 reachability (`levelReachable('basics', …)`): each slot has its tasks passing §5.7 in the F form; without a hold task
+or without the Black game the exam is not reachable (pilot-xb.test.ts). `xb-r1`'s turning point table follows the b10 rule
+(accepted rows pass the guard, keep the material at depth 4, lose < 1 at 6 plies).

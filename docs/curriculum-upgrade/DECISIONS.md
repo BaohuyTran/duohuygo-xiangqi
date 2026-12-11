@@ -219,3 +219,11 @@ Source: `docs/curriculum-upgrade/measurements.md` §3 (headless Chromium throttl
 - **O2 (owner, 2026-11-11):** sustained play above Basic stays short under fallback F (tree-bounded tasks of 4–8 learner
   moves); accepted and disclosed (task disclosures, grant provenance, 03 §11, Step 4 S4.6/S4.7). No `pressing`
   re-validation item in step 3.
+
+## D18 — 2026-12-11 — The Basic exam pool `xb` is fixed (S3.4.b)
+
+- Each slot of `xb` holds exactly its `count` (2 games, 2 hold tasks, 1 review), so every attempt, retakes included, replays the
+  same 5 tasks, all of them exposed after the first attempt. This departs from "retakes allow at most half exposed items"
+  (03 §6): the half-exposed rule does not hold for `xb`.
+- Reason: every spare task needs its own §5.7 run (20 seeds) and a content review, and the games are seeded and vary
+  anyway (the partner and the learner's own moves change every run). Spare tasks per slot are a follow-up item.

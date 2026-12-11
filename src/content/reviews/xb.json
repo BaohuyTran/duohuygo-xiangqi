@@ -1,0 +1,169 @@
+{
+  "unit": "xb",
+  "records": [
+    {
+      "id": "xb-g1",
+      "version": 1,
+      "contentHash": "7c9ffa7242c0eaea62649a988d513a99f4484f30c8c20b3cbc1f758ffab19d11",
+      "author": "implementer-S3.4.b",
+      "checks": [
+        {
+          "name": "content + pool validator + pilot-xb",
+          "tool": "npx vitest run src/content",
+          "result": "pass",
+          "at": "2026-12-11"
+        },
+        {
+          "name": "§5.7 practical checks (20 seeds)",
+          "tool": "npx tsx scripts/verify-practical.ts <xb wrapper unit> --runs 20",
+          "result": "pass",
+          "at": "2026-12-11"
+        }
+      ],
+      "reviews": [
+        {
+          "role": "content-reviewer",
+          "by": "content-reviewer-S3.4.b",
+          "at": "2026-12-11",
+          "verdict": "approve",
+          "scope": [
+            "chess",
+            "en",
+            "vi"
+          ],
+          "notes": "Attempt 1 changes requested (xb-r1 prompt disclosed the reason answer; xb-r1 turning-point text copied from b10-g4; xb-g3 d5-c3 Cannon-for-Horse trade authored as error). Fix round 1 approved: neutral xb-r1 prompt, position-specific turning-point text, d5-c3 dubious (b10.r.trade), authored errors checked at 6 plies, fixed pool recorded as DECISIONS D18."
+        }
+      ]
+    },
+    {
+      "id": "xb-g2",
+      "version": 1,
+      "contentHash": "fe56aa0d16bd80eec853efc0da1191b37b40b73e7249227d052c96909d3c2af1",
+      "author": "implementer-S3.4.b",
+      "checks": [
+        {
+          "name": "content + pool validator + pilot-xb",
+          "tool": "npx vitest run src/content",
+          "result": "pass",
+          "at": "2026-12-11"
+        },
+        {
+          "name": "§5.7 practical checks (20 seeds)",
+          "tool": "npx tsx scripts/verify-practical.ts <xb wrapper unit> --runs 20",
+          "result": "pass",
+          "at": "2026-12-11"
+        }
+      ],
+      "reviews": [
+        {
+          "role": "content-reviewer",
+          "by": "content-reviewer-S3.4.b",
+          "at": "2026-12-11",
+          "verdict": "approve",
+          "scope": [
+            "chess",
+            "en",
+            "vi"
+          ],
+          "notes": "Attempt 1 changes requested (xb-r1 prompt disclosed the reason answer; xb-r1 turning-point text copied from b10-g4; xb-g3 d5-c3 Cannon-for-Horse trade authored as error). Fix round 1 approved: neutral xb-r1 prompt, position-specific turning-point text, d5-c3 dubious (b10.r.trade), authored errors checked at 6 plies, fixed pool recorded as DECISIONS D18."
+        }
+      ]
+    },
+    {
+      "id": "xb-g3",
+      "version": 1,
+      "contentHash": "8813515d20dca3b1a7c9e99fe2d2400b9372fc7636e8376e99dcb3767e8873eb",
+      "author": "implementer-S3.4.b",
+      "checks": [
+        {
+          "name": "content + pool validator + pilot-xb",
+          "tool": "npx vitest run src/content",
+          "result": "pass",
+          "at": "2026-12-11"
+        },
+        {
+          "name": "§5.7 practical checks (20 seeds)",
+          "tool": "npx tsx scripts/verify-practical.ts <xb wrapper unit> --runs 20",
+          "result": "pass",
+          "at": "2026-12-11"
+        }
+      ],
+      "reviews": [
+        {
+          "role": "content-reviewer",
+          "by": "content-reviewer-S3.4.b",
+          "at": "2026-12-11",
+          "verdict": "approve",
+          "scope": [
+            "chess",
+            "en",
+            "vi"
+          ],
+          "notes": "Attempt 1 changes requested (xb-r1 prompt disclosed the reason answer; xb-r1 turning-point text copied from b10-g4; xb-g3 d5-c3 Cannon-for-Horse trade authored as error). Fix round 1 approved: neutral xb-r1 prompt, position-specific turning-point text, d5-c3 dubious (b10.r.trade), authored errors checked at 6 plies, fixed pool recorded as DECISIONS D18."
+        }
+      ]
+    },
+    {
+      "id": "xb-g4",
+      "version": 1,
+      "contentHash": "dd13556173629413b7c9b077e3e8851251489c4dc355c3390bf6b25f63717917",
+      "author": "implementer-S3.4.b",
+      "checks": [
+        {
+          "name": "content + pool validator + pilot-xb",
+          "tool": "npx vitest run src/content",
+          "result": "pass",
+          "at": "2026-12-11"
+        },
+        {
+          "name": "§5.7 practical checks (20 seeds)",
+          "tool": "npx tsx scripts/verify-practical.ts <xb wrapper unit> --runs 20",
+          "result": "pass",
+          "at": "2026-12-11"
+        }
+      ],
+      "reviews": [
+        {
+          "role": "content-reviewer",
+          "by": "content-reviewer-S3.4.b",
+          "at": "2026-12-11",
+          "verdict": "approve",
+          "scope": [
+            "chess",
+            "en",
+            "vi"
+          ],
+          "notes": "Attempt 1 changes requested (xb-r1 prompt disclosed the reason answer; xb-r1 turning-point text copied from b10-g4; xb-g3 d5-c3 Cannon-for-Horse trade authored as error). Fix round 1 approved: neutral xb-r1 prompt, position-specific turning-point text, d5-c3 dubious (b10.r.trade), authored errors checked at 6 plies, fixed pool recorded as DECISIONS D18."
+        }
+      ]
+    },
+    {
+      "id": "xb-r1",
+      "version": 1,
+      "contentHash": "4c9bf4bf8ccfc0143da2f7de562e236b1ac804a7d5c01de379ae32dad26ee70f",
+      "author": "implementer-S3.4.b",
+      "checks": [
+        {
+          "name": "content + pool validator + pilot-xb",
+          "tool": "npx vitest run src/content",
+          "result": "pass",
+          "at": "2026-12-11"
+        }
+      ],
+      "reviews": [
+        {
+          "role": "content-reviewer",
+          "by": "content-reviewer-S3.4.b",
+          "at": "2026-12-11",
+          "verdict": "approve",
+          "scope": [
+            "chess",
+            "en",
+            "vi"
+          ],
+          "notes": "Attempt 1 changes requested (xb-r1 prompt disclosed the reason answer; xb-r1 turning-point text copied from b10-g4; xb-g3 d5-c3 Cannon-for-Horse trade authored as error). Fix round 1 approved: neutral xb-r1 prompt, position-specific turning-point text, d5-c3 dubious (b10.r.trade), authored errors checked at 6 plies, fixed pool recorded as DECISIONS D18."
+        }
+      ]
+    }
+  ]
+}

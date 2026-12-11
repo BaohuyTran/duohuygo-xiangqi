@@ -148,8 +148,12 @@ describe('placement pool pb (S3.4.a)', () => {
     }
   }, 120_000);
 
-  it('decisions follow the b09/b10 rule: accepted rows authored, guard + d4 ≥ 0 + > −1 at 6 plies; guard-passing errors lose ≥ 1 at 6 plies; trade rows −½; the tempting move is refused', () => {
-    for (const i of pb.filter((x) => x.type === 'decision') as unknown as DecisionExercise[]) {
+  // One test per decision item (each with its own time limit): together the 6-ply searches take ~10 minutes on CI,
+  // more than one test's limit under the full parallel load.
+  const decisions = pb.filter((x) => x.type === 'decision') as unknown as DecisionExercise[];
+  it('there are decision items to check', () => expect(decisions.length).toBeGreaterThan(0));
+  for (const i of decisions) {
+    it(`${i.id}: decision follows the b09/b10 rule: accepted rows authored, guard + d4 ≥ 0 + > −1 at 6 plies; guard-passing errors lose ≥ 1 at 6 plies; trade rows −½; the tempting move is refused`, () => {
       const p = positionOf(i);
       expect(i.table.map((r) => r.move).sort(), i.id).toEqual(legalMoves(p).map(keyOf).sort());
       const tempt = i.feedback!.temptingAlternative.move;
@@ -171,8 +175,8 @@ describe('placement pool pb (S3.4.a)', () => {
           expect(d6(p, row.move), tag).toBe('small');
         }
       }
-    }
-  }, 600_000);
+    }, 300_000);
+  }
 });
 
 describe('placement practical pool pb-g (S3.4.a)', () => {
