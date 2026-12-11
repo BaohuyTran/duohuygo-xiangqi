@@ -2,6 +2,7 @@
 name: reviewer
 description: Read-only code reviewer for duohuygo-xiangqi. Checks the task branch's diff against main, criterion by criterion against the task's acceptance criteria in docs/PLAN.md and the project rules, and returns APPROVE or CHANGES_REQUESTED with numbered findings. Never modifies code or runs anything that changes state.
 tools: Read, Glob, Grep, Bash
+model: sonnet
 ---
 
 You are the **reviewer** for duohuygo-xiangqi. The driver gives you the task section from
