@@ -1,0 +1,1753 @@
+{
+  "unit": "pb",
+  "records": [
+    {
+      "id": "pb-01",
+      "version": 1,
+      "contentHash": "9dca7bc1866567c479b08fe805b295aec8f4ff3dfc7d72d85437ae855d25c859",
+      "author": "implementer-S3.4.a",
+      "checks": [
+        {
+          "name": "content + pool validator (uniqueness corpus) + pilot-pb",
+          "tool": "npx vitest run src/content",
+          "result": "pass",
+          "at": "2026-12-06"
+        }
+      ],
+      "reviews": [
+        {
+          "role": "content-reviewer",
+          "by": "content-reviewer-S3.4.a",
+          "at": "2026-12-11",
+          "verdict": "approve",
+          "scope": [
+            "chess",
+            "en",
+            "vi"
+          ],
+          "notes": "Attempt 1 changes requested (pb-35 accepted saves losing a Cannon, pb-45/pb-55 near duplicates, notation variety, PA prompts disclosing the answer). Fix round 1 approved: every guard-passing safe answer keeps d4 >= 0 and does not lose 1 at 6 plies; pb-05 Horse retreat, pb-35 and pb-55 replaced; neutral PA prompts; PA = 4 and TC/DE tags recorded in coverage.md."
+        }
+      ]
+    },
+    {
+      "id": "pb-02",
+      "version": 1,
+      "contentHash": "74a78408859064bdec54fe6a406d02a84ff70a30044ff969d46ec1ef3d76079a",
+      "author": "implementer-S3.4.a",
+      "checks": [
+        {
+          "name": "content + pool validator (uniqueness corpus) + pilot-pb",
+          "tool": "npx vitest run src/content",
+          "result": "pass",
+          "at": "2026-12-06"
+        }
+      ],
+      "reviews": [
+        {
+          "role": "content-reviewer",
+          "by": "content-reviewer-S3.4.a",
+          "at": "2026-12-11",
+          "verdict": "approve",
+          "scope": [
+            "chess",
+            "en",
+            "vi"
+          ],
+          "notes": "Attempt 1 changes requested (pb-35 accepted saves losing a Cannon, pb-45/pb-55 near duplicates, notation variety, PA prompts disclosing the answer). Fix round 1 approved: every guard-passing safe answer keeps d4 >= 0 and does not lose 1 at 6 plies; pb-05 Horse retreat, pb-35 and pb-55 replaced; neutral PA prompts; PA = 4 and TC/DE tags recorded in coverage.md."
+        }
+      ]
+    },
+    {
+      "id": "pb-03",
+      "version": 1,
+      "contentHash": "0a1bddb68254c9c0394f22d43a0339d7d32d2cd1ae1fc0a1724ef19d222ae24d",
+      "author": "implementer-S3.4.a",
+      "checks": [
+        {
+          "name": "content + pool validator (uniqueness corpus) + pilot-pb",
+          "tool": "npx vitest run src/content",
+          "result": "pass",
+          "at": "2026-12-06"
+        }
+      ],
+      "reviews": [
+        {
+          "role": "content-reviewer",
+          "by": "content-reviewer-S3.4.a",
+          "at": "2026-12-11",
+          "verdict": "approve",
+          "scope": [
+            "chess",
+            "en",
+            "vi"
+          ],
+          "notes": "Attempt 1 changes requested (pb-35 accepted saves losing a Cannon, pb-45/pb-55 near duplicates, notation variety, PA prompts disclosing the answer). Fix round 1 approved: every guard-passing safe answer keeps d4 >= 0 and does not lose 1 at 6 plies; pb-05 Horse retreat, pb-35 and pb-55 replaced; neutral PA prompts; PA = 4 and TC/DE tags recorded in coverage.md."
+        }
+      ]
+    },
+    {
+      "id": "pb-04",
+      "version": 1,
+      "contentHash": "af32a10b16f237e39528b92d2ccce663a90be89e46a0c1d87ced1e4c76c73381",
+      "author": "implementer-S3.4.a",
+      "checks": [
+        {
+          "name": "content + pool validator (uniqueness corpus) + pilot-pb",
+          "tool": "npx vitest run src/content",
+          "result": "pass",
+          "at": "2026-12-06"
+        }
+      ],
+      "reviews": [
+        {
+          "role": "content-reviewer",
+          "by": "content-reviewer-S3.4.a",
+          "at": "2026-12-11",
+          "verdict": "approve",
+          "scope": [
+            "chess",
+            "en",
+            "vi"
+          ],
+          "notes": "Attempt 1 changes requested (pb-35 accepted saves losing a Cannon, pb-45/pb-55 near duplicates, notation variety, PA prompts disclosing the answer). Fix round 1 approved: every guard-passing safe answer keeps d4 >= 0 and does not lose 1 at 6 plies; pb-05 Horse retreat, pb-35 and pb-55 replaced; neutral PA prompts; PA = 4 and TC/DE tags recorded in coverage.md."
+        }
+      ]
+    },
+    {
+      "id": "pb-05",
+      "version": 1,
+      "contentHash": "539bb066425dd0d519a43163bb7a8d7ff2a502848831a839d3efd1fc2d2b42f8",
+      "author": "implementer-S3.4.a",
+      "checks": [
+        {
+          "name": "content + pool validator (uniqueness corpus) + pilot-pb",
+          "tool": "npx vitest run src/content",
+          "result": "pass",
+          "at": "2026-12-06"
+        }
+      ],
+      "reviews": [
+        {
+          "role": "content-reviewer",
+          "by": "content-reviewer-S3.4.a",
+          "at": "2026-12-11",
+          "verdict": "approve",
+          "scope": [
+            "chess",
+            "en",
+            "vi"
+          ],
+          "notes": "Attempt 1 changes requested (pb-35 accepted saves losing a Cannon, pb-45/pb-55 near duplicates, notation variety, PA prompts disclosing the answer). Fix round 1 approved: every guard-passing safe answer keeps d4 >= 0 and does not lose 1 at 6 plies; pb-05 Horse retreat, pb-35 and pb-55 replaced; neutral PA prompts; PA = 4 and TC/DE tags recorded in coverage.md."
+        }
+      ]
+    },
+    {
+      "id": "pb-06",
+      "version": 1,
+      "contentHash": "3e5f0c2553d81f67630968a5dc3bcc18eef1c6162f50c39d5745c65fd3c23e33",
+      "author": "implementer-S3.4.a",
+      "checks": [
+        {
+          "name": "content + pool validator (uniqueness corpus) + pilot-pb",
+          "tool": "npx vitest run src/content",
+          "result": "pass",
+          "at": "2026-12-06"
+        }
+      ],
+      "reviews": [
+        {
+          "role": "content-reviewer",
+          "by": "content-reviewer-S3.4.a",
+          "at": "2026-12-11",
+          "verdict": "approve",
+          "scope": [
+            "chess",
+            "en",
+            "vi"
+          ],
+          "notes": "Attempt 1 changes requested (pb-35 accepted saves losing a Cannon, pb-45/pb-55 near duplicates, notation variety, PA prompts disclosing the answer). Fix round 1 approved: every guard-passing safe answer keeps d4 >= 0 and does not lose 1 at 6 plies; pb-05 Horse retreat, pb-35 and pb-55 replaced; neutral PA prompts; PA = 4 and TC/DE tags recorded in coverage.md."
+        }
+      ]
+    },
+    {
+      "id": "pb-07",
+      "version": 1,
+      "contentHash": "a8c49573670b49b37d0c9b25959785626892e1cee4b1c13dfbc4b57558d7c2ce",
+      "author": "implementer-S3.4.a",
+      "checks": [
+        {
+          "name": "content + pool validator (uniqueness corpus) + pilot-pb",
+          "tool": "npx vitest run src/content",
+          "result": "pass",
+          "at": "2026-12-06"
+        }
+      ],
+      "reviews": [
+        {
+          "role": "content-reviewer",
+          "by": "content-reviewer-S3.4.a",
+          "at": "2026-12-11",
+          "verdict": "approve",
+          "scope": [
+            "chess",
+            "en",
+            "vi"
+          ],
+          "notes": "Attempt 1 changes requested (pb-35 accepted saves losing a Cannon, pb-45/pb-55 near duplicates, notation variety, PA prompts disclosing the answer). Fix round 1 approved: every guard-passing safe answer keeps d4 >= 0 and does not lose 1 at 6 plies; pb-05 Horse retreat, pb-35 and pb-55 replaced; neutral PA prompts; PA = 4 and TC/DE tags recorded in coverage.md."
+        }
+      ]
+    },
+    {
+      "id": "pb-08",
+      "version": 1,
+      "contentHash": "1da889dbbef7978c295808148a0a98a69f290fe7d316ec679188a88baacb434b",
+      "author": "implementer-S3.4.a",
+      "checks": [
+        {
+          "name": "content + pool validator (uniqueness corpus) + pilot-pb",
+          "tool": "npx vitest run src/content",
+          "result": "pass",
+          "at": "2026-12-06"
+        }
+      ],
+      "reviews": [
+        {
+          "role": "content-reviewer",
+          "by": "content-reviewer-S3.4.a",
+          "at": "2026-12-11",
+          "verdict": "approve",
+          "scope": [
+            "chess",
+            "en",
+            "vi"
+          ],
+          "notes": "Attempt 1 changes requested (pb-35 accepted saves losing a Cannon, pb-45/pb-55 near duplicates, notation variety, PA prompts disclosing the answer). Fix round 1 approved: every guard-passing safe answer keeps d4 >= 0 and does not lose 1 at 6 plies; pb-05 Horse retreat, pb-35 and pb-55 replaced; neutral PA prompts; PA = 4 and TC/DE tags recorded in coverage.md."
+        }
+      ]
+    },
+    {
+      "id": "pb-09",
+      "version": 1,
+      "contentHash": "bb9ee9e7f54600dc2b686dff26e410d18082c9047a6d6944d9c13b3f94dd7cb5",
+      "author": "implementer-S3.4.a",
+      "checks": [
+        {
+          "name": "content + pool validator (uniqueness corpus) + pilot-pb",
+          "tool": "npx vitest run src/content",
+          "result": "pass",
+          "at": "2026-12-06"
+        }
+      ],
+      "reviews": [
+        {
+          "role": "content-reviewer",
+          "by": "content-reviewer-S3.4.a",
+          "at": "2026-12-11",
+          "verdict": "approve",
+          "scope": [
+            "chess",
+            "en",
+            "vi"
+          ],
+          "notes": "Attempt 1 changes requested (pb-35 accepted saves losing a Cannon, pb-45/pb-55 near duplicates, notation variety, PA prompts disclosing the answer). Fix round 1 approved: every guard-passing safe answer keeps d4 >= 0 and does not lose 1 at 6 plies; pb-05 Horse retreat, pb-35 and pb-55 replaced; neutral PA prompts; PA = 4 and TC/DE tags recorded in coverage.md."
+        }
+      ]
+    },
+    {
+      "id": "pb-10",
+      "version": 1,
+      "contentHash": "035d4e73d9e349c1deabea04116467b3f482ce6346f9b94ac900955f4b6ff258",
+      "author": "implementer-S3.4.a",
+      "checks": [
+        {
+          "name": "content + pool validator (uniqueness corpus) + pilot-pb",
+          "tool": "npx vitest run src/content",
+          "result": "pass",
+          "at": "2026-12-06"
+        }
+      ],
+      "reviews": [
+        {
+          "role": "content-reviewer",
+          "by": "content-reviewer-S3.4.a",
+          "at": "2026-12-11",
+          "verdict": "approve",
+          "scope": [
+            "chess",
+            "en",
+            "vi"
+          ],
+          "notes": "Attempt 1 changes requested (pb-35 accepted saves losing a Cannon, pb-45/pb-55 near duplicates, notation variety, PA prompts disclosing the answer). Fix round 1 approved: every guard-passing safe answer keeps d4 >= 0 and does not lose 1 at 6 plies; pb-05 Horse retreat, pb-35 and pb-55 replaced; neutral PA prompts; PA = 4 and TC/DE tags recorded in coverage.md."
+        }
+      ]
+    },
+    {
+      "id": "pb-11",
+      "version": 1,
+      "contentHash": "d6a7c6f8782e22113849a2e9ac93808af07f3fca33e975d50300b788f0eae2aa",
+      "author": "implementer-S3.4.a",
+      "checks": [
+        {
+          "name": "content + pool validator (uniqueness corpus) + pilot-pb",
+          "tool": "npx vitest run src/content",
+          "result": "pass",
+          "at": "2026-12-06"
+        }
+      ],
+      "reviews": [
+        {
+          "role": "content-reviewer",
+          "by": "content-reviewer-S3.4.a",
+          "at": "2026-12-11",
+          "verdict": "approve",
+          "scope": [
+            "chess",
+            "en",
+            "vi"
+          ],
+          "notes": "Attempt 1 changes requested (pb-35 accepted saves losing a Cannon, pb-45/pb-55 near duplicates, notation variety, PA prompts disclosing the answer). Fix round 1 approved: every guard-passing safe answer keeps d4 >= 0 and does not lose 1 at 6 plies; pb-05 Horse retreat, pb-35 and pb-55 replaced; neutral PA prompts; PA = 4 and TC/DE tags recorded in coverage.md."
+        }
+      ]
+    },
+    {
+      "id": "pb-12",
+      "version": 1,
+      "contentHash": "499e78ddaae59e2fc808d49cbc181a8c41c7b681dbe99865571ee8d853cf93db",
+      "author": "implementer-S3.4.a",
+      "checks": [
+        {
+          "name": "content + pool validator (uniqueness corpus) + pilot-pb",
+          "tool": "npx vitest run src/content",
+          "result": "pass",
+          "at": "2026-12-06"
+        }
+      ],
+      "reviews": [
+        {
+          "role": "content-reviewer",
+          "by": "content-reviewer-S3.4.a",
+          "at": "2026-12-11",
+          "verdict": "approve",
+          "scope": [
+            "chess",
+            "en",
+            "vi"
+          ],
+          "notes": "Attempt 1 changes requested (pb-35 accepted saves losing a Cannon, pb-45/pb-55 near duplicates, notation variety, PA prompts disclosing the answer). Fix round 1 approved: every guard-passing safe answer keeps d4 >= 0 and does not lose 1 at 6 plies; pb-05 Horse retreat, pb-35 and pb-55 replaced; neutral PA prompts; PA = 4 and TC/DE tags recorded in coverage.md."
+        }
+      ]
+    },
+    {
+      "id": "pb-13",
+      "version": 1,
+      "contentHash": "2cebaa27e421798931fdd0127acbdb176082b52dfb7658743b1f02620a354aec",
+      "author": "implementer-S3.4.a",
+      "checks": [
+        {
+          "name": "content + pool validator (uniqueness corpus) + pilot-pb",
+          "tool": "npx vitest run src/content",
+          "result": "pass",
+          "at": "2026-12-06"
+        }
+      ],
+      "reviews": [
+        {
+          "role": "content-reviewer",
+          "by": "content-reviewer-S3.4.a",
+          "at": "2026-12-11",
+          "verdict": "approve",
+          "scope": [
+            "chess",
+            "en",
+            "vi"
+          ],
+          "notes": "Attempt 1 changes requested (pb-35 accepted saves losing a Cannon, pb-45/pb-55 near duplicates, notation variety, PA prompts disclosing the answer). Fix round 1 approved: every guard-passing safe answer keeps d4 >= 0 and does not lose 1 at 6 plies; pb-05 Horse retreat, pb-35 and pb-55 replaced; neutral PA prompts; PA = 4 and TC/DE tags recorded in coverage.md."
+        }
+      ]
+    },
+    {
+      "id": "pb-14",
+      "version": 1,
+      "contentHash": "8ebc481c9c5db4fa479548cd6c99415f316f282eacabd9bdf02b84f1a4de08a9",
+      "author": "implementer-S3.4.a",
+      "checks": [
+        {
+          "name": "content + pool validator (uniqueness corpus) + pilot-pb",
+          "tool": "npx vitest run src/content",
+          "result": "pass",
+          "at": "2026-12-06"
+        }
+      ],
+      "reviews": [
+        {
+          "role": "content-reviewer",
+          "by": "content-reviewer-S3.4.a",
+          "at": "2026-12-11",
+          "verdict": "approve",
+          "scope": [
+            "chess",
+            "en",
+            "vi"
+          ],
+          "notes": "Attempt 1 changes requested (pb-35 accepted saves losing a Cannon, pb-45/pb-55 near duplicates, notation variety, PA prompts disclosing the answer). Fix round 1 approved: every guard-passing safe answer keeps d4 >= 0 and does not lose 1 at 6 plies; pb-05 Horse retreat, pb-35 and pb-55 replaced; neutral PA prompts; PA = 4 and TC/DE tags recorded in coverage.md."
+        }
+      ]
+    },
+    {
+      "id": "pb-15",
+      "version": 1,
+      "contentHash": "8d527d57df971d050ee55a9393d53b0c76947f417a88ba9894bc8d7db76a24d9",
+      "author": "implementer-S3.4.a",
+      "checks": [
+        {
+          "name": "content + pool validator (uniqueness corpus) + pilot-pb",
+          "tool": "npx vitest run src/content",
+          "result": "pass",
+          "at": "2026-12-06"
+        }
+      ],
+      "reviews": [
+        {
+          "role": "content-reviewer",
+          "by": "content-reviewer-S3.4.a",
+          "at": "2026-12-11",
+          "verdict": "approve",
+          "scope": [
+            "chess",
+            "en",
+            "vi"
+          ],
+          "notes": "Attempt 1 changes requested (pb-35 accepted saves losing a Cannon, pb-45/pb-55 near duplicates, notation variety, PA prompts disclosing the answer). Fix round 1 approved: every guard-passing safe answer keeps d4 >= 0 and does not lose 1 at 6 plies; pb-05 Horse retreat, pb-35 and pb-55 replaced; neutral PA prompts; PA = 4 and TC/DE tags recorded in coverage.md."
+        }
+      ]
+    },
+    {
+      "id": "pb-16",
+      "version": 1,
+      "contentHash": "d819df1d73c8b0aa1990fdb0991ff85866a3dbd52c3b459168f59d818464eb8b",
+      "author": "implementer-S3.4.a",
+      "checks": [
+        {
+          "name": "content + pool validator (uniqueness corpus) + pilot-pb",
+          "tool": "npx vitest run src/content",
+          "result": "pass",
+          "at": "2026-12-06"
+        }
+      ],
+      "reviews": [
+        {
+          "role": "content-reviewer",
+          "by": "content-reviewer-S3.4.a",
+          "at": "2026-12-11",
+          "verdict": "approve",
+          "scope": [
+            "chess",
+            "en",
+            "vi"
+          ],
+          "notes": "Attempt 1 changes requested (pb-35 accepted saves losing a Cannon, pb-45/pb-55 near duplicates, notation variety, PA prompts disclosing the answer). Fix round 1 approved: every guard-passing safe answer keeps d4 >= 0 and does not lose 1 at 6 plies; pb-05 Horse retreat, pb-35 and pb-55 replaced; neutral PA prompts; PA = 4 and TC/DE tags recorded in coverage.md."
+        }
+      ]
+    },
+    {
+      "id": "pb-17",
+      "version": 1,
+      "contentHash": "b95fa20e0fc434e3207346f3d170c7b1e2455af6caf36bc0fbb873702accff1d",
+      "author": "implementer-S3.4.a",
+      "checks": [
+        {
+          "name": "content + pool validator (uniqueness corpus) + pilot-pb",
+          "tool": "npx vitest run src/content",
+          "result": "pass",
+          "at": "2026-12-06"
+        }
+      ],
+      "reviews": [
+        {
+          "role": "content-reviewer",
+          "by": "content-reviewer-S3.4.a",
+          "at": "2026-12-11",
+          "verdict": "approve",
+          "scope": [
+            "chess",
+            "en",
+            "vi"
+          ],
+          "notes": "Attempt 1 changes requested (pb-35 accepted saves losing a Cannon, pb-45/pb-55 near duplicates, notation variety, PA prompts disclosing the answer). Fix round 1 approved: every guard-passing safe answer keeps d4 >= 0 and does not lose 1 at 6 plies; pb-05 Horse retreat, pb-35 and pb-55 replaced; neutral PA prompts; PA = 4 and TC/DE tags recorded in coverage.md."
+        }
+      ]
+    },
+    {
+      "id": "pb-18",
+      "version": 1,
+      "contentHash": "b5339df475113c3b3a41f847ad375b56d3282666aed47ef270187e7f6b4fd9de",
+      "author": "implementer-S3.4.a",
+      "checks": [
+        {
+          "name": "content + pool validator (uniqueness corpus) + pilot-pb",
+          "tool": "npx vitest run src/content",
+          "result": "pass",
+          "at": "2026-12-06"
+        }
+      ],
+      "reviews": [
+        {
+          "role": "content-reviewer",
+          "by": "content-reviewer-S3.4.a",
+          "at": "2026-12-11",
+          "verdict": "approve",
+          "scope": [
+            "chess",
+            "en",
+            "vi"
+          ],
+          "notes": "Attempt 1 changes requested (pb-35 accepted saves losing a Cannon, pb-45/pb-55 near duplicates, notation variety, PA prompts disclosing the answer). Fix round 1 approved: every guard-passing safe answer keeps d4 >= 0 and does not lose 1 at 6 plies; pb-05 Horse retreat, pb-35 and pb-55 replaced; neutral PA prompts; PA = 4 and TC/DE tags recorded in coverage.md."
+        }
+      ]
+    },
+    {
+      "id": "pb-19",
+      "version": 1,
+      "contentHash": "bf7ab34b3736f66cfc440a6aba9b3744a3e1fc1fd63eea3cf517ade71648da49",
+      "author": "implementer-S3.4.a",
+      "checks": [
+        {
+          "name": "content + pool validator (uniqueness corpus) + pilot-pb",
+          "tool": "npx vitest run src/content",
+          "result": "pass",
+          "at": "2026-12-06"
+        }
+      ],
+      "reviews": [
+        {
+          "role": "content-reviewer",
+          "by": "content-reviewer-S3.4.a",
+          "at": "2026-12-11",
+          "verdict": "approve",
+          "scope": [
+            "chess",
+            "en",
+            "vi"
+          ],
+          "notes": "Attempt 1 changes requested (pb-35 accepted saves losing a Cannon, pb-45/pb-55 near duplicates, notation variety, PA prompts disclosing the answer). Fix round 1 approved: every guard-passing safe answer keeps d4 >= 0 and does not lose 1 at 6 plies; pb-05 Horse retreat, pb-35 and pb-55 replaced; neutral PA prompts; PA = 4 and TC/DE tags recorded in coverage.md."
+        }
+      ]
+    },
+    {
+      "id": "pb-20",
+      "version": 1,
+      "contentHash": "bec08c293b3cc2e3e84a68ef814c9de8e988e942667cdb53ab5c40598064f784",
+      "author": "implementer-S3.4.a",
+      "checks": [
+        {
+          "name": "content + pool validator (uniqueness corpus) + pilot-pb",
+          "tool": "npx vitest run src/content",
+          "result": "pass",
+          "at": "2026-12-06"
+        }
+      ],
+      "reviews": [
+        {
+          "role": "content-reviewer",
+          "by": "content-reviewer-S3.4.a",
+          "at": "2026-12-11",
+          "verdict": "approve",
+          "scope": [
+            "chess",
+            "en",
+            "vi"
+          ],
+          "notes": "Attempt 1 changes requested (pb-35 accepted saves losing a Cannon, pb-45/pb-55 near duplicates, notation variety, PA prompts disclosing the answer). Fix round 1 approved: every guard-passing safe answer keeps d4 >= 0 and does not lose 1 at 6 plies; pb-05 Horse retreat, pb-35 and pb-55 replaced; neutral PA prompts; PA = 4 and TC/DE tags recorded in coverage.md."
+        }
+      ]
+    },
+    {
+      "id": "pb-21",
+      "version": 1,
+      "contentHash": "fd67763be85585f5a0a897d563cc2bd2ffdfa2750b0a9a878cab048f972ff3d3",
+      "author": "implementer-S3.4.a",
+      "checks": [
+        {
+          "name": "content + pool validator (uniqueness corpus) + pilot-pb",
+          "tool": "npx vitest run src/content",
+          "result": "pass",
+          "at": "2026-12-06"
+        }
+      ],
+      "reviews": [
+        {
+          "role": "content-reviewer",
+          "by": "content-reviewer-S3.4.a",
+          "at": "2026-12-11",
+          "verdict": "approve",
+          "scope": [
+            "chess",
+            "en",
+            "vi"
+          ],
+          "notes": "Attempt 1 changes requested (pb-35 accepted saves losing a Cannon, pb-45/pb-55 near duplicates, notation variety, PA prompts disclosing the answer). Fix round 1 approved: every guard-passing safe answer keeps d4 >= 0 and does not lose 1 at 6 plies; pb-05 Horse retreat, pb-35 and pb-55 replaced; neutral PA prompts; PA = 4 and TC/DE tags recorded in coverage.md."
+        }
+      ]
+    },
+    {
+      "id": "pb-22",
+      "version": 1,
+      "contentHash": "20417dff88db97362825d428f3f0982f3367af5443de642240e174e3f9798ab1",
+      "author": "implementer-S3.4.a",
+      "checks": [
+        {
+          "name": "content + pool validator (uniqueness corpus) + pilot-pb",
+          "tool": "npx vitest run src/content",
+          "result": "pass",
+          "at": "2026-12-06"
+        }
+      ],
+      "reviews": [
+        {
+          "role": "content-reviewer",
+          "by": "content-reviewer-S3.4.a",
+          "at": "2026-12-11",
+          "verdict": "approve",
+          "scope": [
+            "chess",
+            "en",
+            "vi"
+          ],
+          "notes": "Attempt 1 changes requested (pb-35 accepted saves losing a Cannon, pb-45/pb-55 near duplicates, notation variety, PA prompts disclosing the answer). Fix round 1 approved: every guard-passing safe answer keeps d4 >= 0 and does not lose 1 at 6 plies; pb-05 Horse retreat, pb-35 and pb-55 replaced; neutral PA prompts; PA = 4 and TC/DE tags recorded in coverage.md."
+        }
+      ]
+    },
+    {
+      "id": "pb-23",
+      "version": 1,
+      "contentHash": "6f870d4d33d18753c8f62cd6252d34d4ce1feee800f5a403691f51a6e5ec7b4d",
+      "author": "implementer-S3.4.a",
+      "checks": [
+        {
+          "name": "content + pool validator (uniqueness corpus) + pilot-pb",
+          "tool": "npx vitest run src/content",
+          "result": "pass",
+          "at": "2026-12-06"
+        }
+      ],
+      "reviews": [
+        {
+          "role": "content-reviewer",
+          "by": "content-reviewer-S3.4.a",
+          "at": "2026-12-11",
+          "verdict": "approve",
+          "scope": [
+            "chess",
+            "en",
+            "vi"
+          ],
+          "notes": "Attempt 1 changes requested (pb-35 accepted saves losing a Cannon, pb-45/pb-55 near duplicates, notation variety, PA prompts disclosing the answer). Fix round 1 approved: every guard-passing safe answer keeps d4 >= 0 and does not lose 1 at 6 plies; pb-05 Horse retreat, pb-35 and pb-55 replaced; neutral PA prompts; PA = 4 and TC/DE tags recorded in coverage.md."
+        }
+      ]
+    },
+    {
+      "id": "pb-24",
+      "version": 1,
+      "contentHash": "1b52b6a8b708347a90c4ef4909ad646fdd4dbada74345443d755a2b0def8b971",
+      "author": "implementer-S3.4.a",
+      "checks": [
+        {
+          "name": "content + pool validator (uniqueness corpus) + pilot-pb",
+          "tool": "npx vitest run src/content",
+          "result": "pass",
+          "at": "2026-12-06"
+        }
+      ],
+      "reviews": [
+        {
+          "role": "content-reviewer",
+          "by": "content-reviewer-S3.4.a",
+          "at": "2026-12-11",
+          "verdict": "approve",
+          "scope": [
+            "chess",
+            "en",
+            "vi"
+          ],
+          "notes": "Attempt 1 changes requested (pb-35 accepted saves losing a Cannon, pb-45/pb-55 near duplicates, notation variety, PA prompts disclosing the answer). Fix round 1 approved: every guard-passing safe answer keeps d4 >= 0 and does not lose 1 at 6 plies; pb-05 Horse retreat, pb-35 and pb-55 replaced; neutral PA prompts; PA = 4 and TC/DE tags recorded in coverage.md."
+        }
+      ]
+    },
+    {
+      "id": "pb-25",
+      "version": 1,
+      "contentHash": "76b6bd1dd9ab7f000812df775bc4b46ff30faaad6ae392e4a8db1be658270680",
+      "author": "implementer-S3.4.a",
+      "checks": [
+        {
+          "name": "content + pool validator (uniqueness corpus) + pilot-pb",
+          "tool": "npx vitest run src/content",
+          "result": "pass",
+          "at": "2026-12-06"
+        }
+      ],
+      "reviews": [
+        {
+          "role": "content-reviewer",
+          "by": "content-reviewer-S3.4.a",
+          "at": "2026-12-11",
+          "verdict": "approve",
+          "scope": [
+            "chess",
+            "en",
+            "vi"
+          ],
+          "notes": "Attempt 1 changes requested (pb-35 accepted saves losing a Cannon, pb-45/pb-55 near duplicates, notation variety, PA prompts disclosing the answer). Fix round 1 approved: every guard-passing safe answer keeps d4 >= 0 and does not lose 1 at 6 plies; pb-05 Horse retreat, pb-35 and pb-55 replaced; neutral PA prompts; PA = 4 and TC/DE tags recorded in coverage.md."
+        }
+      ]
+    },
+    {
+      "id": "pb-26",
+      "version": 1,
+      "contentHash": "989bc7be93f1b87a25beb77ae1b3dbd497f8a5c099abe8fc53c1617f46e1810b",
+      "author": "implementer-S3.4.a",
+      "checks": [
+        {
+          "name": "content + pool validator (uniqueness corpus) + pilot-pb",
+          "tool": "npx vitest run src/content",
+          "result": "pass",
+          "at": "2026-12-06"
+        }
+      ],
+      "reviews": [
+        {
+          "role": "content-reviewer",
+          "by": "content-reviewer-S3.4.a",
+          "at": "2026-12-11",
+          "verdict": "approve",
+          "scope": [
+            "chess",
+            "en",
+            "vi"
+          ],
+          "notes": "Attempt 1 changes requested (pb-35 accepted saves losing a Cannon, pb-45/pb-55 near duplicates, notation variety, PA prompts disclosing the answer). Fix round 1 approved: every guard-passing safe answer keeps d4 >= 0 and does not lose 1 at 6 plies; pb-05 Horse retreat, pb-35 and pb-55 replaced; neutral PA prompts; PA = 4 and TC/DE tags recorded in coverage.md."
+        }
+      ]
+    },
+    {
+      "id": "pb-27",
+      "version": 1,
+      "contentHash": "a690a90a7d6ab1065af170db0ca7ec7aa1eb7539970d3d4f8a7f3c2cc2e74bbe",
+      "author": "implementer-S3.4.a",
+      "checks": [
+        {
+          "name": "content + pool validator (uniqueness corpus) + pilot-pb",
+          "tool": "npx vitest run src/content",
+          "result": "pass",
+          "at": "2026-12-06"
+        }
+      ],
+      "reviews": [
+        {
+          "role": "content-reviewer",
+          "by": "content-reviewer-S3.4.a",
+          "at": "2026-12-11",
+          "verdict": "approve",
+          "scope": [
+            "chess",
+            "en",
+            "vi"
+          ],
+          "notes": "Attempt 1 changes requested (pb-35 accepted saves losing a Cannon, pb-45/pb-55 near duplicates, notation variety, PA prompts disclosing the answer). Fix round 1 approved: every guard-passing safe answer keeps d4 >= 0 and does not lose 1 at 6 plies; pb-05 Horse retreat, pb-35 and pb-55 replaced; neutral PA prompts; PA = 4 and TC/DE tags recorded in coverage.md."
+        }
+      ]
+    },
+    {
+      "id": "pb-28",
+      "version": 1,
+      "contentHash": "08856221a18559a807f8a893f391c1fe3933e6fb60f5353aeaa27d4068b9479d",
+      "author": "implementer-S3.4.a",
+      "checks": [
+        {
+          "name": "content + pool validator (uniqueness corpus) + pilot-pb",
+          "tool": "npx vitest run src/content",
+          "result": "pass",
+          "at": "2026-12-06"
+        }
+      ],
+      "reviews": [
+        {
+          "role": "content-reviewer",
+          "by": "content-reviewer-S3.4.a",
+          "at": "2026-12-11",
+          "verdict": "approve",
+          "scope": [
+            "chess",
+            "en",
+            "vi"
+          ],
+          "notes": "Attempt 1 changes requested (pb-35 accepted saves losing a Cannon, pb-45/pb-55 near duplicates, notation variety, PA prompts disclosing the answer). Fix round 1 approved: every guard-passing safe answer keeps d4 >= 0 and does not lose 1 at 6 plies; pb-05 Horse retreat, pb-35 and pb-55 replaced; neutral PA prompts; PA = 4 and TC/DE tags recorded in coverage.md."
+        }
+      ]
+    },
+    {
+      "id": "pb-29",
+      "version": 1,
+      "contentHash": "19b6d5271307fd70a0065f6e72c71114fcab57b8937df625d1f02e62b98fa99a",
+      "author": "implementer-S3.4.a",
+      "checks": [
+        {
+          "name": "content + pool validator (uniqueness corpus) + pilot-pb",
+          "tool": "npx vitest run src/content",
+          "result": "pass",
+          "at": "2026-12-06"
+        }
+      ],
+      "reviews": [
+        {
+          "role": "content-reviewer",
+          "by": "content-reviewer-S3.4.a",
+          "at": "2026-12-11",
+          "verdict": "approve",
+          "scope": [
+            "chess",
+            "en",
+            "vi"
+          ],
+          "notes": "Attempt 1 changes requested (pb-35 accepted saves losing a Cannon, pb-45/pb-55 near duplicates, notation variety, PA prompts disclosing the answer). Fix round 1 approved: every guard-passing safe answer keeps d4 >= 0 and does not lose 1 at 6 plies; pb-05 Horse retreat, pb-35 and pb-55 replaced; neutral PA prompts; PA = 4 and TC/DE tags recorded in coverage.md."
+        }
+      ]
+    },
+    {
+      "id": "pb-30",
+      "version": 1,
+      "contentHash": "e504ccd786891fb94a8b16ab09d6f66d9939c46e49050b7c53a6c7b980c3792f",
+      "author": "implementer-S3.4.a",
+      "checks": [
+        {
+          "name": "content + pool validator (uniqueness corpus) + pilot-pb",
+          "tool": "npx vitest run src/content",
+          "result": "pass",
+          "at": "2026-12-06"
+        }
+      ],
+      "reviews": [
+        {
+          "role": "content-reviewer",
+          "by": "content-reviewer-S3.4.a",
+          "at": "2026-12-11",
+          "verdict": "approve",
+          "scope": [
+            "chess",
+            "en",
+            "vi"
+          ],
+          "notes": "Attempt 1 changes requested (pb-35 accepted saves losing a Cannon, pb-45/pb-55 near duplicates, notation variety, PA prompts disclosing the answer). Fix round 1 approved: every guard-passing safe answer keeps d4 >= 0 and does not lose 1 at 6 plies; pb-05 Horse retreat, pb-35 and pb-55 replaced; neutral PA prompts; PA = 4 and TC/DE tags recorded in coverage.md."
+        }
+      ]
+    },
+    {
+      "id": "pb-31",
+      "version": 1,
+      "contentHash": "bd31a70e2721da98f7c575a50d6c76c0f70ce6dedc2c9c2d810df69ce6363379",
+      "author": "implementer-S3.4.a",
+      "checks": [
+        {
+          "name": "content + pool validator (uniqueness corpus) + pilot-pb",
+          "tool": "npx vitest run src/content",
+          "result": "pass",
+          "at": "2026-12-06"
+        }
+      ],
+      "reviews": [
+        {
+          "role": "content-reviewer",
+          "by": "content-reviewer-S3.4.a",
+          "at": "2026-12-11",
+          "verdict": "approve",
+          "scope": [
+            "chess",
+            "en",
+            "vi"
+          ],
+          "notes": "Attempt 1 changes requested (pb-35 accepted saves losing a Cannon, pb-45/pb-55 near duplicates, notation variety, PA prompts disclosing the answer). Fix round 1 approved: every guard-passing safe answer keeps d4 >= 0 and does not lose 1 at 6 plies; pb-05 Horse retreat, pb-35 and pb-55 replaced; neutral PA prompts; PA = 4 and TC/DE tags recorded in coverage.md."
+        }
+      ]
+    },
+    {
+      "id": "pb-32",
+      "version": 1,
+      "contentHash": "c807c07ed1d5b5931cc6ab2082ca25a959725436bf41565904373e2496793c19",
+      "author": "implementer-S3.4.a",
+      "checks": [
+        {
+          "name": "content + pool validator (uniqueness corpus) + pilot-pb",
+          "tool": "npx vitest run src/content",
+          "result": "pass",
+          "at": "2026-12-06"
+        }
+      ],
+      "reviews": [
+        {
+          "role": "content-reviewer",
+          "by": "content-reviewer-S3.4.a",
+          "at": "2026-12-11",
+          "verdict": "approve",
+          "scope": [
+            "chess",
+            "en",
+            "vi"
+          ],
+          "notes": "Attempt 1 changes requested (pb-35 accepted saves losing a Cannon, pb-45/pb-55 near duplicates, notation variety, PA prompts disclosing the answer). Fix round 1 approved: every guard-passing safe answer keeps d4 >= 0 and does not lose 1 at 6 plies; pb-05 Horse retreat, pb-35 and pb-55 replaced; neutral PA prompts; PA = 4 and TC/DE tags recorded in coverage.md."
+        }
+      ]
+    },
+    {
+      "id": "pb-33",
+      "version": 1,
+      "contentHash": "8216c1227f8c7d9022af289a7ddc6bea3aa1913bdf7ff4eb728b91e23d58e1e7",
+      "author": "implementer-S3.4.a",
+      "checks": [
+        {
+          "name": "content + pool validator (uniqueness corpus) + pilot-pb",
+          "tool": "npx vitest run src/content",
+          "result": "pass",
+          "at": "2026-12-06"
+        }
+      ],
+      "reviews": [
+        {
+          "role": "content-reviewer",
+          "by": "content-reviewer-S3.4.a",
+          "at": "2026-12-11",
+          "verdict": "approve",
+          "scope": [
+            "chess",
+            "en",
+            "vi"
+          ],
+          "notes": "Attempt 1 changes requested (pb-35 accepted saves losing a Cannon, pb-45/pb-55 near duplicates, notation variety, PA prompts disclosing the answer). Fix round 1 approved: every guard-passing safe answer keeps d4 >= 0 and does not lose 1 at 6 plies; pb-05 Horse retreat, pb-35 and pb-55 replaced; neutral PA prompts; PA = 4 and TC/DE tags recorded in coverage.md."
+        }
+      ]
+    },
+    {
+      "id": "pb-34",
+      "version": 1,
+      "contentHash": "6c07978ebed4bc13c093fe1da29c26d153392b35440431f9713ffa3438cd6971",
+      "author": "implementer-S3.4.a",
+      "checks": [
+        {
+          "name": "content + pool validator (uniqueness corpus) + pilot-pb",
+          "tool": "npx vitest run src/content",
+          "result": "pass",
+          "at": "2026-12-06"
+        }
+      ],
+      "reviews": [
+        {
+          "role": "content-reviewer",
+          "by": "content-reviewer-S3.4.a",
+          "at": "2026-12-11",
+          "verdict": "approve",
+          "scope": [
+            "chess",
+            "en",
+            "vi"
+          ],
+          "notes": "Attempt 1 changes requested (pb-35 accepted saves losing a Cannon, pb-45/pb-55 near duplicates, notation variety, PA prompts disclosing the answer). Fix round 1 approved: every guard-passing safe answer keeps d4 >= 0 and does not lose 1 at 6 plies; pb-05 Horse retreat, pb-35 and pb-55 replaced; neutral PA prompts; PA = 4 and TC/DE tags recorded in coverage.md."
+        }
+      ]
+    },
+    {
+      "id": "pb-35",
+      "version": 1,
+      "contentHash": "14a4cec3cd9d76b94b21bf534b7aec5373506c0d0b021b2480bdab6d6829ff88",
+      "author": "implementer-S3.4.a",
+      "checks": [
+        {
+          "name": "content + pool validator (uniqueness corpus) + pilot-pb",
+          "tool": "npx vitest run src/content",
+          "result": "pass",
+          "at": "2026-12-06"
+        }
+      ],
+      "reviews": [
+        {
+          "role": "content-reviewer",
+          "by": "content-reviewer-S3.4.a",
+          "at": "2026-12-11",
+          "verdict": "approve",
+          "scope": [
+            "chess",
+            "en",
+            "vi"
+          ],
+          "notes": "Attempt 1 changes requested (pb-35 accepted saves losing a Cannon, pb-45/pb-55 near duplicates, notation variety, PA prompts disclosing the answer). Fix round 1 approved: every guard-passing safe answer keeps d4 >= 0 and does not lose 1 at 6 plies; pb-05 Horse retreat, pb-35 and pb-55 replaced; neutral PA prompts; PA = 4 and TC/DE tags recorded in coverage.md."
+        }
+      ]
+    },
+    {
+      "id": "pb-36",
+      "version": 1,
+      "contentHash": "3d10dd314c40fc9d88404228fd478b25877b47b32c8cb97b4f4d1ed86576c6ee",
+      "author": "implementer-S3.4.a",
+      "checks": [
+        {
+          "name": "content + pool validator (uniqueness corpus) + pilot-pb",
+          "tool": "npx vitest run src/content",
+          "result": "pass",
+          "at": "2026-12-06"
+        }
+      ],
+      "reviews": [
+        {
+          "role": "content-reviewer",
+          "by": "content-reviewer-S3.4.a",
+          "at": "2026-12-11",
+          "verdict": "approve",
+          "scope": [
+            "chess",
+            "en",
+            "vi"
+          ],
+          "notes": "Attempt 1 changes requested (pb-35 accepted saves losing a Cannon, pb-45/pb-55 near duplicates, notation variety, PA prompts disclosing the answer). Fix round 1 approved: every guard-passing safe answer keeps d4 >= 0 and does not lose 1 at 6 plies; pb-05 Horse retreat, pb-35 and pb-55 replaced; neutral PA prompts; PA = 4 and TC/DE tags recorded in coverage.md."
+        }
+      ]
+    },
+    {
+      "id": "pb-37",
+      "version": 1,
+      "contentHash": "f9db04e19f9971db4790897e58aca0f73b826088a1f555a28f65d2cf2a1bb794",
+      "author": "implementer-S3.4.a",
+      "checks": [
+        {
+          "name": "content + pool validator (uniqueness corpus) + pilot-pb",
+          "tool": "npx vitest run src/content",
+          "result": "pass",
+          "at": "2026-12-06"
+        }
+      ],
+      "reviews": [
+        {
+          "role": "content-reviewer",
+          "by": "content-reviewer-S3.4.a",
+          "at": "2026-12-11",
+          "verdict": "approve",
+          "scope": [
+            "chess",
+            "en",
+            "vi"
+          ],
+          "notes": "Attempt 1 changes requested (pb-35 accepted saves losing a Cannon, pb-45/pb-55 near duplicates, notation variety, PA prompts disclosing the answer). Fix round 1 approved: every guard-passing safe answer keeps d4 >= 0 and does not lose 1 at 6 plies; pb-05 Horse retreat, pb-35 and pb-55 replaced; neutral PA prompts; PA = 4 and TC/DE tags recorded in coverage.md."
+        }
+      ]
+    },
+    {
+      "id": "pb-38",
+      "version": 1,
+      "contentHash": "c7763a39c5328728724d4d99a8b8e11214ee66a5ca8d4c8afe99ea7958e95fc0",
+      "author": "implementer-S3.4.a",
+      "checks": [
+        {
+          "name": "content + pool validator (uniqueness corpus) + pilot-pb",
+          "tool": "npx vitest run src/content",
+          "result": "pass",
+          "at": "2026-12-06"
+        }
+      ],
+      "reviews": [
+        {
+          "role": "content-reviewer",
+          "by": "content-reviewer-S3.4.a",
+          "at": "2026-12-11",
+          "verdict": "approve",
+          "scope": [
+            "chess",
+            "en",
+            "vi"
+          ],
+          "notes": "Attempt 1 changes requested (pb-35 accepted saves losing a Cannon, pb-45/pb-55 near duplicates, notation variety, PA prompts disclosing the answer). Fix round 1 approved: every guard-passing safe answer keeps d4 >= 0 and does not lose 1 at 6 plies; pb-05 Horse retreat, pb-35 and pb-55 replaced; neutral PA prompts; PA = 4 and TC/DE tags recorded in coverage.md."
+        }
+      ]
+    },
+    {
+      "id": "pb-39",
+      "version": 1,
+      "contentHash": "5ca0bf5e7f806517f54d58a155e46eb4740095ec2106170d7ee5393d11a72817",
+      "author": "implementer-S3.4.a",
+      "checks": [
+        {
+          "name": "content + pool validator (uniqueness corpus) + pilot-pb",
+          "tool": "npx vitest run src/content",
+          "result": "pass",
+          "at": "2026-12-06"
+        }
+      ],
+      "reviews": [
+        {
+          "role": "content-reviewer",
+          "by": "content-reviewer-S3.4.a",
+          "at": "2026-12-11",
+          "verdict": "approve",
+          "scope": [
+            "chess",
+            "en",
+            "vi"
+          ],
+          "notes": "Attempt 1 changes requested (pb-35 accepted saves losing a Cannon, pb-45/pb-55 near duplicates, notation variety, PA prompts disclosing the answer). Fix round 1 approved: every guard-passing safe answer keeps d4 >= 0 and does not lose 1 at 6 plies; pb-05 Horse retreat, pb-35 and pb-55 replaced; neutral PA prompts; PA = 4 and TC/DE tags recorded in coverage.md."
+        }
+      ]
+    },
+    {
+      "id": "pb-40",
+      "version": 1,
+      "contentHash": "3d1985e1d5a31a4de241587b38076910663b45ee5678ebf3eeabed017fac4964",
+      "author": "implementer-S3.4.a",
+      "checks": [
+        {
+          "name": "content + pool validator (uniqueness corpus) + pilot-pb",
+          "tool": "npx vitest run src/content",
+          "result": "pass",
+          "at": "2026-12-06"
+        }
+      ],
+      "reviews": [
+        {
+          "role": "content-reviewer",
+          "by": "content-reviewer-S3.4.a",
+          "at": "2026-12-11",
+          "verdict": "approve",
+          "scope": [
+            "chess",
+            "en",
+            "vi"
+          ],
+          "notes": "Attempt 1 changes requested (pb-35 accepted saves losing a Cannon, pb-45/pb-55 near duplicates, notation variety, PA prompts disclosing the answer). Fix round 1 approved: every guard-passing safe answer keeps d4 >= 0 and does not lose 1 at 6 plies; pb-05 Horse retreat, pb-35 and pb-55 replaced; neutral PA prompts; PA = 4 and TC/DE tags recorded in coverage.md."
+        }
+      ]
+    },
+    {
+      "id": "pb-41",
+      "version": 1,
+      "contentHash": "f4a776311177057d43c7520cbc30b7fc79be14dff64bde5e5dfd3a8ec2f73247",
+      "author": "implementer-S3.4.a",
+      "checks": [
+        {
+          "name": "content + pool validator (uniqueness corpus) + pilot-pb",
+          "tool": "npx vitest run src/content",
+          "result": "pass",
+          "at": "2026-12-06"
+        }
+      ],
+      "reviews": [
+        {
+          "role": "content-reviewer",
+          "by": "content-reviewer-S3.4.a",
+          "at": "2026-12-11",
+          "verdict": "approve",
+          "scope": [
+            "chess",
+            "en",
+            "vi"
+          ],
+          "notes": "Attempt 1 changes requested (pb-35 accepted saves losing a Cannon, pb-45/pb-55 near duplicates, notation variety, PA prompts disclosing the answer). Fix round 1 approved: every guard-passing safe answer keeps d4 >= 0 and does not lose 1 at 6 plies; pb-05 Horse retreat, pb-35 and pb-55 replaced; neutral PA prompts; PA = 4 and TC/DE tags recorded in coverage.md."
+        }
+      ]
+    },
+    {
+      "id": "pb-42",
+      "version": 1,
+      "contentHash": "e0eef49e16fc5c491efefa5b428fa6311cae29adc0046f79d1558d30624a2d53",
+      "author": "implementer-S3.4.a",
+      "checks": [
+        {
+          "name": "content + pool validator (uniqueness corpus) + pilot-pb",
+          "tool": "npx vitest run src/content",
+          "result": "pass",
+          "at": "2026-12-06"
+        }
+      ],
+      "reviews": [
+        {
+          "role": "content-reviewer",
+          "by": "content-reviewer-S3.4.a",
+          "at": "2026-12-11",
+          "verdict": "approve",
+          "scope": [
+            "chess",
+            "en",
+            "vi"
+          ],
+          "notes": "Attempt 1 changes requested (pb-35 accepted saves losing a Cannon, pb-45/pb-55 near duplicates, notation variety, PA prompts disclosing the answer). Fix round 1 approved: every guard-passing safe answer keeps d4 >= 0 and does not lose 1 at 6 plies; pb-05 Horse retreat, pb-35 and pb-55 replaced; neutral PA prompts; PA = 4 and TC/DE tags recorded in coverage.md."
+        }
+      ]
+    },
+    {
+      "id": "pb-43",
+      "version": 1,
+      "contentHash": "ba6d64d469b5d860c3e5ba56046343d0c3ccda80f0eba7e63860a55bb0c796df",
+      "author": "implementer-S3.4.a",
+      "checks": [
+        {
+          "name": "content + pool validator (uniqueness corpus) + pilot-pb",
+          "tool": "npx vitest run src/content",
+          "result": "pass",
+          "at": "2026-12-06"
+        }
+      ],
+      "reviews": [
+        {
+          "role": "content-reviewer",
+          "by": "content-reviewer-S3.4.a",
+          "at": "2026-12-11",
+          "verdict": "approve",
+          "scope": [
+            "chess",
+            "en",
+            "vi"
+          ],
+          "notes": "Attempt 1 changes requested (pb-35 accepted saves losing a Cannon, pb-45/pb-55 near duplicates, notation variety, PA prompts disclosing the answer). Fix round 1 approved: every guard-passing safe answer keeps d4 >= 0 and does not lose 1 at 6 plies; pb-05 Horse retreat, pb-35 and pb-55 replaced; neutral PA prompts; PA = 4 and TC/DE tags recorded in coverage.md."
+        }
+      ]
+    },
+    {
+      "id": "pb-44",
+      "version": 1,
+      "contentHash": "e0a49922cc59acd187fa227e9dbc70f3ff70ebc31d59fd1968ef3d67c9ebd882",
+      "author": "implementer-S3.4.a",
+      "checks": [
+        {
+          "name": "content + pool validator (uniqueness corpus) + pilot-pb",
+          "tool": "npx vitest run src/content",
+          "result": "pass",
+          "at": "2026-12-06"
+        }
+      ],
+      "reviews": [
+        {
+          "role": "content-reviewer",
+          "by": "content-reviewer-S3.4.a",
+          "at": "2026-12-11",
+          "verdict": "approve",
+          "scope": [
+            "chess",
+            "en",
+            "vi"
+          ],
+          "notes": "Attempt 1 changes requested (pb-35 accepted saves losing a Cannon, pb-45/pb-55 near duplicates, notation variety, PA prompts disclosing the answer). Fix round 1 approved: every guard-passing safe answer keeps d4 >= 0 and does not lose 1 at 6 plies; pb-05 Horse retreat, pb-35 and pb-55 replaced; neutral PA prompts; PA = 4 and TC/DE tags recorded in coverage.md."
+        }
+      ]
+    },
+    {
+      "id": "pb-45",
+      "version": 1,
+      "contentHash": "0afddc802a5ced33cb567b15bfa3659eb36ba0d5330fea4c614caedc43d3841b",
+      "author": "implementer-S3.4.a",
+      "checks": [
+        {
+          "name": "content + pool validator (uniqueness corpus) + pilot-pb",
+          "tool": "npx vitest run src/content",
+          "result": "pass",
+          "at": "2026-12-06"
+        }
+      ],
+      "reviews": [
+        {
+          "role": "content-reviewer",
+          "by": "content-reviewer-S3.4.a",
+          "at": "2026-12-11",
+          "verdict": "approve",
+          "scope": [
+            "chess",
+            "en",
+            "vi"
+          ],
+          "notes": "Attempt 1 changes requested (pb-35 accepted saves losing a Cannon, pb-45/pb-55 near duplicates, notation variety, PA prompts disclosing the answer). Fix round 1 approved: every guard-passing safe answer keeps d4 >= 0 and does not lose 1 at 6 plies; pb-05 Horse retreat, pb-35 and pb-55 replaced; neutral PA prompts; PA = 4 and TC/DE tags recorded in coverage.md."
+        }
+      ]
+    },
+    {
+      "id": "pb-46",
+      "version": 1,
+      "contentHash": "e57f46f69b638fad4d1fe69bd814fd0111b77b5cd1bfe2c67328de05d1ee8ec6",
+      "author": "implementer-S3.4.a",
+      "checks": [
+        {
+          "name": "content + pool validator (uniqueness corpus) + pilot-pb",
+          "tool": "npx vitest run src/content",
+          "result": "pass",
+          "at": "2026-12-06"
+        }
+      ],
+      "reviews": [
+        {
+          "role": "content-reviewer",
+          "by": "content-reviewer-S3.4.a",
+          "at": "2026-12-11",
+          "verdict": "approve",
+          "scope": [
+            "chess",
+            "en",
+            "vi"
+          ],
+          "notes": "Attempt 1 changes requested (pb-35 accepted saves losing a Cannon, pb-45/pb-55 near duplicates, notation variety, PA prompts disclosing the answer). Fix round 1 approved: every guard-passing safe answer keeps d4 >= 0 and does not lose 1 at 6 plies; pb-05 Horse retreat, pb-35 and pb-55 replaced; neutral PA prompts; PA = 4 and TC/DE tags recorded in coverage.md."
+        }
+      ]
+    },
+    {
+      "id": "pb-47",
+      "version": 1,
+      "contentHash": "93a9335dbce421b4b60a4eb5a3e816365e82410dbba601d722a2fb19555f6942",
+      "author": "implementer-S3.4.a",
+      "checks": [
+        {
+          "name": "content + pool validator (uniqueness corpus) + pilot-pb",
+          "tool": "npx vitest run src/content",
+          "result": "pass",
+          "at": "2026-12-06"
+        }
+      ],
+      "reviews": [
+        {
+          "role": "content-reviewer",
+          "by": "content-reviewer-S3.4.a",
+          "at": "2026-12-11",
+          "verdict": "approve",
+          "scope": [
+            "chess",
+            "en",
+            "vi"
+          ],
+          "notes": "Attempt 1 changes requested (pb-35 accepted saves losing a Cannon, pb-45/pb-55 near duplicates, notation variety, PA prompts disclosing the answer). Fix round 1 approved: every guard-passing safe answer keeps d4 >= 0 and does not lose 1 at 6 plies; pb-05 Horse retreat, pb-35 and pb-55 replaced; neutral PA prompts; PA = 4 and TC/DE tags recorded in coverage.md."
+        }
+      ]
+    },
+    {
+      "id": "pb-48",
+      "version": 1,
+      "contentHash": "39ddc677064b9776d4ae05a3c97b2ab6ea57fccba31fa5638232fd3797a8f0b2",
+      "author": "implementer-S3.4.a",
+      "checks": [
+        {
+          "name": "content + pool validator (uniqueness corpus) + pilot-pb",
+          "tool": "npx vitest run src/content",
+          "result": "pass",
+          "at": "2026-12-06"
+        }
+      ],
+      "reviews": [
+        {
+          "role": "content-reviewer",
+          "by": "content-reviewer-S3.4.a",
+          "at": "2026-12-11",
+          "verdict": "approve",
+          "scope": [
+            "chess",
+            "en",
+            "vi"
+          ],
+          "notes": "Attempt 1 changes requested (pb-35 accepted saves losing a Cannon, pb-45/pb-55 near duplicates, notation variety, PA prompts disclosing the answer). Fix round 1 approved: every guard-passing safe answer keeps d4 >= 0 and does not lose 1 at 6 plies; pb-05 Horse retreat, pb-35 and pb-55 replaced; neutral PA prompts; PA = 4 and TC/DE tags recorded in coverage.md."
+        }
+      ]
+    },
+    {
+      "id": "pb-49",
+      "version": 1,
+      "contentHash": "74d053e04ea86cfd7d3031112c8bdf6321c53693bb2b2bf3c5d555cdbedb860d",
+      "author": "implementer-S3.4.a",
+      "checks": [
+        {
+          "name": "content + pool validator (uniqueness corpus) + pilot-pb",
+          "tool": "npx vitest run src/content",
+          "result": "pass",
+          "at": "2026-12-06"
+        }
+      ],
+      "reviews": [
+        {
+          "role": "content-reviewer",
+          "by": "content-reviewer-S3.4.a",
+          "at": "2026-12-11",
+          "verdict": "approve",
+          "scope": [
+            "chess",
+            "en",
+            "vi"
+          ],
+          "notes": "Attempt 1 changes requested (pb-35 accepted saves losing a Cannon, pb-45/pb-55 near duplicates, notation variety, PA prompts disclosing the answer). Fix round 1 approved: every guard-passing safe answer keeps d4 >= 0 and does not lose 1 at 6 plies; pb-05 Horse retreat, pb-35 and pb-55 replaced; neutral PA prompts; PA = 4 and TC/DE tags recorded in coverage.md."
+        }
+      ]
+    },
+    {
+      "id": "pb-50",
+      "version": 1,
+      "contentHash": "eb42184b12dd12277db81c55955d5c18cc80f6a5b75d4b7c9ba7f849f4b911fb",
+      "author": "implementer-S3.4.a",
+      "checks": [
+        {
+          "name": "content + pool validator (uniqueness corpus) + pilot-pb",
+          "tool": "npx vitest run src/content",
+          "result": "pass",
+          "at": "2026-12-06"
+        }
+      ],
+      "reviews": [
+        {
+          "role": "content-reviewer",
+          "by": "content-reviewer-S3.4.a",
+          "at": "2026-12-11",
+          "verdict": "approve",
+          "scope": [
+            "chess",
+            "en",
+            "vi"
+          ],
+          "notes": "Attempt 1 changes requested (pb-35 accepted saves losing a Cannon, pb-45/pb-55 near duplicates, notation variety, PA prompts disclosing the answer). Fix round 1 approved: every guard-passing safe answer keeps d4 >= 0 and does not lose 1 at 6 plies; pb-05 Horse retreat, pb-35 and pb-55 replaced; neutral PA prompts; PA = 4 and TC/DE tags recorded in coverage.md."
+        }
+      ]
+    },
+    {
+      "id": "pb-51",
+      "version": 1,
+      "contentHash": "5f454624799eec9b31dc21559faabb9698c567d8877ad8a0011f63bc3cedb5a1",
+      "author": "implementer-S3.4.a",
+      "checks": [
+        {
+          "name": "content + pool validator (uniqueness corpus) + pilot-pb",
+          "tool": "npx vitest run src/content",
+          "result": "pass",
+          "at": "2026-12-06"
+        }
+      ],
+      "reviews": [
+        {
+          "role": "content-reviewer",
+          "by": "content-reviewer-S3.4.a",
+          "at": "2026-12-11",
+          "verdict": "approve",
+          "scope": [
+            "chess",
+            "en",
+            "vi"
+          ],
+          "notes": "Attempt 1 changes requested (pb-35 accepted saves losing a Cannon, pb-45/pb-55 near duplicates, notation variety, PA prompts disclosing the answer). Fix round 1 approved: every guard-passing safe answer keeps d4 >= 0 and does not lose 1 at 6 plies; pb-05 Horse retreat, pb-35 and pb-55 replaced; neutral PA prompts; PA = 4 and TC/DE tags recorded in coverage.md."
+        }
+      ]
+    },
+    {
+      "id": "pb-52",
+      "version": 1,
+      "contentHash": "c532286bcedcc72427f3b63f64474fb343e46c2446aaa8bdaaa21e98e382d8b9",
+      "author": "implementer-S3.4.a",
+      "checks": [
+        {
+          "name": "content + pool validator (uniqueness corpus) + pilot-pb",
+          "tool": "npx vitest run src/content",
+          "result": "pass",
+          "at": "2026-12-06"
+        }
+      ],
+      "reviews": [
+        {
+          "role": "content-reviewer",
+          "by": "content-reviewer-S3.4.a",
+          "at": "2026-12-11",
+          "verdict": "approve",
+          "scope": [
+            "chess",
+            "en",
+            "vi"
+          ],
+          "notes": "Attempt 1 changes requested (pb-35 accepted saves losing a Cannon, pb-45/pb-55 near duplicates, notation variety, PA prompts disclosing the answer). Fix round 1 approved: every guard-passing safe answer keeps d4 >= 0 and does not lose 1 at 6 plies; pb-05 Horse retreat, pb-35 and pb-55 replaced; neutral PA prompts; PA = 4 and TC/DE tags recorded in coverage.md."
+        }
+      ]
+    },
+    {
+      "id": "pb-53",
+      "version": 1,
+      "contentHash": "48e22e211d1d00f99b41cb1ce371cad4d5e2946776b4b45b55e8c71730ed3ec3",
+      "author": "implementer-S3.4.a",
+      "checks": [
+        {
+          "name": "content + pool validator (uniqueness corpus) + pilot-pb",
+          "tool": "npx vitest run src/content",
+          "result": "pass",
+          "at": "2026-12-06"
+        }
+      ],
+      "reviews": [
+        {
+          "role": "content-reviewer",
+          "by": "content-reviewer-S3.4.a",
+          "at": "2026-12-11",
+          "verdict": "approve",
+          "scope": [
+            "chess",
+            "en",
+            "vi"
+          ],
+          "notes": "Attempt 1 changes requested (pb-35 accepted saves losing a Cannon, pb-45/pb-55 near duplicates, notation variety, PA prompts disclosing the answer). Fix round 1 approved: every guard-passing safe answer keeps d4 >= 0 and does not lose 1 at 6 plies; pb-05 Horse retreat, pb-35 and pb-55 replaced; neutral PA prompts; PA = 4 and TC/DE tags recorded in coverage.md."
+        }
+      ]
+    },
+    {
+      "id": "pb-54",
+      "version": 1,
+      "contentHash": "282e5548f34b92ed3acb36b4e2901518185f988a4ed2df0fc799250832cb7044",
+      "author": "implementer-S3.4.a",
+      "checks": [
+        {
+          "name": "content + pool validator (uniqueness corpus) + pilot-pb",
+          "tool": "npx vitest run src/content",
+          "result": "pass",
+          "at": "2026-12-06"
+        }
+      ],
+      "reviews": [
+        {
+          "role": "content-reviewer",
+          "by": "content-reviewer-S3.4.a",
+          "at": "2026-12-11",
+          "verdict": "approve",
+          "scope": [
+            "chess",
+            "en",
+            "vi"
+          ],
+          "notes": "Attempt 1 changes requested (pb-35 accepted saves losing a Cannon, pb-45/pb-55 near duplicates, notation variety, PA prompts disclosing the answer). Fix round 1 approved: every guard-passing safe answer keeps d4 >= 0 and does not lose 1 at 6 plies; pb-05 Horse retreat, pb-35 and pb-55 replaced; neutral PA prompts; PA = 4 and TC/DE tags recorded in coverage.md."
+        }
+      ]
+    },
+    {
+      "id": "pb-55",
+      "version": 1,
+      "contentHash": "6329ccc1e02306add2bf944cfd9d16a8092997d777e1accbefae165be0eadedb",
+      "author": "implementer-S3.4.a",
+      "checks": [
+        {
+          "name": "content + pool validator (uniqueness corpus) + pilot-pb",
+          "tool": "npx vitest run src/content",
+          "result": "pass",
+          "at": "2026-12-06"
+        }
+      ],
+      "reviews": [
+        {
+          "role": "content-reviewer",
+          "by": "content-reviewer-S3.4.a",
+          "at": "2026-12-11",
+          "verdict": "approve",
+          "scope": [
+            "chess",
+            "en",
+            "vi"
+          ],
+          "notes": "Attempt 1 changes requested (pb-35 accepted saves losing a Cannon, pb-45/pb-55 near duplicates, notation variety, PA prompts disclosing the answer). Fix round 1 approved: every guard-passing safe answer keeps d4 >= 0 and does not lose 1 at 6 plies; pb-05 Horse retreat, pb-35 and pb-55 replaced; neutral PA prompts; PA = 4 and TC/DE tags recorded in coverage.md."
+        }
+      ]
+    },
+    {
+      "id": "pb-56",
+      "version": 1,
+      "contentHash": "d72172fe04f7e2a57826178d81f7209fd476d6be48658af080077178a1dfe03a",
+      "author": "implementer-S3.4.a",
+      "checks": [
+        {
+          "name": "content + pool validator (uniqueness corpus) + pilot-pb",
+          "tool": "npx vitest run src/content",
+          "result": "pass",
+          "at": "2026-12-06"
+        }
+      ],
+      "reviews": [
+        {
+          "role": "content-reviewer",
+          "by": "content-reviewer-S3.4.a",
+          "at": "2026-12-11",
+          "verdict": "approve",
+          "scope": [
+            "chess",
+            "en",
+            "vi"
+          ],
+          "notes": "Attempt 1 changes requested (pb-35 accepted saves losing a Cannon, pb-45/pb-55 near duplicates, notation variety, PA prompts disclosing the answer). Fix round 1 approved: every guard-passing safe answer keeps d4 >= 0 and does not lose 1 at 6 plies; pb-05 Horse retreat, pb-35 and pb-55 replaced; neutral PA prompts; PA = 4 and TC/DE tags recorded in coverage.md."
+        }
+      ]
+    },
+    {
+      "id": "pb-57",
+      "version": 1,
+      "contentHash": "98a2118118aebd9e870d917bb58faca55d9baf57195f2e3fc1c4c73a6ab3e2a6",
+      "author": "implementer-S3.4.a",
+      "checks": [
+        {
+          "name": "content + pool validator (uniqueness corpus) + pilot-pb",
+          "tool": "npx vitest run src/content",
+          "result": "pass",
+          "at": "2026-12-06"
+        }
+      ],
+      "reviews": [
+        {
+          "role": "content-reviewer",
+          "by": "content-reviewer-S3.4.a",
+          "at": "2026-12-11",
+          "verdict": "approve",
+          "scope": [
+            "chess",
+            "en",
+            "vi"
+          ],
+          "notes": "Attempt 1 changes requested (pb-35 accepted saves losing a Cannon, pb-45/pb-55 near duplicates, notation variety, PA prompts disclosing the answer). Fix round 1 approved: every guard-passing safe answer keeps d4 >= 0 and does not lose 1 at 6 plies; pb-05 Horse retreat, pb-35 and pb-55 replaced; neutral PA prompts; PA = 4 and TC/DE tags recorded in coverage.md."
+        }
+      ]
+    },
+    {
+      "id": "pb-58",
+      "version": 1,
+      "contentHash": "5a818c96e687893ba43c60cdb505bd2d842dcb9b431b838b280c78317cbd52bc",
+      "author": "implementer-S3.4.a",
+      "checks": [
+        {
+          "name": "content + pool validator (uniqueness corpus) + pilot-pb",
+          "tool": "npx vitest run src/content",
+          "result": "pass",
+          "at": "2026-12-06"
+        }
+      ],
+      "reviews": [
+        {
+          "role": "content-reviewer",
+          "by": "content-reviewer-S3.4.a",
+          "at": "2026-12-11",
+          "verdict": "approve",
+          "scope": [
+            "chess",
+            "en",
+            "vi"
+          ],
+          "notes": "Attempt 1 changes requested (pb-35 accepted saves losing a Cannon, pb-45/pb-55 near duplicates, notation variety, PA prompts disclosing the answer). Fix round 1 approved: every guard-passing safe answer keeps d4 >= 0 and does not lose 1 at 6 plies; pb-05 Horse retreat, pb-35 and pb-55 replaced; neutral PA prompts; PA = 4 and TC/DE tags recorded in coverage.md."
+        }
+      ]
+    },
+    {
+      "id": "pb-59",
+      "version": 1,
+      "contentHash": "c941dd625c8d2539f95a73f73fd01325d5baf85975a114013628a1dd2b7368c5",
+      "author": "implementer-S3.4.a",
+      "checks": [
+        {
+          "name": "content + pool validator (uniqueness corpus) + pilot-pb",
+          "tool": "npx vitest run src/content",
+          "result": "pass",
+          "at": "2026-12-06"
+        }
+      ],
+      "reviews": [
+        {
+          "role": "content-reviewer",
+          "by": "content-reviewer-S3.4.a",
+          "at": "2026-12-11",
+          "verdict": "approve",
+          "scope": [
+            "chess",
+            "en",
+            "vi"
+          ],
+          "notes": "Attempt 1 changes requested (pb-35 accepted saves losing a Cannon, pb-45/pb-55 near duplicates, notation variety, PA prompts disclosing the answer). Fix round 1 approved: every guard-passing safe answer keeps d4 >= 0 and does not lose 1 at 6 plies; pb-05 Horse retreat, pb-35 and pb-55 replaced; neutral PA prompts; PA = 4 and TC/DE tags recorded in coverage.md."
+        }
+      ]
+    },
+    {
+      "id": "pb-60",
+      "version": 1,
+      "contentHash": "46ac21807eae18cc7bb9d1f70ae67b9b79fdfcf340afc9f2e892859346784f90",
+      "author": "implementer-S3.4.a",
+      "checks": [
+        {
+          "name": "content + pool validator (uniqueness corpus) + pilot-pb",
+          "tool": "npx vitest run src/content",
+          "result": "pass",
+          "at": "2026-12-06"
+        }
+      ],
+      "reviews": [
+        {
+          "role": "content-reviewer",
+          "by": "content-reviewer-S3.4.a",
+          "at": "2026-12-11",
+          "verdict": "approve",
+          "scope": [
+            "chess",
+            "en",
+            "vi"
+          ],
+          "notes": "Attempt 1 changes requested (pb-35 accepted saves losing a Cannon, pb-45/pb-55 near duplicates, notation variety, PA prompts disclosing the answer). Fix round 1 approved: every guard-passing safe answer keeps d4 >= 0 and does not lose 1 at 6 plies; pb-05 Horse retreat, pb-35 and pb-55 replaced; neutral PA prompts; PA = 4 and TC/DE tags recorded in coverage.md."
+        }
+      ]
+    },
+    {
+      "id": "pb-g1",
+      "version": 1,
+      "contentHash": "2b59f936b1470bed5122cfb77c5bfa2795f2e9c7ba2180a5184e681069f135ee",
+      "author": "implementer-S3.4.a",
+      "checks": [
+        {
+          "name": "content + pool validator (uniqueness corpus) + pilot-pb",
+          "tool": "npx vitest run src/content",
+          "result": "pass",
+          "at": "2026-12-06"
+        },
+        {
+          "name": "§5.7 practical checks (20 seeds)",
+          "tool": "npx tsx scripts/verify-practical.ts <pb-g wrapper unit> --runs 20",
+          "result": "pass",
+          "at": "2026-12-06"
+        }
+      ],
+      "reviews": [
+        {
+          "role": "content-reviewer",
+          "by": "content-reviewer-S3.4.a",
+          "at": "2026-12-11",
+          "verdict": "approve",
+          "scope": [
+            "chess",
+            "en",
+            "vi"
+          ],
+          "notes": "Attempt 1 changes requested (pb-35 accepted saves losing a Cannon, pb-45/pb-55 near duplicates, notation variety, PA prompts disclosing the answer). Fix round 1 approved: every guard-passing safe answer keeps d4 >= 0 and does not lose 1 at 6 plies; pb-05 Horse retreat, pb-35 and pb-55 replaced; neutral PA prompts; PA = 4 and TC/DE tags recorded in coverage.md."
+        }
+      ]
+    },
+    {
+      "id": "pb-g2",
+      "version": 1,
+      "contentHash": "4801406717744e2da4f8ac50b7bf5f62f4aaa7f00cd2427922790813c51347f9",
+      "author": "implementer-S3.4.a",
+      "checks": [
+        {
+          "name": "content + pool validator (uniqueness corpus) + pilot-pb",
+          "tool": "npx vitest run src/content",
+          "result": "pass",
+          "at": "2026-12-06"
+        },
+        {
+          "name": "§5.7 practical checks (20 seeds)",
+          "tool": "npx tsx scripts/verify-practical.ts <pb-g wrapper unit> --runs 20",
+          "result": "pass",
+          "at": "2026-12-06"
+        }
+      ],
+      "reviews": [
+        {
+          "role": "content-reviewer",
+          "by": "content-reviewer-S3.4.a",
+          "at": "2026-12-11",
+          "verdict": "approve",
+          "scope": [
+            "chess",
+            "en",
+            "vi"
+          ],
+          "notes": "Attempt 1 changes requested (pb-35 accepted saves losing a Cannon, pb-45/pb-55 near duplicates, notation variety, PA prompts disclosing the answer). Fix round 1 approved: every guard-passing safe answer keeps d4 >= 0 and does not lose 1 at 6 plies; pb-05 Horse retreat, pb-35 and pb-55 replaced; neutral PA prompts; PA = 4 and TC/DE tags recorded in coverage.md."
+        }
+      ]
+    }
+  ]
+}
