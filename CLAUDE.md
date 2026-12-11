@@ -506,6 +506,11 @@ Tests live next to the code as `*.test.ts(x)`. Component tests start with
   b09/b10 table rule on every decision, captures / escapes / mates by the engine, and that J1 / J2 over Basic build.
   A pool `play` task drops its pool metadata (`unit`, lesson `objective`, `equivalentOf`, `slot`) before validation and
   may not use R3 or a line share (its `objective` is the lesson id). Counts: `docs/curriculum-upgrade/coverage.md`.
+- Exam pool `xb` (S3.4.b; `src/content/assessment/xb.json`, `verified` until review, so not served; coverage.md "Level exam xb"):
+  the F3 slots of `EXAM_SLOTS_UNDER_F.basics`: `xb-g1` Red / `xb-g2` Black full games (rubric of `b10-g1` / `b10-g2`, F2),
+  `xb-g3` / `xb-g4` hold tasks (F1: R5 90 + R1 10, counterplay predicate `threat {h 1, k 1, T 1, created}`, both Black), `xb-r1`
+  an R7 review of a Black game. All pass §5.7 at 20 seeds; `src/content/pilot-xb.test.ts`. A pool `review` is not part of the
+  position corpus (it starts from a start position like a game). The exam grants `applied[xb]` with fallback `F3`.
 - `verify-practical.ts` reports §5.7 item 3 as `N/A (R6 gate)` instead of FAIL when `narrowPositionsRuling` (ruling A,
   S2.14 content review) holds, or `N/A (ruling D)` for F5 / F2b tasks whose level h ≥ the partner depth (then N2 voids ≤ 1/5
   too; the task text discloses that the continuation partner adds no pressure), or `N/A (ruling F)` (`narrowRulingF`, S2.16)
