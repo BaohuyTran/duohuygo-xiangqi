@@ -22,8 +22,8 @@
 //   check)".
 // - j2: a fresh learner taps the locked a07l4 → J2 test-out of a03 from the `pa` slice → passed → a03 completed and
 //   mastered (placement).
-// - j1: the fixture page `?pools=j1` (the preview app plus a FIXTURE `pb` / `pb-g` pool, not learner content) → the placement
-//   banner → J1 form of 20 items + the practical slot → result screen → b09 completed / mastered / applied (placement).
+// - j1: the fixture page without a query (the preview app with the real served `pb` / `pb-g` pools) → the placement
+//   banner → J1 form of pb items + the practical slot → result screen → every Basic lesson completed / unit mastered (placement).
 //
 // Viewports: 320×740, 360×740, 414×896, landscape 740×360 (phone: touch, taps) and desktop 1280×800 (mouse, every
 // step by KEYBOARD where the app offers a keyboard way: buttons by Enter, choice options by digit keys, moves through
@@ -43,7 +43,6 @@ import {
   choiceLabels,
   decisionMove,
   en,
-  j1FixtureItems,
   keyed,
   checkPoolItems,
   lessonItems,
@@ -433,6 +432,7 @@ class Flow {
         await this.move(decisionMove(ex as DecisionExercise, mode), `${id} decision`);
         return;
       case 'move':
+      case 'capture':
         await this.move(moveAnswer(ex as MoveExercise, mode), `${id} move`);
         return;
       case 'select-squares':
@@ -779,17 +779,25 @@ async function j1Flow(f: Flow) {
   await f.home();
   const banner = page.getByTestId('placement-banner');
   await banner.waitFor({ timeout: 20_000 });
-  f.record('J1 placement banner (fixture pool)', true, ((await banner.innerText()) ?? '').replace(/\s+/g, ' ').slice(0, 200), await f.audit('j1-banner'));
+  f.record('J1 placement banner (real pb / pb-g pools)', true, ((await banner.innerText()) ?? '').replace(/\s+/g, ' ').slice(0, 200), await f.audit('j1-banner'));
   await f.press(banner.getByRole('button', { name: en('placement.start') }), 'J1 start');
-  const items = j1FixtureItems().map((ex) => keyed(ex, 'j1-fixture'));
-  const r = await f.assessment(items, 'right', 'j1-fixture');
-  f.record('J1 result screen (fixture): passed', r.title === en('assess.placement.passed'), r.lines.slice(0, 300));
+  // The served Basic placement pools (any pb item, or a pb-g game): answers come from the item data.
+  const items = [...poolItems('pb'), ...poolItems('pb-g')];
+  const r = await f.assessment(items, 'right', 'j1');
+  f.record('J1 result screen: passed', r.title === en('assess.placement.passed'), r.lines.slice(0, 300));
   await f.home();
-  const b09 = await f.unitText('b09');
+  // Every Basic unit is skipped: its lessons are completed (placement). Units are mastered (placement) only when the
+  // form (20 of the 60 pb items) holds items of them, so the others stay "not assessed yet"; the practical task's
+  // `equivalentOf` unit shows "applied".
+  const basics = previewUnits.filter((u) => u.track === 'basics');
+  const lessonStates = await Promise.all(basics.flatMap((u) => u.lessons.map((l) => f.lessonState(l.id))));
+  const unitTexts = await Promise.all(basics.map((u) => f.unitText(u.id)));
+  const mastered = unitTexts.filter((t) => t.includes(en('unit.status.mastered.placement'))).length;
+  const unassessed = unitTexts.filter((t) => t.includes(en('unit.status.notAssessed'))).length;
   f.record(
-    'Home after J1: b09l3 completed, b09 "Mastered (placement test)", applied',
-    (await f.lessonState('b09l3')).includes(en('home.lessonState.completed')) && b09.includes(en('unit.status.mastered.placement')) && b09.includes(en('unit.status.applied.all')),
-    b09,
+    `Home after J1: every Basic lesson completed (placement); ${mastered} Basic unit(s) "Mastered (placement test)", ${unassessed} "not assessed yet"`,
+    lessonStates.every((s) => s.includes(en('home.lessonState.completed'))) && mastered >= 1 && mastered + unassessed === basics.length && unitTexts.some((t) => t.includes(en('unit.status.applied.all')) || /Applied in play: \d+ of \d+ tasks/.test(t)),
+    `${unitTexts.join(' | ').slice(0, 600)}`,
     await f.audit('j1-home-after'),
   );
 }
@@ -809,7 +817,7 @@ async function runOne(browser: Browser, vp: Viewport, flowName: string, base: st
   const f = new Flow(page, vp, flowName);
   const t0 = Date.now();
   try {
-    await page.goto(flowName === 'j1' ? `${fixtureBase}preview-fixture.html?pools=j1` : flowName === 'check' ? `${fixtureBase}preview-fixture.html?stubs=b08,i01` : base);
+    await page.goto(flowName === 'j1' ? `${fixtureBase}preview-fixture.html` : flowName === 'check' ? `${fixtureBase}preview-fixture.html?stubs=b08,i01` : base);
     if (flowName === 'course') await courseFlow(f);
     else if (flowName === 'check') await checkFlow(f);
     else if (flowName === 'j2') await j2Flow(f);

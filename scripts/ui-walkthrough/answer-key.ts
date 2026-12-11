@@ -20,6 +20,7 @@ import { coursePath, CURRENT_RELEASE, orderUnits, RELEASE_STATES } from '../../s
 import type {
   AssessmentItem,
   AssessmentPool,
+  CaptureExercise,
   ChoiceExercise,
   DecisionExercise,
   Exercise,
@@ -178,7 +179,7 @@ export function choiceLabels(ex: ChoiceExercise, mode: Mode): string[] {
   return [label(ex.options.find((o) => !o.correct)!)];
 }
 
-export function moveAnswer(ex: MoveExercise, mode: Mode): string {
+export function moveAnswer(ex: MoveExercise | CaptureExercise, mode: Mode): string {
   if (mode === 'wrong' && ex.feedback) return ex.feedback.temptingAlternative.move;
   const s = ex.solution as unknown;
   if (typeof s === 'string') return s;
