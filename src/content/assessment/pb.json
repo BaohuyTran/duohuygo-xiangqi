@@ -383,7 +383,7 @@
       "unit": "b01",
       "objective": "b01l4",
       "assist": "G0",
-      "fen": "rnbakabnr/9/1c5c1/p3p1p1p/2p6/9/P1P1P1P1P/NC3C3/9/R1BAKABNR b - - 3 2",
+      "fen": "r1bakabnr/9/c1n4c1/p1p1p1p1p/9/9/PCP1P1P1P/B6C1/9/RN1AKABNR b - - 5 3",
       "prompt": "pb-05.prompt",
       "alternatives": false,
       "feedback": {
@@ -391,19 +391,19 @@
         "keyReply": "pb.fb.nota.key",
         "commonError": "pb.fb.nota.error",
         "temptingAlternative": {
-          "move": "h7-c7",
+          "move": "c7-e8",
           "text": "pb.t.nota"
         }
       },
       "table": [
         {
-          "move": "c5-c4",
+          "move": "a6-a5",
           "class": "dubious",
           "source": "authored",
           "reason": "b01.r.other"
         },
         {
-          "move": "a6-a5",
+          "move": "c6-c5",
           "class": "dubious",
           "source": "authored",
           "reason": "b01.r.other"
@@ -427,67 +427,38 @@
           "reason": "b01.r.other"
         },
         {
-          "move": "b7-c7",
+          "move": "a7-b7",
+          "class": "dubious",
+          "source": "authored",
+          "reason": "b01.r.other"
+        },
+        {
+          "move": "a7-a8",
+          "class": "dubious",
+          "source": "authored",
+          "reason": "b01.r.other"
+        },
+        {
+          "move": "a7-a3",
+          "class": "dubious",
+          "source": "authored",
+          "reason": "b01.r.other"
+        },
+        {
+          "move": "c7-b9",
           "class": "target",
           "source": "authored",
           "reason": "pb.r.nota"
         },
         {
-          "move": "b7-d7",
+          "move": "c7-e8",
           "class": "dubious",
           "source": "authored",
-          "reason": "b01.r.other"
+          "reason": "pb.t.nota",
+          "misconception": "b01.m5"
         },
         {
-          "move": "b7-e7",
-          "class": "dubious",
-          "source": "authored",
-          "reason": "b01.r.other"
-        },
-        {
-          "move": "b7-f7",
-          "class": "dubious",
-          "source": "authored",
-          "reason": "b01.r.other"
-        },
-        {
-          "move": "b7-g7",
-          "class": "dubious",
-          "source": "authored",
-          "reason": "b01.r.other"
-        },
-        {
-          "move": "b7-a7",
-          "class": "dubious",
-          "source": "authored",
-          "reason": "b01.r.other"
-        },
-        {
-          "move": "b7-b8",
-          "class": "dubious",
-          "source": "authored",
-          "reason": "b01.r.other"
-        },
-        {
-          "move": "b7-b6",
-          "class": "dubious",
-          "source": "authored",
-          "reason": "b01.r.other"
-        },
-        {
-          "move": "b7-b5",
-          "class": "dubious",
-          "source": "authored",
-          "reason": "b01.r.other"
-        },
-        {
-          "move": "b7-b4",
-          "class": "dubious",
-          "source": "authored",
-          "reason": "b01.r.other"
-        },
-        {
-          "move": "b7-b3",
+          "move": "c7-a8",
           "class": "dubious",
           "source": "authored",
           "reason": "b01.r.other"
@@ -523,13 +494,6 @@
           "reason": "b01.r.other"
         },
         {
-          "move": "h7-c7",
-          "class": "dubious",
-          "source": "authored",
-          "reason": "pb.t.nota",
-          "misconception": "b01.m5"
-        },
-        {
           "move": "h7-h8",
           "class": "dubious",
           "source": "authored",
@@ -560,49 +524,25 @@
           "reason": "b01.r.other"
         },
         {
-          "move": "h7-h2",
-          "class": "error",
+          "move": "h7-h0",
+          "class": "dubious",
           "source": "authored",
-          "reason": "b01.r.loses"
+          "reason": "b01.r.other"
         },
         {
-          "move": "h7-h1",
+          "move": "a9-b9",
           "class": "dubious",
           "source": "authored",
           "reason": "b01.r.other"
         },
         {
           "move": "a9-a8",
-          "class": "error",
-          "source": "authored",
-          "reason": "b01.r.loses"
-        },
-        {
-          "move": "a9-a7",
-          "class": "error",
-          "source": "authored",
-          "reason": "b01.r.loses"
-        },
-        {
-          "move": "b9-c7",
-          "class": "dubious",
-          "source": "authored",
-          "reason": "b01.r.other"
-        },
-        {
-          "move": "b9-a7",
           "class": "dubious",
           "source": "authored",
           "reason": "b01.r.other"
         },
         {
           "move": "c9-e7",
-          "class": "dubious",
-          "source": "authored",
-          "reason": "b01.r.other"
-        },
-        {
-          "move": "c9-a7",
           "class": "dubious",
           "source": "authored",
           "reason": "b01.r.other"
@@ -651,15 +591,15 @@
         },
         {
           "move": "i9-i8",
-          "class": "dubious",
+          "class": "error",
           "source": "authored",
-          "reason": "b01.r.other"
+          "reason": "b01.r.loses"
         },
         {
           "move": "i9-i7",
-          "class": "dubious",
+          "class": "error",
           "source": "authored",
-          "reason": "b01.r.other"
+          "reason": "b01.r.loses"
         }
       ]
     },
@@ -2149,28 +2089,28 @@
       "objective": "b06l3",
       "assist": "G0",
       "pieces": {
-        "d0": "K",
-        "b1": "r",
-        "g1": "N",
-        "c3": "c",
-        "a4": "C",
-        "c4": "p",
-        "f9": "k"
+        "i0": "C",
+        "f1": "K",
+        "a3": "r",
+        "g5": "b",
+        "e6": "r",
+        "i7": "R",
+        "d9": "k"
       },
       "prompt": "pb.p.save",
       "goal": {
         "kind": "safe"
       },
       "solution": {
-        "from": "g1",
-        "to": "e2"
+        "from": "i7",
+        "to": "f7"
       },
       "feedback": {
         "purpose": "pb.fb.save.purpose",
         "keyReply": "pb.fb.save.key",
         "commonError": "pb.fb.save.error",
         "temptingAlternative": {
-          "move": "a4-b4",
+          "move": "i0-h0",
           "text": "pb.t.save"
         }
       }
@@ -5610,50 +5550,47 @@
       "unit": "b10",
       "objective": "b10l1",
       "assist": "G0",
-      "fen": "2ba1ab1r/r3k1n1c/2n6/p1p1p1pcp/9/1CP4C1/P3P1P1P/3AB3N/9/RN2KAB1R w - - 18 10",
+      "fen": "1nb1kabnr/4a4/3c5/r1p1p1p1p/p4C3/2c1P1P2/P7P/1CN5N/9/R1BAKABR1 w - - 12 14",
       "prompt": "b10.p.safe",
       "feedback": {
         "purpose": "b10.fb.safe.purpose",
         "keyReply": "b10.fb.safe.key",
         "commonError": "b10.fb.safe.error",
         "temptingAlternative": {
-          "move": "b4-b9",
+          "move": "h0-h9",
           "text": "b10.t.m2"
         }
       },
       "table": [
         {
+          "move": "a0-b0",
+          "class": "dubious",
+          "source": "computed"
+        },
+        {
           "move": "a0-a1",
           "class": "error",
-          "source": "authored",
-          "reason": "b10.r.later"
+          "source": "computed"
         },
         {
           "move": "a0-a2",
           "class": "error",
-          "source": "authored",
-          "reason": "b10.r.later"
+          "source": "computed"
         },
         {
-          "move": "b0-c2",
+          "move": "c0-e2",
+          "class": "target",
+          "source": "authored",
+          "reason": "b10.r.safe"
+        },
+        {
+          "move": "c0-a2",
           "class": "error",
           "source": "authored",
           "reason": "b10.r.later"
         },
         {
-          "move": "b0-a2",
-          "class": "error",
-          "source": "authored",
-          "reason": "b10.r.later"
-        },
-        {
-          "move": "b0-d1",
-          "class": "error",
-          "source": "authored",
-          "reason": "b10.r.later"
-        },
-        {
-          "move": "e0-d0",
+          "move": "d0-e1",
           "class": "error",
           "source": "authored",
           "reason": "b10.r.later"
@@ -5671,60 +5608,162 @@
           "reason": "b10.r.later"
         },
         {
-          "move": "i0-h0",
+          "move": "g0-e2",
+          "class": "target",
+          "source": "authored",
+          "reason": "b10.r.safe"
+        },
+        {
+          "move": "h0-i0",
+          "class": "error",
+          "source": "authored",
+          "reason": "b10.r.later"
+        },
+        {
+          "move": "h0-h1",
+          "class": "error",
+          "source": "authored",
+          "reason": "b10.r.later"
+        },
+        {
+          "move": "h0-h2",
+          "class": "error",
+          "source": "authored",
+          "reason": "b10.r.later"
+        },
+        {
+          "move": "h0-h3",
+          "class": "error",
+          "source": "authored",
+          "reason": "b10.r.later"
+        },
+        {
+          "move": "h0-h4",
+          "class": "target",
+          "source": "authored",
+          "reason": "b10.r.safe"
+        },
+        {
+          "move": "h0-h5",
+          "class": "error",
+          "source": "authored",
+          "reason": "b10.r.later"
+        },
+        {
+          "move": "h0-h6",
+          "class": "dubious",
+          "source": "computed"
+        },
+        {
+          "move": "h0-h7",
+          "class": "error",
+          "source": "authored",
+          "reason": "b10.r.later"
+        },
+        {
+          "move": "h0-h8",
+          "class": "dubious",
+          "source": "computed"
+        },
+        {
+          "move": "h0-h9",
+          "class": "error",
+          "source": "authored",
+          "reason": "b10.t.m2",
+          "misconception": "b10.m2"
+        },
+        {
+          "move": "b2-a2",
+          "class": "error",
+          "source": "authored",
+          "reason": "b10.r.later"
+        },
+        {
+          "move": "b2-b3",
+          "class": "error",
+          "source": "authored",
+          "reason": "b10.r.later"
+        },
+        {
+          "move": "b2-b4",
+          "class": "dubious",
+          "source": "computed"
+        },
+        {
+          "move": "b2-b5",
+          "class": "error",
+          "source": "authored",
+          "reason": "b10.r.later"
+        },
+        {
+          "move": "b2-b6",
           "class": "error",
           "source": "computed"
         },
         {
-          "move": "i0-i1",
+          "move": "b2-b7",
           "class": "error",
           "source": "authored",
           "reason": "b10.r.later"
         },
         {
-          "move": "d2-e1",
+          "move": "b2-b8",
           "class": "error",
           "source": "authored",
           "reason": "b10.r.later"
         },
         {
-          "move": "e2-g4",
+          "move": "b2-b1",
           "class": "error",
           "source": "authored",
           "reason": "b10.r.later"
         },
         {
-          "move": "e2-c0",
+          "move": "b2-b0",
+          "class": "error",
+          "source": "computed"
+        },
+        {
+          "move": "c2-d4",
+          "class": "dubious",
+          "source": "computed"
+        },
+        {
+          "move": "c2-b4",
+          "class": "dubious",
+          "source": "computed"
+        },
+        {
+          "move": "c2-b0",
           "class": "error",
           "source": "authored",
           "reason": "b10.r.later"
         },
         {
-          "move": "i2-h0",
+          "move": "c2-e3",
           "class": "target",
           "source": "authored",
           "reason": "b10.r.safe"
+        },
+        {
+          "move": "c2-e1",
+          "class": "dubious",
+          "source": "computed"
+        },
+        {
+          "move": "i2-g3",
+          "class": "error",
+          "source": "authored",
+          "reason": "b10.r.later"
         },
         {
           "move": "i2-g1",
-          "class": "target",
+          "class": "error",
           "source": "authored",
-          "reason": "b10.r.safe"
+          "reason": "b10.r.later"
         },
         {
           "move": "a3-a4",
-          "class": "error",
-          "source": "authored",
-          "reason": "b10.r.later"
-        },
-        {
-          "move": "e3-e4",
-          "class": "error",
-          "source": "authored",
-          "reason": "b10.r.later"
-        },
-        {
-          "move": "g3-g4",
           "class": "error",
           "source": "authored",
           "reason": "b10.r.later"
@@ -5736,123 +5775,90 @@
           "reason": "b10.r.later"
         },
         {
-          "move": "b4-a4",
+          "move": "e4-e5",
           "class": "error",
           "source": "authored",
           "reason": "b10.r.later"
         },
         {
-          "move": "b4-b5",
-          "class": "error",
-          "source": "authored",
-          "reason": "b10.r.later"
-        },
-        {
-          "move": "b4-b6",
-          "class": "error",
-          "source": "authored",
-          "reason": "b10.r.later"
-        },
-        {
-          "move": "b4-b7",
-          "class": "error",
-          "source": "authored",
-          "reason": "b10.r.later"
-        },
-        {
-          "move": "b4-b8",
-          "class": "error",
-          "source": "computed"
-        },
-        {
-          "move": "b4-b9",
-          "class": "error",
-          "source": "authored",
-          "reason": "b10.t.m2",
-          "misconception": "b10.m2"
-        },
-        {
-          "move": "b4-b3",
-          "class": "error",
-          "source": "authored",
-          "reason": "b10.r.later"
-        },
-        {
-          "move": "b4-b2",
-          "class": "error",
-          "source": "authored",
-          "reason": "b10.r.later"
-        },
-        {
-          "move": "b4-b1",
-          "class": "error",
-          "source": "authored",
-          "reason": "b10.r.later"
-        },
-        {
-          "move": "c4-c5",
-          "class": "error",
-          "source": "authored",
-          "reason": "b10.r.later"
-        },
-        {
-          "move": "h4-i4",
-          "class": "target",
-          "source": "authored",
-          "reason": "b10.r.safe"
-        },
-        {
-          "move": "h4-g4",
+          "move": "g4-g5",
           "class": "dubious",
           "source": "computed"
         },
         {
-          "move": "h4-f4",
+          "move": "f5-g5",
+          "class": "error",
+          "source": "computed"
+        },
+        {
+          "move": "f5-h5",
           "class": "error",
           "source": "authored",
           "reason": "b10.r.later"
         },
         {
-          "move": "h4-e4",
+          "move": "f5-i5",
+          "class": "error",
+          "source": "computed"
+        },
+        {
+          "move": "f5-e5",
+          "class": "error",
+          "source": "computed"
+        },
+        {
+          "move": "f5-d5",
+          "class": "dubious",
+          "source": "computed"
+        },
+        {
+          "move": "f5-c5",
+          "class": "error",
+          "source": "computed"
+        },
+        {
+          "move": "f5-b5",
+          "class": "dubious",
+          "source": "computed"
+        },
+        {
+          "move": "f5-f6",
+          "class": "dubious",
+          "source": "computed"
+        },
+        {
+          "move": "f5-f7",
+          "class": "error",
+          "source": "computed"
+        },
+        {
+          "move": "f5-f8",
+          "class": "error",
+          "source": "authored",
+          "reason": "b10.r.later"
+        },
+        {
+          "move": "f5-f4",
+          "class": "error",
+          "source": "computed"
+        },
+        {
+          "move": "f5-f3",
+          "class": "error",
+          "source": "authored",
+          "reason": "b10.r.later"
+        },
+        {
+          "move": "f5-f2",
+          "class": "error",
+          "source": "authored",
+          "reason": "b10.r.later"
+        },
+        {
+          "move": "f5-f1",
           "class": "dubious",
           "source": "authored",
-          "reason": "b10.r.hangs"
-        },
-        {
-          "move": "h4-d4",
-          "class": "error",
-          "source": "authored",
-          "reason": "b10.r.later"
-        },
-        {
-          "move": "h4-h5",
-          "class": "error",
-          "source": "authored",
-          "reason": "b10.r.later"
-        },
-        {
-          "move": "h4-h3",
-          "class": "error",
-          "source": "authored",
-          "reason": "b10.r.later"
-        },
-        {
-          "move": "h4-h2",
-          "class": "error",
-          "source": "authored",
-          "reason": "b10.r.later"
-        },
-        {
-          "move": "h4-h1",
-          "class": "error",
-          "source": "authored",
-          "reason": "b10.r.later"
-        },
-        {
-          "move": "h4-h0",
-          "class": "error",
-          "source": "authored",
-          "reason": "b10.r.later"
+          "reason": "b10.r.trade"
         }
       ]
     },

@@ -294,7 +294,10 @@ feedback parts, tempting texts, reasons) plus `pb-04`–`pb-06.prompt` (the writ
 Strands follow 02 §9.2 (TC from b03/b04/b06/b07, OD from b09/b10, PA from b07, DE from b02/b05/b06/b08/b10). PA has 4 items,
 the J1 minimum: with exactly 6 items per unit and PA only in b07 / b09 (02 §9.2), 8 PA would leave b07 without TC or b09
 without enough OD; a J1 retake then reuses the 4 exposed PA items (at most half the form may be exposed). The release
-criterion "4 strands × ≥ 8" is met for RS, TC, OD and DE.
+criterion "4 strands × ≥ 8" is met for RS, TC, OD and DE. PA = 4 is the J1 minimum: every J1 form uses all four PA items (and a
+retake reuses them). The strand tags of pb are deliberately not always those of the lessons (02 §9.2 secondary strands): the
+b03 / b04 / b06 captures are tagged TC (the lessons tag them RS) and the b06 saves DE (the lessons tag them RS), so the
+J1 strand needs are met with exactly 6 items per unit.
 
 Chess rules (as b09 / b10): decision targets are authored, pass the guard, meet the family predicate (none stored: pool
 items carry the lesson id), keep the material at depth 4 and lose < 1 at 6 plies; a guard-passing authored `error` loses ≥ 1

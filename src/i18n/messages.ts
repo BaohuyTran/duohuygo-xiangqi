@@ -6837,8 +6837,8 @@ export const messages = {
   'pb.p.save': { en: 'One of your pieces is under attack. Save it without losing anything.', vi: 'Một quân của bạn đang bị tấn công. Hãy cứu nó mà không mất gì.' },
   'pb.p.missing': { en: 'One piece is missing from your army. Tap the point where it starts.', vi: 'Quân của bạn thiếu một quân. Chạm vào điểm mà quân đó đứng lúc đầu.' },
   'pb.p.threat': { en: 'Your opponent has just moved. Tap every one of your pieces that your opponent can capture now.', vi: 'Đối phương vừa đi. Chạm vào mọi quân của bạn mà đối phương ăn được ngay bây giờ.' },
-  'pb.p.ahead': { en: 'You are ahead in material. Find a safe move that trades pieces.', vi: 'Bạn đang hơn quân. Hãy tìm một nước an toàn để đổi quân.' },
-  'pb.p.behind': { en: 'You are behind in material. Make a safe move after which your opponent has no capture.', vi: 'Bạn đang kém quân. Hãy đi một nước an toàn mà sau đó đối phương không ăn được quân nào.' },
+  'pb.p.ahead': { en: 'You are ahead in material. Choose the best safe move.', vi: 'Bạn đang hơn quân. Hãy chọn nước đi an toàn tốt nhất.' },
+  'pb.p.behind': { en: 'You are behind in material. Choose the best safe move.', vi: 'Bạn đang kém quân. Hãy chọn nước đi an toàn tốt nhất.' },
   'pb.fb.capture.purpose': { en: 'Right: this capture wins the most. Count what you take, minus what you lose if your opponent takes back.', vi: 'Đúng: nước ăn này được lợi nhiều nhất. Hãy đếm quân bạn ăn được, trừ đi quân bạn mất nếu đối phương ăn lại.' },
   'pb.fb.capture.key': { en: 'After your opponent’s best reply you are still ahead in material.', vi: 'Sau nước đáp hay nhất của đối phương, bạn vẫn hơn quân.' },
   'pb.fb.capture.error': { en: 'Before you capture, ask two questions: what is the piece worth, and can your opponent take back?', vi: 'Trước khi ăn quân, hãy tự hỏi hai câu: quân đó giá trị bao nhiêu, và đối phương có ăn lại được không?' },
@@ -6882,7 +6882,7 @@ export const messages = {
   'pb-g1.p': { en: 'Placement game: play a whole game as Red against the training partner. Before every move ask what your opponent attacks and whether your move leaves anything hanging. The score counts your safety and your development, not the result.', vi: 'Ván xếp lớp: hãy chơi trọn một ván với bên Đỏ trước đối thủ luyện tập. Trước mỗi nước, hãy hỏi đối phương đang tấn công gì và nước của bạn có để quân nào bị bỏ ngỏ không. Điểm số tính sự an toàn và việc ra quân của bạn, không tính kết quả.' },
   'pb-g2.p': { en: 'Placement game: Red has opened with the central Cannon. Play the rest of the game as Black against the training partner. Before every move ask what your opponent attacks and whether your move leaves anything hanging. The score counts your safety and your development, not the result.', vi: 'Ván xếp lớp: bên Đỏ đã khai cuộc bằng Pháo đầu. Hãy chơi tiếp ván cờ với bên Đen trước đối thủ luyện tập. Trước mỗi nước, hãy hỏi đối phương đang tấn công gì và nước của bạn có để quân nào bị bỏ ngỏ không. Điểm số tính sự an toàn và việc ra quân của bạn, không tính kết quả.' },
   'pb-04.prompt': { en: 'Play C8=7.', vi: 'Hãy đi P8-7.' },
-  'pb-05.prompt': { en: 'Play C2=3.', vi: 'Hãy đi P2-3.' },
+  'pb-05.prompt': { en: 'Play H3-2.', vi: 'Hãy đi M3/2.' },
   'pb-06.prompt': { en: 'Play C8-1.', vi: 'Hãy đi P8/1.' },
   // ---------- end pb ----------
 } satisfies Record<string, Entry>;

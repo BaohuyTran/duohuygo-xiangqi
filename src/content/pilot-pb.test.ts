@@ -134,7 +134,12 @@ describe('placement pool pb (S3.4.a)', () => {
       expect(checkMove(i, mv(p, i.feedback!.temptingAlternative.move), safety), i.id).not.toBe('correct');
       if (i.goal.kind === 'safe') {
         expect(i.prompt === 'pb.p.escape' ? isInCheck(p) : !isInCheck(p), i.id).toBe(true);
-        for (const m of legalMoves(p)) if (guardOk(i.id!, p, keyOf(m)) && i.prompt === 'pb.p.escape') expect(d6(p, keyOf(m)), `${i.id} ${keyOf(m)}`).not.toBe('lose1');
+        // EVERY guard-passing answer (escapes and saves) keeps the material: d4 ≥ 0 and no loss of ≥ 1 at 6 plies.
+        for (const m of legalMoves(p)) {
+          if (!guardOk(i.id!, p, keyOf(m))) continue;
+          expect(d4(p, keyOf(m)), `${i.id} ${keyOf(m)} d4`).toBeGreaterThanOrEqual(0);
+          expect(d6(p, keyOf(m)), `${i.id} ${keyOf(m)}`).not.toBe('lose1');
+        }
         expect(d4(p, sol), i.id).toBeGreaterThanOrEqual(0);
       } else {
         expect(i.goal.kind).toBe('checkmate');
