@@ -172,7 +172,11 @@ describe('Basic level exam pool xb (S3.4.b)', () => {
             expect(loses1(pos, m), `${path} ${row.move} 6 plies`).toBe(false);
             expect(row.source, `${path} ${row.move}`).toBe('authored');
             if (node.objective) expect(evaluatePredicate(node.objective, { before: pos, moves: [m] }), `${path} ${row.move} counterplay`).toBe(true);
-          } else if (node.objective && row.class !== 'error' && passes(pos, m)) {
+          } else if (row.class === 'error' && row.source === 'authored') {
+            // An authored refutation beyond the guard horizon must really lose at 6 plies (Cannon-for-Horse trades are `dubious`).
+            expect(!passes(pos, m) || loses1(pos, m), `${path} ${row.move} authored error`).toBe(true);
+          }
+          if (!isAccepted(row.class) && node.objective && row.class !== 'error' && passes(pos, m)) {
             expect(evaluatePredicate(node.objective, { before: pos, moves: [m] }), `${path} ${row.move} not counterplay`).toBe(false);
           }
         }

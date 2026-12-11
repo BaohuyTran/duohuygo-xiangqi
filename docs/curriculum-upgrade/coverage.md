@@ -319,7 +319,7 @@ for both (scores 90–100), N1 fails 20/20 and 19/19, N2 fails 18/19 and 20/20 (
 `xb` (`src/content/assessment/xb.json`, exam pool, 5 tasks, `verified` until the independent review, not served yet). The
 active regime is `fallback` (`PARTNER_REGIME`, D16), so the slots are those of 03 §5.2 F3 (`EXAM_SLOTS_UNDER_F.basics`);
 each slot holds exactly its `count` tasks, so every attempt plays the same five (a retake sees the same tasks: the pool has
-no spare, see the open decision in the S3.4.b report). `src/content/pilot-xb.test.ts` pins the slots, colours, rubrics,
+no spare and all are exposed after the first attempt; DECISIONS D18). `src/content/pilot-xb.test.ts` pins the slots, colours, rubrics,
 hold trees, the §5.2 reachability and that `examRun` builds once the items are `reviewed`.
 
 | Slot | Item | Colour | Kind | Unit / lesson | Notes |

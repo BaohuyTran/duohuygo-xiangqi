@@ -183,9 +183,9 @@
           },
           {
             "move": "d5-c3",
-            "class": "error",
+            "class": "dubious",
             "source": "authored",
-            "reason": "b10.r.later"
+            "reason": "b10.r.trade"
           },
           {
             "move": "d5-f6",

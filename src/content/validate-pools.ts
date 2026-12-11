@@ -45,7 +45,7 @@ function idRules(pool: Obj): { pool: RegExp; item: RegExp; prefix: string } | st
   return { pool: new RegExp(`^x${prefix}$`), item: new RegExp(`^x${prefix}-[gr]\\d+$`), prefix };
 }
 
-/** The position of an item for the uniqueness corpus, or null (no position, a full game from the start, or a reviewed game from the start). */
+/** The position of an item for the uniqueness corpus, or null (no position, a full game from the start, or a reviewed game, which starts from the start position or after the first move). */
 function corpusKey(ex: unknown): string | null {
   if (!isObj(ex)) return null;
   if (ex.type === 'play' && ex.task === 'game') return null;

@@ -6895,14 +6895,14 @@ export const messages = {
     vi: 'Ván thi cấp độ: bên Đỏ đã khai cuộc bằng một nước Mã. Hãy chơi tiếp ván cờ với bên Đen trước đối thủ luyện tập. Trước mỗi nước, hãy hỏi đối phương đang tấn công gì và nước của bạn có để quân nào bị bỏ ngỏ không. Điểm số tính sự an toàn và việc ra quân của bạn, không tính kết quả.',
   },
   'xb-g3.p': {
-    en: 'Level exam: hold the position. Your opponent is attacking. Lose nothing, and create a threat of your own when you can. The task ends when you have held the attack and made your threat.',
-    vi: 'Bài thi cấp độ: giữ thế cờ. Đối phương đang tấn công. Đừng để mất quân, và hãy tạo đòn đe dọa của riêng bạn khi có thể. Nhiệm vụ kết thúc khi bạn đã giữ vững trước đòn tấn công và tạo được đòn đe dọa.',
+    en: 'Level exam: hold the position. Your opponent is attacking. Do not lose material for nothing, and create a threat of your own when you can. The task ends when you have held the attack and made your threat.',
+    vi: 'Bài thi cấp độ: giữ thế cờ. Đối phương đang tấn công. Đừng để mất quân vô ích, và hãy tạo đòn đe dọa của riêng bạn khi có thể. Nhiệm vụ kết thúc khi bạn đã giữ vững trước đòn tấn công và tạo được đòn đe dọa.',
   },
   'xb-g4.p': {
-    en: 'Level exam: hold the position. Your opponent is attacking. Lose nothing, and create a threat of your own when you can. The task ends when you have held the attack and made your threat.',
-    vi: 'Bài thi cấp độ: giữ thế cờ. Đối phương đang tấn công. Đừng để mất quân, và hãy tạo đòn đe dọa của riêng bạn khi có thể. Nhiệm vụ kết thúc khi bạn đã giữ vững trước đòn tấn công và tạo được đòn đe dọa.',
+    en: 'Level exam: hold the position. Your opponent is attacking. Do not lose material for nothing, and create a threat of your own when you can. The task ends when you have held the attack and made your threat.',
+    vi: 'Bài thi cấp độ: giữ thế cờ. Đối phương đang tấn công. Đừng để mất quân vô ích, và hãy tạo đòn đe dọa của riêng bạn khi có thể. Nhiệm vụ kết thúc khi bạn đã giữ vững trước đòn tấn công và tạo được đòn đe dọa.',
   },
-  'xb-hold.reply': { en: 'Your opponent keeps up the attack.', vi: 'Đối phương tiếp tục tấn công.' },
+  'xb-hold.reply': { en: 'Your opponent replies.', vi: 'Đối phương đáp lại.' },
   'xb-hold.done': {
     en: 'You held the attack and created a threat of your own.',
     vi: 'Bạn đã giữ vững trước đòn tấn công và tạo được đòn đe dọa của riêng mình.',
@@ -6916,12 +6916,12 @@ export const messages = {
     vi: 'An toàn, nhưng không tạo đòn đe dọa nào: đối phương vẫn giữ thế chủ động. Hãy tìm nước an toàn đồng thời đe dọa được quân đối phương.',
   },
   'xb-r1.p': {
-    en: 'Look back at this game. Find the move where you lost material, play a better move there, and say what went wrong.',
-    vi: 'Hãy xem lại ván cờ này. Tìm nước bạn đã mất quân, đi một nước tốt hơn ở đó, và cho biết điều gì đã sai.',
+    en: 'Look back at this game. Find the move where it turned against you, play a better move there, and say what went wrong.',
+    vi: 'Hãy xem lại ván cờ này. Tìm nước bước ngoặt làm ván cờ chuyển sang bất lợi cho bạn, đi một nước tốt hơn ở đó, và cho biết điều gì đã sai.',
   },
   'xb-r1.tp': {
-    en: 'Here a piece was put where the opponent could take it for free: an allowed loss.',
-    vi: 'Ở đây một quân bị đặt vào chỗ đối phương ăn không được: để mất quân.',
+    en: 'The Chariot on file 1 moved away, so the Horse on file 2 was no longer defended and the Cannon took it for free: an allowed loss.',
+    vi: 'Xe ở cột 1 rời đi nên Mã ở cột 2 không còn được bảo vệ và Pháo ăn không: để mất quân.',
   },
   // ---------- end xb ----------
 } satisfies Record<string, Entry>;
