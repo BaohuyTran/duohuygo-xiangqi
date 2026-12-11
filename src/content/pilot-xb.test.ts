@@ -278,7 +278,10 @@ describe('Basic level exam pool xb (S3.4.b)', () => {
     expect(run).not.toBeNull();
     expect(run!.title).toBe('assess.exam.title');
     expect(run!.items.map((i) => i.id)).toHaveLength(5);
-    // Verified items are not served: until the review no learner sees the exam.
-    expect(examRun({ ...ctx, pools: servablePools(allPools, { preview: true, state }) }, 'basics')).toBeNull();
+    // The stored items are reviewed (records in reviews/xb.json), so the real pools build it too.
+    expect(examRun({ ...ctx, pools: servablePools(allPools, { preview: true, state }) }, 'basics')).not.toBeNull();
+    // Verified items are not served: before the review no learner saw the exam.
+    const verified = allPools.map((p) => (p.id === 'xb' ? { ...p, items: p.items.map((i) => ({ ...i, status: 'verified' as const })) } : p));
+    expect(examRun({ ...ctx, pools: servablePools(verified, { preview: true, state }) }, 'basics')).toBeNull();
   });
 });
