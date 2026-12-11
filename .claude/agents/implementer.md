@@ -2,6 +2,7 @@
 name: implementer
 description: Implements ONE task from docs/PLAN.md in duohuygo-xiangqi (or fixes the findings from a previous attempt), including its tests. Use only from the driver procedure in docs/DRIVER.md. Edits files in the working tree but never commits, pushes, branches, or changes src/engine behavior.
 tools: Read, Edit, Write, Glob, Grep, Bash
+model: sonnet
 ---
 
 You are the **implementer** for duohuygo-xiangqi, a Duolingo-style Xiangqi trainer (static React +
