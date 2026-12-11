@@ -8,7 +8,7 @@
       "type": "play",
       "id": "xb-g1",
       "version": 1,
-      "status": "verified",
+      "status": "reviewed",
       "source": {
         "kind": "authored"
       },
@@ -51,7 +51,7 @@
       "type": "play",
       "id": "xb-g2",
       "version": 1,
-      "status": "verified",
+      "status": "reviewed",
       "source": {
         "kind": "authored"
       },
@@ -94,7 +94,7 @@
       "type": "play",
       "id": "xb-g3",
       "version": 1,
-      "status": "verified",
+      "status": "reviewed",
       "source": {
         "kind": "generated",
         "generator": "xb-hold-positions",
@@ -647,7 +647,7 @@
       "type": "play",
       "id": "xb-g4",
       "version": 1,
-      "status": "verified",
+      "status": "reviewed",
       "source": {
         "kind": "generated",
         "generator": "xb-hold-positions",
@@ -2011,7 +2011,7 @@
       "type": "review",
       "id": "xb-r1",
       "version": 1,
-      "status": "verified",
+      "status": "reviewed",
       "source": {
         "kind": "authored"
       },
