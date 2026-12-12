@@ -360,8 +360,9 @@ Procedure: [DRIVER.md](./DRIVER.md) · Work items: [BACKLOG.md](./BACKLOG.md) ·
   → `data_v2` null, new build fills it); 5 PASS (B cannot select, update, upsert, insert or delete A's row: 0 rows or
   403 `42501`; anon key → 401, no rows, as the migration revokes `anon`); 6 PASS (column dropped: select `42703`
   "column progress.data_v2 does not exist", upsert `PGRST204` "Could not find the 'data_v2' column of 'progress' in
-  the schema cache", both recognised by `isMissingColumnError`; pull/push fall back, `data` still updates). Not yet
-  done: applying migration `20261023000000_progress_data_v2.sql` on the real project (owner credentials).
+  the schema cache", both recognised by `isMissingColumnError`; pull/push fall back, `data` still updates).
+- **Migration on the real project (2026-12-12):** the owner ran `20261023000000_progress_data_v2.sql` in the SQL editor
+  of the live project. With T15 steps 1–6 passed on the local stack above, the `data_v2` owner action is closed.
 - **Owner action (before any deploy that writes `data_v2`):** apply migration `20261023000000_progress_data_v2.sql`
   on the real Supabase project and pass T15 steps 3–5 (procedure in CLAUDE.md, "Account login and sync").
 - None blocking. Owner decisions needed before release (not before implementation): licence of code and content
