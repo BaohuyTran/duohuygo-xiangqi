@@ -353,6 +353,15 @@ Procedure: [DRIVER.md](./DRIVER.md) · Work items: [BACKLOG.md](./BACKLOG.md) ·
   631 KB of it is the four pilots' and pools' JSON (complete move tables), bundled although the default path does not
   show it. Step 3 multiplies new-course content, so lazy loading of new-course units / pools per level must land before
   REL-1 (follow-up for S3.3a / S3.4 owners).
+- **T15 run on a local Supabase (2026-12-12):** `supabase start` (CLI 2.122.1, Docker, both migrations applied) in a
+  scratch project; the app's `createSupabaseBackend` as the new build, the pre-S2.11 `select('data')` /
+  `upsert({ user_id, data }, { onConflict: 'user_id' })` calls as the old build. Step 1 PASS (`data_v2` nullable, no
+  default); 2 PASS; 3 PASS (old-build update leaves `data_v2` byte-identical, `data` changes); 4 PASS (old-build insert
+  → `data_v2` null, new build fills it); 5 PASS (B cannot select, update, upsert, insert or delete A's row: 0 rows or
+  403 `42501`; anon key → 401, no rows, as the migration revokes `anon`); 6 PASS (column dropped: select `42703`
+  "column progress.data_v2 does not exist", upsert `PGRST204` "Could not find the 'data_v2' column of 'progress' in
+  the schema cache", both recognised by `isMissingColumnError`; pull/push fall back, `data` still updates). Not yet
+  done: applying migration `20261023000000_progress_data_v2.sql` on the real project (owner credentials).
 - **Owner action (before any deploy that writes `data_v2`):** apply migration `20261023000000_progress_data_v2.sql`
   on the real Supabase project and pass T15 steps 3–5 (procedure in CLAUDE.md, "Account login and sync").
 - None blocking. Owner decisions needed before release (not before implementation): licence of code and content
