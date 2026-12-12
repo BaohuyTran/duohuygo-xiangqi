@@ -130,6 +130,7 @@ vite-plugin-pwa (manifest + Workbox service worker, `registerType: 'autoUpdate'`
     │   ├── release.ts      # Release states REL-0/REL-P/REL-1–5, unit order (track rank, then file name), course path, T1 checks
     │   ├── reviews/        # <unitId>.json review records + hash.ts (contentHash), gate.ts (release test), index.ts (TEST-ONLY loader; never import from app code)
     │   ├── drafts/         # Unreviewed material; never loaded by any glob
+    │   ├── retired-legacy/ # TEST-ONLY frozen copies of the retired legacy units u1–u4 (u1.json …); `retired-legacy.ts` loads them (+ `preRel1Units`, the pre-REL-1 course injected by App tests). Never imported by app code
     │   └── index.ts        # EAGER loader (tests/scripts only): `allUnits`, `units` (path Home shows), `COURSE_PREVIEW`, `allLessons`, `findLesson`
     ├── lessons/
     │   ├── answers.ts      # Answer checking for every exercise type, via the engine; select-squares queries; attempt records
@@ -305,7 +306,7 @@ Tests live next to the code as `*.test.ts(x)`. Component tests start with
   piece, and only reachable points (General/Advisor in the palace, Elephant on its 7 points, a Soldier before its
   river only on files a, c, e, g, i, and at most one own Soldier per file before it crosses). Errors for new-course
   positions; for legacy positions they are only reported (`validateContent(...).notices`, `legacyPlacementNotices`):
-  today the 13 `POS` positions (12 unreachable Soldiers + `u13l2#4`, two unpromoted Black Soldiers on file a).
+  today the 10 `POS` positions of the live legacy lessons (9 unreachable Soldiers + `u13l2#4`, two unpromoted Black Soldiers on file a; REL-1 retired u1l3#4, u3l1#2, u3l2#3).
 - A unit may have an extra-practice `pool` (array of practice exercises, no `learn` cards), validated exactly
   like lesson items. `src/content/normalize.ts` (`normalKey`, `duplicateGroups`) compares positions up to file
   mirror and colour swap; today the only duplicates are 7 learn cards showing the next item's position.
@@ -321,6 +322,12 @@ Tests live next to the code as `*.test.ts(x)`. Component tests start with
   how T1 tells REL-4 from REL-5). A record approves only if its latest `content-reviewer` verdict is `approve`; record
   ids must belong to the file's unit (`<unit>l…`, `<unit>-p…`, `-c…`, `-g…`). Slow content-verifier tests carry an
   explicit 120 s timeout (they take 20–45 s on a loaded machine).
+- **Current release: REL-1 (S3.4.c).** Basic (b01–b10, check pools, `pb`, `pb-g`, `xb`) is `published`; the legacy Basic units
+  `01`–`04` (u1–u4) are deleted and `LEGACY_MAP` (version 2) maps their 9 lessons to b01l1, b02l1, b02l3, b03l1, b03l2, b04l1,
+  b04l2, b05l1, b05l2 (completed, never mastered). The default path = Basic new-course units + legacy intermediate…master.
+  The legacy test fixtures keep a few `u1…u4` i18n keys as generic sample text. MU5: Home shows a one-time dismissible notice
+  (`migration.notice`) when the v1 list holds a retired lesson with targets; the dismissal is
+  `settings.migrationNoticeDismissed.v1` (local only, not synced, not cleared by Reset).
 - Course preview: `VITE_COURSE_PREVIEW=1 npm run build` (or `npm run dev`) shows the new-course path instead of the
   legacy path: published levels plus the fully reviewed units of unpublished levels, by level, first lesson of each
   level open. Never set it for the deployed build (a test checks the workflows). New-course completion is stored in
@@ -329,12 +336,12 @@ Tests live next to the code as `*.test.ts(x)`. Component tests start with
 - Lazy content (S3.3b): the app imports `src/content/served.ts`, never `content/index.ts` or `content/pools.ts` (their
   eager globs would bundle every unit and pool). Legacy unit files (`NN-…`) are bundled; each new-course unit file
   (`b01-…`) and pool file is its own chunk, loaded per level (`loadLevel`) for the served levels: every level in the
-  preview, else the published levels (none in REL-0 / REL-P, so the default build loads nothing). App shows
+  preview, else the published levels (REL-1: Basic; none in REL-0 / REL-P). The default build therefore loads the Basic chunks and shows the loading gate first. App shows
   `app.loading` (retry on `app.loadFailed`) until they arrive; injected `course` / `pools` (tests) skip loading.
   `src/content/served.test.ts` proves lazy = eager for every release state and walks the app's static imports;
   `npm run offline:check` fails when the entry chunk contains a new-course item id or a content chunk is not precached.
 - `npx vitest run src/content` validates all content and plays every exercise through the engine.
-- Units have a `track`, in order: `basics` (files 01–04: 4 short units, 9 lessons, the default),
+- Units have a `track`, in order: `basics` (the legacy files 01–04 were retired in REL-1; Basic is now the new-course units b01–b10),
   `intermediate` (files 07–10, ids u7–u10: cannon mates, horse/chariot mates, tactics, combinations),
   `advanced` (11–12: discovered check, decoys, stopping mate in 2, mate in 3), `expert` (13–14: only-move
   defence, quiet moves on a full board, discovered attack in 3, mate in 4) and `master` (15: quiet mates in
@@ -475,8 +482,7 @@ Tests live next to the code as `*.test.ts(x)`. Component tests start with
   R0 30; passes §5.7 at 20 seeds); `src/content/pilot-b08.test.ts` (every accepted move of the "safe" / "safe and useful"
   tables passes the guard and is ≥ 0 at depth 4, refused authored rows lose; m1 / m3 / m4 answers checked by the best reply).
 - Pilot `b09` (S2.14: `b09l3` + `b09-g1`) is `src/content/lessons/b09-opening-development.json`; with it the content is in
-  REL-P (`CURRENT_RELEASE`): the default path stays legacy-only, the preview shows `b09` once every item is `reviewed`
-  with an approving record (items are `verified` until the independent review). `src/content/pilot-b09.test.ts`.
+  REL-P (the pilot state, before S3.4.c): the default path was legacy-only (items `verified` until the independent review). `src/content/pilot-b09.test.ts`.
   Unit `b09` (S3.3.b; `reviewed`, record `reviews/b09.json`) adds `b09l1`, `b09l2`, `b09l4` (three short `line`s, both colours)
   around the reviewed pilot and the pool `assessment/b09-check.json` (16 items, four critical central-Cannon items, three
   attempts); pilot-b09.test.ts pins the move sequences of every position, accepted moves = guard + predicate + ≥ 0 at depth
@@ -501,12 +507,11 @@ Tests live next to the code as `*.test.ts(x)`. Component tests start with
   whose threat tree has narrow hold nodes (every safe move continues) and a selective counterplay node (objective =
   the holding predicate). `src/content/pilot-a07.test.ts`.
 - Placement pools `pb` (S3.4.a; 60 items, 6 per Basic unit, owner decision O1) and `pb-g` (`pb-g1` Red ≡ `b10-g1`,
-  `pb-g2` Black ≡ `b10-g2`, full games F2) are `src/content/assessment/pb.json` / `pb-g.json` (`verified` until review, so
-  not served); `src/content/pilot-pb.test.ts` pins the per-unit counts, strands (RS 29, TC 8, OD 8, PA 4, DE 11), the
+  `pb-g2` Black ≡ `b10-g2`, full games F2) are `src/content/assessment/pb.json` / `pb-g.json` (`published` since REL-1); `src/content/pilot-pb.test.ts` pins the per-unit counts, strands (RS 29, TC 8, OD 8, PA 4, DE 11), the
   b09/b10 table rule on every decision, captures / escapes / mates by the engine, and that J1 / J2 over Basic build.
   A pool `play` task drops its pool metadata (`unit`, lesson `objective`, `equivalentOf`, `slot`) before validation and
   may not use R3 or a line share (its `objective` is the lesson id). Counts: `docs/curriculum-upgrade/coverage.md`.
-- Exam pool `xb` (S3.4.b; `src/content/assessment/xb.json`, `verified` until review, so not served; coverage.md "Level exam xb"):
+- Exam pool `xb` (S3.4.b; `src/content/assessment/xb.json`, `published` since REL-1; coverage.md "Level exam xb"):
   the F3 slots of `EXAM_SLOTS_UNDER_F.basics`: `xb-g1` Red / `xb-g2` Black full games (rubric of `b10-g1` / `b10-g2`, F2),
   `xb-g3` / `xb-g4` hold tasks (F1: R5 90 + R1 10, counterplay predicate `threat {h 1, k 1, T 1, created}`, both Black), `xb-r1`
   an R7 review of a Black game. All pass §5.7 at 20 seeds; `src/content/pilot-xb.test.ts`. A pool `review` is not part of the
@@ -578,7 +583,7 @@ Tests live next to the code as `*.test.ts(x)`. Component tests start with
   (`via: placement`, `equivalentOf` = the placement task). One attempt per target per local day (counted at Start;
   "could not be assessed" releases it).
 - Level entry gate (PD-35): `lessonStates(units, completed, gated)` with `gated` = published new-course levels of
-  `CURRENT_RELEASE` (none in REL-0 or REL-P; the course preview is not gated).
+  `CURRENT_RELEASE` (REL-1: `basics`; none in REL-0 or REL-P; the course preview is not gated).
 - Exams (`xb` games one per colour in both regimes): grants `applied[xb…]` with `fallback: 'F3'` (`xb`) / `'F4'` while `PARTNER_REGIME` is `fallback`; `xm` also
   masters `m09`. Home shows level status + "Level exam" only when an exam pool exists for the level.
 - Home (new-course units only): completed / mastered (how) / applied lines, "Mastery: not assessed yet" (also for

@@ -1,5 +1,5 @@
 // Content checks of unit b02 "General, Advisors and Elephants" (S3.1.b: lessons b02l1–b02l3, check pool b02-check),
-// loaded in release state REL-P (`reviewed` with an approving record, so shown in the course preview only). The
+// loaded in release state REL-1 (`published` with an approving record). The
 // validator and the pool validator run on it with everything else (validate-shard-*.test.ts, pools.test.ts); the
 // `.error` leak check is global (pilot-feedback.test.ts). This file pins what the unit must show (02 b02, 03 §4.1–§4.2,
 // 05 §4).
@@ -9,6 +9,7 @@ import { searchAtLeast } from '../analysis';
 import { assembleCheckForm } from '../assessment/checks';
 import { positionOf } from '../lessons/answers';
 import { isAccepted, moveKey } from '../lessons/decision';
+import { retiredLegacyUnits } from './retired-legacy';
 import { allUnits } from './index';
 import { nearDuplicate } from './near-duplicate';
 import { normalKey, swapColours } from './normalize';
@@ -17,7 +18,7 @@ import { unitItems } from './release';
 import type { AssessmentItem, ChoiceExercise, DecisionExercise, Exercise, LearnExercise, Unit } from './types';
 
 const b02 = allUnits.find((u) => u.id === 'b02') as Unit;
-const legacyUnits = allUnits.filter((u) => /^u\d+$/.test(u.id));
+const legacyUnits = [...retiredLegacyUnits, ...allUnits.filter((u) => /^u\d+$/.test(u.id))];
 const items = b02.lessons.flatMap((l) => l.exercises);
 const practice = items.filter((e) => e.type !== 'learn');
 const check = poolFiles['b02-check'].items as AssessmentItem[];
@@ -58,7 +59,7 @@ describe('unit b02 (S3.1.b)', () => {
     // RS throughout; escaping the Chariot's check (b02l1-05) is the DE item. No safety-critical items in b02.
     expect(practice.filter((e) => e.strand !== 'RS').map((e) => [e.id, e.strand])).toEqual([['b02l1-05', 'DE']]);
     expect(practice.every((e) => e.critical === false)).toBe(true);
-    expect(unitItems(b02).every(({ item }) => item.status === 'reviewed')).toBe(true);
+    expect(unitItems(b02).every(({ item }) => item.status === 'published')).toBe(true);
   });
 
   it('both colours: 7 of 16 practice items are played as Black, including the TR item', () => {
@@ -212,7 +213,7 @@ describe('b02 check pool (03 §4.1–§4.3)', () => {
     expect(check).toHaveLength(16);
     expect(poolFiles['b02-check']).toMatchObject({ id: 'b02-check', kind: 'check', unit: 'b02', primaryStrand: 'RS' });
     expect(['b02l1', 'b02l2', 'b02l3'].map((l) => check.filter((i) => i.objective === l).length)).toEqual([5, 5, 6]);
-    expect(check.every((i) => i.unit === 'b02' && i.assist === 'G0' && i.status === 'reviewed')).toBe(true);
+    expect(check.every((i) => i.unit === 'b02' && i.assist === 'G0' && i.status === 'published')).toBe(true);
     expect(check.filter((i) => i.side === 'black')).toHaveLength(8);
     for (const i of check as (AssessmentItem & { hints?: unknown; highlight?: unknown })[]) {
       expect(i.hints, i.id).toBeUndefined();

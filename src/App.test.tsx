@@ -2,7 +2,7 @@
 import { cleanup, fireEvent, render, screen } from '@testing-library/react';
 import { afterEach, describe, expect, it, vi } from 'vitest';
 import App from './App';
-import { units } from './content';
+import { preRel1Units } from './content/retired-legacy';
 import { squareName } from './engine';
 import { expectedSelection } from './lessons/answers';
 import { jumpTest } from './lessons/progress';
@@ -18,7 +18,7 @@ const press = (name: string | RegExp) => fireEvent.click(screen.getByRole('butto
 describe('App', () => {
   it('unlocks the next lesson after completing one and remembers it', () => {
     const store = createMemoryStore();
-    render(<App store={store} />);
+    render(<App store={store} course={preRel1Units} pools={[]} />);
 
     expect(screen.getByRole('button', { name: 'The General (locked)' })).toBeTruthy();
     press('The board (start)');
@@ -37,12 +37,12 @@ describe('App', () => {
 
     // A fresh app on the same store keeps the progress.
     cleanup();
-    render(<App store={store} />);
+    render(<App store={store} course={preRel1Units} pools={[]} />);
     expect(screen.getByRole('button', { name: 'The board (completed)' })).toBeTruthy();
   });
 
   it('opens the intermediate track from the start, next to the basics', () => {
-    render(<App store={createMemoryStore()} />);
+    render(<App store={createMemoryStore()} course={preRel1Units} pools={[]} />);
     expect(screen.getByRole('link', { name: /Already know the rules\?/ }).getAttribute('href')).toBe('#track-intermediate');
     expect(screen.getByRole('heading', { name: 'Basics' })).toBeTruthy();
     expect(screen.getByRole('heading', { name: 'Intermediate' })).toBeTruthy();
@@ -53,7 +53,7 @@ describe('App', () => {
 
   it('jumps ahead: a short test from a locked lesson completes the lessons before it', () => {
     const store = createMemoryStore();
-    render(<App store={store} now={() => new Date(2026, 5, 1, 10, 0)} />);
+    render(<App store={store} course={preRel1Units} pools={[]} now={() => new Date(2026, 5, 1, 10, 0)} />);
 
     // Tapping a locked lesson asks first; "Not now" changes nothing.
     press('The Chariot (locked)');
@@ -65,7 +65,7 @@ describe('App', () => {
     fireEvent.click(screen.getAllByRole('button', { name: 'Jump here' })[0]);
     press('Start the test');
     expect(screen.getByTestId('lesson-hearts').textContent).toMatch(/Hearts: 3/);
-    for (const ex of jumpTest(units, 'u2l1', [])!.exercises) {
+    for (const ex of jumpTest(preRel1Units, 'u2l1', [])!.exercises) {
       if (ex.type === 'select-squares') {
         for (const sq of expectedSelection(ex)) tap(squareName(sq));
         press(/Check/);
@@ -89,12 +89,12 @@ describe('App', () => {
   it('hides the "jump to Intermediate" banner once an intermediate lesson is completed', () => {
     const store = createMemoryStore();
     createProgressRepository(store).markCompleted('u1l1'); // basics progress keeps it
-    render(<App store={store} />);
+    render(<App store={store} course={preRel1Units} pools={[]} />);
     expect(screen.getByRole('link', { name: /Already know the rules\?/ })).toBeTruthy();
     cleanup();
 
     createProgressRepository(store).markCompleted('u7l1');
-    render(<App store={store} />);
+    render(<App store={store} course={preRel1Units} pools={[]} />);
     expect(screen.queryByRole('link', { name: /Already know the rules\?/ })).toBeNull();
     expect(screen.getByRole('heading', { name: 'Intermediate' })).toBeTruthy();
   });
@@ -114,14 +114,14 @@ describe('App', () => {
 
     it('opens the app scrolled to the furthest lesson reached, and not at all for a new learner', () => {
       spy();
-      render(<App store={createMemoryStore()} />);
+      render(<App store={createMemoryStore()} course={preRel1Units} pools={[]} />);
       expect(scrollSpy).not.toHaveBeenCalled();
       cleanup();
 
       // Basics partly done and two Intermediate lessons done: continue at the third Intermediate lesson.
       const store = createMemoryStore();
       for (const id of ['u1l1', 'u1l2', 'u7l1', 'u7l2']) createProgressRepository(store).markCompleted(id);
-      render(<App store={store} />);
+      render(<App store={store} course={preRel1Units} pools={[]} />);
       expect(scrolled()).toEqual(['u7l3']);
       expect(scrollSpy).toHaveBeenCalledWith({ block: 'center' });
     });
@@ -129,7 +129,7 @@ describe('App', () => {
     it('comes back scrolled to the lesson just finished or quit, but not when switching tabs', () => {
       spy();
       const store = createMemoryStore();
-      render(<App store={store} />);
+      render(<App store={store} course={preRel1Units} pools={[]} />);
       press('Double Cannon (start)');
       press('Quit lesson');
       expect(scrolled()).toEqual(['u7l1']);
@@ -152,17 +152,17 @@ describe('App', () => {
 
   it('switches language and remembers the choice', () => {
     const store = createMemoryStore();
-    render(<App store={store} />);
+    render(<App store={store} course={preRel1Units} pools={[]} />);
     press('Vietnamese');
     expect(screen.getByText('Bàn cờ và cung')).toBeTruthy();
     cleanup();
-    render(<App store={store} />);
+    render(<App store={store} course={preRel1Units} pools={[]} />);
     expect(screen.getByText('Học cờ tướng từng bước một')).toBeTruthy();
   });
 
   it('navigates to the puzzles, records a solved puzzle and comes back', () => {
     const store = createMemoryStore();
-    render(<App store={store} />);
+    render(<App store={store} course={preRel1Units} pools={[]} />);
     press('Puzzles');
     expect(screen.getByRole('heading', { name: 'Puzzles' })).toBeTruthy();
     expect(screen.getByText('0 of 60 puzzles solved')).toBeTruthy();
@@ -193,7 +193,7 @@ describe('App', () => {
     it('awards lesson XP, costs a heart for a wrong answer and meets the daily goal', () => {
       const store = createMemoryStore();
       const now = () => new Date(2026, 5, 1, 10, 0);
-      render(<App store={store} now={now} />);
+      render(<App store={store} course={preRel1Units} pools={[]} now={now} />);
       expect(screen.getByText('Today: 0 of 20 XP')).toBeTruthy();
       expect(screen.getByText('5 of 5 hearts')).toBeTruthy();
 
@@ -231,7 +231,7 @@ describe('App', () => {
 
       // Persisted.
       cleanup();
-      render(<App store={store} now={now} />);
+      render(<App store={store} course={preRel1Units} pools={[]} now={now} />);
       expect(screen.getByText('Today: 15 of 10 XP')).toBeTruthy();
       expect(screen.getByText('1-day streak')).toBeTruthy();
     });
@@ -240,7 +240,7 @@ describe('App', () => {
       const store = createMemoryStore();
       let clock = new Date(2026, 5, 1, 10, 0);
       createGamificationRepository(store).save({ ...initialState(clock), hearts: 0, heartsAnchor: clock.getTime() - 10 * 60 * 1000 });
-      render(<App store={store} now={() => clock} />);
+      render(<App store={store} course={preRel1Units} pools={[]} now={() => clock} />);
 
       expect(screen.getByText('0 of 5 hearts')).toBeTruthy();
       expect(screen.getByRole('status').textContent).toMatch(/Out of hearts.*Next heart in 20 min/);

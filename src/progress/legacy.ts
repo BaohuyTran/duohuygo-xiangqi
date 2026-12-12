@@ -5,18 +5,28 @@
 //   anything: the view is recomputed from it on every read, so it is idempotent, order-independent, picks up
 //   completions that older builds keep adding, and has nothing to undo on rollback.
 // - `LEGACY_MAP` maps a RETIRED legacy lesson id to its new-course successor lesson(s) ("Completion →" of 05 §3).
-//   Version 1 (release state REL-P): only the 9 orphan ids of 05 §6, each with no target. Each release of 05 §8.4.1
+//   Version 1 (release states REL-0 / REL-P): only the 9 orphan ids of 05 §6, each with no target; version 2 (REL-1) adds u1–u4. Each release of 05 §8.4.1
 //   adds the entries of the legacy lessons it retires and bumps `LEGACY_MAP_VERSION`; corrections only ADD targets.
 // - Ids in the v1 list that are not in the map (live legacy lessons, orphans, unknown ids, typos) give nothing.
 // - Migration yields COMPLETED only: never mastered, never applied (03 §2 rule 4).
 
 import type { CompletionGrant, LearningRecords } from './records';
 
-export const LEGACY_MAP_VERSION = 1;
+export const LEGACY_MAP_VERSION = 2;
 
 export type LegacyMap = Readonly<Record<string, readonly string[]>>;
 
 export const LEGACY_MAP: LegacyMap = Object.freeze({
+  // Version 2 (REL-1, S3.4): the retired Basic lessons u1–u4 and their "Completion →" successors (05 §3).
+  u1l1: ['b01l1'],
+  u1l2: ['b02l1'],
+  u1l3: ['b02l3'],
+  u2l1: ['b03l1'],
+  u2l2: ['b03l2'],
+  u3l1: ['b04l1'],
+  u3l2: ['b04l2'],
+  u4l1: ['b05l1'],
+  u4l2: ['b05l2'],
   u2l3: [],
   u3l3: [],
   u4l3: [],

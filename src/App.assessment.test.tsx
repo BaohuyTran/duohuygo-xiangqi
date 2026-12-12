@@ -132,7 +132,7 @@ describe('J2 top-up and no legacy fallback in published levels (O1, D17)', () =>
   });
 
   it('an unpublished level (the course preview) still falls back to the old jump test', () => {
-    render(<App store={createMemoryStore()} course={b09only} pools={[]} now={now} />);
+    render(<App store={createMemoryStore()} course={b09only} pools={[]} gatedLevels={new Set()} now={now} />);
     press('The Chariot (locked)');
     expect(screen.getByRole('dialog').textContent).not.toContain(unavailable);
     expect(screen.getByRole('button', { name: 'Start the test' })).toBeTruthy();
@@ -160,7 +160,7 @@ describe('"more practice" (05 MU1)', () => {
     const poolItem = { ...choiceItem({ id: 'b09-p01', unit: 'b09', point: 31 }) } as unknown as Exercise;
     const withPool: Unit[] = [{ ...course[1], pool: [poolItem] }];
     const store = createMemoryStore();
-    render(<App store={store} course={withPool} now={now} />);
+    render(<App store={store} course={withPool} pools={[]} now={now} />);
     expect(screen.queryByRole('button', { name: 'Unit check' })).toBeNull();
     press('More practice');
     fireEvent.click(option('a'));

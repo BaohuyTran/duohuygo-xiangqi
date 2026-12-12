@@ -1,6 +1,7 @@
 import { describe, expect, it } from 'vitest';
 import { positionFromPieces, toFen } from '../engine';
 import { units as shippedUnits } from './index';
+import { retiredLegacyUnits } from './retired-legacy';
 import { swapColours } from './normalize';
 import { SAFETY_GUARDS } from '../analysis';
 import { proposeMoveTable } from '../lessons/decision-table';
@@ -386,7 +387,7 @@ describe('content validator: schema v2 (new-course units, metadata, side, legali
       for (let k = 1; k <= 3; k++) expect(RETIRED_IDS.has(`u${n}l${k}`)).toBe(true);
     }
     for (const orphan of ['u2l3', 'u3l3', 'u4l3', 'u5l1', 'u5l2', 'u5l3', 'u6l1', 'u6l2', 'u6l3']) expect(RETIRED_IDS.has(orphan)).toBe(true);
-    for (const unit of shippedUnits) {
+    for (const unit of [...retiredLegacyUnits, ...shippedUnits.filter((u) => /^u\d+$/.test(u.id))]) {
       expect(RETIRED_IDS.has(unit.id), unit.id).toBe(true);
       for (const lesson of unit.lessons) expect(RETIRED_IDS.has(lesson.id), lesson.id).toBe(true);
     }
@@ -441,15 +442,15 @@ describe('content validator: schema v2 (new-course units, metadata, side, legali
   });
 
   // 05-migration.md §9 command 3: 12 legacy positions with an unreachable Soldier, plus u13l2#4 with two
-  // unpromoted Black Soldiers on one file (DECISIONS.md D5, rule added in S2.3); no piece-count failure.
-  it('reports exactly the 13 legacy POS positions of the shipped content', () => {
+  // unpromoted Black Soldiers on one file (DECISIONS.md D5, rule added in S2.3); no piece-count failure. REL-1 retired
+  // u1–u4 (3 of the 12 POS positions: u1l3#4, u3l1#2, u3l2#3; their frozen test copies still report them).
+  it('reports exactly the 10 legacy POS positions of the shipped content (13 before REL-1)', () => {
     const notices = legacyPlacementNotices(shippedUnits);
     const refs = notices.map((n) => n.split(':')[0]);
-    expect(refs).toEqual([
-      'u1l3#4', 'u3l1#2', 'u3l2#3', 'u9l1#3', 'u9l1#5', 'u11l1#4', 'u12l1#1', 'u12l1#5', 'u12l2#2', 'u12l3#3', 'u13l1#0', 'u13l1#1', 'u13l2#4',
-    ]);
+    expect(refs).toEqual(['u9l1#3', 'u9l1#5', 'u11l1#4', 'u12l1#1', 'u12l1#5', 'u12l2#2', 'u12l3#3', 'u13l1#0', 'u13l1#1', 'u13l2#4']);
     expect(notices.filter((n) => !n.startsWith('u13l2#4')).every((n) => / soldier on [a-i]\d can never stand there/.test(n))).toBe(true);
     expect(notices.find((n) => n.startsWith('u13l2#4'))).toMatch(/: 2 black soldiers on file a before the river \(a5, a6\)/);
+    expect(legacyPlacementNotices(retiredLegacyUnits).map((n) => n.split(':')[0])).toEqual(['u1l3#4', 'u3l1#2', 'u3l2#3']);
   });
 
   it('validates a unit pool like lesson items', () => {

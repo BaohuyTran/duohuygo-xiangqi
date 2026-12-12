@@ -1,4 +1,4 @@
-// Content checks of unit b10 "First complete games" (S3.3.c), loaded in release state REL-P (items `reviewed`, record reviews/b10.json, after the
+// Content checks of unit b10 "First complete games" (S3.3.c), loaded in release state REL-1 (items `published`, record reviews/b10.json, after the
 // independent content review; in the preview). The validator, T1 and the release test run on it with every
 // other unit (content.test.ts, release.test.ts); this file pins what the unit itself must show. The §5.7 checks of the
 // tasks are slower (~15 min): `npx tsx scripts/verify-practical.ts b10 --runs 20`.
@@ -114,7 +114,7 @@ describe('unit b10 (S3.3.c)', () => {
       const practice = l.exercises.filter((e) => e.type !== 'learn' && e.type !== 'play' && e.type !== 'review');
       expect(practice.map((e) => e.assist), l.id).toEqual(['G2', 'G2', 'G1', 'G1', 'G0']);
     }
-    expect([...items, ...pool].every((e) => e.status === 'reviewed' && e.source?.kind === 'authored')).toBe(true);
+    expect([...items, ...pool].every((e) => e.status === 'published' && e.source?.kind === 'authored')).toBe(true);
     // Both colours: b10l1 Red, b10l2 Black, b10l3 and b10l4 mixed.
     expect(b10.lessons[0].exercises.every((e) => e.side === 'red')).toBe(true);
     expect(b10.lessons[1].exercises.every((e) => e.side === 'black')).toBe(true);
@@ -263,11 +263,11 @@ describe('unit b10 (S3.3.c)', () => {
 });
 
 describe('b10 check pool (03 §4.1–§4.3, short form)', () => {
-  it('12 items: 3 per lesson objective, all G0, reviewed; safety items critical; no hints', () => {
+  it('12 items: 3 per lesson objective, all G0, published; safety items critical; no hints', () => {
     expect(pool).toHaveLength(12);
     expect(poolFiles['b10-check']).toMatchObject({ id: 'b10-check', kind: 'check', unit: 'b10', primaryStrand: 'PP' });
     expect(['b10l1', 'b10l2', 'b10l3', 'b10l4'].map((l) => pool.filter((i) => i.objective === l).length)).toEqual([3, 3, 3, 3]);
-    expect(pool.every((i) => i.unit === 'b10' && i.assist === 'G0' && i.status === 'reviewed')).toBe(true);
+    expect(pool.every((i) => i.unit === 'b10' && i.assist === 'G0' && i.status === 'published')).toBe(true);
     expect(pool.filter((i) => i.critical).map((i) => i.id)).toEqual(['b10-c01', 'b10-c02', 'b10-c03', 'b10-c04', 'b10-c05', 'b10-c06']);
     expect(pool.filter((i) => i.side === 'black').length).toBeGreaterThanOrEqual(4);
     for (const i of pool as (AssessmentItem & { hints?: unknown })[]) expect(i.hints, i.id).toBeUndefined();

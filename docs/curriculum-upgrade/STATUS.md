@@ -5,7 +5,7 @@ Procedure: [DRIVER.md](./DRIVER.md) · Work items: [BACKLOG.md](./BACKLOG.md) ·
 ## Current position
 
 - **Step:** 3 — Curriculum production (step 2 gate passed 2026-11-12; merged into `main`)
-- **Active items:** S3.4 REL-1 through the autonomous pipeline (docs/AUTONOMY.md): S3.4.a `pb` / `pb-g` merged and deployed; S3.4.b `xb` in PR; next S3.4.c (release flip)
+- **Active items:** S3.4 REL-1 through the autonomous pipeline (docs/AUTONOMY.md): S3.4.a `pb` / `pb-g` merged and deployed; S3.4.b `xb` merged; S3.4.c (release flip to **REL-1**: Basic published, legacy Basic u1–u4 retired, LEGACY_MAP v2, MU5 notice) in the working tree
 - **Branch:** `claude/pensive-albattani-i4h0ji` (base `main` @ `f20ea5b`); not merged, not deployed.
 
 ## Agent ownership
@@ -76,6 +76,7 @@ Procedure: [DRIVER.md](./DRIVER.md) · Work items: [BACKLOG.md](./BACKLOG.md) ·
   colour, two Black hold tasks, one Black R7 review; `reviewed`, records `reviews/xb.json`; content review attempt 2
   APPROVE). All four play tasks pass §5.7 at 20 seeds. Fixed pool recorded as DECISIONS D18; review-record ids of exam
   pools (`xb-gN` / `xb-rN`) accepted by `reviews/gate.ts`.
+- 2026-12-12 — **S3.4.c implemented (REL-1, not yet merged)**: `CURRENT_RELEASE` = REL-1; every Basic item `published`; legacy files `01`–`04` deleted; LEGACY_MAP version 2; MU5 notice shown once (dismissal local in settings). Default build now loads the Basic chunks lazily.
 - 2026-12-11 — **S3.4.a merged and deployed**: Basic placement pools `pb` (60 items) / `pb-g` (2 games), `reviewed`.
 - 2026-12-09 — **Basic units b01–b10 merged to `main`** (fast-forward to 2919ad3, owner request) and deployed; the
   default build still serves the legacy path (REL-P). **Project work paused by the owner** before S3.4 (REL-1): the
@@ -353,6 +354,20 @@ Procedure: [DRIVER.md](./DRIVER.md) · Work items: [BACKLOG.md](./BACKLOG.md) ·
   631 KB of it is the four pilots' and pools' JSON (complete move tables), bundled although the default path does not
   show it. Step 3 multiplies new-course content, so lazy loading of new-course units / pools per level must land before
   REL-1 (follow-up for S3.3a / S3.4 owners).
+- **REL-1 unlocking (S3.4.c):** REL-1 keeps 05 §3 "Unlocking does not jump". A migrated learner keeps every mapped
+  Basic lesson completed, but a lesson that was open before (e.g. `u2l1` → `b03l1`) can sit behind new Basic lessons
+  (`b01l2`–`b01l4`, `b02l2`) until they are completed or the J2 test-out is passed; the MU5 notice says so. This is the
+  documented exception to the backlog's "nothing locks that was open" (tested in `src/App.rel1.test.tsx`).
+- **T15 run on a local Supabase (2026-12-12):** `supabase start` (CLI 2.122.1, Docker, both migrations applied) in a
+  scratch project; the app's `createSupabaseBackend` as the new build, the pre-S2.11 `select('data')` /
+  `upsert({ user_id, data }, { onConflict: 'user_id' })` calls as the old build. Step 1 PASS (`data_v2` nullable, no
+  default); 2 PASS; 3 PASS (old-build update leaves `data_v2` byte-identical, `data` changes); 4 PASS (old-build insert
+  → `data_v2` null, new build fills it); 5 PASS (B cannot select, update, upsert, insert or delete A's row: 0 rows or
+  403 `42501`; anon key → 401, no rows, as the migration revokes `anon`); 6 PASS (column dropped: select `42703`
+  "column progress.data_v2 does not exist", upsert `PGRST204` "Could not find the 'data_v2' column of 'progress' in
+  the schema cache", both recognised by `isMissingColumnError`; pull/push fall back, `data` still updates).
+- **Migration on the real project (2026-12-12):** the owner ran `20261023000000_progress_data_v2.sql` in the SQL editor
+  of the live project. With T15 steps 1–6 passed on the local stack above, the `data_v2` owner action is closed.
 - **Owner action (before any deploy that writes `data_v2`):** apply migration `20261023000000_progress_data_v2.sql`
   on the real Supabase project and pass T15 steps 3–5 (procedure in CLAUDE.md, "Account login and sync").
 - None blocking. Owner decisions needed before release (not before implementation): licence of code and content

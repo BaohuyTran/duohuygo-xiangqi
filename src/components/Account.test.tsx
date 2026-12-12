@@ -1,6 +1,7 @@
 // @vitest-environment jsdom
 import { act, cleanup, fireEvent, render, screen, waitFor } from '@testing-library/react';
 import { afterEach, describe, expect, it } from 'vitest';
+import { preRel1Units } from '../content/retired-legacy';
 import App from '../App';
 import { I18nProvider } from '../i18n/I18nProvider';
 import { createMemoryStore, createProgressRepository } from '../storage';
@@ -105,7 +106,7 @@ describe('account UI', () => {
 
 describe('App with account sync', () => {
   it('has no account UI when sync is not configured', () => {
-    render(<App store={createMemoryStore()} />);
+    render(<App store={createMemoryStore()} course={preRel1Units} pools={[]} />);
     expect(screen.queryByRole('button', { name: 'Account and sync' })).toBeNull();
   });
 
@@ -115,7 +116,7 @@ describe('App with account sync', () => {
       rows: { [USER.id]: toRemote({ completedLessons: ['u1l1'], solvedPuzzles: [], language: 'vi', muted: null, gamification: null }) },
     });
     const account = makeAccount(backend);
-    render(<App account={account} />);
+    render(<App account={account} course={preRel1Units} pools={[]} />);
     expect(screen.getByRole('button', { name: 'Account and sync' })).toBeTruthy();
     expect(await screen.findByText('Đã xong 1/36 bài')).toBeTruthy();
   });
@@ -124,7 +125,7 @@ describe('App with account sync', () => {
     const backend = createFakeBackend({ user: USER });
     const local = createMemoryStore();
     const account = makeAccount(backend, local);
-    render(<App account={account} />);
+    render(<App account={account} course={preRel1Units} pools={[]} />);
     await act(() => account.ready);
     // The app writes through account.store (as the lesson player does on completion).
     act(() => void createProgressRepository(account.store).markCompleted('u1l1'));

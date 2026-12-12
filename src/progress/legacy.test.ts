@@ -56,17 +56,41 @@ function spyStore(initial: Record<string, string> = {}) {
   return { store, writes };
 }
 
-describe('LEGACY_MAP version 1 (release state REL-P)', () => {
-  it('lists exactly the 9 orphans, each with no target', () => {
-    expect(LEGACY_MAP_VERSION).toBe(1);
-    expect(Object.keys(LEGACY_MAP).sort()).toEqual(ORPHANS);
+describe('LEGACY_MAP version 2 (release state REL-1)', () => {
+  const U1_U4: Record<string, string[]> = {
+    u1l1: ['b01l1'],
+    u1l2: ['b02l1'],
+    u1l3: ['b02l3'],
+    u2l1: ['b03l1'],
+    u2l2: ['b03l2'],
+    u3l1: ['b04l1'],
+    u3l2: ['b04l2'],
+    u4l1: ['b05l1'],
+    u4l2: ['b05l2'],
+  };
+
+  it('lists the 9 orphans (no target) and the 9 retired Basic lessons u1–u4 with their successors (05 §3)', () => {
+    expect(LEGACY_MAP_VERSION).toBe(2);
+    expect(Object.keys(LEGACY_MAP).sort()).toEqual([...ORPHANS, ...Object.keys(U1_U4)].sort());
     for (const id of ORPHANS) expect(LEGACY_MAP[id]).toEqual([]);
+    for (const [id, targets] of Object.entries(U1_U4)) expect(LEGACY_MAP[id]).toEqual(targets);
     expect(Object.isFrozen(LEGACY_MAP)).toBe(true);
   });
 
-  it('derives nothing from any of today\'s 36 lessons or the orphans', () => {
-    const today = ['u1l1', 'u1l2', 'u1l3', 'u2l1', 'u2l2', 'u3l1', 'u3l2', 'u4l1', 'u4l2', 'u7l1', 'u15l3'];
-    expect(legacyCompletion([...today, ...ORPHANS]).size).toBe(0);
+  it('derives completion of the successors from u1–u4 only, never from the live lessons or the orphans', () => {
+    const live = ['u7l1', 'u9l3', 'u10l1', 'u15l3'];
+    expect(legacyCompletion([...live, ...ORPHANS]).size).toBe(0);
+    const view = legacyCompletion(Object.keys(U1_U4));
+    expect([...view.keys()]).toEqual(['b01l1', 'b02l1', 'b02l3', 'b03l1', 'b03l2', 'b04l1', 'b04l2', 'b05l1', 'b05l2']);
+    expect(view.get('b02l1')).toEqual({ via: 'migration', from: ['u1l2'], at: null });
+  });
+
+  it('migrated completion is completed only: no mastery, no application (03 §2 rule 4)', () => {
+    const records = emptyRecords();
+    const done = completedView(records, ['u1l1', 'u1l2']);
+    expect([...done.keys()]).toEqual(['b01l1', 'b02l1']);
+    expect(records.mastered).toEqual({});
+    expect(records.applied).toEqual({});
   });
 });
 

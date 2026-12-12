@@ -3,7 +3,8 @@
 // (05-migration.md BLK: rank r -> 9 - r, colours and side to move exchanged).
 import { describe, expect, it } from 'vitest';
 import { fileOf, legalMoves, makeMove, parseSquare, pseudoLegalTargets, rankOf, squareName, toFen, toSquare, type Move, type Square } from '../engine';
-import { findLesson } from '../content';
+import { findLesson as findCurrentLesson } from '../content';
+import { findRetiredLesson } from '../content/retired-legacy';
 import { swapColours } from '../content/normalize';
 import type { CaptureExercise, CombinationExercise, Exercise, MoveExercise } from '../content/types';
 import { sameMove, toMove } from '../puzzles/logic';
@@ -15,6 +16,8 @@ const flipName = (name: string): string => squareName(flipSq(parseSquare(name)))
 const flipMove = (m: Move): Move => ({ from: flipSq(m.from), to: flipSq(m.to) });
 const flipStep = (s: { from: string; to: string }) => ({ from: flipName(s.from), to: flipName(s.to) });
 const sortMoves = (ms: Move[]) => ms.map((m) => `${m.from}-${m.to}`).sort();
+
+const findLesson = (id: string) => findRetiredLesson(id) ?? findCurrentLesson(id);
 
 function exercise(ref: string): Exercise {
   const [lessonId, index] = ref.split('#');

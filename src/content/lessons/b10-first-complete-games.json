@@ -12,7 +12,7 @@
           "type": "learn",
           "id": "b10l1-01",
           "version": 1,
-          "status": "reviewed",
+          "status": "published",
           "source": {
             "kind": "authored"
           },
@@ -24,7 +24,7 @@
           "type": "learn",
           "id": "b10l1-02",
           "version": 1,
-          "status": "reviewed",
+          "status": "published",
           "source": {
             "kind": "authored"
           },
@@ -39,7 +39,7 @@
           "type": "decision",
           "id": "b10l1-03",
           "version": 1,
-          "status": "reviewed",
+          "status": "published",
           "source": {
             "kind": "authored"
           },
@@ -269,7 +269,7 @@
           "type": "line",
           "id": "b10l1-04",
           "version": 1,
-          "status": "reviewed",
+          "status": "published",
           "source": {
             "kind": "authored"
           },
@@ -1689,7 +1689,7 @@
           "type": "decision",
           "id": "b10l1-05",
           "version": 1,
-          "status": "reviewed",
+          "status": "published",
           "source": {
             "kind": "authored"
           },
@@ -1885,7 +1885,7 @@
           "type": "decision",
           "id": "b10l1-06",
           "version": 1,
-          "status": "reviewed",
+          "status": "published",
           "source": {
             "kind": "authored"
           },
@@ -2151,7 +2151,7 @@
           "type": "decision",
           "id": "b10l1-07",
           "version": 1,
-          "status": "reviewed",
+          "status": "published",
           "source": {
             "kind": "authored"
           },
@@ -2455,7 +2455,7 @@
           "type": "play",
           "id": "b10-g1",
           "version": 1,
-          "status": "reviewed",
+          "status": "published",
           "source": {
             "kind": "authored"
           },
@@ -2501,7 +2501,7 @@
           "type": "learn",
           "id": "b10l2-01",
           "version": 1,
-          "status": "reviewed",
+          "status": "published",
           "source": {
             "kind": "authored"
           },
@@ -2513,7 +2513,7 @@
           "type": "decision",
           "id": "b10l2-02",
           "version": 1,
-          "status": "reviewed",
+          "status": "published",
           "source": {
             "kind": "authored"
           },
@@ -2789,7 +2789,7 @@
           "type": "line",
           "id": "b10l2-03",
           "version": 1,
-          "status": "reviewed",
+          "status": "published",
           "source": {
             "kind": "authored"
           },
@@ -3847,7 +3847,7 @@
           "type": "decision",
           "id": "b10l2-04",
           "version": 1,
-          "status": "reviewed",
+          "status": "published",
           "source": {
             "kind": "authored"
           },
@@ -4116,7 +4116,7 @@
           "type": "decision",
           "id": "b10l2-05",
           "version": 1,
-          "status": "reviewed",
+          "status": "published",
           "source": {
             "kind": "authored"
           },
@@ -4290,7 +4290,7 @@
           "type": "decision",
           "id": "b10l2-06",
           "version": 1,
-          "status": "reviewed",
+          "status": "published",
           "source": {
             "kind": "authored"
           },
@@ -4586,7 +4586,7 @@
           "type": "play",
           "id": "b10-g2",
           "version": 1,
-          "status": "reviewed",
+          "status": "published",
           "source": {
             "kind": "authored"
           },
@@ -4632,7 +4632,7 @@
           "type": "learn",
           "id": "b10l3-01",
           "version": 1,
-          "status": "reviewed",
+          "status": "published",
           "source": {
             "kind": "authored"
           },
@@ -4647,7 +4647,7 @@
           "type": "decision",
           "id": "b10l3-02",
           "version": 1,
-          "status": "reviewed",
+          "status": "published",
           "source": {
             "kind": "authored"
           },
@@ -4835,7 +4835,7 @@
           "type": "decision",
           "id": "b10l3-03",
           "version": 1,
-          "status": "reviewed",
+          "status": "published",
           "source": {
             "kind": "authored"
           },
@@ -5009,7 +5009,7 @@
           "type": "decision",
           "id": "b10l3-04",
           "version": 1,
-          "status": "reviewed",
+          "status": "published",
           "source": {
             "kind": "authored"
           },
@@ -5168,7 +5168,7 @@
           "type": "decision",
           "id": "b10l3-05",
           "version": 1,
-          "status": "reviewed",
+          "status": "published",
           "source": {
             "kind": "authored"
           },
@@ -5384,7 +5384,7 @@
           "type": "decision",
           "id": "b10l3-06",
           "version": 1,
-          "status": "reviewed",
+          "status": "published",
           "source": {
             "kind": "authored"
           },
@@ -5539,7 +5539,7 @@
           "type": "play",
           "id": "b10-g3",
           "version": 1,
-          "status": "reviewed",
+          "status": "published",
           "source": {
             "kind": "authored"
           },
@@ -6277,7 +6277,7 @@
           "type": "learn",
           "id": "b10l4-01",
           "version": 1,
-          "status": "reviewed",
+          "status": "published",
           "source": {
             "kind": "authored"
           },
@@ -6292,7 +6292,7 @@
           "type": "decision",
           "id": "b10l4-02",
           "version": 1,
-          "status": "reviewed",
+          "status": "published",
           "source": {
             "kind": "authored"
           },
@@ -6571,7 +6571,7 @@
           "type": "choice",
           "id": "b10l4-03",
           "version": 1,
-          "status": "reviewed",
+          "status": "published",
           "source": {
             "kind": "authored"
           },
@@ -6613,7 +6613,7 @@
           "type": "choice",
           "id": "b10l4-04",
           "version": 1,
-          "status": "reviewed",
+          "status": "published",
           "source": {
             "kind": "authored"
           },
@@ -6661,7 +6661,7 @@
           "type": "choice",
           "id": "b10l4-05",
           "version": 1,
-          "status": "reviewed",
+          "status": "published",
           "source": {
             "kind": "authored"
           },
@@ -6709,7 +6709,7 @@
           "type": "decision",
           "id": "b10l4-06",
           "version": 1,
-          "status": "reviewed",
+          "status": "published",
           "source": {
             "kind": "authored"
           },
@@ -7007,7 +7007,7 @@
           "type": "review",
           "id": "b10-g4",
           "version": 1,
-          "status": "reviewed",
+          "status": "published",
           "source": {
             "kind": "authored"
           },

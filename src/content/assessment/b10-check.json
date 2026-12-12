@@ -9,7 +9,7 @@
       "type": "decision",
       "id": "b10-c01",
       "version": 1,
-      "status": "reviewed",
+      "status": "published",
       "source": {
         "kind": "authored"
       },
@@ -255,7 +255,7 @@
       "type": "decision",
       "id": "b10-c02",
       "version": 1,
-      "status": "reviewed",
+      "status": "published",
       "source": {
         "kind": "authored"
       },
@@ -467,7 +467,7 @@
       "type": "decision",
       "id": "b10-c03",
       "version": 1,
-      "status": "reviewed",
+      "status": "published",
       "source": {
         "kind": "authored"
       },
@@ -679,7 +679,7 @@
       "type": "decision",
       "id": "b10-c04",
       "version": 1,
-      "status": "reviewed",
+      "status": "published",
       "source": {
         "kind": "authored"
       },
@@ -857,7 +857,7 @@
       "type": "decision",
       "id": "b10-c05",
       "version": 1,
-      "status": "reviewed",
+      "status": "published",
       "source": {
         "kind": "authored"
       },
@@ -1101,7 +1101,7 @@
       "type": "decision",
       "id": "b10-c06",
       "version": 1,
-      "status": "reviewed",
+      "status": "published",
       "source": {
         "kind": "authored"
       },
@@ -1294,7 +1294,7 @@
       "type": "decision",
       "id": "b10-c07",
       "version": 1,
-      "status": "reviewed",
+      "status": "published",
       "source": {
         "kind": "authored"
       },
@@ -1512,7 +1512,7 @@
       "type": "decision",
       "id": "b10-c08",
       "version": 1,
-      "status": "reviewed",
+      "status": "published",
       "source": {
         "kind": "authored"
       },
@@ -1723,7 +1723,7 @@
       "type": "decision",
       "id": "b10-c09",
       "version": 1,
-      "status": "reviewed",
+      "status": "published",
       "source": {
         "kind": "authored"
       },
@@ -1849,7 +1849,7 @@
       "type": "choice",
       "id": "b10-c10",
       "version": 1,
-      "status": "reviewed",
+      "status": "published",
       "source": {
         "kind": "authored"
       },
@@ -1899,7 +1899,7 @@
       "type": "choice",
       "id": "b10-c11",
       "version": 1,
-      "status": "reviewed",
+      "status": "published",
       "source": {
         "kind": "authored"
       },
@@ -1949,7 +1949,7 @@
       "type": "choice",
       "id": "b10-c12",
       "version": 1,
-      "status": "reviewed",
+      "status": "published",
       "source": {
         "kind": "authored"
       },

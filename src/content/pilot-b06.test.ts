@@ -9,6 +9,7 @@ import { assembleCheckForm } from '../assessment/checks';
 import { captureGain, positionOf, querySquares } from '../lessons/answers';
 import { moveKey } from '../lessons/decision';
 import { syncSafety } from '../lessons/decision-table';
+import { retiredLegacyUnits } from './retired-legacy';
 import { allUnits } from './index';
 import { nearDuplicate } from './near-duplicate';
 import { normalKey } from './normalize';
@@ -17,7 +18,7 @@ import { unitItems } from './release';
 import type { AssessmentItem, CaptureExercise, ChoiceExercise, Exercise, MoveExercise, SquareQuery, Unit } from './types';
 
 const b06 = allUnits.find((u) => u.id === 'b06') as Unit;
-const legacyUnits = allUnits.filter((u) => /^u\d+$/.test(u.id));
+const legacyUnits = [...retiredLegacyUnits, ...allUnits.filter((u) => /^u\d+$/.test(u.id))];
 const items = b06.lessons.flatMap((l) => l.exercises);
 const practice = items.filter((e) => e.type !== 'learn');
 const check = poolFiles['b06-check'].items as AssessmentItem[];
@@ -75,7 +76,7 @@ describe('unit b06 (S3.2.b)', () => {
       expect(lesson.exercises.slice(first).every((e) => e.type !== 'learn'), lesson.id).toBe(true);
     }
     expect(practice.every((e) => e.strand === 'RS' && e.critical === false)).toBe(true);
-    expect(unitItems(b06).every(({ item }) => item.status === 'reviewed')).toBe(true);
+    expect(unitItems(b06).every(({ item }) => item.status === 'published')).toBe(true);
     // Guided: attacked-pieces queries; independent: hanging queries, `choice` with a "none" option, `move` goal `safe`.
     expect(b06.lessons[0].exercises.filter((e) => e.type === 'select-squares').every((e) => e.type === 'select-squares' && e.query?.kind === 'attacked-pieces')).toBe(true);
     expect(b06.lessons[1].exercises.filter((e) => e.type === 'select-squares').every((e) => e.type === 'select-squares' && e.query?.kind === 'hanging')).toBe(true);
@@ -250,7 +251,7 @@ describe('b06 check pool (03 §4.1–§4.3)', () => {
     expect(check).toHaveLength(16);
     expect(poolFiles['b06-check']).toMatchObject({ id: 'b06-check', kind: 'check', unit: 'b06', primaryStrand: 'RS' });
     expect(['b06l1', 'b06l2', 'b06l3'].map((l) => check.filter((i) => i.objective === l).length)).toEqual([5, 5, 6]);
-    expect(check.every((i) => i.unit === 'b06' && i.assist === 'G0' && i.status === 'reviewed')).toBe(true);
+    expect(check.every((i) => i.unit === 'b06' && i.assist === 'G0' && i.status === 'published')).toBe(true);
     expect(check.filter((i) => i.side === 'black')).toHaveLength(8);
     for (const i of check as (AssessmentItem & { hints?: unknown; highlight?: unknown; from?: unknown })[]) {
       expect(i.hints, i.id).toBeUndefined();

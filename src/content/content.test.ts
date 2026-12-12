@@ -13,6 +13,7 @@ import { isAccepted, judgeDecision, parseMoveKey } from '../lessons/decision';
 import { syncSafety } from '../lessons/decision-table';
 import { toMove } from '../puzzles/logic';
 import { allLessons, allUnits, units } from './index';
+import { preRel1Units } from './retired-legacy';
 import { hasMessage } from '../i18n/messages';
 import { isNewCourseUnitId } from './release';
 import { SHARD_COUNT, shardUnits } from './validate-shard';
@@ -34,7 +35,8 @@ describe('shipped lesson content', () => {
     expect(ids.filter((id, i) => ids.indexOf(id) !== i)).toEqual([]);
   });
 
-  it('has the five levels in order, each with 4-6 exercises per lesson', () => {
+  it('has the five levels in order, each with 4-6 exercises per lesson (legacy course as it was before REL-1)', () => {
+    const units = preRel1Units;
     const tracks = units.map((u) => u.track ?? 'basics');
     expect([...new Set(tracks)]).toEqual(['basics', 'intermediate', 'advanced', 'expert', 'master']);
     expect(tracks.filter((t) => t === 'basics')).toHaveLength(4);
@@ -60,7 +62,7 @@ describe('shipped lesson content', () => {
 
   it('uses every exercise type', () => {
     // The legacy course (u1–u15); new-course lessons (REL-P pilot b09, S2.14) are checked below by the 02 §5.2 ladder.
-    const legacyLessons = allUnits.filter((u) => !isNewCourseUnitId(u.id)).flatMap((u) => u.lessons);
+    const legacyLessons = preRel1Units.flatMap((u) => u.lessons);
     const types = new Set(legacyLessons.flatMap((l) => l.exercises.map((e) => e.type)));
     expect([...types].sort()).toEqual(['capture', 'combination', 'learn', 'move', 'select-squares']);
   });

@@ -1,7 +1,8 @@
 // @vitest-environment jsdom
 import { act, cleanup, fireEvent, render, screen } from '@testing-library/react';
 import { afterEach, describe, expect, it, vi } from 'vitest';
-import { findLesson } from '../content';
+import { findLesson as findCurrentLesson } from '../content';
+import { findRetiredLesson } from '../content/retired-legacy';
 import { createAnalysisClient } from '../analysis/client';
 import { DEFAULT_REQUEST_BUDGET } from '../analysis/requests';
 import type { CombinationExercise, Exercise, ItemFeedback, Lesson, MoveExercise } from '../content/types';
@@ -10,6 +11,9 @@ import { translate } from '../i18n/messages';
 import { clientJudge, type MoveJudge } from '../lessons/decision';
 import { blackDecisionFixture, decisionFixture, safeMoveFixture } from '../lessons/test-fixtures';
 import { COMBINATION_REPLY_MS, LessonPlayer, type LessonEvent } from './LessonPlayer';
+
+// u1–u4 were retired in REL-1 (their frozen copies are test fixtures); other lessons come from the served path.
+const findLesson = (id: string) => findRetiredLesson(id) ?? findCurrentLesson(id);
 
 afterEach(cleanup);
 

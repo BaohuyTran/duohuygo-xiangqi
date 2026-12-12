@@ -47,6 +47,9 @@ export interface HomeProps {
   /** How a jump to a locked lesson works; default `legacy` (today's jump test). */
   jumpInfo?: (lessonId: string) => JumpInfo;
   /** A warm-up is offered after a long break (03 §4.5; suggestions only). */
+  /** MU5: one-time notice for returning learners whose earlier lessons now count as completed. */
+  migrationNotice?: boolean;
+  onDismissMigrationNotice?: () => void;
   warmUp?: boolean;
   onWarmUp?: () => void;
   onDismissWarmUp?: () => void;
@@ -98,6 +101,8 @@ export function Home({
   placement,
   onPlacement,
   jumpInfo = () => ({ kind: 'legacy' }),
+  migrationNotice,
+  onDismissMigrationNotice,
   warmUp,
   onWarmUp,
   onDismissWarmUp,
@@ -154,6 +159,15 @@ export function Home({
         </div>
         {completedCount === all.length && <p className="mt-2 font-semibold text-green-700">{t('home.allDone')}</p>}
       </div>
+
+      {migrationNotice && (
+        <div role="status" className="mb-6 rounded-2xl border-2 border-sky-200 bg-sky-50 px-4 py-3 text-sky-900" data-testid="migration-notice">
+          <p className="text-sm">{t('migration.notice')}</p>
+          <button type="button" onClick={onDismissMigrationNotice} className="mt-2 min-h-11 rounded-xl bg-sky-600 px-4 font-bold text-white">
+            {t('migration.dismiss')}
+          </button>
+        </div>
+      )}
 
       {warmUp && (
         <div role="status" className="mb-6 rounded-2xl border-2 border-sky-200 bg-sky-50 px-4 py-3 text-sky-900" data-testid="warmup">
