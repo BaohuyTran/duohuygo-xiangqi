@@ -16,7 +16,7 @@ import { PARTNER_REGIME } from './assessment/regime';
 import { createGamification, lessonXp, type Gamification } from './gamification';
 import { I18nProvider, isLanguage, useI18n } from './i18n/I18nProvider';
 import { furthestLesson, jumpBannerTrack, jumpTest, lessonStates, levelOpen, skippedLessons } from './lessons/progress';
-import { completedView } from './progress/legacy';
+import { completedView, legacyCompletion } from './progress/legacy';
 import { isFirstRealCompletion } from './progress/records';
 import { findPuzzle, nextPuzzle, puzzleNumber, puzzles } from './puzzles/catalog';
 import { SoundProvider, useSound, type AudioContextLike } from './sound';
@@ -129,6 +129,7 @@ export default function App({
             progress={repos.progress}
             learning={repos.learning}
             puzzleProgress={repos.puzzles}
+            settings={repos.settings}
             game={repos.game}
             account={account}
             course={shownCourse}
@@ -181,6 +182,7 @@ function Screens({
   progress,
   learning,
   puzzleProgress,
+  settings,
   game,
   account,
   course,
@@ -192,6 +194,7 @@ function Screens({
   /** Three-level records (src/progress): new-course completion (course preview) and Reset. */
   learning: LearningRepository;
   puzzleProgress: PuzzleProgressRepository;
+  settings: SettingsRepository;
   game: Gamification;
   account?: AccountService;
   course: readonly Unit[];
@@ -235,6 +238,8 @@ function Screens({
   // the retake can always be unlocked).
   const [practice, setPractice] = useState<{ lesson: Lesson; back: string; hearts: boolean } | null>(null);
   const [warmUpDismissed, setWarmUpDismissed] = useState(false);
+  // MU5: one-time notice for learners whose v1 list holds retired legacy lessons (now counted as completed).
+  const [noticeDismissed, setNoticeDismissed] = useState(() => settings.migrationNoticeDismissed());
   // Bumped when the learning records change outside a lesson (assessment grants, sync): Home re-reads them.
   const [, refreshRecords] = useReducer((x: number) => x + 1, 0);
   const [sessionSeed] = useState(() => Math.floor(Math.random() * 2 ** 32));
@@ -441,6 +446,7 @@ function Screens({
   const bannerTrack = jumpBannerTrack(course, completed);
   const j1 =
     bannerTrack && newUnits.some((u) => trackOf(u) === bannerTrack) ? placementOffer(runCtx, { kind: 'J1', target: bannerTrack }, attempts) : null;
+  const migrationNotice = !noticeDismissed && legacyCompletion(progress.completedLessons()).size > 0;
   const warmUp = !warmUpDismissed && newUnits.length > 0 && warmUpRun(runCtx, attempts) !== null;
 
   return (
@@ -502,6 +508,11 @@ function Screens({
           onExam={(track) => {
             const run = examRun(runCtx, track);
             if (run) setAssessment({ run, back: null });
+          }}
+          migrationNotice={migrationNotice}
+          onDismissMigrationNotice={() => {
+            settings.dismissMigrationNotice();
+            setNoticeDismissed(true);
           }}
           warmUp={warmUp}
           onWarmUp={() => {

@@ -8,7 +8,8 @@
 // horizontal scroll, a button smaller than 44x44px or clipped at the screen edge, a fixed footer that
 // still covers the board's last row when scrolled to the bottom, a console error or an uncaught
 // exception. Screenshots go to --out (default: ui-check-output/, git-ignored). It also checks that Home shows exactly
-// the legacy lessons (units u1–u15) and no new-course lesson (S2.19: the default build's legacy path is unchanged).
+// the lessons of the release state REL-1 (S3.4.c): the published Basic units (b01–b10, loaded per level) and the live legacy
+// lessons (units u7–u15), and no lesson of an unpublished new-course level.
 //
 // Playing Black (S2.3): afterwards it builds the test-only fixture page scripts/ui-fixtures/black.html
 // (its own Vite config; never part of the app build) into ui-check-output/fixture-dist/, serves it on
@@ -136,18 +137,19 @@ try {
   const tapButton = async (name) => page.getByRole('button', { name }).first().tap();
 
   await page.goto(BASE);
+  await page.waitForSelector('[data-lesson-id]'); // REL-1: the Basic level loads first ("Loading the lessons…")
   await audit('01-lessons-home');
-  // Legacy path unchanged (S2.19): Home shows exactly the legacy lessons (units u1–u15), no new-course lesson.
-  const legacyIds = readdirSync('src/content/lessons')
+  // REL-1: Home shows exactly the live legacy lessons (units u7–u15) and the lessons of the published Basic units (b01–b10).
+  const units = readdirSync('src/content/lessons')
     .filter((f) => f.endsWith('.json'))
-    .map((f) => JSON.parse(readFileSync(path.join('src/content/lessons', f), 'utf8')))
-    .filter((u) => /^u\d+$/.test(u.id))
-    .flatMap((u) => u.lessons.map((l) => l.id));
+    .map((f) => JSON.parse(readFileSync(path.join('src/content/lessons', f), 'utf8')));
+  const expectedIds = units.filter((u) => /^u\d+$/.test(u.id) || /^b\d\d$/.test(u.id)).flatMap((u) => u.lessons.map((l) => l.id));
   const shownIds = await page.$$eval('[data-lesson-id]', (els) => els.map((el) => el.getAttribute('data-lesson-id')));
-  const newCourse = shownIds.filter((id) => /^[biaem]\d\dl\d$/.test(id));
-  if (newCourse.length) fail(`legacy path: new-course lessons on Home: ${newCourse.join(', ')}`);
-  if (shownIds.length !== legacyIds.length || legacyIds.some((id) => !shownIds.includes(id))) {
-    fail(`legacy path: Home shows ${shownIds.length} lessons, expected the ${legacyIds.length} legacy lessons`);
+  const unpublished = shownIds.filter((id) => /^[iaem]\d\dl\d$/.test(id));
+  if (unpublished.length) fail(`REL-1 path: lessons of unpublished levels on Home: ${unpublished.join(', ')}`);
+  if (shownIds.some((id) => /^u[1-4]l\d$/.test(id))) fail('REL-1 path: a retired legacy Basic lesson (u1–u4) is on Home');
+  if (shownIds.length !== expectedIds.length || expectedIds.some((id) => !shownIds.includes(id))) {
+    fail(`REL-1 path: Home shows ${shownIds.length} lessons, expected ${expectedIds.length} (live legacy + published Basic)`);
   }
 
   await tapButton(/\((start|bắt đầu)\)$/i);

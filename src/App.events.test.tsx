@@ -61,7 +61,7 @@ const grant = { at, via: 'practical' as const, score: 80, taskVersion: 1, fallba
 describe('App: lesson events, MU4 and T16', () => {
   it('persists attempt records (voided ones too, hints included) and applied grants; passes the attempt log to the player', () => {
     const store = createMemoryStore();
-    render(<App store={store} course={course} now={now} />);
+    render(<App store={store} course={course} pools={[]} now={now} />);
     fireEvent.click(screen.getByRole('button', { name: 'The board (start)' }));
     expect(screen.getByTestId('fake-attempts').textContent).toBe('0');
     emitted.push({ type: 'hint', itemId: 'b09l1-02', step: 'idea', at }, { type: 'attempt', record }, { type: 'applied', taskId: 'b09-g1', grant });
@@ -74,7 +74,7 @@ describe('App: lesson events, MU4 and T16', () => {
   });
 
   it('T16: a migrated lesson shows as completed, never as mastered; the unit says "not assessed yet"; the count includes it', () => {
-    render(<App store={createMemoryStore({ 'progress.completedLessons.v1': JSON.stringify(['u4l1']) })} course={course} now={now} />);
+    render(<App store={createMemoryStore({ 'progress.completedLessons.v1': JSON.stringify(['u4l1']) })} course={course} pools={[]} now={now} />);
     expect(screen.getByRole('button', { name: 'The board (completed)' })).toBeTruthy();
     expect(screen.getByText('1 of 2 lessons complete')).toBeTruthy();
     expect(screen.getByTestId('unit-mastery-b09').textContent).toBe('Mastery: not assessed yet');
@@ -85,7 +85,7 @@ describe('App: lesson events, MU4 and T16', () => {
 
   it('MU4: the first real completion of a migration-completed lesson gives 10 XP, then replays give 5', () => {
     const store = createMemoryStore({ 'progress.completedLessons.v1': JSON.stringify(['u4l1']) });
-    render(<App store={store} course={course} now={now} />);
+    render(<App store={store} course={course} pools={[]} now={now} />);
     fireEvent.click(screen.getByRole('button', { name: 'The board (completed)' }));
     expect(screen.getByTestId('fake-xp').textContent).toBe('10');
     fireEvent.click(screen.getByRole('button', { name: 'fake-finish' }));

@@ -2,9 +2,13 @@
 import { act, cleanup, fireEvent, render, screen } from '@testing-library/react';
 import { useState } from 'react';
 import { afterEach, describe, expect, it, vi } from 'vitest';
-import { allLessons, findLesson } from '../content';
+import { allLessons, findLesson as findCurrentLesson } from '../content';
+import { findRetiredLesson } from '../content/retired-legacy';
 import { I18nProvider } from '../i18n/I18nProvider';
 import { COMBINATION_REPLY_MS, LessonPlayer } from './LessonPlayer';
+
+// u1–u4 were retired in REL-1 (their frozen copies are test fixtures); other lessons come from the served path.
+const findLesson = (id: string) => findRetiredLesson(id) ?? findCurrentLesson(id);
 
 afterEach(cleanup);
 

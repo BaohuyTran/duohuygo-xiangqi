@@ -2,6 +2,7 @@
 import { cleanup, fireEvent, render, screen } from '@testing-library/react';
 import { afterEach, describe, expect, it } from 'vitest';
 import App from '../App';
+import { preRel1Units } from '../content/retired-legacy';
 import { parseSquare } from '../engine';
 import { startPosition } from '../puzzles/logic';
 import { puzzles } from '../puzzles/catalog';
@@ -23,7 +24,7 @@ const freqs = (effect: SoundEffect) => EFFECTS[effect].map((t) => t.freq);
 describe('sound in the app', () => {
   it('starts no audio before the first gesture, then plays correct, wrong and complete sounds', () => {
     const audio = createFakeAudio();
-    render(<App store={createMemoryStore()} audio={audio.factory} />);
+    render(<App store={createMemoryStore()} audio={audio.factory} course={preRel1Units} pools={[]} />);
     expect(audio.created()).toBe(0);
 
     press('The board (start)');
@@ -49,7 +50,7 @@ describe('sound in the app', () => {
 
   it('plays the move or capture and the completion sound when a puzzle is solved', () => {
     const audio = createFakeAudio('running');
-    render(<App store={createMemoryStore()} audio={audio.factory} />);
+    render(<App store={createMemoryStore()} audio={audio.factory} course={preRel1Units} pools={[]} />);
     press('Puzzles');
     press(/^Puzzle 1, /);
     const p = puzzles[0];
@@ -67,7 +68,7 @@ describe('sound in the app', () => {
     const store = createMemoryStore();
     createSettingsRepository(store).setMuted(true);
     const audio = createFakeAudio();
-    render(<App store={store} audio={audio.factory} />);
+    render(<App store={store} audio={audio.factory} course={preRel1Units} pools={[]} />);
     expect(screen.getAllByRole('button', { name: 'Turn sound on' }).length).toBeGreaterThan(0);
 
     press('The board (start)');
@@ -84,7 +85,7 @@ describe('sound in the app', () => {
   it('the mute toggle is stored and silences sound immediately', () => {
     const store = createMemoryStore();
     const audio = createFakeAudio();
-    render(<App store={store} audio={audio.factory} />);
+    render(<App store={store} audio={audio.factory} course={preRel1Units} pools={[]} />);
 
     press('Turn sound off');
     expect(createSettingsRepository(store).muted()).toBe(true);
@@ -109,12 +110,12 @@ describe('sound in the app', () => {
     // Remembered by a fresh app.
     press('Turn sound off');
     cleanup();
-    render(<App store={store} audio={audio.factory} />);
+    render(<App store={store} audio={audio.factory} course={preRel1Units} pools={[]} />);
     expect(screen.getByRole('button', { name: 'Turn sound on' })).toBeTruthy();
   });
 
   it('is silent without Web Audio (jsdom has no AudioContext)', () => {
-    render(<App store={createMemoryStore()} />);
+    render(<App store={createMemoryStore()} course={preRel1Units} pools={[]} />);
     expect(() => press('The board (start)')).not.toThrow();
     expect(screen.getByRole('grid')).toBeTruthy();
   });

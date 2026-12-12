@@ -5,7 +5,7 @@ Procedure: [DRIVER.md](./DRIVER.md) · Work items: [BACKLOG.md](./BACKLOG.md) ·
 ## Current position
 
 - **Step:** 3 — Curriculum production (step 2 gate passed 2026-11-12; merged into `main`)
-- **Active items:** S3.4 REL-1 through the autonomous pipeline (docs/AUTONOMY.md): S3.4.a `pb` / `pb-g` merged and deployed; S3.4.b `xb` in PR; next S3.4.c (release flip)
+- **Active items:** S3.4 REL-1 through the autonomous pipeline (docs/AUTONOMY.md): S3.4.a `pb` / `pb-g` merged and deployed; S3.4.b `xb` merged; S3.4.c (release flip to **REL-1**: Basic published, legacy Basic u1–u4 retired, LEGACY_MAP v2, MU5 notice) in the working tree
 - **Branch:** `claude/pensive-albattani-i4h0ji` (base `main` @ `f20ea5b`); not merged, not deployed.
 
 ## Agent ownership
@@ -76,6 +76,7 @@ Procedure: [DRIVER.md](./DRIVER.md) · Work items: [BACKLOG.md](./BACKLOG.md) ·
   colour, two Black hold tasks, one Black R7 review; `reviewed`, records `reviews/xb.json`; content review attempt 2
   APPROVE). All four play tasks pass §5.7 at 20 seeds. Fixed pool recorded as DECISIONS D18; review-record ids of exam
   pools (`xb-gN` / `xb-rN`) accepted by `reviews/gate.ts`.
+- 2026-12-12 — **S3.4.c implemented (REL-1, not yet merged)**: `CURRENT_RELEASE` = REL-1; every Basic item `published`; legacy files `01`–`04` deleted; LEGACY_MAP version 2; MU5 notice shown once (dismissal local in settings). Default build now loads the Basic chunks lazily.
 - 2026-12-11 — **S3.4.a merged and deployed**: Basic placement pools `pb` (60 items) / `pb-g` (2 games), `reviewed`.
 - 2026-12-09 — **Basic units b01–b10 merged to `main`** (fast-forward to 2919ad3, owner request) and deployed; the
   default build still serves the legacy path (REL-P). **Project work paused by the owner** before S3.4 (REL-1): the

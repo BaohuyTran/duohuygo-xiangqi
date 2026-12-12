@@ -9,7 +9,7 @@
       "type": "select-squares",
       "id": "b01-c01",
       "version": 1,
-      "status": "reviewed",
+      "status": "published",
       "source": {
         "kind": "authored"
       },
@@ -33,7 +33,7 @@
       "type": "select-squares",
       "id": "b01-c02",
       "version": 1,
-      "status": "reviewed",
+      "status": "published",
       "source": {
         "kind": "authored"
       },
@@ -54,7 +54,7 @@
       "type": "choice",
       "id": "b01-c03",
       "version": 1,
-      "status": "reviewed",
+      "status": "published",
       "source": {
         "kind": "authored"
       },
@@ -104,7 +104,7 @@
       "type": "select-squares",
       "id": "b01-c04",
       "version": 1,
-      "status": "reviewed",
+      "status": "published",
       "source": {
         "kind": "authored"
       },
@@ -128,7 +128,7 @@
       "type": "select-squares",
       "id": "b01-c05",
       "version": 1,
-      "status": "reviewed",
+      "status": "published",
       "source": {
         "kind": "authored"
       },
@@ -152,7 +152,7 @@
       "type": "select-squares",
       "id": "b01-c06",
       "version": 1,
-      "status": "reviewed",
+      "status": "published",
       "source": {
         "kind": "authored"
       },
@@ -176,7 +176,7 @@
       "type": "choice",
       "id": "b01-c07",
       "version": 1,
-      "status": "reviewed",
+      "status": "published",
       "source": {
         "kind": "authored"
       },
@@ -226,7 +226,7 @@
       "type": "select-squares",
       "id": "b01-c08",
       "version": 1,
-      "status": "reviewed",
+      "status": "published",
       "source": {
         "kind": "authored"
       },
@@ -250,7 +250,7 @@
       "type": "choice",
       "id": "b01-c09",
       "version": 1,
-      "status": "reviewed",
+      "status": "published",
       "source": {
         "kind": "authored"
       },
@@ -297,7 +297,7 @@
       "type": "choice",
       "id": "b01-c10",
       "version": 1,
-      "status": "reviewed",
+      "status": "published",
       "source": {
         "kind": "authored"
       },
@@ -345,7 +345,7 @@
       "type": "choice",
       "id": "b01-c11",
       "version": 1,
-      "status": "reviewed",
+      "status": "published",
       "source": {
         "kind": "authored"
       },
@@ -394,7 +394,7 @@
       "type": "choice",
       "id": "b01-c12",
       "version": 1,
-      "status": "reviewed",
+      "status": "published",
       "source": {
         "kind": "authored"
       },
@@ -445,7 +445,7 @@
       "type": "decision",
       "id": "b01-c13",
       "version": 1,
-      "status": "reviewed",
+      "status": "published",
       "source": {
         "kind": "authored"
       },
@@ -730,7 +730,7 @@
       "type": "decision",
       "id": "b01-c14",
       "version": 1,
-      "status": "reviewed",
+      "status": "published",
       "source": {
         "kind": "authored"
       },
@@ -1017,7 +1017,7 @@
       "type": "decision",
       "id": "b01-c15",
       "version": 1,
-      "status": "reviewed",
+      "status": "published",
       "source": {
         "kind": "authored"
       },
@@ -1245,7 +1245,7 @@
       "type": "decision",
       "id": "b01-c16",
       "version": 1,
-      "status": "reviewed",
+      "status": "published",
       "source": {
         "kind": "authored"
       },

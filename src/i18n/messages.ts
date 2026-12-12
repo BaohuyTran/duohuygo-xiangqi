@@ -165,6 +165,51 @@ export const messages = {
   'assess.warmup.done': { en: 'Warm-up finished', vi: 'Đã khởi động xong' },
   'assess.warmup.allGood': { en: 'All good. Carry on where you left off.', vi: 'Tốt lắm. Hãy tiếp tục từ chỗ bạn đã dừng.' },
   'assess.warmup.suggest': { en: 'You might revisit:', vi: 'Bạn có thể xem lại:' },
+  // Texts of the frozen retired lessons u1l1–u1l3 (src/content/retired-legacy, test fixtures of the legacy player).
+  'u1l1.e2': {
+    en: 'The river splits the board in half. The highlighted five rows are Red’s side.',
+    vi: 'Con sông chia đôi bàn cờ. Năm hàng được tô sáng là phần sân của bên Đỏ.',
+  },
+  'u1l2.e1': {
+    en: 'The General (帥) moves one point up, down, left or right. Never diagonally.',
+    vi: 'Tướng (帥) đi một điểm lên, xuống, sang trái hoặc phải. Không bao giờ đi chéo.',
+  },
+  'u1l2.e3': {
+    en: 'Pieces capture by moving onto an enemy piece. The General captures the same way it moves.',
+    vi: 'Quân cờ ăn quân bằng cách đi vào điểm có quân đối phương. Tướng ăn quân giống như cách nó đi.',
+  },
+  'u1l2.e4': { en: 'Capture the black Soldier with your General.', vi: 'Dùng Tướng ăn quân Tốt đen.' },
+  'u1l2.e5': {
+    en: 'Never move the General onto a point an enemy attacks. Here the black Chariot controls a whole line.',
+    vi: 'Không bao giờ đưa Tướng vào điểm bị đối phương tấn công. Ở đây Xe đen khống chế cả một đường.',
+  },
+  'u1l2.e6': {
+    en: 'Your General is attacked by a Chariot. Move it to the only safe point.',
+    vi: 'Tướng của bạn bị Xe tấn công. Hãy đưa Tướng tới điểm an toàn duy nhất.',
+  },
+  'u1l3.e1': {
+    en: 'The Advisor (仕) moves one point diagonally and never leaves the palace.',
+    vi: 'Sĩ (仕) đi chéo một điểm và không bao giờ ra khỏi cung.',
+  },
+  'u1l3.e2': { en: 'Tap every point the Advisor can move to.', vi: 'Chạm vào mọi điểm Sĩ có thể đi tới.' },
+  'u1l3.e3': {
+    en: 'The Elephant (相) moves exactly two points diagonally, across the corner of a square.',
+    vi: 'Tượng (相) đi chéo đúng hai điểm, theo đường chéo của một ô vuông lớn.',
+  },
+  'u1l3.e4': { en: 'Tap every point the Elephant can move to.', vi: 'Chạm vào mọi điểm Tượng có thể đi tới.' },
+  'u1l3.e5': {
+    en: 'The point in the middle of an Elephant move is its “eye”. If any piece stands there, that move is blocked.',
+    vi: 'Điểm ở giữa đường đi của Tượng gọi là “mắt Tượng”. Nếu có quân nào đứng ở đó, Tượng không đi được hướng đó (cản mắt Tượng).',
+  },
+  'u1l3.e6': {
+    en: 'Two eyes are blocked. Tap every point the Elephant can still reach.',
+    vi: 'Hai mắt Tượng bị cản. Chạm vào mọi điểm Tượng vẫn đi tới được.',
+  },
+  'migration.notice': {
+    en: 'Your earlier lessons count as completed. Take the unit check to show mastery.',
+    vi: 'Các bài học trước đây của bạn được tính là đã hoàn thành. Hãy làm bài kiểm tra chương để chứng tỏ bạn đã thành thạo.',
+  },
+  'migration.dismiss': { en: 'Got it', vi: 'Đã hiểu' },
   'warmup.title': { en: 'Welcome back!', vi: 'Chào mừng bạn trở lại!' },
   'warmup.body': { en: 'A short warm-up with questions from units you mastered. It only suggests what to revisit.', vi: 'Một bài khởi động ngắn với câu hỏi từ các chương bạn đã thành thạo. Bài này chỉ gợi ý nội dung nên xem lại.' },
   'warmup.start': { en: 'Start the warm-up', vi: 'Bắt đầu khởi động' },
@@ -677,10 +722,6 @@ export const messages = {
     en: 'Xiangqi pieces stand on the points where lines cross: 9 lines across and 10 down. Red sits at the bottom and always moves first.',
     vi: 'Quân cờ tướng đặt trên các giao điểm: 9 đường dọc và 10 đường ngang. Bên Đỏ ở phía dưới và luôn đi trước.',
   },
-  'u1l1.e2': {
-    en: 'The river splits the board in half. The highlighted five rows are Red’s side.',
-    vi: 'Con sông chia đôi bàn cờ. Năm hàng được tô sáng là phần sân của bên Đỏ.',
-  },
   'u1l1.e3': {
     en: 'Each side has a palace: the 3×3 points marked with an X. Your General lives here.',
     vi: 'Mỗi bên có một cung: 3×3 điểm có đường chéo hình chữ X. Tướng của bạn ở trong cung.',
@@ -688,44 +729,9 @@ export const messages = {
   'u1l1.e4': { en: 'Tap all 9 points of your palace.', vi: 'Chạm vào cả 9 điểm trong cung của bạn.' },
 
   'u1l2.title': { en: 'The General', vi: 'Quân Tướng' },
-  'u1l2.e1': {
-    en: 'The General (帥) moves one point up, down, left or right. Never diagonally.',
-    vi: 'Tướng (帥) đi một điểm lên, xuống, sang trái hoặc phải. Không bao giờ đi chéo.',
-  },
   'u1l2.e2': { en: 'Tap every point the General can move to.', vi: 'Chạm vào mọi điểm Tướng có thể đi tới.' },
-  'u1l2.e3': {
-    en: 'Pieces capture by moving onto an enemy piece. The General captures the same way it moves.',
-    vi: 'Quân cờ ăn quân bằng cách đi vào điểm có quân đối phương. Tướng ăn quân giống như cách nó đi.',
-  },
-  'u1l2.e4': { en: 'Capture the black Soldier with your General.', vi: 'Dùng Tướng ăn quân Tốt đen.' },
-  'u1l2.e5': {
-    en: 'Never move the General onto a point an enemy attacks. Here the black Chariot controls a whole line.',
-    vi: 'Không bao giờ đưa Tướng vào điểm bị đối phương tấn công. Ở đây Xe đen khống chế cả một đường.',
-  },
-  'u1l2.e6': {
-    en: 'Your General is attacked by a Chariot. Move it to the only safe point.',
-    vi: 'Tướng của bạn bị Xe tấn công. Hãy đưa Tướng tới điểm an toàn duy nhất.',
-  },
 
   'u1l3.title': { en: 'Advisor and Elephant', vi: 'Sĩ và Tượng' },
-  'u1l3.e1': {
-    en: 'The Advisor (仕) moves one point diagonally and never leaves the palace.',
-    vi: 'Sĩ (仕) đi chéo một điểm và không bao giờ ra khỏi cung.',
-  },
-  'u1l3.e2': { en: 'Tap every point the Advisor can move to.', vi: 'Chạm vào mọi điểm Sĩ có thể đi tới.' },
-  'u1l3.e3': {
-    en: 'The Elephant (相) moves exactly two points diagonally, across the corner of a square.',
-    vi: 'Tượng (相) đi chéo đúng hai điểm, theo đường chéo của một ô vuông lớn.',
-  },
-  'u1l3.e4': { en: 'Tap every point the Elephant can move to.', vi: 'Chạm vào mọi điểm Tượng có thể đi tới.' },
-  'u1l3.e5': {
-    en: 'The point in the middle of an Elephant move is its “eye”. If any piece stands there, that move is blocked.',
-    vi: 'Điểm ở giữa đường đi của Tượng gọi là “mắt Tượng”. Nếu có quân nào đứng ở đó, Tượng không đi được hướng đó (cản mắt Tượng).',
-  },
-  'u1l3.e6': {
-    en: 'Two eyes are blocked. Tap every point the Elephant can still reach.',
-    vi: 'Hai mắt Tượng bị cản. Chạm vào mọi điểm Tượng vẫn đi tới được.',
-  },
 
   // ---------- Unit 2: Chariot and Horse ----------
   'u2.title': { en: 'Chariot and Horse', vi: 'Xe và Mã' },
@@ -746,24 +752,6 @@ export const messages = {
     vi: 'Mã đen được Xe đen bảo vệ. Hãy tìm nước ăn quân có lợi.',
   },
 
-  'u2l2.title': { en: 'The Horse', vi: 'Quân Mã' },
-  'u2l2.e1': {
-    en: 'The Horse (傌) moves one point straight, then one point diagonally outward: an L shape.',
-    vi: 'Mã (傌) đi thẳng một điểm rồi chéo ra ngoài một điểm, tạo thành hình chữ L (Mã đi chữ nhật).',
-  },
-  'u2l2.e2': { en: 'Tap every point the Horse can move to.', vi: 'Chạm vào mọi điểm Mã có thể đi tới.' },
-  'u2l2.e3': {
-    en: 'The first, straight step is the Horse’s “leg”. If any piece stands there, the Horse can’t go that way. Here your Soldier blocks two moves.',
-    vi: 'Bước đi thẳng đầu tiên là “chân Mã”. Nếu có quân đứng ở đó, Mã không đi được hướng ấy (bị cản chân). Ở đây Tốt của bạn cản hai nước.',
-  },
-  'u2l2.e4': {
-    en: 'Two legs are blocked. Tap every point the Horse can still reach.',
-    vi: 'Hai chân Mã bị cản. Chạm vào mọi điểm Mã vẫn đi tới được.',
-  },
-  'u2l2.e5': {
-    en: 'Win the biggest piece you can. Watch out for blocked legs!',
-    vi: 'Hãy ăn quân lớn nhất có thể. Cẩn thận chân Mã bị cản!',
-  },
 
   // ---------- Unit 3: Cannon and Soldier ----------
   'u3.title': { en: 'Cannon and Soldier', vi: 'Pháo và Tốt' },
@@ -772,7 +760,6 @@ export const messages = {
     vi: 'Pháo ăn quân bằng cách nhảy, và Tốt mạnh lên khi qua sông.',
   },
 
-  'u3l1.title': { en: 'The Cannon', vi: 'Quân Pháo' },
   'u3l1.e1': {
     en: 'When it is not capturing, the Cannon (炮) moves exactly like a Chariot: any distance in a straight line.',
     vi: 'Khi không ăn quân, Pháo (炮) đi giống hệt Xe: đi thẳng bao xa cũng được.',
@@ -795,68 +782,11 @@ export const messages = {
   },
   'u3l1.e6': { en: 'Checkmate in one move with your two Cannons.', vi: 'Chiếu bí trong một nước bằng hai quân Pháo.' },
 
-  'u3l2.title': { en: 'The Soldier', vi: 'Quân Tốt' },
-  'u3l2.e1': {
-    en: 'The Soldier (兵) moves one point forward. Before crossing the river, that is its only move.',
-    vi: 'Tốt (兵) đi tiến một điểm. Khi chưa qua sông, đó là nước đi duy nhất của nó.',
-  },
-  'u3l2.e2': {
-    en: 'Once across the river, the Soldier may also step left or right. It never moves backward.',
-    vi: 'Khi đã qua sông, Tốt được đi ngang sang trái hoặc phải. Tốt không bao giờ đi lùi.',
-  },
   'u3l2.e3': { en: 'Tap every point the Soldier can move to.', vi: 'Chạm vào mọi điểm Tốt có thể đi tới.' },
-  'u3l2.e4': {
-    en: 'Your Soldier can capture forward or sideways. Win the most valuable piece.',
-    vi: 'Tốt có thể ăn tiến hoặc ăn ngang. Hãy ăn quân giá trị nhất.',
-  },
-  'u3l2.e5': { en: 'Checkmate in one move.', vi: 'Chiếu bí trong một nước.' },
 
   // ---------- Unit 4: Check and checkmate ----------
-  'u4.title': { en: 'Check and checkmate', vi: 'Chiếu và chiếu bí' },
-  'u4.desc': {
-    en: 'Facing Generals, check, and how to win.',
-    vi: 'Lộ mặt Tướng, chiếu Tướng và cách giành chiến thắng.',
-  },
 
-  'u4l1.title': { en: 'Check', vi: 'Chiếu Tướng' },
-  'u4l1.e1': {
-    en: 'The two Generals may never face each other on the same line with nothing in between. Moving to the marked point would do that, so it isn’t allowed.',
-    vi: 'Hai Tướng không bao giờ được đối mặt trên cùng một đường dọc mà không có quân nào ở giữa (lộ mặt Tướng). Đi tới điểm được đánh dấu sẽ gây ra điều đó nên không được phép.',
-  },
-  'u4l1.e2': {
-    en: 'A piece standing alone between the Generals is pinned: if it moved away, the Generals would face each other. This Horse can’t move at all.',
-    vi: 'Quân duy nhất đứng giữa hai Tướng bị ghim: nếu nó đi ra, hai Tướng sẽ đối mặt. Quân Mã này không đi được nước nào.',
-  },
-  'u4l1.e3': {
-    en: 'Your General is in check: the black Chariot attacks it. You must deal with check at once. The dots show the escapes.',
-    vi: 'Tướng của bạn đang bị chiếu: Xe đen đang tấn công. Bạn phải xử lý ngay. Các chấm xanh là đường thoát.',
-  },
-  'u4l1.e4': { en: 'Give check with the Chariot.', vi: 'Dùng Xe chiếu Tướng.' },
-  'u4l1.e5': {
-    en: 'The black Horse gives check. Make any move that gets your General to safety.',
-    vi: 'Mã đen đang chiếu. Hãy đi một nước bất kỳ để Tướng được an toàn.',
-  },
-  'u4l1.e6': { en: 'You are in check. Capture the attacker!', vi: 'Bạn đang bị chiếu. Hãy ăn quân đang chiếu!' },
 
-  'u4l2.title': { en: 'Checkmate', vi: 'Chiếu bí' },
-  'u4l2.e1': {
-    en: 'Checkmate: the black General is in check and has no legal move to escape. Red wins!',
-    vi: 'Chiếu bí: Tướng đen bị chiếu và không còn nước nào để thoát. Bên Đỏ thắng!',
-  },
-  'u4l2.e2': {
-    en: 'Checkmate in one! Your General controls its whole line, so use it.',
-    vi: 'Chiếu bí trong một nước! Tướng của bạn khống chế cả đường dọc, hãy tận dụng điều đó.',
-  },
-  'u4l2.e3': { en: 'Checkmate in one with your two Chariots.', vi: 'Chiếu bí trong một nước bằng hai Xe.' },
-  'u4l2.e4': {
-    en: 'Checkmate in one with Horse and Cannon, a classic pattern.',
-    vi: 'Chiếu bí trong một nước bằng Mã và Pháo (thế Mã hậu Pháo).',
-  },
-  'u4l2.e5': {
-    en: 'In Xiangqi, a side with no legal moves loses, even when it is not in check. Black is to move here and is stuck, so Red wins.',
-    vi: 'Trong cờ tướng, bên hết nước đi sẽ thua, kể cả khi không bị chiếu. Ở đây đến lượt Đen nhưng không còn nước đi, nên bên Đỏ thắng.',
-  },
-  'u4l2.e6': { en: 'Checkmate in one with a Soldier.', vi: 'Chiếu bí trong một nước bằng quân Tốt.' },
 
   // ---------- Intermediate track ----------
   'u7.title': { en: 'Cannon mating patterns', vi: 'Sát cục bằng Pháo' },

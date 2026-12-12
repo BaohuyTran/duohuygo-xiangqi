@@ -79,6 +79,7 @@ const COMPLETED_KEY = 'progress.completedLessons.v1';
 const SOLVED_PUZZLES_KEY = 'progress.solvedPuzzles.v1';
 const LANGUAGE_KEY = 'settings.language.v1';
 const MUTED_KEY = 'settings.muted.v1';
+const MIGRATION_NOTICE_KEY = 'settings.migrationNoticeDismissed.v1';
 const GAMIFICATION_KEY = 'gamification.state.v1';
 export const LEARNING_RECORDS_KEY = 'learning.records.v1';
 export const LEARNING_RECORDS_BACKUP_KEY = 'learning.records.v1.backup';
@@ -139,6 +140,9 @@ export interface SettingsRepository {
   /** Sound effects off. Defaults to false (sound on). */
   muted(): boolean;
   setMuted(muted: boolean): void;
+  /** MU5: the one-time notice for returning learners (their retired lessons count as completed) was dismissed. Local only, never synced. */
+  migrationNoticeDismissed(): boolean;
+  dismissMigrationNotice(): void;
 }
 
 export function createSettingsRepository(store: KeyValueStore): SettingsRepository {
@@ -147,6 +151,8 @@ export function createSettingsRepository(store: KeyValueStore): SettingsReposito
     setLanguage: (lang) => store.set(LANGUAGE_KEY, lang),
     muted: () => store.get(MUTED_KEY) === '1',
     setMuted: (muted) => store.set(MUTED_KEY, muted ? '1' : '0'),
+    migrationNoticeDismissed: () => store.get(MIGRATION_NOTICE_KEY) === '1',
+    dismissMigrationNotice: () => store.set(MIGRATION_NOTICE_KEY, '1'),
   };
 }
 

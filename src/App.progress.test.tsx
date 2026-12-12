@@ -3,6 +3,7 @@
 import { cleanup, fireEvent, render, screen } from '@testing-library/react';
 import { afterEach, describe, expect, it, vi } from 'vitest';
 import App from './App';
+import { preRel1Units } from './content/retired-legacy';
 import { initialState } from './gamification';
 import { createLearningRepository, createMemoryStore, type KeyValueStore } from './storage';
 
@@ -45,7 +46,7 @@ describe('App and the learning records', () => {
       'progress.completedLessons.v1': JSON.stringify(['u1l1', 'u5l1']),
       'learning.records.v1': records,
     });
-    render(<App store={store} now={now} />);
+    render(<App store={store} course={preRel1Units} pools={[]} now={now} />);
     expect(screen.getByRole('button', { name: 'The board (completed)' })).toBeTruthy();
     // Only the gamification refresh (heart refill by time) writes on load, as before this change.
     expect(writes.filter((k) => k !== 'gamification.state.v1')).toEqual([]);
@@ -53,7 +54,7 @@ describe('App and the learning records', () => {
 
   it('stays usable with corrupt records (T12)', () => {
     const { store, writes } = spyStore({ 'learning.records.v1': '{broken', 'learning.attempts.v1': 'also broken' });
-    render(<App store={store} now={now} />);
+    render(<App store={store} course={preRel1Units} pools={[]} now={now} />);
     fireEvent.click(screen.getByRole('button', { name: 'The board (start)' }));
     expect(screen.getAllByRole('button', { name: 'Continue' }).length).toBeGreaterThan(0);
     expect(writes.filter((k) => k.startsWith('learning.'))).toEqual([]);
@@ -74,7 +75,7 @@ describe('App and the learning records', () => {
       'learning.attempts.v1': JSON.stringify([{ itemId: 'b05-c01', itemVersion: 1, mode: 'check', at, credit: 1 }]),
     });
     expect(createLearningRepository(store).attempts()).toHaveLength(1);
-    render(<App store={store} now={now} />);
+    render(<App store={store} course={preRel1Units} pools={[]} now={now} />);
     // Rendering refreshes hearts: compare gamification against the state after load, not the seed.
     const loaded = { ...untouched, 'gamification.state.v1': store.get('gamification.state.v1')! };
     vi.spyOn(window, 'confirm').mockReturnValue(true);
@@ -90,7 +91,7 @@ describe('App and the learning records', () => {
 
   it('Reset cancelled changes nothing', () => {
     const store = createMemoryStore({ 'progress.completedLessons.v1': JSON.stringify(['u1l1']), 'learning.records.v1': records });
-    render(<App store={store} now={now} />);
+    render(<App store={store} course={preRel1Units} pools={[]} now={now} />);
     vi.spyOn(window, 'confirm').mockReturnValue(false);
     fireEvent.click(screen.getByRole('button', { name: 'Reset progress' }));
     expect(store.get('learning.records.v1')).toBe(records);
@@ -99,7 +100,7 @@ describe('App and the learning records', () => {
 
   it('completing a (still live) legacy lesson writes the v1 list only, never the learning records (T18 counterpart)', () => {
     const { store, writes } = spyStore();
-    render(<App store={store} now={now} />);
+    render(<App store={store} course={preRel1Units} pools={[]} now={now} />);
     const press = (name: string | RegExp) => fireEvent.click(screen.getByRole('button', { name }));
     press('The board (start)');
     press('Continue');

@@ -27,16 +27,24 @@ import {
 } from './release';
 import { b09CheckPool } from '../assessment/test-fixtures';
 import { allPools, isServable, poolLevel, servablePools } from './pools';
+import { retiredLegacyUnits } from './retired-legacy';
 import { contentHash } from './reviews/hash';
 import { isApproved, matchingRecord, releaseGateProblems, reviewFileProblems, type ReviewRecord } from './reviews/gate';
 import { reviewFiles, reviewRecords } from './reviews/index';
 import type { AssessmentItem, AssessmentPool, ContentStatus, Exercise, Track, Unit } from './types';
 import { isNewCourseUnit } from './validate';
 
-const legacy = { map: LEGACY_MAP, version: LEGACY_MAP_VERSION };
+/** LEGACY_MAP of the shipped content (REL-1: version 2). */
+const shipped = { map: LEGACY_MAP, version: LEGACY_MAP_VERSION };
+/** LEGACY_MAP of the pre-release states REL-0 / REL-P (version 1: the orphans only); the state fixtures below model those. */
+const legacy = { map: expectedLegacyMap(RELEASE_STATES['REL-P']), version: 1 };
 const ids = (list: readonly Unit[]) => list.map((u) => u.id);
-/** The 36 live legacy lessons' units. REL-P (S2.14) also loads the pilot unit b09; the state fixtures start from these. */
-const legacyUnits = allUnits.filter((u) => !isNewCourseUnitId(u.id));
+/**
+ * The 36 legacy lessons' units as they were before REL-1 (u1–u4 from their frozen test copies, retired in S3.4.c); the
+ * state fixtures start from these. The shipped content has only the 27 live ones (`liveUnits`).
+ */
+const liveUnits = allUnits.filter((u) => !isNewCourseUnitId(u.id));
+const legacyUnits = [...retiredLegacyUnits, ...liveUnits];
 
 // ---------- Fixtures: new-course units (the shipped pilot b09 is a REL-P unit; these model other states) ----------
 
@@ -133,13 +141,13 @@ describe('unit order', () => {
   it('orders units by track rank, then file name; the pilot b09 lands inside the basics block', () => {
     // Pilots b09 (S2.14), i08 (S2.15), a03 (S2.16) and a07 (S2.17) land at the end of their track's block (file names sort after the legacy NN-…).
     // b01–b10 (all `reviewed`, in the preview) sort in the basics block.
-    expect(ids(allUnits)).toEqual(['u1', 'u2', 'u3', 'u4', 'b01', 'b02', 'b03', 'b04', 'b05', 'b06', 'b07', 'b08', 'b09', 'b10', 'u7', 'u8', 'u9', 'u10', 'i08', 'u11', 'u12', 'a03', 'a07', 'u13', 'u14', 'u15']);
+    expect(ids(allUnits)).toEqual(['b01', 'b02', 'b03', 'b04', 'b05', 'b06', 'b07', 'b08', 'b09', 'b10', 'u7', 'u8', 'u9', 'u10', 'i08', 'u11', 'u12', 'a03', 'a07', 'u13', 'u14', 'u15']);
     expect(trackOrderProblems(allUnits)).toEqual([]);
     expect([...new Set(allUnits.map(trackOf))]).toEqual(TRACK_ORDER);
   });
 
   it('keeps every track contiguous whatever the file names (a re-tracked unit joins its new track)', () => {
-    const at = (id: string, track: Track): Unit => ({ ...allUnits.find((u) => u.id === id)!, track });
+    const at = (id: string, track: Track): Unit => ({ ...legacyUnits.find((u) => u.id === id)!, track });
     const ordered = orderUnits({
       './lessons/09-tactics.json': at('u9', 'intermediate'),
       './lessons/10-combinations.json': at('u10', 'advanced'),
@@ -154,9 +162,10 @@ describe('unit order', () => {
     expect(trackRank(undefined)).toBe(0);
   });
 
-  it('shows today exactly the legacy units, unchanged (default build): the pilot is preview-only in REL-P', () => {
-    expect(units).toEqual(legacyUnits);
-    expect(coursePath(allUnits, { preview: false, state: RELEASE_STATES['REL-P'] })).toEqual(legacyUnits);
+  it('shows today the published Basic units and the live legacy units (default build, REL-1); the pilots are preview-only', () => {
+    expect(units).toEqual(allUnits.filter((u) => !isNewCourseUnitId(u.id) || trackOf(u) === 'basics'));
+    expect(ids(units)).toEqual(['b01', 'b02', 'b03', 'b04', 'b05', 'b06', 'b07', 'b08', 'b09', 'b10', 'u7', 'u8', 'u9', 'u10', 'u11', 'u12', 'u13', 'u14', 'u15']);
+    expect(coursePath(allUnits, { preview: false, state: RELEASE_STATES['REL-P'] })).toEqual(liveUnits);
     expect(coursePath(legacyUnits, { preview: false, state: RELEASE_STATES['REL-0'] })).toEqual(legacyUnits);
   });
 
@@ -209,13 +218,14 @@ describe('release states', () => {
 // ---------- T1 (05 §8.10) ----------
 
 describe('T1: content matches exactly one release state', () => {
-  it('today: REL-P (pilots b09, i08, a03, a07 and the S3.1–S3.3 units b01–b10 loaded, nothing published) and nothing else, and it is CURRENT_RELEASE', () => {
-    expect(releaseProblems(allUnits, RELEASE_STATES['REL-P'], legacy)).toEqual([]);
-    expect(matchingStates(allUnits, legacy)).toEqual([CURRENT_RELEASE]);
-    expect(CURRENT_RELEASE).toBe('REL-P');
-    expect(releaseProblems(allUnits, RELEASE_STATES['REL-0'], legacy).join('\n')).toMatch(/no new-course unit may be loaded \(found b01, b02, b03, b04, b05, b06, b07, b08, b09, b10, i08, a03, a07\)/);
-    // Without the pilot the legacy content is exactly REL-0 (the state before S2.14).
+  it('today: REL-1 (Basic b01–b10 published, u1–u4 retired, LEGACY_MAP version 2; pilots i08, a03, a07 loaded) and nothing else, and it is CURRENT_RELEASE', () => {
+    expect(releaseProblems(allUnits, RELEASE_STATES['REL-1'], shipped)).toEqual([]);
+    expect(matchingStates(allUnits, shipped)).toEqual([CURRENT_RELEASE]);
+    expect(CURRENT_RELEASE).toBe('REL-1');
+    expect(releaseProblems(allUnits, RELEASE_STATES['REL-0'], shipped).join('\n')).toMatch(/no new-course unit may be loaded \(found b01, b02, b03, b04, b05, b06, b07, b08, b09, b10, i08, a03, a07\)/);
+    // The legacy content before REL-1 (u1–u4 live, no new-course unit, map version 1) is exactly REL-0.
     expect(matchingStates(legacyUnits, legacy)).toEqual(['REL-0']);
+    expect(matchingStates(liveUnits, shipped)).toEqual([]);
   });
 
   it('REL-P fixture: pilot units loaded, none published; legacy path unchanged', () => {
@@ -228,10 +238,10 @@ describe('T1: content matches exactly one release state', () => {
 
   it('REL-P fixture fails for a wrong LEGACY_MAP, a missing or re-tracked legacy lesson', () => {
     const state = RELEASE_STATES['REL-P'];
-    expect(releaseProblems(pilotUnits, state, { map: { ...LEGACY_MAP, u7l1: ['i05l1'] }, version: 1 }).join('\n')).toMatch(
+    expect(releaseProblems(pilotUnits, state, { map: { ...legacy.map, u7l1: ['i05l1'] }, version: 1 }).join('\n')).toMatch(
       /LEGACY_MAP must be[\s\S]*live legacy lesson u7l1 is in LEGACY_MAP[\s\S]*i05l1 \(from u7l1\) is not in a published level/,
     );
-    expect(releaseProblems(pilotUnits, state, { map: LEGACY_MAP, version: 2 }).join('\n')).toMatch(/LEGACY_MAP_VERSION must be 1/);
+    expect(releaseProblems(pilotUnits, state, { map: legacy.map, version: 2 }).join('\n')).toMatch(/LEGACY_MAP_VERSION must be 1/);
     const withoutU9 = orderUnits(files(pilot, ['u9']));
     expect(releaseProblems(withoutU9, state, legacy).join('\n')).toMatch(/live legacy lesson u9l1 is missing/);
     const retracked = pilotUnits.map((u) => (u.id === 'u10' ? { ...u, track: 'advanced' as Track } : u));
@@ -542,10 +552,10 @@ describe('course preview', () => {
   it('is off by default', async () => {
     const content = await import('./index');
     expect(content.COURSE_PREVIEW).toBe(false);
-    expect(content.units).toEqual(content.allUnits.filter((u) => !isNewCourseUnitId(u.id)));
+    expect(content.units).toEqual(content.allUnits.filter((u) => !isNewCourseUnitId(u.id) || trackOf(u) === 'basics'));
   });
 
-  it('VITE_COURSE_PREVIEW=1 shows the new-course path instead of the legacy path (the reviewed b09 pilot)', async () => {
+  it('VITE_COURSE_PREVIEW=1 shows the new-course path instead of the legacy path (Basic published, the reviewed pilots)', async () => {
     vi.stubEnv('VITE_COURSE_PREVIEW', '1');
     vi.resetModules();
     const content = await import('./index');
@@ -554,6 +564,7 @@ describe('course preview', () => {
     // b10 (S3.3.c) joined the preview when reviewed.
     expect(content.units.map((u) => u.id)).toEqual(['b01', 'b02', 'b03', 'b04', 'b05', 'b06', 'b07', 'b08', 'b09', 'b10', 'i08', 'a03', 'a07']);
     expect(content.findLesson('u1l1')).toBeUndefined();
+    expect(content.findLesson('u7l1')).toBeUndefined(); // legacy lessons are hidden in the preview
   });
 
   it('is never set for the deployed build', () => {

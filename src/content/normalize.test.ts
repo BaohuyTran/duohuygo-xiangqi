@@ -3,8 +3,13 @@ import { parseFen, positionFromPieces, toFen } from '../engine';
 import { positionOf } from '../lessons/answers';
 import { puzzles } from '../puzzles/catalog';
 import { startPosition } from '../puzzles/logic';
-import { allUnits, units } from './index';
+import { allUnits } from './index';
+import { retiredLegacyUnits } from './retired-legacy';
 import { duplicateGroups, mirrorFiles, normalKey, swapColours, variants } from './normalize';
+
+// The legacy Basic units u1–u4 were retired in REL-1 (S3.4.c); the corpus checks below still cover their frozen copies.
+const shippedLegacy = [...retiredLegacyUnits, ...allUnits.filter((u) => /^u\d+$/.test(u.id))];
+const everyUnit = [...retiredLegacyUnits, ...allUnits];
 
 // A lopsided position so every transformation gives a different placement.
 const base = positionFromPieces({ e0: 'K', a0: 'R', c3: 'P', h2: 'C', d9: 'k', b7: 'n', g6: 'p' });
@@ -49,7 +54,7 @@ describe('normalize', () => {
   // showing the position of the item after it; no lesson position equals a puzzle.
   it('reproduces the 7 duplicate groups of the shipped lessons and puzzles', () => {
     const entries = [
-      ...units.flatMap((u) => u.lessons.flatMap((l) => l.exercises.map((e, i) => ({ ref: `${l.id}#${i}`, position: positionOf(e) })))),
+      ...shippedLegacy.flatMap((u) => u.lessons.flatMap((l) => l.exercises.map((e, i) => ({ ref: `${l.id}#${i}`, position: positionOf(e) })))),
       ...puzzles.map((p) => ({ ref: p.id, position: startPosition(p) })),
     ];
     expect(entries).toHaveLength(255);
@@ -69,7 +74,7 @@ describe('normalize', () => {
   // which the legacy learn cards u1l1#0/#1 also show. The lesson positions themselves are all distinct.
   it('new-course positions duplicate nothing except the initial position (b09-g1, i08-g1, the b01 setup cards) and reused legacy items', () => {
     const entries = [
-      ...allUnits.flatMap((u) => u.lessons.flatMap((l) => l.exercises.map((e, i) => ({ ref: e.id ?? `${l.id}#${i}`, position: positionOf(e) })))),
+      ...everyUnit.flatMap((u) => u.lessons.flatMap((l) => l.exercises.map((e, i) => ({ ref: e.id ?? `${l.id}#${i}`, position: positionOf(e) })))),
       ...puzzles.map((p) => ({ ref: p.id, position: startPosition(p) })),
     ];
     // 264 + the 8 items of the i08 pilot (S2.15).
@@ -99,7 +104,7 @@ describe('normalize', () => {
     // 12 + 1 legacy positions unchanged
     // (05 §4): each is a pair of the legacy item and the new item whose `source.legacyRef` names it, and nothing else
     // (T2: the reused position is the legacy one).
-    const legacyRefs = new Map(allUnits.flatMap((u) => u.lessons.flatMap((l) => l.exercises)).filter((e) => e.id && e.source?.legacyRef).map((e) => [e.id!, e.source!.legacyRef!]));
+    const legacyRefs = new Map(everyUnit.flatMap((u) => u.lessons.flatMap((l) => l.exercises)).filter((e) => e.id && e.source?.legacyRef).map((e) => [e.id!, e.source!.legacyRef!]));
     const groups = duplicateGroups(entries).filter((g) => g.some(isNew));
     const reusePair = (g: string[]) => g.length === 2 && /^b0[2-6]/.test(g[1]) && legacyRefs.get(g[1]) === g[0];
     expect(groups.filter(reusePair).map((g) => g[1]).sort()).toEqual([

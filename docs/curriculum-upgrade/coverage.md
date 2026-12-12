@@ -268,7 +268,7 @@ loss (Red's sixth move, the Cannon b4-b7, taken by Black's Cannon); the turning-
 
 ### Placement pools (S3.4.a)
 
-`pb` (`src/content/assessment/pb.json`, 60 items, `verified` until the independent review, not served yet) and `pb-g`
+`pb` (`src/content/assessment/pb.json`, 60 items, `published` in REL-1) and `pb-g`
 (`pb-g.json`, 2 tasks). Owner decision O1 (D17): ≥ 6 items per unit, so exactly 6 per unit here. Positions are original:
 seeded random sparse positions (b02–b07, b05 mates), seeded plausible openings (b01 notation, b08 "safe and useful",
 b09, b10 development) and positions from the seeded self-play games already used for b10 (b08 threats, b08 / b10
@@ -316,7 +316,7 @@ for both (scores 90–100), N1 fails 20/20 and 19/19, N2 fails 18/19 and 20/20 (
 
 ### Level exam xb (S3.4.b)
 
-`xb` (`src/content/assessment/xb.json`, exam pool, 5 tasks, `verified` until the independent review, not served yet). The
+`xb` (`src/content/assessment/xb.json`, exam pool, 5 tasks, `published` in REL-1). The
 active regime is `fallback` (`PARTNER_REGIME`, D16), so the slots are those of 03 §5.2 F3 (`EXAM_SLOTS_UNDER_F.basics`);
 each slot holds exactly its `count` tasks, so every attempt plays the same five (a retake sees the same tasks: the pool has
 no spare and all are exposed after the first attempt; DECISIONS D18). `src/content/pilot-xb.test.ts` pins the slots, colours, rubrics,

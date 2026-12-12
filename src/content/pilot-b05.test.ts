@@ -9,6 +9,7 @@ import { assembleCheckForm } from '../assessment/checks';
 import { positionOf } from '../lessons/answers';
 import { isAccepted, moveKey } from '../lessons/decision';
 import { syncSafety } from '../lessons/decision-table';
+import { retiredLegacyUnits } from './retired-legacy';
 import { allUnits } from './index';
 import { nearDuplicate } from './near-duplicate';
 import { normalKey, swapColours } from './normalize';
@@ -17,7 +18,7 @@ import { unitItems } from './release';
 import type { AssessmentItem, ChoiceExercise, DecisionExercise, Exercise, MoveExercise, Unit } from './types';
 
 const b05 = allUnits.find((u) => u.id === 'b05') as Unit;
-const legacyUnits = allUnits.filter((u) => /^u\d+$/.test(u.id));
+const legacyUnits = [...retiredLegacyUnits, ...allUnits.filter((u) => /^u\d+$/.test(u.id))];
 const items = b05.lessons.flatMap((l) => l.exercises);
 const practice = items.filter((e) => e.type !== 'learn');
 const check = poolFiles['b05-check'].items as AssessmentItem[];
@@ -49,7 +50,7 @@ describe('unit b05 (S3.2.a)', () => {
       expect(lesson.exercises.slice(first).every((e) => e.type !== 'learn'), lesson.id).toBe(true);
     }
     expect(practice.every((e) => (e.strand === 'RS' || e.strand === 'DE') && e.critical === false)).toBe(true);
-    expect(unitItems(b05).every(({ item }) => item.status === 'reviewed')).toBe(true);
+    expect(unitItems(b05).every(({ item }) => item.status === 'published')).toBe(true);
   });
 
   it('both colours: 6 of 18 practice items as Black, including the TR escape', () => {
@@ -188,7 +189,7 @@ describe('b05 check pool (03 §4.1–§4.3)', () => {
     expect(check).toHaveLength(16);
     expect(poolFiles['b05-check']).toMatchObject({ id: 'b05-check', kind: 'check', unit: 'b05', primaryStrand: 'RS' });
     expect(['b05l1', 'b05l2', 'b05l3'].map((l) => check.filter((i) => i.objective === l).length)).toEqual([5, 5, 6]);
-    expect(check.every((i) => i.unit === 'b05' && i.assist === 'G0' && i.status === 'reviewed')).toBe(true);
+    expect(check.every((i) => i.unit === 'b05' && i.assist === 'G0' && i.status === 'published')).toBe(true);
     expect(check.filter((i) => i.side === 'black')).toHaveLength(7);
     for (const i of check as (AssessmentItem & { hints?: unknown; highlight?: unknown; from?: unknown })[]) {
       expect(i.hints, i.id).toBeUndefined();

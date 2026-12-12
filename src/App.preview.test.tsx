@@ -37,7 +37,7 @@ describe('App in the course preview', () => {
 
   it('shows the new-course path only, with the first lesson of each level open', () => {
     expect(course).toHaveLength(2);
-    render(<App store={createMemoryStore()} course={course} />);
+    render(<App store={createMemoryStore()} course={course} pools={[]} />);
     expect(screen.getByRole('button', { name: 'The board (start)' })).toHaveProperty('disabled', false);
     expect(screen.getByRole('button', { name: 'The General (locked)' })).toBeTruthy();
     expect(screen.getByRole('button', { name: 'Advisor and Elephant (start)' })).toHaveProperty('disabled', false);
@@ -48,7 +48,7 @@ describe('App in the course preview', () => {
   it('records a new-course completion in the learning records, never in the v1 list (T18)', () => {
     const store = createMemoryStore();
     const now = () => new Date('2026-11-05T10:00:00.000Z');
-    render(<App store={store} course={course} now={now} />);
+    render(<App store={store} course={course} pools={[]} now={now} />);
     press('The board (start)');
     press('Continue');
     press('Continue'); // completion screen
@@ -62,7 +62,7 @@ describe('App in the course preview', () => {
 
     // A fresh app on the same store reads the completion back from the records.
     cleanup();
-    render(<App store={store} course={course} now={now} />);
+    render(<App store={store} course={course} pools={[]} now={now} />);
     expect(screen.getByRole('button', { name: 'The board (completed)' })).toBeTruthy();
   });
 
@@ -97,7 +97,7 @@ describe('App in the course preview', () => {
       },
     ];
     const store = createMemoryStore();
-    render(<App store={store} course={jumpCourse} now={() => new Date('2026-11-06T08:00:00.000Z')} />);
+    render(<App store={store} course={jumpCourse} pools={[]} gatedLevels={new Set()} now={() => new Date('2026-11-06T08:00:00.000Z')} />);
 
     press('Advisor and Elephant (locked)');
     expect(screen.getByRole('dialog').textContent).toMatch(/Lessons skipped: 2/);

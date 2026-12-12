@@ -10,6 +10,7 @@ import { messages } from '../i18n/messages';
 import { positionOf, expectedSelection } from '../lessons/answers';
 import { isAccepted, moveKey, parseMoveKey } from '../lessons/decision';
 import { formatMove, sideFileNumber } from '../notation/format';
+import { retiredLegacyUnits } from './retired-legacy';
 import { allUnits } from './index';
 import { normalKey, swapColours } from './normalize';
 import { poolFiles } from './pools';
@@ -17,7 +18,7 @@ import { unitItems } from './release';
 import type { AssessmentItem, ChoiceExercise, DecisionExercise, Exercise, MoveExercise, SelectSquaresExercise, Unit } from './types';
 
 const b01 = allUnits.find((u) => u.id === 'b01') as Unit;
-const u1 = allUnits.find((u) => u.id === 'u1') as Unit;
+const u1 = retiredLegacyUnits.find((u) => u.id === 'u1') as Unit;
 const items = b01.lessons.flatMap((l) => l.exercises);
 const practice = items.filter((e) => e.type !== 'learn');
 const check = poolFiles['b01-check'].items as AssessmentItem[];
@@ -59,8 +60,8 @@ describe('unit b01 (S3.1.a)', () => {
       expect(lesson.exercises.slice(firstPractice).every((e) => e.type !== 'learn'), lesson.id).toBe(true);
     }
     expect(practice.every((e) => e.strand === 'RS' && e.critical === false)).toBe(true);
-    // Reviewed: every item is `reviewed` with an approving record in reviews/b01.json (preview only).
-    expect(unitItems(b01).every(({ item }) => item.status === 'reviewed')).toBe(true);
+    // Published (REL-1): every item is `published` with an approving record in reviews/b01.json.
+    expect(unitItems(b01).every(({ item }) => item.status === 'published')).toBe(true);
   });
 
   it('both colours: the setup, palace, game-end and notation tasks are also played as Black (9 of 21 practice items)', () => {
@@ -208,7 +209,7 @@ describe('b01 check pool (03 §4.1–§4.3)', () => {
     expect(check).toHaveLength(16);
     expect(poolFiles['b01-check']).toMatchObject({ id: 'b01-check', kind: 'check', unit: 'b01', primaryStrand: 'RS' });
     for (const lesson of ['b01l1', 'b01l2', 'b01l3', 'b01l4']) expect(check.filter((i) => i.objective === lesson), lesson).toHaveLength(4);
-    expect(check.every((i) => i.unit === 'b01' && i.strand === 'RS' && i.assist === 'G0' && i.status === 'reviewed')).toBe(true);
+    expect(check.every((i) => i.unit === 'b01' && i.strand === 'RS' && i.assist === 'G0' && i.status === 'published')).toBe(true);
     expect(check.filter((i) => i.side === 'black').length * 3).toBeGreaterThanOrEqual(check.length);
     for (const i of check as (AssessmentItem & { hints?: unknown; highlight?: unknown })[]) {
       expect(i.hints, i.id).toBeUndefined();
