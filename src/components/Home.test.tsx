@@ -43,7 +43,7 @@ describe('Home migration notice (MU5)', () => {
     const onDismiss = vi.fn();
     renderHome({ migrationNotice: true, onDismissMigrationNotice: onDismiss });
     const notice = screen.getByTestId('migration-notice');
-    expect(notice.textContent).toContain('Your earlier lessons count as completed. Take the unit check to show mastery.');
+    expect(notice.textContent).toContain('The Basics course is new. Lessons you finished before still count as completed, but new lessons in between must be done in order, or you can test out of them. Take a unit check to show mastery.');
     const button = screen.getByRole('button', { name: 'Got it' });
     expect(button.className).toContain('min-h-11');
     fireEvent.click(button);

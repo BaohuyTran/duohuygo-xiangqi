@@ -354,6 +354,10 @@ Procedure: [DRIVER.md](./DRIVER.md) · Work items: [BACKLOG.md](./BACKLOG.md) ·
   631 KB of it is the four pilots' and pools' JSON (complete move tables), bundled although the default path does not
   show it. Step 3 multiplies new-course content, so lazy loading of new-course units / pools per level must land before
   REL-1 (follow-up for S3.3a / S3.4 owners).
+- **REL-1 unlocking (S3.4.c):** REL-1 keeps 05 §3 "Unlocking does not jump". A migrated learner keeps every mapped
+  Basic lesson completed, but a lesson that was open before (e.g. `u2l1` → `b03l1`) can sit behind new Basic lessons
+  (`b01l2`–`b01l4`, `b02l2`) until they are completed or the J2 test-out is passed; the MU5 notice says so. This is the
+  documented exception to the backlog's "nothing locks that was open" (tested in `src/App.rel1.test.tsx`).
 - **T15 run on a local Supabase (2026-12-12):** `supabase start` (CLI 2.122.1, Docker, both migrations applied) in a
   scratch project; the app's `createSupabaseBackend` as the new build, the pre-S2.11 `select('data')` /
   `upsert({ user_id, data }, { onConflict: 'user_id' })` calls as the old build. Step 1 PASS (`data_v2` nullable, no

@@ -205,9 +205,86 @@ export const messages = {
     en: 'Two eyes are blocked. Tap every point the Elephant can still reach.',
     vi: 'Hai mắt Tượng bị cản. Chạm vào mọi điểm Tượng vẫn đi tới được.',
   },
+  // Retired legacy units u1–u4 (REL-1): kept only for the frozen test fixtures src/content/retired-legacy/.
+  'u2l2.e1': {
+    en: 'The Horse (傌) moves one point straight, then one point diagonally outward: an L shape.',
+    vi: 'Mã (傌) đi thẳng một điểm rồi chéo ra ngoài một điểm, tạo thành hình chữ L (Mã đi chữ nhật).',
+  },
+  'u2l2.e2': { en: 'Tap every point the Horse can move to.', vi: 'Chạm vào mọi điểm Mã có thể đi tới.' },
+  'u2l2.e3': {
+    en: 'The first, straight step is the Horse’s “leg”. If any piece stands there, the Horse can’t go that way. Here your Soldier blocks two moves.',
+    vi: 'Bước đi thẳng đầu tiên là “chân Mã”. Nếu có quân đứng ở đó, Mã không đi được hướng ấy (bị cản chân). Ở đây Tốt của bạn cản hai nước.',
+  },
+  'u2l2.e4': {
+    en: 'Two legs are blocked. Tap every point the Horse can still reach.',
+    vi: 'Hai chân Mã bị cản. Chạm vào mọi điểm Mã vẫn đi tới được.',
+  },
+  'u2l2.e5': {
+    en: 'Win the biggest piece you can. Watch out for blocked legs!',
+    vi: 'Hãy ăn quân lớn nhất có thể. Cẩn thận chân Mã bị cản!',
+  },
+  'u2l2.title': { en: 'The Horse', vi: 'Quân Mã' },
+  'u3l1.title': { en: 'The Cannon', vi: 'Quân Pháo' },
+  'u3l2.e1': {
+    en: 'The Soldier (兵) moves one point forward. Before crossing the river, that is its only move.',
+    vi: 'Tốt (兵) đi tiến một điểm. Khi chưa qua sông, đó là nước đi duy nhất của nó.',
+  },
+  'u3l2.e2': {
+    en: 'Once across the river, the Soldier may also step left or right. It never moves backward.',
+    vi: 'Khi đã qua sông, Tốt được đi ngang sang trái hoặc phải. Tốt không bao giờ đi lùi.',
+  },
+  'u3l2.e4': {
+    en: 'Your Soldier can capture forward or sideways. Win the most valuable piece.',
+    vi: 'Tốt có thể ăn tiến hoặc ăn ngang. Hãy ăn quân giá trị nhất.',
+  },
+  'u3l2.e5': { en: 'Checkmate in one move.', vi: 'Chiếu bí trong một nước.' },
+  'u3l2.title': { en: 'The Soldier', vi: 'Quân Tốt' },
+  'u4.desc': {
+    en: 'Facing Generals, check, and how to win.',
+    vi: 'Lộ mặt Tướng, chiếu Tướng và cách giành chiến thắng.',
+  },
+  'u4.title': { en: 'Check and checkmate', vi: 'Chiếu và chiếu bí' },
+  'u4l1.e1': {
+    en: 'The two Generals may never face each other on the same line with nothing in between. Moving to the marked point would do that, so it isn’t allowed.',
+    vi: 'Hai Tướng không bao giờ được đối mặt trên cùng một đường dọc mà không có quân nào ở giữa (lộ mặt Tướng). Đi tới điểm được đánh dấu sẽ gây ra điều đó nên không được phép.',
+  },
+  'u4l1.e2': {
+    en: 'A piece standing alone between the Generals is pinned: if it moved away, the Generals would face each other. This Horse can’t move at all.',
+    vi: 'Quân duy nhất đứng giữa hai Tướng bị ghim: nếu nó đi ra, hai Tướng sẽ đối mặt. Quân Mã này không đi được nước nào.',
+  },
+  'u4l1.e3': {
+    en: 'Your General is in check: the black Chariot attacks it. You must deal with check at once. The dots show the escapes.',
+    vi: 'Tướng của bạn đang bị chiếu: Xe đen đang tấn công. Bạn phải xử lý ngay. Các chấm xanh là đường thoát.',
+  },
+  'u4l1.e4': { en: 'Give check with the Chariot.', vi: 'Dùng Xe chiếu Tướng.' },
+  'u4l1.e5': {
+    en: 'The black Horse gives check. Make any move that gets your General to safety.',
+    vi: 'Mã đen đang chiếu. Hãy đi một nước bất kỳ để Tướng được an toàn.',
+  },
+  'u4l1.e6': { en: 'You are in check. Capture the attacker!', vi: 'Bạn đang bị chiếu. Hãy ăn quân đang chiếu!' },
+  'u4l1.title': { en: 'Check', vi: 'Chiếu Tướng' },
+  'u4l2.e1': {
+    en: 'Checkmate: the black General is in check and has no legal move to escape. Red wins!',
+    vi: 'Chiếu bí: Tướng đen bị chiếu và không còn nước nào để thoát. Bên Đỏ thắng!',
+  },
+  'u4l2.e2': {
+    en: 'Checkmate in one! Your General controls its whole line, so use it.',
+    vi: 'Chiếu bí trong một nước! Tướng của bạn khống chế cả đường dọc, hãy tận dụng điều đó.',
+  },
+  'u4l2.e3': { en: 'Checkmate in one with your two Chariots.', vi: 'Chiếu bí trong một nước bằng hai Xe.' },
+  'u4l2.e4': {
+    en: 'Checkmate in one with Horse and Cannon, a classic pattern.',
+    vi: 'Chiếu bí trong một nước bằng Mã và Pháo (thế Mã hậu Pháo).',
+  },
+  'u4l2.e5': {
+    en: 'In Xiangqi, a side with no legal moves loses, even when it is not in check. Black is to move here and is stuck, so Red wins.',
+    vi: 'Trong cờ tướng, bên hết nước đi sẽ thua, kể cả khi không bị chiếu. Ở đây đến lượt Đen nhưng không còn nước đi, nên bên Đỏ thắng.',
+  },
+  'u4l2.e6': { en: 'Checkmate in one with a Soldier.', vi: 'Chiếu bí trong một nước bằng quân Tốt.' },
+  'u4l2.title': { en: 'Checkmate', vi: 'Chiếu bí' },
   'migration.notice': {
-    en: 'Your earlier lessons count as completed. Take the unit check to show mastery.',
-    vi: 'Các bài học trước đây của bạn được tính là đã hoàn thành. Hãy làm bài kiểm tra chương để chứng tỏ bạn đã thành thạo.',
+    en: 'The Basics course is new. Lessons you finished before still count as completed, but new lessons in between must be done in order, or you can test out of them. Take a unit check to show mastery.',
+    vi: 'Khóa Cơ bản đã được làm mới. Các bài bạn đã học trước đây vẫn được tính là đã hoàn thành, nhưng các bài mới xen giữa phải học lần lượt, hoặc bạn có thể làm bài kiểm tra để bỏ qua. Hãy làm bài kiểm tra chương để chứng tỏ bạn đã thành thạo.',
   },
   'migration.dismiss': { en: 'Got it', vi: 'Đã hiểu' },
   'warmup.title': { en: 'Welcome back!', vi: 'Chào mừng bạn trở lại!' },

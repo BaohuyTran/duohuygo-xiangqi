@@ -70,7 +70,7 @@ describe('REL-1 migrated learner (05 P3, T16, MU5)', () => {
     expect(screen.getByTestId('unit-mastery-b05').textContent).toBe('Mastery: not assessed yet');
     expect(createLearningRepository(store).records().mastered).toEqual({});
     expect(createLearningRepository(store).records().completed).toEqual({}); // derived at read time, never stored
-    expect(screen.getByTestId('migration-notice').textContent).toContain('Your earlier lessons count as completed. Take the unit check to show mastery.');
+    expect(screen.getByTestId('migration-notice').textContent).toContain('The Basics course is new. Lessons you finished before still count as completed, but new lessons in between must be done in order, or you can test out of them. Take a unit check to show mastery.');
     expect(JSON.stringify(createMemoryStoreDump(store))).toBe(before);
   });
 
