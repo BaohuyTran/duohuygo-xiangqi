@@ -5,8 +5,8 @@ Procedure: [DRIVER.md](./DRIVER.md) · Work items: [BACKLOG.md](./BACKLOG.md) ·
 ## Current position
 
 - **Step:** 3 — Curriculum production (step 2 gate passed 2026-11-12; merged into `main`)
-- **Active items:** S3.4 REL-1 through the autonomous pipeline (docs/AUTONOMY.md): S3.4.a `pb` / `pb-g` merged and deployed; S3.4.b `xb` merged; S3.4.c (release flip to **REL-1**: Basic published, legacy Basic u1–u4 retired, LEGACY_MAP v2, MU5 notice) in the working tree
-- **Branch:** `claude/pensive-albattani-i4h0ji` (base `main` @ `f20ea5b`); not merged, not deployed.
+- **Active items:** S3.5 Intermediate A (i01–i04), one unit per PR. REL-1 is live (S3.4.c merged as 1f32550 and deployed). S3.5.a `i01` reviewed, in the PR.
+- **Branch:** `claude/pensive-albattani-i4h0ji` (base `main` @ `1f32550`).
 
 ## Agent ownership
 
@@ -72,6 +72,9 @@ Procedure: [DRIVER.md](./DRIVER.md) · Work items: [BACKLOG.md](./BACKLOG.md) ·
   placement not covered by 07 §4.1 — two unpromoted Black Soldiers on file a in `u13l2#4` — rule
   "one own Soldier per file before the river" proposed (decision D5).
 
+- 2026-12-13 — **S3.5.a**: unit `i01` (piece activity; 3 lessons, 16 practice items, plan task `i01-g1`) + check pool
+  `i01-check` (16 items, two 8-item forms); `reviewed`, records `reviews/i01.json` (content review attempt 3 APPROVE).
+  `i01-g1` passes §5.7 at 20 seeds. Pool rule: no guard-passing non-accepted move gains ≥ 1 over the best accepted one at 6 plies.
 - 2026-12-11 — **S3.4.b**: Basic level exam pool `xb` (`src/content/assessment/xb.json`, 5 tasks: one full game per
   colour, two Black hold tasks, one Black R7 review; `reviewed`, records `reviews/xb.json`; content review attempt 2
   APPROVE). All four play tasks pass §5.7 at 20 seeds. Fixed pool recorded as DECISIONS D18; review-record ids of exam

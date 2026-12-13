@@ -12,7 +12,7 @@
           "type": "learn",
           "id": "i01l1-01",
           "version": 1,
-          "status": "verified",
+          "status": "reviewed",
           "source": {
             "kind": "generated",
             "generator": "i01-selfplay",
@@ -30,7 +30,7 @@
           "type": "select-squares",
           "id": "i01l1-02",
           "version": 1,
-          "status": "verified",
+          "status": "reviewed",
           "source": {
             "kind": "generated",
             "generator": "i01-selfplay",
@@ -55,7 +55,7 @@
           "type": "select-squares",
           "id": "i01l1-03",
           "version": 1,
-          "status": "verified",
+          "status": "reviewed",
           "source": {
             "kind": "generated",
             "generator": "i01-selfplay",
@@ -80,7 +80,7 @@
           "type": "decision",
           "id": "i01l1-04",
           "version": 1,
-          "status": "verified",
+          "status": "reviewed",
           "source": {
             "kind": "generated",
             "generator": "i01-selfplay",
@@ -305,7 +305,7 @@
           "type": "decision",
           "id": "i01l1-05",
           "version": 1,
-          "status": "verified",
+          "status": "reviewed",
           "source": {
             "kind": "generated",
             "generator": "i01-selfplay",
@@ -553,7 +553,7 @@
           "type": "decision",
           "id": "i01l1-06",
           "version": 1,
-          "status": "verified",
+          "status": "reviewed",
           "source": {
             "kind": "generated",
             "generator": "i01-selfplay",
@@ -781,7 +781,7 @@
           "type": "learn",
           "id": "i01l2-01",
           "version": 1,
-          "status": "verified",
+          "status": "reviewed",
           "source": {
             "kind": "generated",
             "generator": "i01-selfplay",
@@ -800,7 +800,7 @@
           "type": "choice",
           "id": "i01l2-02",
           "version": 1,
-          "status": "verified",
+          "status": "reviewed",
           "source": {
             "kind": "generated",
             "generator": "i01-selfplay",
@@ -845,7 +845,7 @@
           "type": "choice",
           "id": "i01l2-03",
           "version": 1,
-          "status": "verified",
+          "status": "reviewed",
           "source": {
             "kind": "generated",
             "generator": "i01-selfplay",
@@ -890,7 +890,7 @@
           "type": "decision",
           "id": "i01l2-04",
           "version": 1,
-          "status": "verified",
+          "status": "reviewed",
           "source": {
             "kind": "generated",
             "generator": "i01-selfplay",
@@ -1239,7 +1239,7 @@
           "type": "decision",
           "id": "i01l2-05",
           "version": 1,
-          "status": "verified",
+          "status": "reviewed",
           "source": {
             "kind": "generated",
             "generator": "i01-selfplay",
@@ -1501,7 +1501,7 @@
           "type": "decision",
           "id": "i01l2-06",
           "version": 1,
-          "status": "verified",
+          "status": "reviewed",
           "source": {
             "kind": "generated",
             "generator": "i01-selfplay",
@@ -1786,7 +1786,7 @@
           "type": "learn",
           "id": "i01l3-01",
           "version": 1,
-          "status": "verified",
+          "status": "reviewed",
           "source": {
             "kind": "generated",
             "generator": "i01-selfplay",
@@ -1805,7 +1805,7 @@
           "type": "choice",
           "id": "i01l3-02",
           "version": 1,
-          "status": "verified",
+          "status": "reviewed",
           "source": {
             "kind": "generated",
             "generator": "i01-selfplay",
@@ -1849,7 +1849,7 @@
           "type": "choice",
           "id": "i01l3-03",
           "version": 1,
-          "status": "verified",
+          "status": "reviewed",
           "source": {
             "kind": "generated",
             "generator": "i01-selfplay",
@@ -1893,7 +1893,7 @@
           "type": "decision",
           "id": "i01l3-04",
           "version": 1,
-          "status": "verified",
+          "status": "reviewed",
           "source": {
             "kind": "generated",
             "generator": "i01-selfplay",
@@ -2166,7 +2166,7 @@
           "type": "decision",
           "id": "i01l3-05",
           "version": 1,
-          "status": "verified",
+          "status": "reviewed",
           "source": {
             "kind": "generated",
             "generator": "i01-selfplay",
@@ -2400,7 +2400,7 @@
           "type": "decision",
           "id": "i01l3-06",
           "version": 1,
-          "status": "verified",
+          "status": "reviewed",
           "source": {
             "kind": "generated",
             "generator": "i01-selfplay",
@@ -2618,7 +2618,7 @@
           "type": "play",
           "id": "i01-g1",
           "version": 1,
-          "status": "verified",
+          "status": "reviewed",
           "source": {
             "kind": "generated",
             "generator": "i01-selfplay",

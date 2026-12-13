@@ -2,6 +2,544 @@
   "unit": "i01",
   "records": [
     {
+      "id": "i01l1-01",
+      "version": 1,
+      "contentHash": "d183cebdd30b56a495448190f59d9eadb02c0c527b82eb1e088b5744e5ca649d",
+      "author": "implementer-S3.5.a",
+      "checks": [
+        {
+          "name": "content validator + pool validator + release test + pilot-i01",
+          "tool": "npx vitest run src/content",
+          "result": "pass",
+          "at": "2026-12-13"
+        }
+      ],
+      "reviews": [
+        {
+          "role": "content-reviewer",
+          "by": "content-reviewer-S3.5.a",
+          "at": "2026-12-13",
+          "verdict": "approve",
+          "scope": [
+            "chess",
+            "en",
+            "vi"
+          ],
+          "notes": "Attempt 1 changes requested (i01.c.team / i01.p.team omitted the material condition; G0 pool items c04 / c14 rejected a safe free Soldier capture scoring above the accepted moves). Attempt 2: content fixed (prompts say \"without losing material\", pool rule no guard-passing non-accepted move gains >= 1 at 6 plies, c04/c06/c07/c14 and i01l3-04 replaced, i01l3-01 and vi \"em\" corrected), coverage counts stale. Attempt 3 APPROVE (content dd3fe99 + docs d8ccf22)."
+        }
+      ]
+    },
+    {
+      "id": "i01l1-02",
+      "version": 1,
+      "contentHash": "877b78f239ad964261fea8a4961c7e69dba165775bf0fdc114c601d75238037b",
+      "author": "implementer-S3.5.a",
+      "checks": [
+        {
+          "name": "content validator + pool validator + release test + pilot-i01",
+          "tool": "npx vitest run src/content",
+          "result": "pass",
+          "at": "2026-12-13"
+        }
+      ],
+      "reviews": [
+        {
+          "role": "content-reviewer",
+          "by": "content-reviewer-S3.5.a",
+          "at": "2026-12-13",
+          "verdict": "approve",
+          "scope": [
+            "chess",
+            "en",
+            "vi"
+          ],
+          "notes": "Attempt 1 changes requested (i01.c.team / i01.p.team omitted the material condition; G0 pool items c04 / c14 rejected a safe free Soldier capture scoring above the accepted moves). Attempt 2: content fixed (prompts say \"without losing material\", pool rule no guard-passing non-accepted move gains >= 1 at 6 plies, c04/c06/c07/c14 and i01l3-04 replaced, i01l3-01 and vi \"em\" corrected), coverage counts stale. Attempt 3 APPROVE (content dd3fe99 + docs d8ccf22)."
+        }
+      ]
+    },
+    {
+      "id": "i01l1-03",
+      "version": 1,
+      "contentHash": "f262d57c4e718aca15690acec25a8e555a3a7871da7df626c920a0d5cc473317",
+      "author": "implementer-S3.5.a",
+      "checks": [
+        {
+          "name": "content validator + pool validator + release test + pilot-i01",
+          "tool": "npx vitest run src/content",
+          "result": "pass",
+          "at": "2026-12-13"
+        }
+      ],
+      "reviews": [
+        {
+          "role": "content-reviewer",
+          "by": "content-reviewer-S3.5.a",
+          "at": "2026-12-13",
+          "verdict": "approve",
+          "scope": [
+            "chess",
+            "en",
+            "vi"
+          ],
+          "notes": "Attempt 1 changes requested (i01.c.team / i01.p.team omitted the material condition; G0 pool items c04 / c14 rejected a safe free Soldier capture scoring above the accepted moves). Attempt 2: content fixed (prompts say \"without losing material\", pool rule no guard-passing non-accepted move gains >= 1 at 6 plies, c04/c06/c07/c14 and i01l3-04 replaced, i01l3-01 and vi \"em\" corrected), coverage counts stale. Attempt 3 APPROVE (content dd3fe99 + docs d8ccf22)."
+        }
+      ]
+    },
+    {
+      "id": "i01l1-04",
+      "version": 1,
+      "contentHash": "ef9335c3706e44eb2b05c94c8deba3d5d2d2209ca21f2446f27d4605385b941e",
+      "author": "implementer-S3.5.a",
+      "checks": [
+        {
+          "name": "content validator + pool validator + release test + pilot-i01",
+          "tool": "npx vitest run src/content",
+          "result": "pass",
+          "at": "2026-12-13"
+        }
+      ],
+      "reviews": [
+        {
+          "role": "content-reviewer",
+          "by": "content-reviewer-S3.5.a",
+          "at": "2026-12-13",
+          "verdict": "approve",
+          "scope": [
+            "chess",
+            "en",
+            "vi"
+          ],
+          "notes": "Attempt 1 changes requested (i01.c.team / i01.p.team omitted the material condition; G0 pool items c04 / c14 rejected a safe free Soldier capture scoring above the accepted moves). Attempt 2: content fixed (prompts say \"without losing material\", pool rule no guard-passing non-accepted move gains >= 1 at 6 plies, c04/c06/c07/c14 and i01l3-04 replaced, i01l3-01 and vi \"em\" corrected), coverage counts stale. Attempt 3 APPROVE (content dd3fe99 + docs d8ccf22)."
+        }
+      ]
+    },
+    {
+      "id": "i01l1-05",
+      "version": 1,
+      "contentHash": "3042cd70001128a2c7d1bc2316b832e41812a8bcda4fc25063e07e7048e8424d",
+      "author": "implementer-S3.5.a",
+      "checks": [
+        {
+          "name": "content validator + pool validator + release test + pilot-i01",
+          "tool": "npx vitest run src/content",
+          "result": "pass",
+          "at": "2026-12-13"
+        }
+      ],
+      "reviews": [
+        {
+          "role": "content-reviewer",
+          "by": "content-reviewer-S3.5.a",
+          "at": "2026-12-13",
+          "verdict": "approve",
+          "scope": [
+            "chess",
+            "en",
+            "vi"
+          ],
+          "notes": "Attempt 1 changes requested (i01.c.team / i01.p.team omitted the material condition; G0 pool items c04 / c14 rejected a safe free Soldier capture scoring above the accepted moves). Attempt 2: content fixed (prompts say \"without losing material\", pool rule no guard-passing non-accepted move gains >= 1 at 6 plies, c04/c06/c07/c14 and i01l3-04 replaced, i01l3-01 and vi \"em\" corrected), coverage counts stale. Attempt 3 APPROVE (content dd3fe99 + docs d8ccf22)."
+        }
+      ]
+    },
+    {
+      "id": "i01l1-06",
+      "version": 1,
+      "contentHash": "19aeaf46b0eaf7bf896293cb79ba311000a3cc777f6da5c2084f83ac56b59413",
+      "author": "implementer-S3.5.a",
+      "checks": [
+        {
+          "name": "content validator + pool validator + release test + pilot-i01",
+          "tool": "npx vitest run src/content",
+          "result": "pass",
+          "at": "2026-12-13"
+        }
+      ],
+      "reviews": [
+        {
+          "role": "content-reviewer",
+          "by": "content-reviewer-S3.5.a",
+          "at": "2026-12-13",
+          "verdict": "approve",
+          "scope": [
+            "chess",
+            "en",
+            "vi"
+          ],
+          "notes": "Attempt 1 changes requested (i01.c.team / i01.p.team omitted the material condition; G0 pool items c04 / c14 rejected a safe free Soldier capture scoring above the accepted moves). Attempt 2: content fixed (prompts say \"without losing material\", pool rule no guard-passing non-accepted move gains >= 1 at 6 plies, c04/c06/c07/c14 and i01l3-04 replaced, i01l3-01 and vi \"em\" corrected), coverage counts stale. Attempt 3 APPROVE (content dd3fe99 + docs d8ccf22)."
+        }
+      ]
+    },
+    {
+      "id": "i01l2-01",
+      "version": 1,
+      "contentHash": "bdb3ed85065681be0d07bd2df1c1998cd2040ac43bb41d2916548de556969203",
+      "author": "implementer-S3.5.a",
+      "checks": [
+        {
+          "name": "content validator + pool validator + release test + pilot-i01",
+          "tool": "npx vitest run src/content",
+          "result": "pass",
+          "at": "2026-12-13"
+        }
+      ],
+      "reviews": [
+        {
+          "role": "content-reviewer",
+          "by": "content-reviewer-S3.5.a",
+          "at": "2026-12-13",
+          "verdict": "approve",
+          "scope": [
+            "chess",
+            "en",
+            "vi"
+          ],
+          "notes": "Attempt 1 changes requested (i01.c.team / i01.p.team omitted the material condition; G0 pool items c04 / c14 rejected a safe free Soldier capture scoring above the accepted moves). Attempt 2: content fixed (prompts say \"without losing material\", pool rule no guard-passing non-accepted move gains >= 1 at 6 plies, c04/c06/c07/c14 and i01l3-04 replaced, i01l3-01 and vi \"em\" corrected), coverage counts stale. Attempt 3 APPROVE (content dd3fe99 + docs d8ccf22)."
+        }
+      ]
+    },
+    {
+      "id": "i01l2-02",
+      "version": 1,
+      "contentHash": "d024e510763fa86e8d4eb5d4902a9cfc3905cb18ebbfca2ff0dd326d8263b112",
+      "author": "implementer-S3.5.a",
+      "checks": [
+        {
+          "name": "content validator + pool validator + release test + pilot-i01",
+          "tool": "npx vitest run src/content",
+          "result": "pass",
+          "at": "2026-12-13"
+        }
+      ],
+      "reviews": [
+        {
+          "role": "content-reviewer",
+          "by": "content-reviewer-S3.5.a",
+          "at": "2026-12-13",
+          "verdict": "approve",
+          "scope": [
+            "chess",
+            "en",
+            "vi"
+          ],
+          "notes": "Attempt 1 changes requested (i01.c.team / i01.p.team omitted the material condition; G0 pool items c04 / c14 rejected a safe free Soldier capture scoring above the accepted moves). Attempt 2: content fixed (prompts say \"without losing material\", pool rule no guard-passing non-accepted move gains >= 1 at 6 plies, c04/c06/c07/c14 and i01l3-04 replaced, i01l3-01 and vi \"em\" corrected), coverage counts stale. Attempt 3 APPROVE (content dd3fe99 + docs d8ccf22)."
+        }
+      ]
+    },
+    {
+      "id": "i01l2-03",
+      "version": 1,
+      "contentHash": "79208e389dfeec48ab9682f50f3bacc784fc8144d84576f8a96359d919021233",
+      "author": "implementer-S3.5.a",
+      "checks": [
+        {
+          "name": "content validator + pool validator + release test + pilot-i01",
+          "tool": "npx vitest run src/content",
+          "result": "pass",
+          "at": "2026-12-13"
+        }
+      ],
+      "reviews": [
+        {
+          "role": "content-reviewer",
+          "by": "content-reviewer-S3.5.a",
+          "at": "2026-12-13",
+          "verdict": "approve",
+          "scope": [
+            "chess",
+            "en",
+            "vi"
+          ],
+          "notes": "Attempt 1 changes requested (i01.c.team / i01.p.team omitted the material condition; G0 pool items c04 / c14 rejected a safe free Soldier capture scoring above the accepted moves). Attempt 2: content fixed (prompts say \"without losing material\", pool rule no guard-passing non-accepted move gains >= 1 at 6 plies, c04/c06/c07/c14 and i01l3-04 replaced, i01l3-01 and vi \"em\" corrected), coverage counts stale. Attempt 3 APPROVE (content dd3fe99 + docs d8ccf22)."
+        }
+      ]
+    },
+    {
+      "id": "i01l2-04",
+      "version": 1,
+      "contentHash": "d7d96134ee720ac6a39c47bfec42216bcca13de5ccdb9b54eefcecc970e0dc59",
+      "author": "implementer-S3.5.a",
+      "checks": [
+        {
+          "name": "content validator + pool validator + release test + pilot-i01",
+          "tool": "npx vitest run src/content",
+          "result": "pass",
+          "at": "2026-12-13"
+        }
+      ],
+      "reviews": [
+        {
+          "role": "content-reviewer",
+          "by": "content-reviewer-S3.5.a",
+          "at": "2026-12-13",
+          "verdict": "approve",
+          "scope": [
+            "chess",
+            "en",
+            "vi"
+          ],
+          "notes": "Attempt 1 changes requested (i01.c.team / i01.p.team omitted the material condition; G0 pool items c04 / c14 rejected a safe free Soldier capture scoring above the accepted moves). Attempt 2: content fixed (prompts say \"without losing material\", pool rule no guard-passing non-accepted move gains >= 1 at 6 plies, c04/c06/c07/c14 and i01l3-04 replaced, i01l3-01 and vi \"em\" corrected), coverage counts stale. Attempt 3 APPROVE (content dd3fe99 + docs d8ccf22)."
+        }
+      ]
+    },
+    {
+      "id": "i01l2-05",
+      "version": 1,
+      "contentHash": "697f04474c40f1341bfe943cffb263ead28f889bd000c8af23b051ebe1b8c3db",
+      "author": "implementer-S3.5.a",
+      "checks": [
+        {
+          "name": "content validator + pool validator + release test + pilot-i01",
+          "tool": "npx vitest run src/content",
+          "result": "pass",
+          "at": "2026-12-13"
+        }
+      ],
+      "reviews": [
+        {
+          "role": "content-reviewer",
+          "by": "content-reviewer-S3.5.a",
+          "at": "2026-12-13",
+          "verdict": "approve",
+          "scope": [
+            "chess",
+            "en",
+            "vi"
+          ],
+          "notes": "Attempt 1 changes requested (i01.c.team / i01.p.team omitted the material condition; G0 pool items c04 / c14 rejected a safe free Soldier capture scoring above the accepted moves). Attempt 2: content fixed (prompts say \"without losing material\", pool rule no guard-passing non-accepted move gains >= 1 at 6 plies, c04/c06/c07/c14 and i01l3-04 replaced, i01l3-01 and vi \"em\" corrected), coverage counts stale. Attempt 3 APPROVE (content dd3fe99 + docs d8ccf22)."
+        }
+      ]
+    },
+    {
+      "id": "i01l2-06",
+      "version": 1,
+      "contentHash": "fddea4ea48cc2b97a0d0a190d5effe9f6927c4e19b9db88566daccc9cc322bff",
+      "author": "implementer-S3.5.a",
+      "checks": [
+        {
+          "name": "content validator + pool validator + release test + pilot-i01",
+          "tool": "npx vitest run src/content",
+          "result": "pass",
+          "at": "2026-12-13"
+        }
+      ],
+      "reviews": [
+        {
+          "role": "content-reviewer",
+          "by": "content-reviewer-S3.5.a",
+          "at": "2026-12-13",
+          "verdict": "approve",
+          "scope": [
+            "chess",
+            "en",
+            "vi"
+          ],
+          "notes": "Attempt 1 changes requested (i01.c.team / i01.p.team omitted the material condition; G0 pool items c04 / c14 rejected a safe free Soldier capture scoring above the accepted moves). Attempt 2: content fixed (prompts say \"without losing material\", pool rule no guard-passing non-accepted move gains >= 1 at 6 plies, c04/c06/c07/c14 and i01l3-04 replaced, i01l3-01 and vi \"em\" corrected), coverage counts stale. Attempt 3 APPROVE (content dd3fe99 + docs d8ccf22)."
+        }
+      ]
+    },
+    {
+      "id": "i01l3-01",
+      "version": 1,
+      "contentHash": "871fd1e221798319083b1115d3b8473adf2dce37838f9ea824077d6cfb6423ca",
+      "author": "implementer-S3.5.a",
+      "checks": [
+        {
+          "name": "content validator + pool validator + release test + pilot-i01",
+          "tool": "npx vitest run src/content",
+          "result": "pass",
+          "at": "2026-12-13"
+        }
+      ],
+      "reviews": [
+        {
+          "role": "content-reviewer",
+          "by": "content-reviewer-S3.5.a",
+          "at": "2026-12-13",
+          "verdict": "approve",
+          "scope": [
+            "chess",
+            "en",
+            "vi"
+          ],
+          "notes": "Attempt 1 changes requested (i01.c.team / i01.p.team omitted the material condition; G0 pool items c04 / c14 rejected a safe free Soldier capture scoring above the accepted moves). Attempt 2: content fixed (prompts say \"without losing material\", pool rule no guard-passing non-accepted move gains >= 1 at 6 plies, c04/c06/c07/c14 and i01l3-04 replaced, i01l3-01 and vi \"em\" corrected), coverage counts stale. Attempt 3 APPROVE (content dd3fe99 + docs d8ccf22)."
+        }
+      ]
+    },
+    {
+      "id": "i01l3-02",
+      "version": 1,
+      "contentHash": "4534e3156fcfc78ab35d2999cb8ce99e34c8bc1f964d252449183f964213a0af",
+      "author": "implementer-S3.5.a",
+      "checks": [
+        {
+          "name": "content validator + pool validator + release test + pilot-i01",
+          "tool": "npx vitest run src/content",
+          "result": "pass",
+          "at": "2026-12-13"
+        }
+      ],
+      "reviews": [
+        {
+          "role": "content-reviewer",
+          "by": "content-reviewer-S3.5.a",
+          "at": "2026-12-13",
+          "verdict": "approve",
+          "scope": [
+            "chess",
+            "en",
+            "vi"
+          ],
+          "notes": "Attempt 1 changes requested (i01.c.team / i01.p.team omitted the material condition; G0 pool items c04 / c14 rejected a safe free Soldier capture scoring above the accepted moves). Attempt 2: content fixed (prompts say \"without losing material\", pool rule no guard-passing non-accepted move gains >= 1 at 6 plies, c04/c06/c07/c14 and i01l3-04 replaced, i01l3-01 and vi \"em\" corrected), coverage counts stale. Attempt 3 APPROVE (content dd3fe99 + docs d8ccf22)."
+        }
+      ]
+    },
+    {
+      "id": "i01l3-03",
+      "version": 1,
+      "contentHash": "bb75dd58f0e0025560fbc8d410be5248041e7fa2c096e96c93f0edd77f6f9e44",
+      "author": "implementer-S3.5.a",
+      "checks": [
+        {
+          "name": "content validator + pool validator + release test + pilot-i01",
+          "tool": "npx vitest run src/content",
+          "result": "pass",
+          "at": "2026-12-13"
+        }
+      ],
+      "reviews": [
+        {
+          "role": "content-reviewer",
+          "by": "content-reviewer-S3.5.a",
+          "at": "2026-12-13",
+          "verdict": "approve",
+          "scope": [
+            "chess",
+            "en",
+            "vi"
+          ],
+          "notes": "Attempt 1 changes requested (i01.c.team / i01.p.team omitted the material condition; G0 pool items c04 / c14 rejected a safe free Soldier capture scoring above the accepted moves). Attempt 2: content fixed (prompts say \"without losing material\", pool rule no guard-passing non-accepted move gains >= 1 at 6 plies, c04/c06/c07/c14 and i01l3-04 replaced, i01l3-01 and vi \"em\" corrected), coverage counts stale. Attempt 3 APPROVE (content dd3fe99 + docs d8ccf22)."
+        }
+      ]
+    },
+    {
+      "id": "i01l3-04",
+      "version": 1,
+      "contentHash": "72cca181ce9bd4c2093be4b443b7be55d97dddcc008347fb2445593c40fad4d0",
+      "author": "implementer-S3.5.a",
+      "checks": [
+        {
+          "name": "content validator + pool validator + release test + pilot-i01",
+          "tool": "npx vitest run src/content",
+          "result": "pass",
+          "at": "2026-12-13"
+        }
+      ],
+      "reviews": [
+        {
+          "role": "content-reviewer",
+          "by": "content-reviewer-S3.5.a",
+          "at": "2026-12-13",
+          "verdict": "approve",
+          "scope": [
+            "chess",
+            "en",
+            "vi"
+          ],
+          "notes": "Attempt 1 changes requested (i01.c.team / i01.p.team omitted the material condition; G0 pool items c04 / c14 rejected a safe free Soldier capture scoring above the accepted moves). Attempt 2: content fixed (prompts say \"without losing material\", pool rule no guard-passing non-accepted move gains >= 1 at 6 plies, c04/c06/c07/c14 and i01l3-04 replaced, i01l3-01 and vi \"em\" corrected), coverage counts stale. Attempt 3 APPROVE (content dd3fe99 + docs d8ccf22)."
+        }
+      ]
+    },
+    {
+      "id": "i01l3-05",
+      "version": 1,
+      "contentHash": "4fb2b0a891396587f0475644cf539a93ffd64c2cff760e5c41d0a929f7dadbed",
+      "author": "implementer-S3.5.a",
+      "checks": [
+        {
+          "name": "content validator + pool validator + release test + pilot-i01",
+          "tool": "npx vitest run src/content",
+          "result": "pass",
+          "at": "2026-12-13"
+        }
+      ],
+      "reviews": [
+        {
+          "role": "content-reviewer",
+          "by": "content-reviewer-S3.5.a",
+          "at": "2026-12-13",
+          "verdict": "approve",
+          "scope": [
+            "chess",
+            "en",
+            "vi"
+          ],
+          "notes": "Attempt 1 changes requested (i01.c.team / i01.p.team omitted the material condition; G0 pool items c04 / c14 rejected a safe free Soldier capture scoring above the accepted moves). Attempt 2: content fixed (prompts say \"without losing material\", pool rule no guard-passing non-accepted move gains >= 1 at 6 plies, c04/c06/c07/c14 and i01l3-04 replaced, i01l3-01 and vi \"em\" corrected), coverage counts stale. Attempt 3 APPROVE (content dd3fe99 + docs d8ccf22)."
+        }
+      ]
+    },
+    {
+      "id": "i01l3-06",
+      "version": 1,
+      "contentHash": "b42376125d1a2419444a39f490786ba129b0c98d4a3c943c5feec9e0dbd8a1ce",
+      "author": "implementer-S3.5.a",
+      "checks": [
+        {
+          "name": "content validator + pool validator + release test + pilot-i01",
+          "tool": "npx vitest run src/content",
+          "result": "pass",
+          "at": "2026-12-13"
+        }
+      ],
+      "reviews": [
+        {
+          "role": "content-reviewer",
+          "by": "content-reviewer-S3.5.a",
+          "at": "2026-12-13",
+          "verdict": "approve",
+          "scope": [
+            "chess",
+            "en",
+            "vi"
+          ],
+          "notes": "Attempt 1 changes requested (i01.c.team / i01.p.team omitted the material condition; G0 pool items c04 / c14 rejected a safe free Soldier capture scoring above the accepted moves). Attempt 2: content fixed (prompts say \"without losing material\", pool rule no guard-passing non-accepted move gains >= 1 at 6 plies, c04/c06/c07/c14 and i01l3-04 replaced, i01l3-01 and vi \"em\" corrected), coverage counts stale. Attempt 3 APPROVE (content dd3fe99 + docs d8ccf22)."
+        }
+      ]
+    },
+    {
+      "id": "i01-g1",
+      "version": 1,
+      "contentHash": "266ceb442072da4c0394b82a90c46f62c260d3c61200adf27d942fb59ce65ed5",
+      "author": "implementer-S3.5.a",
+      "checks": [
+        {
+          "name": "content validator + pool validator + release test + pilot-i01",
+          "tool": "npx vitest run src/content",
+          "result": "pass",
+          "at": "2026-12-13"
+        },
+        {
+          "name": "§5.7 practical checks (20 seeds)",
+          "tool": "npx tsx scripts/verify-practical.ts i01 --runs 20",
+          "result": "pass",
+          "at": "2026-12-13"
+        }
+      ],
+      "reviews": [
+        {
+          "role": "content-reviewer",
+          "by": "content-reviewer-S3.5.a",
+          "at": "2026-12-13",
+          "verdict": "approve",
+          "scope": [
+            "chess",
+            "en",
+            "vi"
+          ],
+          "notes": "Attempt 1 changes requested (i01.c.team / i01.p.team omitted the material condition; G0 pool items c04 / c14 rejected a safe free Soldier capture scoring above the accepted moves). Attempt 2: content fixed (prompts say \"without losing material\", pool rule no guard-passing non-accepted move gains >= 1 at 6 plies, c04/c06/c07/c14 and i01l3-04 replaced, i01l3-01 and vi \"em\" corrected), coverage counts stale. Attempt 3 APPROVE (content dd3fe99 + docs d8ccf22)."
+        }
+      ]
+    },
+    {
       "id": "i01-c01",
       "version": 1,
       "contentHash": "4bf6ff83ccc8adb9c067427bf5fb2861a38740793ea053837ab5f9a0c9b868c7",
@@ -102,6 +640,398 @@
             "vi"
           ],
           "notes": "W10: rewritten common-error text points to the idea without naming an accepted move (02 §7.3); true for the item; en/vi consistent."
+        }
+      ]
+    },
+    {
+      "id": "i01-c03",
+      "version": 1,
+      "contentHash": "3d2cfa895fbd968311c7611b5311c51f6b1771d10c271a31ecbdc118e2c6f050",
+      "author": "implementer-S3.5.a",
+      "checks": [
+        {
+          "name": "content validator + pool validator + release test + pilot-i01",
+          "tool": "npx vitest run src/content",
+          "result": "pass",
+          "at": "2026-12-13"
+        }
+      ],
+      "reviews": [
+        {
+          "role": "content-reviewer",
+          "by": "content-reviewer-S3.5.a",
+          "at": "2026-12-13",
+          "verdict": "approve",
+          "scope": [
+            "chess",
+            "en",
+            "vi"
+          ],
+          "notes": "Attempt 1 changes requested (i01.c.team / i01.p.team omitted the material condition; G0 pool items c04 / c14 rejected a safe free Soldier capture scoring above the accepted moves). Attempt 2: content fixed (prompts say \"without losing material\", pool rule no guard-passing non-accepted move gains >= 1 at 6 plies, c04/c06/c07/c14 and i01l3-04 replaced, i01l3-01 and vi \"em\" corrected), coverage counts stale. Attempt 3 APPROVE (content dd3fe99 + docs d8ccf22)."
+        }
+      ]
+    },
+    {
+      "id": "i01-c04",
+      "version": 1,
+      "contentHash": "3b28be3586c661b34f1fa15210eba26664500aa4e496775981b0853e2c46a037",
+      "author": "implementer-S3.5.a",
+      "checks": [
+        {
+          "name": "content validator + pool validator + release test + pilot-i01",
+          "tool": "npx vitest run src/content",
+          "result": "pass",
+          "at": "2026-12-13"
+        }
+      ],
+      "reviews": [
+        {
+          "role": "content-reviewer",
+          "by": "content-reviewer-S3.5.a",
+          "at": "2026-12-13",
+          "verdict": "approve",
+          "scope": [
+            "chess",
+            "en",
+            "vi"
+          ],
+          "notes": "Attempt 1 changes requested (i01.c.team / i01.p.team omitted the material condition; G0 pool items c04 / c14 rejected a safe free Soldier capture scoring above the accepted moves). Attempt 2: content fixed (prompts say \"without losing material\", pool rule no guard-passing non-accepted move gains >= 1 at 6 plies, c04/c06/c07/c14 and i01l3-04 replaced, i01l3-01 and vi \"em\" corrected), coverage counts stale. Attempt 3 APPROVE (content dd3fe99 + docs d8ccf22)."
+        }
+      ]
+    },
+    {
+      "id": "i01-c05",
+      "version": 1,
+      "contentHash": "b82b8acdb9f55fc2100e2d20ed21f61221834767b3e0c8eb361cdab2ada20577",
+      "author": "implementer-S3.5.a",
+      "checks": [
+        {
+          "name": "content validator + pool validator + release test + pilot-i01",
+          "tool": "npx vitest run src/content",
+          "result": "pass",
+          "at": "2026-12-13"
+        }
+      ],
+      "reviews": [
+        {
+          "role": "content-reviewer",
+          "by": "content-reviewer-S3.5.a",
+          "at": "2026-12-13",
+          "verdict": "approve",
+          "scope": [
+            "chess",
+            "en",
+            "vi"
+          ],
+          "notes": "Attempt 1 changes requested (i01.c.team / i01.p.team omitted the material condition; G0 pool items c04 / c14 rejected a safe free Soldier capture scoring above the accepted moves). Attempt 2: content fixed (prompts say \"without losing material\", pool rule no guard-passing non-accepted move gains >= 1 at 6 plies, c04/c06/c07/c14 and i01l3-04 replaced, i01l3-01 and vi \"em\" corrected), coverage counts stale. Attempt 3 APPROVE (content dd3fe99 + docs d8ccf22)."
+        }
+      ]
+    },
+    {
+      "id": "i01-c06",
+      "version": 1,
+      "contentHash": "3c2ec293c8ae27d7a1fe92b07385e8aa5090ad65cd634ee993142f15bd7af6f4",
+      "author": "implementer-S3.5.a",
+      "checks": [
+        {
+          "name": "content validator + pool validator + release test + pilot-i01",
+          "tool": "npx vitest run src/content",
+          "result": "pass",
+          "at": "2026-12-13"
+        }
+      ],
+      "reviews": [
+        {
+          "role": "content-reviewer",
+          "by": "content-reviewer-S3.5.a",
+          "at": "2026-12-13",
+          "verdict": "approve",
+          "scope": [
+            "chess",
+            "en",
+            "vi"
+          ],
+          "notes": "Attempt 1 changes requested (i01.c.team / i01.p.team omitted the material condition; G0 pool items c04 / c14 rejected a safe free Soldier capture scoring above the accepted moves). Attempt 2: content fixed (prompts say \"without losing material\", pool rule no guard-passing non-accepted move gains >= 1 at 6 plies, c04/c06/c07/c14 and i01l3-04 replaced, i01l3-01 and vi \"em\" corrected), coverage counts stale. Attempt 3 APPROVE (content dd3fe99 + docs d8ccf22)."
+        }
+      ]
+    },
+    {
+      "id": "i01-c07",
+      "version": 1,
+      "contentHash": "1585e43f0245eed9748010010b9bb54f2c1326359b8c26f7cacb08772cd3971d",
+      "author": "implementer-S3.5.a",
+      "checks": [
+        {
+          "name": "content validator + pool validator + release test + pilot-i01",
+          "tool": "npx vitest run src/content",
+          "result": "pass",
+          "at": "2026-12-13"
+        }
+      ],
+      "reviews": [
+        {
+          "role": "content-reviewer",
+          "by": "content-reviewer-S3.5.a",
+          "at": "2026-12-13",
+          "verdict": "approve",
+          "scope": [
+            "chess",
+            "en",
+            "vi"
+          ],
+          "notes": "Attempt 1 changes requested (i01.c.team / i01.p.team omitted the material condition; G0 pool items c04 / c14 rejected a safe free Soldier capture scoring above the accepted moves). Attempt 2: content fixed (prompts say \"without losing material\", pool rule no guard-passing non-accepted move gains >= 1 at 6 plies, c04/c06/c07/c14 and i01l3-04 replaced, i01l3-01 and vi \"em\" corrected), coverage counts stale. Attempt 3 APPROVE (content dd3fe99 + docs d8ccf22)."
+        }
+      ]
+    },
+    {
+      "id": "i01-c08",
+      "version": 1,
+      "contentHash": "dc68bf7b6489879523f6c808d74689e23128e6118f1c986a1ddce0307a289ace",
+      "author": "implementer-S3.5.a",
+      "checks": [
+        {
+          "name": "content validator + pool validator + release test + pilot-i01",
+          "tool": "npx vitest run src/content",
+          "result": "pass",
+          "at": "2026-12-13"
+        }
+      ],
+      "reviews": [
+        {
+          "role": "content-reviewer",
+          "by": "content-reviewer-S3.5.a",
+          "at": "2026-12-13",
+          "verdict": "approve",
+          "scope": [
+            "chess",
+            "en",
+            "vi"
+          ],
+          "notes": "Attempt 1 changes requested (i01.c.team / i01.p.team omitted the material condition; G0 pool items c04 / c14 rejected a safe free Soldier capture scoring above the accepted moves). Attempt 2: content fixed (prompts say \"without losing material\", pool rule no guard-passing non-accepted move gains >= 1 at 6 plies, c04/c06/c07/c14 and i01l3-04 replaced, i01l3-01 and vi \"em\" corrected), coverage counts stale. Attempt 3 APPROVE (content dd3fe99 + docs d8ccf22)."
+        }
+      ]
+    },
+    {
+      "id": "i01-c09",
+      "version": 1,
+      "contentHash": "a440e3899d302f588de654f38529b5d27eaf7298050cb8974c766406f8f0929a",
+      "author": "implementer-S3.5.a",
+      "checks": [
+        {
+          "name": "content validator + pool validator + release test + pilot-i01",
+          "tool": "npx vitest run src/content",
+          "result": "pass",
+          "at": "2026-12-13"
+        }
+      ],
+      "reviews": [
+        {
+          "role": "content-reviewer",
+          "by": "content-reviewer-S3.5.a",
+          "at": "2026-12-13",
+          "verdict": "approve",
+          "scope": [
+            "chess",
+            "en",
+            "vi"
+          ],
+          "notes": "Attempt 1 changes requested (i01.c.team / i01.p.team omitted the material condition; G0 pool items c04 / c14 rejected a safe free Soldier capture scoring above the accepted moves). Attempt 2: content fixed (prompts say \"without losing material\", pool rule no guard-passing non-accepted move gains >= 1 at 6 plies, c04/c06/c07/c14 and i01l3-04 replaced, i01l3-01 and vi \"em\" corrected), coverage counts stale. Attempt 3 APPROVE (content dd3fe99 + docs d8ccf22)."
+        }
+      ]
+    },
+    {
+      "id": "i01-c10",
+      "version": 1,
+      "contentHash": "f9cce5fdeb68e25f2b1f5101419105a0e8d8cd3f24fc1b103800d1af2ee20c13",
+      "author": "implementer-S3.5.a",
+      "checks": [
+        {
+          "name": "content validator + pool validator + release test + pilot-i01",
+          "tool": "npx vitest run src/content",
+          "result": "pass",
+          "at": "2026-12-13"
+        }
+      ],
+      "reviews": [
+        {
+          "role": "content-reviewer",
+          "by": "content-reviewer-S3.5.a",
+          "at": "2026-12-13",
+          "verdict": "approve",
+          "scope": [
+            "chess",
+            "en",
+            "vi"
+          ],
+          "notes": "Attempt 1 changes requested (i01.c.team / i01.p.team omitted the material condition; G0 pool items c04 / c14 rejected a safe free Soldier capture scoring above the accepted moves). Attempt 2: content fixed (prompts say \"without losing material\", pool rule no guard-passing non-accepted move gains >= 1 at 6 plies, c04/c06/c07/c14 and i01l3-04 replaced, i01l3-01 and vi \"em\" corrected), coverage counts stale. Attempt 3 APPROVE (content dd3fe99 + docs d8ccf22)."
+        }
+      ]
+    },
+    {
+      "id": "i01-c11",
+      "version": 1,
+      "contentHash": "8676a61baf41188e5c6ced1c663c9208bfc05d81c6a764e7695c32c95d6f5515",
+      "author": "implementer-S3.5.a",
+      "checks": [
+        {
+          "name": "content validator + pool validator + release test + pilot-i01",
+          "tool": "npx vitest run src/content",
+          "result": "pass",
+          "at": "2026-12-13"
+        }
+      ],
+      "reviews": [
+        {
+          "role": "content-reviewer",
+          "by": "content-reviewer-S3.5.a",
+          "at": "2026-12-13",
+          "verdict": "approve",
+          "scope": [
+            "chess",
+            "en",
+            "vi"
+          ],
+          "notes": "Attempt 1 changes requested (i01.c.team / i01.p.team omitted the material condition; G0 pool items c04 / c14 rejected a safe free Soldier capture scoring above the accepted moves). Attempt 2: content fixed (prompts say \"without losing material\", pool rule no guard-passing non-accepted move gains >= 1 at 6 plies, c04/c06/c07/c14 and i01l3-04 replaced, i01l3-01 and vi \"em\" corrected), coverage counts stale. Attempt 3 APPROVE (content dd3fe99 + docs d8ccf22)."
+        }
+      ]
+    },
+    {
+      "id": "i01-c12",
+      "version": 1,
+      "contentHash": "f6a3e63b1cfef5d48df509ecdee579525c89f9a80d9dfce7bcbf67056e4e2b0b",
+      "author": "implementer-S3.5.a",
+      "checks": [
+        {
+          "name": "content validator + pool validator + release test + pilot-i01",
+          "tool": "npx vitest run src/content",
+          "result": "pass",
+          "at": "2026-12-13"
+        }
+      ],
+      "reviews": [
+        {
+          "role": "content-reviewer",
+          "by": "content-reviewer-S3.5.a",
+          "at": "2026-12-13",
+          "verdict": "approve",
+          "scope": [
+            "chess",
+            "en",
+            "vi"
+          ],
+          "notes": "Attempt 1 changes requested (i01.c.team / i01.p.team omitted the material condition; G0 pool items c04 / c14 rejected a safe free Soldier capture scoring above the accepted moves). Attempt 2: content fixed (prompts say \"without losing material\", pool rule no guard-passing non-accepted move gains >= 1 at 6 plies, c04/c06/c07/c14 and i01l3-04 replaced, i01l3-01 and vi \"em\" corrected), coverage counts stale. Attempt 3 APPROVE (content dd3fe99 + docs d8ccf22)."
+        }
+      ]
+    },
+    {
+      "id": "i01-c13",
+      "version": 1,
+      "contentHash": "ad46623e4556e9cbf2320cb994e249c9b175062df2b6b96329ef2bb55301cd11",
+      "author": "implementer-S3.5.a",
+      "checks": [
+        {
+          "name": "content validator + pool validator + release test + pilot-i01",
+          "tool": "npx vitest run src/content",
+          "result": "pass",
+          "at": "2026-12-13"
+        }
+      ],
+      "reviews": [
+        {
+          "role": "content-reviewer",
+          "by": "content-reviewer-S3.5.a",
+          "at": "2026-12-13",
+          "verdict": "approve",
+          "scope": [
+            "chess",
+            "en",
+            "vi"
+          ],
+          "notes": "Attempt 1 changes requested (i01.c.team / i01.p.team omitted the material condition; G0 pool items c04 / c14 rejected a safe free Soldier capture scoring above the accepted moves). Attempt 2: content fixed (prompts say \"without losing material\", pool rule no guard-passing non-accepted move gains >= 1 at 6 plies, c04/c06/c07/c14 and i01l3-04 replaced, i01l3-01 and vi \"em\" corrected), coverage counts stale. Attempt 3 APPROVE (content dd3fe99 + docs d8ccf22)."
+        }
+      ]
+    },
+    {
+      "id": "i01-c14",
+      "version": 1,
+      "contentHash": "79598dc25475c244ffd6b6709dc383fe7907018b789ad70b172f6304283f6428",
+      "author": "implementer-S3.5.a",
+      "checks": [
+        {
+          "name": "content validator + pool validator + release test + pilot-i01",
+          "tool": "npx vitest run src/content",
+          "result": "pass",
+          "at": "2026-12-13"
+        }
+      ],
+      "reviews": [
+        {
+          "role": "content-reviewer",
+          "by": "content-reviewer-S3.5.a",
+          "at": "2026-12-13",
+          "verdict": "approve",
+          "scope": [
+            "chess",
+            "en",
+            "vi"
+          ],
+          "notes": "Attempt 1 changes requested (i01.c.team / i01.p.team omitted the material condition; G0 pool items c04 / c14 rejected a safe free Soldier capture scoring above the accepted moves). Attempt 2: content fixed (prompts say \"without losing material\", pool rule no guard-passing non-accepted move gains >= 1 at 6 plies, c04/c06/c07/c14 and i01l3-04 replaced, i01l3-01 and vi \"em\" corrected), coverage counts stale. Attempt 3 APPROVE (content dd3fe99 + docs d8ccf22)."
+        }
+      ]
+    },
+    {
+      "id": "i01-c15",
+      "version": 1,
+      "contentHash": "a743d84ebf7ba798b1203c59ae62bcc4c4ba265252520c4ea4f2fdac65c7c793",
+      "author": "implementer-S3.5.a",
+      "checks": [
+        {
+          "name": "content validator + pool validator + release test + pilot-i01",
+          "tool": "npx vitest run src/content",
+          "result": "pass",
+          "at": "2026-12-13"
+        }
+      ],
+      "reviews": [
+        {
+          "role": "content-reviewer",
+          "by": "content-reviewer-S3.5.a",
+          "at": "2026-12-13",
+          "verdict": "approve",
+          "scope": [
+            "chess",
+            "en",
+            "vi"
+          ],
+          "notes": "Attempt 1 changes requested (i01.c.team / i01.p.team omitted the material condition; G0 pool items c04 / c14 rejected a safe free Soldier capture scoring above the accepted moves). Attempt 2: content fixed (prompts say \"without losing material\", pool rule no guard-passing non-accepted move gains >= 1 at 6 plies, c04/c06/c07/c14 and i01l3-04 replaced, i01l3-01 and vi \"em\" corrected), coverage counts stale. Attempt 3 APPROVE (content dd3fe99 + docs d8ccf22)."
+        }
+      ]
+    },
+    {
+      "id": "i01-c16",
+      "version": 1,
+      "contentHash": "b79917cf9dc453d48bb29e6013f6741e379d865aa4e6a5aed01052e217b7f8ba",
+      "author": "implementer-S3.5.a",
+      "checks": [
+        {
+          "name": "content validator + pool validator + release test + pilot-i01",
+          "tool": "npx vitest run src/content",
+          "result": "pass",
+          "at": "2026-12-13"
+        }
+      ],
+      "reviews": [
+        {
+          "role": "content-reviewer",
+          "by": "content-reviewer-S3.5.a",
+          "at": "2026-12-13",
+          "verdict": "approve",
+          "scope": [
+            "chess",
+            "en",
+            "vi"
+          ],
+          "notes": "Attempt 1 changes requested (i01.c.team / i01.p.team omitted the material condition; G0 pool items c04 / c14 rejected a safe free Soldier capture scoring above the accepted moves). Attempt 2: content fixed (prompts say \"without losing material\", pool rule no guard-passing non-accepted move gains >= 1 at 6 plies, c04/c06/c07/c14 and i01l3-04 replaced, i01l3-01 and vi \"em\" corrected), coverage counts stale. Attempt 3 APPROVE (content dd3fe99 + docs d8ccf22)."
         }
       ]
     }

@@ -495,8 +495,8 @@ Tests live next to the code as `*.test.ts(x)`. Component tests start with
   §5.7: all four tasks pass at 20 seeds (`b10-g3` item 3 n/a by ruling F). The reference player (`referenceLearner`) is a
   competent learner (`referenceCandidates`): no move that hands the opponent a perpetual-check win, fails the level guard
   or allows a forced mate in 2, unless every move does (sim only; partners and the learner path are unchanged).
-- Unit `i01` (S3.5.a, first Intermediate production unit; items `verified`, no review record yet, so not served) is
-  `src/content/lessons/i01-piece-activity.json` + `assessment/i01-check.json` (the two S2.16 items kept `reviewed`, 14 `verified` items
+- Unit `i01` (S3.5.a, first Intermediate production unit; `reviewed`, record `reviews/i01.json`, in the preview until the level release S3.8) is
+  `src/content/lessons/i01-piece-activity.json` + `assessment/i01-check.json` (the two S2.16 items kept `reviewed`, 14 items
   added = 16: i01l1 5 · i01l2 5 · i01l3 6, 6 own + 2 interleaved Basic items per form, two attempts) + the plan task `i01-g1` (Black,
   F1, R3 70 + R1 30, a 3-node tree with two reference lines, §5.7 passes at 20 seeds; item 3 n/a by ruling F). Positions are
   safe-sparring(1) self-play positions (`generator: i01-selfplay`; move sequences pinned in the test), quiet, with selective tables.
