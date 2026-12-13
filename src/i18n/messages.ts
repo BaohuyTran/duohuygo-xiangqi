@@ -6950,12 +6950,12 @@ export const messages = {
   },
   'i01.p.act': {
     en: 'One of your pieces has very few moves. Find a quiet move that gives it more room, without leaving anything to be taken.',
-    vi: 'Một quân của bạn có rất ít nước đi. Hãy tìm một nước đi yên tĩnh giúp nó có thêm chỗ, mà không để quân nào bị ăn.',
+    vi: 'Một quân của bạn có rất ít nước đi. Hãy tìm một nước đi êm giúp nó có thêm chỗ, mà không để quân nào bị ăn.',
   },
   'i01.p.act0': { en: 'Your move. Improve your position without losing material.', vi: 'Đến lượt bạn. Hãy cải thiện thế cờ mà không mất quân.' },
   'i01.p.team': {
-    en: 'One of your pieces has few moves, and another one has a long open line. Give the first piece room without taking moves away from the second.',
-    vi: 'Một quân của bạn có ít nước đi, còn một quân khác có đường đi dài và thông. Hãy cho quân thứ nhất thêm chỗ mà không lấy bớt nước đi của quân thứ hai.',
+    en: 'One of your pieces has few moves, and another one has a long open line. Give the first piece room without taking moves away from the second, and without losing material.',
+    vi: 'Một quân của bạn có ít nước đi, còn một quân khác có đường đi dài và thông. Hãy cho quân thứ nhất thêm chỗ mà không lấy bớt nước đi của quân thứ hai, và không mất quân.',
   },
   'i01.p.team0': {
     en: 'Your move. Bring your least active piece into play without taking moves away from your other pieces, and without losing material.',
@@ -6966,8 +6966,8 @@ export const messages = {
     vi: 'Ở đây có vài nước trông rất tích cực. Hãy tìm nước giúp quân kém hoạt động nhất có thêm chỗ mà không mất quân.',
   },
   'i01.c.team': {
-    en: 'Which move gives your least active piece room without taking moves away from your other piece?',
-    vi: 'Nước nào giúp quân kém hoạt động nhất của bạn có thêm chỗ mà không lấy bớt nước đi của quân kia?',
+    en: 'Which move gives your least active piece room without taking moves away from your other piece, and without losing material?',
+    vi: 'Nước nào giúp quân kém hoạt động nhất của bạn có thêm chỗ mà không lấy bớt nước đi của quân kia, và không mất quân?',
   },
   'i01.c.safe': {
     en: 'Which move gives your least active piece room without losing material?',
@@ -7050,7 +7050,7 @@ export const messages = {
   'i01.n.c.black': { en: 'Black to move. Which move is best?', vi: 'Đen đi. Nước nào là tốt nhất?' },
   'i01l1-01.text': {
     en: 'Count the moves a piece can make. Here your Chariot on file 9 cannot move at all, while your Cannon on file 4 has 15. The piece with the fewest moves is the least active, and improving it is often the best quiet plan. A piece is active when it has room to move and points to reach, not when it stands far from home.',
-    vi: 'Hãy đếm số nước đi của một quân. Ở đây Xe ở cột 9 của bạn không có nước đi nào, trong khi Pháo ở cột 4 có 15. Quân có ít nước đi nhất là quân kém hoạt động nhất, và cải thiện nó thường là kế hoạch yên tĩnh tốt nhất. Một quân hoạt động khi nó có chỗ để đi và có điểm để tới, chứ không phải khi nó đứng xa nhà.',
+    vi: 'Hãy đếm số nước đi của một quân. Ở đây Xe ở cột 9 của bạn không có nước đi nào, trong khi Pháo ở cột 4 có 15. Quân có ít nước đi nhất là quân kém hoạt động nhất, và cải thiện nó thường là kế hoạch êm tốt nhất. Một quân hoạt động khi nó có chỗ để đi và có điểm để tới, chứ không phải khi nó đứng xa nhà.',
   },
   'i01l1-02.x': {
     en: 'Moves each piece has: Horse (file 7): 1; Chariot (file 1): 3; Chariot (file 7): 4; Cannon (file 9): 4; Horse (file 4): 5; Cannon (file 2): 10. The Horse on file 7 has the fewest, so it is the least active piece.',
@@ -7061,24 +7061,24 @@ export const messages = {
     vi: 'Số nước đi của từng quân: Mã (cột 8): 0; Xe (cột 1): 2; Mã (cột 2): 2; Xe (cột 9): 3; Pháo (cột 8): 7; Pháo (cột 6): 13. Mã ở cột 8 có ít nhất, nên là quân kém hoạt động nhất.',
   },
   'i01l1-04.tempt': {
-    en: 'C6+5 looks active, but after R1=4 your opponent wins material. Advancing is not the same as being active.',
-    vi: 'P6.5 trông tích cực, nhưng sau X1-4 đối phương ăn được quân. Tiến xa không có nghĩa là hoạt động.',
+    en: 'H6+5 looks active, but after P5+1 your opponent wins material. Advancing is not the same as being active.',
+    vi: 'M6.5 trông tích cực, nhưng sau B5.1 đối phương ăn được quân. Tiến xa không có nghĩa là hoạt động.',
   },
   'i01l1-05.tempt': {
     en: 'R6+7 looks active, but after K5=4 your opponent wins material. Advancing is not the same as being active.',
     vi: 'X6.7 trông tích cực, nhưng sau Tg5-4 đối phương ăn được quân. Tiến xa không có nghĩa là hoạt động.',
   },
   'i01l1-06.tempt': {
-    en: 'C8+5 looks active, but after R1=2 your opponent wins material. Advancing is not the same as being active.',
-    vi: 'P8.5 trông tích cực, nhưng sau X1-2 đối phương ăn được quân. Tiến xa không có nghĩa là hoạt động.',
+    en: 'R1+2 looks active, but after C8+7 your opponent wins material. Advancing is not the same as being active.',
+    vi: 'X1.2 trông tích cực, nhưng sau P8.7 đối phương ăn được quân. Tiến xa không có nghĩa là hoạt động.',
   },
   'i01l2-01.text': {
     en: 'Pieces should help each other, not stand in each other’s way. Your Chariot on file 8 has 11 moves along an open line. If the Cannon plays C7=8, it gets more room itself, but it steps onto that line and your Chariot falls to 7 moves. Two pieces on one line are not more active than one: bring the passive piece out without taking moves from the others.',
     vi: 'Các quân nên giúp nhau, không cản đường nhau. Xe ở cột 8 của bạn có 11 nước đi trên một đường thông. Nếu Pháo đi P7-8, bản thân nó có thêm chỗ, nhưng nó bước vào đường đó và Xe của bạn chỉ còn 7 nước đi. Hai quân trên một đường không hoạt động hơn một quân: hãy đưa quân thụ động ra mà không lấy bớt nước đi của các quân khác.',
   },
   'i01l2-04.tempt': {
-    en: 'E7+5 gives that piece more moves, but it steps onto the line of your Cannon on file 6, which falls from 13 moves to 9. Two pieces in each other’s way are not more active than one.',
-    vi: 'T7.5 giúp quân đó có thêm nước đi, nhưng nó bước vào đường đi của Pháo ở cột 6 của bạn, khiến quân này từ 13 nước còn 9 nước. Hai quân cản đường nhau không hoạt động hơn một quân.',
+    en: 'C6+5 gives that piece more moves, but it steps onto the line of your Cannon on file 4, which falls from 13 moves to 9. Two pieces in each other’s way are not more active than one.',
+    vi: 'P6.5 giúp quân đó có thêm nước đi, nhưng nó bước vào đường đi của Pháo ở cột 4 của bạn, khiến quân này từ 13 nước còn 9 nước. Hai quân cản đường nhau không hoạt động hơn một quân.',
   },
   'i01l2-05.tempt': {
     en: 'R2+2 gives that piece more moves, but it steps onto the line of your Cannon on file 5, which falls from 8 moves to 6. Two pieces in each other’s way are not more active than one.',
@@ -7089,12 +7089,12 @@ export const messages = {
     vi: 'P4/1 giúp quân đó có thêm nước đi, nhưng nó bước vào đường đi của Xe ở cột 2 của bạn, khiến quân này từ 10 nước còn 4 nước. Hai quân cản đường nhau không hoạt động hơn một quân.',
   },
   'i01l3-01.text': {
-    en: 'Moving a piece far forward does not make it active. After R9+3 the Chariot has 6 moves instead of 3, but it can be taken or driven back, and your side ends up worse. Before you count a piece’s moves, check that it is safe on its new point: activate pieces where they cannot be attacked.',
-    vi: 'Đưa một quân tiến thật xa không làm nó hoạt động. Sau X9.3, Xe có 6 nước đi thay vì 3, nhưng nó có thể bị ăn hoặc bị đuổi lùi, và bên bạn rơi vào thế kém hơn. Trước khi đếm số nước đi của một quân, hãy kiểm tra nó có an toàn ở điểm mới không: hãy hoạt động hóa quân ở nơi chúng không bị tấn công.',
+    en: 'Moving a piece far forward does not make it active. After R9+3 the Chariot has 6 moves instead of 3, but a few moves later it loses material. Before you count a piece’s moves, check that it is safe on its new point: activate pieces where they cannot be attacked.',
+    vi: 'Đưa một quân tiến thật xa không làm nó hoạt động. Sau X9.3, Xe có 6 nước đi thay vì 3, nhưng vài nước sau bạn bị mất quân. Trước khi đếm số nước đi của một quân, hãy kiểm tra nó có an toàn ở điểm mới không: hãy hoạt động hóa quân ở nơi chúng không bị tấn công.',
   },
   'i01l3-04.tempt': {
-    en: 'C8+2 looks active, but after R1=2 your opponent wins material. Advancing is not the same as being active.',
-    vi: 'P8.2 trông tích cực, nhưng sau X1-2 đối phương ăn được quân. Tiến xa không có nghĩa là hoạt động.',
+    en: 'C2+6 looks active, but after R8+1 your opponent wins material. Advancing is not the same as being active.',
+    vi: 'P2.6 trông tích cực, nhưng sau X8.1 đối phương ăn được quân. Tiến xa không có nghĩa là hoạt động.',
   },
   'i01l3-05.tempt': {
     en: 'C8+6 looks active, but after R1=2 your opponent wins material. Advancing is not the same as being active.',
@@ -7117,20 +7117,20 @@ export const messages = {
     vi: 'P8.8 trông tích cực, nhưng sau X1-2 đối phương ăn được quân. Tiến xa không có nghĩa là hoạt động.',
   },
   'i01-c04.tempt': {
-    en: 'H6+5 looks active, but after P5+1 your opponent wins material. Advancing is not the same as being active.',
-    vi: 'M6.5 trông tích cực, nhưng sau B5.1 đối phương ăn được quân. Tiến xa không có nghĩa là hoạt động.',
+    en: 'C6+5 looks active, but after R1=4 your opponent wins material. Advancing is not the same as being active.',
+    vi: 'P6.5 trông tích cực, nhưng sau X1-4 đối phương ăn được quân. Tiến xa không có nghĩa là hoạt động.',
   },
   'i01-c05.x': {
     en: 'Moves each piece has: Chariot (file 9): 0; Horse (file 2): 2; Horse (file 8): 3; Cannon (file 9): 6; Cannon (file 5): 10; Chariot (file 4): 15. The Chariot on file 9 has the fewest, so it is the least active piece.',
     vi: 'Số nước đi của từng quân: Xe (cột 9): 0; Mã (cột 2): 2; Mã (cột 8): 3; Pháo (cột 9): 6; Pháo (cột 5): 10; Xe (cột 4): 15. Xe ở cột 9 có ít nhất, nên là quân kém hoạt động nhất.',
   },
   'i01-c06.tempt': {
-    en: 'R1+2 looks active, but after C8+7 your opponent wins material. Advancing is not the same as being active.',
-    vi: 'X1.2 trông tích cực, nhưng sau P8.7 đối phương ăn được quân. Tiến xa không có nghĩa là hoạt động.',
+    en: 'R1+2 looks active, but after C8+4 your opponent wins material. Advancing is not the same as being active.',
+    vi: 'X1.2 trông tích cực, nhưng sau P8.4 đối phương ăn được quân. Tiến xa không có nghĩa là hoạt động.',
   },
   'i01-c07.tempt': {
-    en: 'C6+5 gives that piece more moves, but it steps onto the line of your Cannon on file 4, which falls from 13 moves to 9. Two pieces in each other’s way are not more active than one.',
-    vi: 'P6.5 giúp quân đó có thêm nước đi, nhưng nó bước vào đường đi của Pháo ở cột 4 của bạn, khiến quân này từ 13 nước còn 9 nước. Hai quân cản đường nhau không hoạt động hơn một quân.',
+    en: 'E7+5 gives that piece more moves, but it steps onto the line of your Cannon on file 6, which falls from 13 moves to 9. Two pieces in each other’s way are not more active than one.',
+    vi: 'T7.5 giúp quân đó có thêm nước đi, nhưng nó bước vào đường đi của Pháo ở cột 6 của bạn, khiến quân này từ 13 nước còn 9 nước. Hai quân cản đường nhau không hoạt động hơn một quân.',
   },
   'i01-c08.tempt': {
     en: 'C2-7 gives that piece more moves, but it steps onto the line of your Chariot on file 2, which falls from 9 moves to 2. Two pieces in each other’s way are not more active than one.',
@@ -7149,8 +7149,8 @@ export const messages = {
     vi: 'M4.5 trông tích cực, nhưng sau P4.4 đối phương ăn được quân. Tiến xa không có nghĩa là hoạt động.',
   },
   'i01-c14.tempt': {
-    en: 'C2+6 looks active, but after R8+1 your opponent wins material. Advancing is not the same as being active.',
-    vi: 'P2.6 trông tích cực, nhưng sau X8.1 đối phương ăn được quân. Tiến xa không có nghĩa là hoạt động.',
+    en: 'R9+2 looks active, but after C2+3 your opponent wins material. Advancing is not the same as being active.',
+    vi: 'X9.2 trông tích cực, nhưng sau P2.3 đối phương ăn được quân. Tiến xa không có nghĩa là hoạt động.',
   },
   // ---------- end i01 ----------
 } satisfies Record<string, Entry>;

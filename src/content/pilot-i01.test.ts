@@ -40,34 +40,34 @@ const SEQ: Record<string, string> = {
   'i01l1-01': 'b2-e2 e9-e8 h2-h1 b7-e7 h1-f1 a9-a8 h0-g2 b9-c7 e2-f2 c9-a7 f2-f4 e8-e9 f4-f5 h7-h8 f1-a1 a7-c9',
   'i01l1-02': 'b2-e2 g6-g5 h2-h3 h7-c7 e2-a2 b7-b8 c0-e2 c6-c5 h0-g2 a6-a5 b0-c2 b8-b5 a0-c0 g9-e7 g0-i2 b5-b7 h3-h2 b7-b1 d0-e1 c7-d7 c0-c1 b1-b8 g3-g4 i9-i7 g2-f4 a9-a6',
   'i01l1-03': 'b0-c2 b7-b5 g3-g4 h7-h8 g0-e2 d9-e8 a0-a1 e8-d9 a1-a2 i6-i5 b2-b3 b5-a5 a2-b2 a5-f5 h0-g2 f5-f8 d0-e1',
-  'i01l1-04': 'c0-a2 i6-i5 i3-i4 b7-b5 b2-e2 b5-a5 h2-h5 h7-e7 h5-d5 a5-c5 b0-d1 e7-h7 a2-c4 h7-h3 a3-a4 f9-e8 e3-e4 a9-a7 d5-d8 i5-i4 e2-g2 h9-g7 g2-h2 g9-e7 d0-e1 h3-h6 h2-h1 g7-f9 c4-e2 a7-a8 d8-d3 h6-h5',
+  'i01l1-04': 'b0-c2 h7-h5 h2-h4 b7-f7 a0-b0 g6-g5 g0-e2 g5-g4 h4-i4 f7-i7 i4-i7 h9-i7 b2-b6 i7-g8 i0-i1 g4-f4 e3-e4 c9-a7 h0-g2 g9-i7 g2-e1 b9-d8 e2-c4 i9-g9 b6-b4 h5-d5 c0-e2 d8-f7 b0-b2 a7-c5 e2-g0 d5-g5 b4-b7',
   'i01l1-05': 'h2-h6 b7-d7 i3-i4 a9-a8 b2-a2 c9-a7 f0-e1 a8-f8 e1-d2 d7-d4 b0-c2 h7-h8 e0-e1 d4-d5 h0-i2 d5-d8 g0-e2 d8-d5 a2-b2 b9-d8 i0-e0 d5-e5 e0-g0 h8-i8 g0-g2',
-  'i01l1-06': 'b2-e2 h7-h5 h0-i2 g9-i7 c3-c4 b7-g7 i3-i4 i7-g9 h2-f2 d9-e8 f2-f1 e8-d7 e2-b2 g7-h7 f1-f6 h7-h8 f0-e1 h5-h2 b0-a2 h8-g8 b2-b1 a9-a7 f6-f2 h2-h8 e0-f0 h8-h5 b1-b3 g9-e7 a2-c3 h9-f8 f2-b2 b9-c7 b2-e2',
+  'i01l1-06': 'c3-c4 h7-i7 b2-b5 b7-g7 c0-a2 g7-f7 h2-h3 f9-e8 a0-a1 i7-h7 d0-e1 b9-a7 a1-b1 f7-f6 b5-f5 c9-e7 e0-d0 a9-c9 b1-b6 h9-g7 a3-a4 f6-f7 d0-d1 i9-i8 h3-h1 c9-b9 b6-b9 a7-b9 d1-d2 i6-i5',
   'i01l2-01': 'e0-e1 a6-a5 e1-e2 b7-b0 a0-b0 f9-e8 b2-c2 h7-h0 i0-h0 i9-i8 h2-h3 i8-f8 c2-c6 f8-f0 a3-a4 g9-e7 c0-a2 f0-f8',
   'i01l2-02': 'b2-f2 h7-e7 i3-i4 i6-i5 c3-c4 b7-a7 b0-c2 i5-i4 f2-f6 g6-g5 f6-f8 a7-c7 g0-e2 i9-i5 h0-g2 e7-f7 i0-h0 e6-e5',
   'i01l2-03': 'g0-e2 g9-i7 h2-h3 b9-a7 b2-b6 e9-e8 c0-a2 e8-f8 a3-a4 h9-g7 e2-g0 i6-i5 b6-b4 b7-b9 b4-b6 f9-e8 f0-e1 b9-b8 b6-b4 c6-c5 h0-g2 b8-c8 g2-h0 i9-g9 b4-e4 g9-g8 g3-g4',
-  'i01l2-04': 'b2-b4 h7-g7 f0-e1 i9-i7 h2-c2 c9-a7 c2-g2 b7-d7 g2-d2 a7-c9 b4-b1 i7-i8 h0-i2 a9-a8',
+  'i01l2-04': 'h2-h6 h7-f7 h6-h3 i9-i8 b2-b1 a6-a5 b1-h1 h9-g7 b0-c2 i8-c8 c3-c4 b7-b2 e0-e1 f7-a7 a0-a2 c8-b8 h1-i1 g6-g5 i1-f1 a7-f7 f1-h1 a9-a7 a2-a0 f9-e8 c2-b0 b2-d2 h3-h4 a7-d7 e1-e0',
   'i01l2-05': 'b2-b9 a9-b9 h2-i2 d9-e8 i2-i1 a6-a5 g3-g4 e9-d9 i1-b1 b7-e7 b1-d1 h7-h6 b0-a2 c6-c5 g4-g5 h6-h8 c3-c4',
   'i01l2-06': 'b2-c2 b7-b8 g3-g4 b8-b4 c2-c6 h7-d7 h2-f2 d7-g7 c6-c5 a6-a5 e0-e1 b4-d4 c0-a2 g9-e7 c5-f5 a9-a8 i0-i1 i9-i7 i1-i2 a5-a4 e1-f1 i7-i9 f5-f4 g7-g4 f4-a4 d4-d2 i2-i0 g6-g5 a4-c4 i6-i5 c4-c6 d2-d7 b0-d1 i9-i8 a0-b0 b9-a7 c6-b6 i8-b8 f2-i2',
   'i01l3-01': 'b2-b1 b7-d7 h2-a2 d7-d6 g0-e2 d6-d5 c3-c4 d5-d3 a2-b2 h7-i7 f0-e1 i7-g7 h0-g2 g7-i7 a3-a4 i7-a7 g2-i1 d3-d7 e2-g4 f9-e8 b2-b8 d7-f7',
   'i01l3-02': 'h2-d2 h7-h6 b2-b6 g9-e7 b0-c2 h6-h8 d0-e1 i9-i8 b6-e6 f9-e8 a3-a4 h8-h2 c2-a1 i8-g8 d2-d4 h2-h8 d4-b4 b9-c7 e6-f6 g8-f8 f6-f2 a9-a8 h0-g2 a8-a9 f2-a2 g6-g5 a2-e2 b7-a7 i3-i4',
   'i01l3-03': 'h2-f2 f9-e8 i3-i4 h7-g7 b2-b1 b7-b2 f0-e1 g9-i7 f2-f4 g6-g5 f4-f0 h9-f8 f0-f4 e8-d7 h0-g2 b2-b4 f4-c4 c9-a7',
-  'i01l3-04': 'h2-g2 h7-h4 b2-b4 h4-h3 g2-g6 b7-b5 b0-a2 b5-i5 b4-g4 i5-e5 g4-e4 h9-g7 i0-i1 g9-i7 g6-g4',
+  'i01l3-04': 'i3-i4 b7-f7 h2-e2 f7-f1 b2-b4 a9-a8 b4-e4 g9-e7 f0-e1 h7-i7 c3-c4 f1-f6 h0-i2 a8-e8 e4-h4 i9-i8 h4-h2 i7-i4 i2-h0 i8-h8 h0-g2 i4-i5 b0-c2 h9-f8 c4-c5 e8-b8 c5-c6 a6-a5 c6-d6 f6-d6 e1-f0 h8-h5 a3-a4 h5-h9 e3-e4 i5-c5 a4-a5 d6-b6',
   'i01l3-05': 'h2-h1 c9-a7 c0-a2 b7-b0 a0-b0 g9-i7 e0-e1 a7-c5 h1-i1 i7-g9 b2-i2 i6-i5 i2-b2 h7-h3 e1-f1 e9-e8 b0-b1 b9-a7 b1-a1 a7-b9 h0-g2 h9-g7 e3-e4 e6-e5 i1-i2 c5-e7 a1-e1 a9-a8 i3-i4 h3-h5',
   'i01l3-06': 'g0-e2 b7-d7 e2-g0 d7-c7 d0-e1 h7-h6 g3-g4 h6-h0 i0-h0 c9-a7 h0-i0 c7-i7 b2-a2 d9-e8 a2-d2 g6-g5 d2-a2 a7-c9 a2-g2 e8-d7 i0-h0 i6-i5 h2-h1 i5-i4 h1-h7 h9-g7 g2-h2 c9-a7 g0-i2 c6-c5 h2-b2 e6-e5 b2-d2 b9-c7 h7-h5',
   'i01-g1': 'g0-e2 h9-g7 b2-b9 h7-h0 f0-e1 h0-h1 b9-b8 b7-a7 h2-h6 d9-e8 e0-f0 e9-d9 e1-f2 h1-g1 i0-h0 g9-i7 a3-a4 a7-a8 b8-b1 g1-c1 b1-b4 e6-e5 a0-a2',
   'i01-c03': 'i3-i4 h9-i7 b0-a2 h7-h3 g0-i2 f9-e8 h2-c2 b7-d7 i4-i5 i7-g8 b2-b5 b9-c7 c2-f2 d7-h7 f2-b2 e8-f9 b2-b1 h3-h6 c3-c4 c6-c5 b5-b3 c7-e8 g3-g4 g9-e7 b1-i1 h6-h4 b3-b1 e7-g9',
-  'i01-c04': 'b0-c2 h7-h5 h2-h4 b7-f7 a0-b0 g6-g5 g0-e2 g5-g4 h4-i4 f7-i7 i4-i7 h9-i7 b2-b6 i7-g8 i0-i1 g4-f4 e3-e4 c9-a7 h0-g2 g9-i7 g2-e1 b9-d8 e2-c4 i9-g9 b6-b4 h5-d5 c0-e2 d8-f7 b0-b2 a7-c5 e2-g0 d5-g5 b4-b7',
+  'i01-c04': 'c0-a2 i6-i5 i3-i4 b7-b5 b2-e2 b5-a5 h2-h5 h7-e7 h5-d5 a5-c5 b0-d1 e7-h7 a2-c4 h7-h3 a3-a4 f9-e8 e3-e4 a9-a7 d5-d8 i5-i4 e2-g2 h9-g7 g2-h2 g9-e7 d0-e1 h3-h6 h2-h1 g7-f9 c4-e2 a7-a8 d8-d3 h6-h5',
   'i01-c05': 'h2-h4 h7-h5 h0-i2 h5-h8 h4-g4 g9-e7 g4-i4 h8-i8 b2-f2 a9-a8 c0-a2 a8-c8 i0-h0 e7-c5 g0-e2 b7-e7 f0-e1 g6-g5 a0-a1 c8-d8 h0-h1',
-  'i01-c06': 'c3-c4 h7-i7 b2-b5 b7-g7 c0-a2 g7-f7 h2-h3 f9-e8 a0-a1 i7-h7 d0-e1 b9-a7 a1-b1 f7-f6 b5-f5 c9-e7 e0-d0 a9-c9 b1-b6 h9-g7 a3-a4 f6-f7 d0-d1 i9-i8 h3-h1 c9-b9 b6-b9 a7-b9 d1-d2 i6-i5',
-  'i01-c07': 'h2-h6 h7-f7 h6-h3 i9-i8 b2-b1 a6-a5 b1-h1 h9-g7 b0-c2 i8-c8 c3-c4 b7-b2 e0-e1 f7-a7 a0-a2 c8-b8 h1-i1 g6-g5 i1-f1 a7-f7 f1-h1 a9-a7 a2-a0 f9-e8 c2-b0 b2-d2 h3-h4 a7-d7 e1-e0',
+  'i01-c06': 'b2-b9 a9-b9 a0-a2 g9-i7 e0-e1 h7-h4 h2-h3 i7-g9 a2-d2 h9-g7 h3-h1 e6-e5 d2-d3 g9-i7',
+  'i01-c07': 'b2-b4 h7-g7 f0-e1 i9-i7 h2-c2 c9-a7 c2-g2 b7-d7 g2-d2 a7-c9 b4-b1 i7-i8 h0-i2 a9-a8',
   'i01-c08': 'b0-c2 h7-h0 i0-h0 b7-b6 h2-h3 g9-e7 g0-e2 e7-g5 e2-g4 f9-e8 h3-h8 h9-f8 a3-a4 c9-a7',
   'i01-c09': 'c0-e2 h7-h8 b2-d2 b7-i7 d2-b2 i7-f7 b2-b8 c6-c5 h2-h6 f7-i7 e2-c0 i7-g7 b8-b4 g6-g5 h0-i2 h8-b8 b4-a4 b8-a8 i0-i1 g7-f7 i3-i4 h9-i7 a4-f4',
   'i01-c10': 'e3-e4 b7-b6 b2-g2 h7-g7 h2-h7 b6-b8 a0-a1 b8-c8 h7-h2 f9-e8 a1-g1 g7-c7 g1-b1 c7-h7 g2-g6 c9-a7 h2-h6 e8-d7 b1-f1 d7-e8 b0-c2 a6-a5 g3-g4 a7-c5 c2-e1 h7-h8 h0-i2 b9-d8 f1-f2 a9-a6 h6-h9 i9-h9 c0-e2 h8-h4 a3-a4',
   'i01-c11': 'b2-b4 b9-a7 c0-e2 h7-d7 b4-b3 e9-e8 h2-h6 e8-e9 h6-h4 g6-g5 h4-h8 d7-d8 h8-h7 a7-b9 h7-h3 d8-f8 h3-h8 b7-b4 i0-i1 b9-a7 i1-f1 f8-d8 b0-c2 d8-d6 h8-h7 a6-a5 h7-h1 d9-e8',
   'i01-c12': 'c0-e2 a6-a5 b0-c2 a5-a4 b2-b6 h9-i7 e0-e1 h7-h4 a0-a1 a4-b4 h2-h1 b9-c7 a1-a0 h4-h5',
   'i01-c13': 'b2-a2 c6-c5 h0-i2 g9-i7 c0-e2 b7-b6 b0-c2 b6-b8 h2-h3 b8-c8 a2-a1 h9-f8 a1-a2 h7-e7 g3-g4 i7-g9 c2-e1 c8-c7 a2-b2 f8-d7 b2-b0 c7-b7 h3-f3 b9-c7 b0-b6',
-  'i01-c14': 'i3-i4 b7-f7 h2-e2 f7-f1 b2-b4 a9-a8 b4-e4 g9-e7 f0-e1 h7-i7 c3-c4 f1-f6 h0-i2 a8-e8 e4-h4 i9-i8 h4-h2 i7-i4 i2-h0 i8-h8 h0-g2 i4-i5 b0-c2 h9-f8 c4-c5 e8-b8 c5-c6 a6-a5 c6-d6 f6-d6 e1-f0 h8-h5 a3-a4 h5-h9 e3-e4 i5-c5 a4-a5 d6-b6',
+  'i01-c14': 'h2-f2 f9-e8 i3-i4 h7-g7 b2-b1 b7-b2 f0-e1 g9-i7 f2-f4 g6-g5 f4-f0 h9-f8 f0-f4 e8-d7 h0-g2 b2-b4 f4-c4 c9-a7 c4-d4 b4-b2 e1-f0 b2-b3 d4-d1 i9-f9 d0-e1 g7-f7',
   'i01-c15': 'h2-h3 b7-b8 h3-h2 b8-c8 g0-e2 h7-e7 b0-c2 e7-c7 c2-b0 c8-e8 h2-h5 i9-i8 c0-a2 c7-c3 h5-h3 e8-b8 e2-c0 d9-e8 i0-i1',
   'i01-c16': 'b2-b1 b7-d7 h2-a2 d7-d6 g0-e2 d6-d5 c3-c4 d5-d3 a2-b2 h7-i7 f0-e1 i7-g7 h0-g2 g7-i7',
 };
@@ -76,30 +76,30 @@ const SEQ: Record<string, string> = {
 // @@OBJ-START
 /** The mobility objectives of the decisions and choices (pool decisions carry the lesson id as `objective`). */
 const OBJ: Record<string, unknown> = {
-  'i01l1-04': {"kind": "mobility", "piece": "h0", "increaseBy": 2},
+  'i01l1-04': {"kind": "mobility", "piece": "g9", "increaseBy": 2},
   'i01l1-05': {"kind": "mobility", "piece": "i9", "increaseBy": 2},
-  'i01l1-06': {"kind": "mobility", "piece": "f8", "increaseBy": 2},
+  'i01l1-06': {"kind": "mobility", "piece": "h0", "increaseBy": 2},
   'i01l2-02': {"kind": "all", "of": [{"kind": "mobility", "piece": "g2", "increaseBy": 2}, {"kind": "mobility", "piece": "f8", "min": 8}]},
   'i01l2-03': {"kind": "all", "of": [{"kind": "mobility", "piece": "g7", "increaseBy": 2}, {"kind": "mobility", "piece": "c8", "min": 6}]},
-  'i01l2-04': {"kind": "all", "of": [{"kind": "mobility", "piece": "b0", "increaseBy": 2}, {"kind": "mobility", "piece": "d2", "min": 13}]},
+  'i01l2-04': {"kind": "all", "of": [{"kind": "mobility", "piece": "b9", "increaseBy": 2}, {"kind": "mobility", "piece": "d2", "min": 13}]},
   'i01l2-05': {"kind": "all", "of": [{"kind": "mobility", "piece": "h9", "increaseBy": 2}, {"kind": "mobility", "piece": "e7", "min": 8}]},
   'i01l2-06': {"kind": "all", "of": [{"kind": "mobility", "piece": "a8", "increaseBy": 2}, {"kind": "mobility", "piece": "b8", "min": 10}]},
   'i01l3-02': {"kind": "mobility", "piece": "h9", "increaseBy": 2},
   'i01l3-03': {"kind": "mobility", "piece": "b0", "increaseBy": 2},
-  'i01l3-04': {"kind": "mobility", "piece": "e5", "increaseBy": 2},
+  'i01l3-04': {"kind": "mobility", "piece": "g2", "increaseBy": 2},
   'i01l3-05': {"kind": "mobility", "piece": "i0", "increaseBy": 2},
   'i01l3-06': {"kind": "mobility", "piece": "i9", "increaseBy": 2},
   'i01-c03': {"kind": "mobility", "piece": "i0", "increaseBy": 2},
-  'i01-c04': {"kind": "mobility", "piece": "g9", "increaseBy": 2},
+  'i01-c04': {"kind": "mobility", "piece": "h0", "increaseBy": 2},
   'i01-c06': {"kind": "mobility", "piece": "h0", "increaseBy": 2},
-  'i01-c07': {"kind": "all", "of": [{"kind": "mobility", "piece": "b9", "increaseBy": 2}, {"kind": "mobility", "piece": "d2", "min": 13}]},
+  'i01-c07': {"kind": "all", "of": [{"kind": "mobility", "piece": "b0", "increaseBy": 2}, {"kind": "mobility", "piece": "d2", "min": 13}]},
   'i01-c08': {"kind": "all", "of": [{"kind": "mobility", "piece": "c2", "increaseBy": 2}, {"kind": "mobility", "piece": "h0", "min": 9}]},
   'i01-c09': {"kind": "all", "of": [{"kind": "mobility", "piece": "a9", "increaseBy": 2}, {"kind": "mobility", "piece": "f7", "min": 11}]},
   'i01-c10': {"kind": "all", "of": [{"kind": "mobility", "piece": "d8", "increaseBy": 2}, {"kind": "mobility", "piece": "h4", "min": 10}]},
   'i01-c11': {"kind": "all", "of": [{"kind": "mobility", "piece": "h0", "increaseBy": 2}, {"kind": "mobility", "piece": "f1", "min": 14}]},
   'i01-c12': {"kind": "mobility", "piece": "h0", "increaseBy": 2},
   'i01-c13': {"kind": "mobility", "piece": "d7", "increaseBy": 2},
-  'i01-c14': {"kind": "mobility", "piece": "g2", "increaseBy": 2},
+  'i01-c14': {"kind": "mobility", "piece": "b0", "increaseBy": 2},
   'i01-c15': {"kind": "mobility", "piece": "b9", "increaseBy": 2},
   'i01-c16': {"kind": "mobility", "piece": "b0", "increaseBy": 2},
 };
@@ -314,6 +314,15 @@ describe('unit i01 (S3.5.a)', () => {
       }
       checkTable(d.id!, p, d.table, pred, d.feedback!.temptingAlternative.move);
       expect(d.table.filter((r) => isAccepted(r.class)).length === 1, d.id).toBe(d.alternatives === false);
+      // i01-c13 (critical): the tempting row d7-e5 is an `error` through the guard branch of checkTable (the guard fails;
+      // the move is 0 at 6 plies and −2 at 7), not through the 6-ply branch.
+      // Pool decisions (all G0, graded): no guard-passing, non-accepted move gains ≥ 1 at 6 plies, so none beats the
+      // best accepted move (≥ 0) by a point (review S3.5.a: a free Soldier capture graded `nogain`).
+      if (newPool.includes(d as unknown as AssessmentItem)) {
+        for (const r of d.table.filter((x) => !isAccepted(x.class) && x.class !== 'error')) {
+          expect(six(p, r.move, -1 + 1e-6), `${d.id} ${r.move} gains ≥ 1 at 6 plies`).toBe(true);
+        }
+      }
     }
   }, 3_600_000);
 
@@ -325,6 +334,12 @@ describe('unit i01 (S3.5.a)', () => {
       const pred = OBJ[c.id!] as Predicate;
       const { P } = piecesOf(pred);
       expect(c.options.filter((o) => o.correct), c.id).toHaveLength(1);
+      // The prompt of a lesson choice states the safety condition, so a wrong option never answers the question as asked.
+      if (c.id!.startsWith('i01l')) {
+        expect(texts[c.prompt].en, c.id).toMatch(/material/);
+        expect(texts[c.prompt].vi, c.id).toMatch(/mất quân/);
+      }
+      for (const o of c.options.filter((x) => !x.correct)) expect(meets(pred, p, o.move!) && guardOk(c.id!, p, o.move!) && keeps6(p, o.move!), `${c.id} ${o.id} answers the question`).toBe(false);
       for (const o of c.options) {
         const tag = `${c.id} ${o.id}`;
         if (o.correct) {
