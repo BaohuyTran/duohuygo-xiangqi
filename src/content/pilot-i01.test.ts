@@ -240,7 +240,7 @@ describe('unit i01 (S3.5.a)', () => {
     expect(practice.filter((e) => e.side === 'black').length * 3).toBeGreaterThanOrEqual(practice.length);
     expect(practice.filter((e) => e.side === 'red').length * 3).toBeGreaterThanOrEqual(practice.length);
     expect(byId('i01-g1')).toMatchObject({ type: 'play', task: 'plan' });
-    expect(lessonItems.every((e) => e.status === 'verified' && e.version === 1)).toBe(true);
+    expect(lessonItems.every((e) => e.status === 'reviewed' && e.version === 1)).toBe(true);
     // Feedback in four parts on every G1 / G0 move item.
     for (const e of lessonItems.filter((x) => x.type === 'decision')) {
       expect(e.feedback, e.id).toMatchObject({ purpose: expect.any(String), keyReply: expect.any(String), commonError: expect.any(String) });
@@ -412,7 +412,7 @@ describe('i01 check pool (03 §4.1–§4.3)', () => {
     expect(poolFiles['i01-check']).toMatchObject({ id: 'i01-check', kind: 'check', unit: 'i01', primaryStrand: 'PA' });
     expect(pool.slice(0, 2).map((i) => i.id)).toEqual(PILOT);
     expect(pool.filter((i) => PILOT.includes(i.id!)).every((i) => i.status === 'reviewed')).toBe(true);
-    expect(newPool.every((i) => i.status === 'verified')).toBe(true);
+    expect(newPool.every((i) => i.status === 'reviewed')).toBe(true);
     expect(['i01l1', 'i01l2', 'i01l3'].map((l) => pool.filter((i) => i.objective === l).length)).toEqual([5, 5, 6]);
     expect(pool.every((i) => i.unit === 'i01' && i.assist === 'G0')).toBe(true);
     for (const i of pool as (AssessmentItem & { hints?: unknown; highlight?: unknown; prompt?: string })[]) {
