@@ -348,3 +348,62 @@ rate 0 except the one void of `xb-g1`'s N2.
 03 §5.2 reachability (`levelReachable('basics', …)`): each slot has its tasks passing §5.7 in the F form; without a hold task
 or without the Black game the exam is not reachable (pilot-xb.test.ts). `xb-r1`'s turning point table follows the b10 rule
 (accepted rows pass the guard, keep the material at depth 4, lose < 1 at 6 plies).
+
+## Intermediate (`intermediate`)
+
+Updated by S3.5.a (`i01`; i02–i04 follow in S3.5.b–d). Counts are taken from `src/content/lessons/i01-piece-activity.json` and
+`src/content/assessment/i01-check.json`.
+
+### Practice items per unit
+
+| Unit | Status | Lessons | Learn cards | Practice | select-squares | choice | move | capture | decision | line | play / review | Black | Quiet | G2 | G1 | G0 | TR | Strands |
+| --- | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | --- |
+| i01 | reviewed (S3.5.a) | 3 | 3 | 16 | 2 | 4 | 0 | 0 | 9 | 0 | 1 | 10 (63 %) | 16 (100 %) | 6 | 6 | 3 | 1 (task `i01-g1`) | PA 11, OD 5 |
+
+### Per lesson
+
+| Lesson | Learn | Practice | Types | Ladder (non-learn, in order) | Black | Quiet | Reuse (05 §4) |
+| --- | ---: | ---: | --- | --- | ---: | ---: | --- |
+| i01l1 | 1 | 5 | select-squares 2, decision 3 | G2 G2 G1 G1 G0 | 3 | 5 | — (new; 05 §7) |
+| i01l2 | 1 | 5 | choice 2, decision 3 | G2 G2 G1 G1 G0 | 4 | 5 | — (new) |
+| i01l3 | 1 | 6 | choice 2, decision 3, play 1 | G2 G2 G1 G1 G0 TR | 3 | 6 | — (new) |
+
+i01 has no reuse row in 05-migration.md §3/§4 (the cannon forks of `u9l1` go to i02l1 in S3.5.b), so there is no change tag to
+resolve and T2 has nothing to check for it. Both colours throughout; every item is `nature: quiet`. Positions are safe-sparring(1)
+self-play positions (generator `i01-selfplay`, seed = the game's seed; the move sequence of every position is pinned in
+`pilot-i01.test.ts`), kept only when quiet (no legal move gains ≥ 2 at depth 2 or 4; for pool decisions also no guard-passing, non-accepted move gains ≥ 1 over the best accepted move at 6 plies, so a free capture never beats the credited answer) and when the engine finds a selective set of
+accepted moves. i01l1 and i01l3 use the activity predicate `mobility {piece, increaseBy}` (the least active Chariot / Horse / Cannon,
+named by its square; i01.m1: "active = advanced as far as possible", its tempting row is a forward move that loses material);
+i01l2 uses `all [mobility {piece, increaseBy}, mobility {long-line piece, min}]` (i01.m2: "more attackers is better", its tempting
+row steps onto the long line of the Chariot / Cannon and takes ≥ 2 moves from it). Guard: `guardForUnit('i01')` (h 2, k 2, T 2,
+missed gain = free captures like Basic, missed mate 1). Table rule (the b09 / b10 rule): accepted = guard + predicate + ≥ 0 at depth 4 +
+keeps the material at 6 plies (the move + 5, as `searchMove`; > −1), 1/3 or less of the guard-passing moves, 8 at most; an authored `error` fails the guard or loses ≥ 1 at
+6 plies (the same count); a −½ trade is an authored `dubious` (`i01.r.trade`); a predicate-meeting move losing at depth 4 is `i01.r.risky`.
+
+### Misconceptions
+
+| Id | Misconception | Learn card | Tagged wrong answers |
+| --- | --- | --- | --- |
+| i01.m1 | Active = advanced as far as possible | i01l3-01 | tempting rows of i01l1-04–06, i01l3-04–06, i01-c03/c04/c06, c12–c14; wrong options of i01l3-02/03, i01-c15/c16 (and the second wrong option of i01l2-02/03) |
+| i01.m2 | More attackers is always better (two pieces blocking each other's lines) | i01l2-01 | tempting + `blocks` rows of i01l2-04–06, i01-c07–c09; the blocking options of i01l2-02/03, i01-c10/c11 |
+
+### Check pool
+
+| Pool | Status | Items | Form | By objective | select-squares | choice | capture | decision | move | Black | Quiet | Critical |
+| --- | --- | ---: | --- | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
+| i01-check | `reviewed` (2 pilot + 14 new) | 16 | 6 own + 2 interleaved Basic items (two attempts, a third waits for new items) | i01l1 5 · i01l2 5 · i01l3 6 | 1 | 4 | 0 | 11 | 0 | 6 | 16 | 5 |
+
+The two S2.16 pilot items `i01-c01` (i01l1, Black) and `i01-c02` (i01l3, Red) are kept unchanged (`reviewed`, their records in
+`reviews/i01.json`); i01-c03 to i01-c16 are new. The critical items are the contrast items of i01l3 (c12–c16: activation that loses
+material); the pilot c02 is not critical. Pool decisions carry no predicate (their `objective` is the lesson id, every accepted row is
+authored); prompts are the neutral `a03.n.*` / `i01.n.c.*` ones; no hints, no highlights.
+
+### Practical tasks
+
+`i01-g1` (S3.5.a): `play`, task `plan` (F1 under fallback, `pressing` not validated, D16), Black, cap 4, R3 70 + R1 30, objective
+`all [mobility a9 ≥ 6, mobility i9 ≥ 5]` (the two corner Chariots: necessary, the best score without it stays below the pass mark). A
+three-node tree: the first Chariot out, the second one free, then a third accepted move of either kind (the last passive piece, or
+a further improvement), so every node is selective (≤ 1/3 of the guard-passing moves credited) and there are two reference lines
+that differ at the third move. §5.7 at 20 seeds (`npx tsx scripts/verify-practical.ts i01 --runs 20`, 2026-12-13): reference 20/20
+(score 100), N1 fails 20/20, N2 fails 20/20, voided 0, item 3 n/a by ruling F (objective necessary, ≥ 3 selective tree nodes,
+second plan passes 20/20): all checks passed.

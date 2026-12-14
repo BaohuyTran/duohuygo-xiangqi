@@ -37,11 +37,11 @@ describe('unitBefore (course order: level rank, then unit number)', () => {
 });
 
 describe('checkRun with the shipped preview pools (S2.19 W1)', () => {
-  it('the preview path does not contain the interleaving unit i01 (b08 joined it when reviewed in S3.3.a)', () => {
+  it('the preview path contains the interleaving units i01 (reviewed in S3.5.a) and b08 (S3.3.a)', () => {
     const ids = previewContext().units.map((u) => u.id);
     expect(ids).toContain('a03');
     expect(ids).toContain('b08');
-    expect(ids).not.toContain('i01');
+    expect(ids).toContain('i01');
   });
 
   it('builds an a03 check form with 2 interleaved items from units earlier in course order (path or not)', () => {

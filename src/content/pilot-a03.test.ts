@@ -94,7 +94,8 @@ describe('pilot unit a03', () => {
 
   it('selective decisions: 2–4 accepted moves (≤ 1/3 of the guard-passing ones)', () => {
     // b08-check: only the two S2.16 items follow the a03 selectivity rule (S3.3.a's own items are pinned by pilot-b08.test.ts).
-    const all = [...items, ...pool('a03-check'), ...pool('pa'), ...pool('i01-check'), ...pool('b08-check').filter((i) => i.id === 'b08-c01' || i.id === 'b08-c02')];
+    // i01-check: only the two S2.16 pilot items follow the a03 selectivity rule (S3.5.a's own items are pinned by pilot-i01.test.ts).
+    const all = [...items, ...pool('a03-check'), ...pool('pa'), ...pool('i01-check').filter((i) => i.id === 'i01-c01' || i.id === 'i01-c02'), ...pool('b08-check').filter((i) => i.id === 'b08-c01' || i.id === 'b08-c02')];
     for (const d of all.filter((e): e is DecisionExercise => e.type === 'decision')) {
       const acc = d.table.filter((r) => isAccepted(r.class));
       expect(acc.length, d.id).toBeGreaterThanOrEqual(2);
@@ -170,7 +171,8 @@ describe('a03 assessment pools', () => {
   it('neutral: no hints, no highlights, prompts that name only the side to move and the kind of answer (03 §4.2 rules 1, 3)', () => {
     for (const id of ['a03-check', 'pa', 'i01-check', 'b08-check']) {
       // From b08-c03 on, b08-check holds the S3.3.a unit check (own prompts, pinned by pilot-b08.test.ts).
-      for (const i of (pool(id) as (Exercise & { hints?: unknown; highlight?: unknown; prompt?: string })[]).filter((x) => id !== 'b08-check' || x.id === 'b08-c01' || x.id === 'b08-c02')) {
+      // From i01-c03 on, i01-check holds the S3.5.a unit check (pinned by pilot-i01.test.ts).
+      for (const i of (pool(id) as (Exercise & { hints?: unknown; highlight?: unknown; prompt?: string })[]).filter((x) => (id !== 'b08-check' || x.id === 'b08-c01' || x.id === 'b08-c02') && (id !== 'i01-check' || x.id === 'i01-c01' || x.id === 'i01-c02'))) {
         expect(i.hints, i.id).toBeUndefined();
         expect(i.highlight, i.id).toBeUndefined();
         expect(i.prompt, i.id).toMatch(/^a03\.n\./);
