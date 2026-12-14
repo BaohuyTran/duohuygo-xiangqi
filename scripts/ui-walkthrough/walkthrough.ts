@@ -10,7 +10,7 @@
 // on --port / --fixture-port and drives four flows per viewport in headless Chromium, each in a fresh browser context
 // (fresh learner):
 //
-// - course (real preview): Home → b01l1 (first Basic lesson; b09l3 is locked behind b01–b09) → i08l3 (Red) → a03l1–a03l3 (both colours;
+// - course (real preview): Home → b01l1 (first Basic lesson; b09l3 is locked behind b01–b09) → i01l1 (both colours; i08l3 is locked behind i01) → a03l1–a03l3 (both colours;
 //   three G1 items answered wrong first, then retried; a03-g1 Black task) → the a03 unit check must be offered (finding
 //   W1, fixed: interleaving from b08 / i01, units outside the path but earlier in course order) → the check cycle
 //   below → a07l4 (Black) whose hold
@@ -723,11 +723,11 @@ async function courseFlow(f: Flow) {
   await f.home();
   f.record('Home (course preview)', true, undefined, await f.audit('home'));
   const units = previewUnits.map((u) => u.id).join(', ');
-  f.record(`preview path units: ${units}`, units === 'b01, b02, b03, b04, b05, b06, b07, b08, b09, b10, i08, a03, a07');
+  f.record(`preview path units: ${units}`, units === 'b01, b02, b03, b04, b05, b06, b07, b08, b09, b10, i01, i08, a03, a07');
 
-  // The first lesson of each level is open in the preview: b01l1 (Basic, b09l3 is locked behind b01–b09), i08l3, a03l1.
+  // The first lesson of each level is open in the preview: b01l1 (Basic, b09l3 is locked behind b01–b09), i01l1 (Intermediate, i08l3 is locked behind i01), a03l1.
   await f.lesson('b01l1');
-  await f.lesson('i08l3');
+  await f.lesson('i01l1');
   await a03Lessons(f);
   const a03 = await f.unitText('a03');
   const shot = await f.audit('home-a03-lessons-done');
