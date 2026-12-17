@@ -522,8 +522,10 @@ describe('unit i02 (S3.5.b)', () => {
       expect(['chariot', 'cannon'], id).toContain(by);
       expect(texts[`${id}.x`].en, id).toContain(by === 'cannon' ? 'by the Cannon' : 'by your Chariot');
       expect(texts[`${id}.x`].vi, id).toContain(by === 'cannon' ? 'bởi Pháo' : 'bởi Xe của bạn');
-      expect(texts[`${id}.x`].en, id).toContain('gives check. The piece that blocks it is pinned');
-      expect(texts[`${id}.x`].vi, id).toContain('chiếu. Quân chặn nước chiếu bị ghim');
+      expect(texts[`${id}.x`].en, id).toContain('gives check. If your opponent blocks it, the blocking piece is pinned');
+      expect(texts[`${id}.x`].vi, id).toContain('chiếu. Nếu đối phương chặn, quân chặn bị ghim');
+      expect(texts[`${id}.x`].en, id).toContain('If the General steps aside instead, you still win material.');
+      expect(texts[`${id}.x`].vi, id).toContain('Nếu Tướng tránh sang bên thay vì chặn, bạn vẫn thắng quân.');
       expect(texts[`${id}.x`].en, id).toContain(formatMove(mv(p, first), p, 'traditional', 'en'));
       expect(texts[`${id}.x`].vi, id).toContain(formatMove(mv(p, first), p, 'traditional', 'vi'));
       // the claim of the texts, at the moment they are shown: the first move gives check, the General is not pinned-to anything yet, so every best reply
@@ -539,6 +541,12 @@ describe('unit i02 (S3.5.b)', () => {
         expect(isGeneralAttacked(a.board, a.turn === 'red' ? 'black' : 'red'), `${id} ${keyOf(r)} answers the check`).toBe(false);
         expect(isPinned(a, r.to), `${id} ${keyOf(r)}: the blocker is pinned`).toBe(true);
         expect(legalMoves(a).some((m) => m.to === r.to && isWinningMove(e, a, 2, m)), `${id} ${keyOf(r)}: the blocker is taken`).toBe(true);
+      }
+      // review S3.5.b attempt 3: the texts name the General step; every legal General move after the check still loses ≥ 2 (mover's search, 5 plies)
+      const genSq = afterFirst.board.findIndex((q) => q && q.type === 'general' && q.color === afterFirst.turn);
+      for (const r of legalMoves(afterFirst).filter((m) => m.from === genSq)) {
+        const a = makeMove(afterFirst, r);
+        expect(searchScore(a, 5) - bal(a), `${id} ${keyOf(r)}: the General step does not save the material`).toBeGreaterThanOrEqual(2);
       }
       // every best reply (the player's engine replies) leaves a winning capture of a pinned piece: it never escapes
       for (const reply of bestCombinationReplies(e, after(p, first), 1)) {

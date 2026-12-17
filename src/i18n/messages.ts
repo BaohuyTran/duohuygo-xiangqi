@@ -7199,8 +7199,8 @@ export const messages = {
     vi: 'M4.6 không hiệu quả: đối phương đáp P8-4 và bạn không thắng được gì.',
   },
   'i02-c10.x': {
-    en: 'R1-2 gives check. The piece that blocks it is pinned: if it left its line, its General would be attacked by your Chariot. It cannot simply run away, so you take it next move.',
-    vi: 'X1/2 chiếu. Quân chặn nước chiếu bị ghim: nếu nó rời đường của mình, Tướng của nó sẽ bị chiếu bởi Xe của bạn. Nó không thể đơn giản chạy đi, nên nước sau bạn ăn nó.',
+    en: 'R1-2 gives check. If your opponent blocks it, the blocking piece is pinned: if it left its line, its General would be attacked by your Chariot, so it cannot run away and you take it next move. If the General steps aside instead, you still win material.',
+    vi: 'X1/2 chiếu. Nếu đối phương chặn, quân chặn bị ghim: nếu nó rời đường của mình, Tướng của nó sẽ bị chiếu bởi Xe của bạn, nên nó không chạy được và nước sau bạn ăn nó. Nếu Tướng tránh sang bên thay vì chặn, bạn vẫn thắng quân.',
   },
   'i02-c11.tempt': {
     en: '-C=5 does not stop it: your opponent answers H4+5 and wins material.',
@@ -7268,8 +7268,8 @@ export const messages = {
     vi: 'Dù đối phương đi thế nào, nước sau bạn cũng thắng được quân.',
   },
   'i02.fb.pin.purpose': {
-    en: 'Your check forces a block, and the blocking piece is pinned: it cannot step off its line, so your opponent cannot simply save it.',
-    vi: 'Nước chiếu của bạn buộc đối phương chặn, và quân chặn bị ghim: nó không rời được đường của nó, nên đối phương không thể đơn giản cứu nó.',
+    en: 'Your check leaves two answers: block it, and the blocking piece is pinned (it cannot step off its line), so you take it; or step the General aside, and you still win material.',
+    vi: 'Nước chiếu của bạn chỉ để lại hai cách đỡ: chặn, thì quân chặn bị ghim (không rời được đường của nó) nên bạn ăn nó; hoặc Tướng tránh sang bên, thì bạn vẫn thắng quân.',
   },
   'i02.h.def': {
     en: 'Ask what your opponent threatens to play next. Look for a move that takes the attacking piece, blocks it, guards the fork point, or moves one of the two targets, so that the threat no longer wins material.',
@@ -7280,8 +7280,8 @@ export const messages = {
     vi: 'Bắt đôi là tấn công hai mục tiêu cùng lúc: một nước chiếu và một quân, hoặc hai quân. Hãy tìm nước đi để một quân làm được điều đó, và chắc chắn nó không bị ăn ngay.',
   },
   'i02.h.pin': {
-    en: 'Give a check. Your opponent has to block it, and a piece that blocks in front of its own General cannot leave that line. Pick the check whose blocker you can then take.',
-    vi: 'Hãy chiếu. Đối phương phải chặn nước chiếu, và quân chặn trước Tướng của mình thì không rời được đường đó. Hãy chọn nước chiếu mà sau đó bạn ăn được quân chặn.',
+    en: 'Give a check. If your opponent blocks it, the piece that blocks in front of its own General cannot leave that line. Pick the check whose blocker you can then take, and make sure that stepping the General aside does not save the material either.',
+    vi: 'Hãy chiếu. Nếu đối phương chặn, quân chặn trước Tướng của mình thì không rời được đường đó. Hãy chọn nước chiếu mà sau đó bạn ăn được quân chặn, và chắc chắn rằng Tướng tránh sang bên cũng không cứu được quân.',
   },
   'i02.h.unpin': {
     en: 'A pinned piece cannot step off its line. Look for a move that guards it, blocks the line, attacks the pinning piece, moves your General off the line, or gives a check that your opponent must answer.',
@@ -7477,16 +7477,16 @@ export const messages = {
     vi: 'X9.2 không hiệu quả: đối phương đáp X6-4 và bạn bị chiếu bí.',
   },
   'i02l2-07.x': {
-    en: 'R9=5 gives check. The piece that blocks it is pinned: if it left its line, its General would be attacked by your Chariot. It cannot simply run away, so you take it next move.',
-    vi: 'X9-5 chiếu. Quân chặn nước chiếu bị ghim: nếu nó rời đường của mình, Tướng của nó sẽ bị chiếu bởi Xe của bạn. Nó không thể đơn giản chạy đi, nên nước sau bạn ăn nó.',
+    en: 'R9=5 gives check. If your opponent blocks it, the blocking piece is pinned: if it left its line, its General would be attacked by your Chariot, so it cannot run away and you take it next move. If the General steps aside instead, you still win material.',
+    vi: 'X9-5 chiếu. Nếu đối phương chặn, quân chặn bị ghim: nếu nó rời đường của mình, Tướng của nó sẽ bị chiếu bởi Xe của bạn, nên nó không chạy được và nước sau bạn ăn nó. Nếu Tướng tránh sang bên thay vì chặn, bạn vẫn thắng quân.',
   },
   'i02l2-08.tempt': {
     en: 'R7=5 does not work: your opponent answers A4-5 and you win nothing.',
     vi: 'X7-5 không hiệu quả: đối phương đáp S4/5 và bạn không thắng được gì.',
   },
   'i02l2-08.x': {
-    en: 'R7=4 gives check. The piece that blocks it is pinned: if it left its line, its General would be attacked by your Chariot. It cannot simply run away, so you take it next move.',
-    vi: 'X7-4 chiếu. Quân chặn nước chiếu bị ghim: nếu nó rời đường của mình, Tướng của nó sẽ bị chiếu bởi Xe của bạn. Nó không thể đơn giản chạy đi, nên nước sau bạn ăn nó.',
+    en: 'R7=4 gives check. If your opponent blocks it, the blocking piece is pinned: if it left its line, its General would be attacked by your Chariot, so it cannot run away and you take it next move. If the General steps aside instead, you still win material.',
+    vi: 'X7-4 chiếu. Nếu đối phương chặn, quân chặn bị ghim: nếu nó rời đường của mình, Tướng của nó sẽ bị chiếu bởi Xe của bạn, nên nó không chạy được và nước sau bạn ăn nó. Nếu Tướng tránh sang bên thay vì chặn, bạn vẫn thắng quân.',
   },
   'i02l2.title': { en: 'Pins', vi: 'Ghim quân' },
   'i02l3-01.text': {
