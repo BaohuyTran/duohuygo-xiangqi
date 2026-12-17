@@ -175,7 +175,9 @@ function checkTempting(id: string, e: CombinationExercise, p: Position) {
     expect(texts[t.text][lang], `${id} ${lang}`).toContain(formatMove(mv(p, t.move), p, 'traditional', lang));
     expect(br.keys.some((k) => texts[t.text][lang].includes(formatMove(mv(br.after, k), br.after, 'traditional', lang))), `${id} ${lang} best reply`).toBe(true);
   }
-  expect(texts[t.text].en, id).toContain(g6 <= -1 ? 'lose material' : 'win nothing');
+  // what the text says is what the engine finds: a mate, a loss of material, or nothing
+  expect(texts[t.text].en, id).toContain(g6 < -1000 ? 'get checkmated' : g6 <= -1 ? 'lose material' : 'win nothing');
+  expect(texts[t.text].vi, id).toContain(g6 < -1000 ? 'bị chiếu bí' : g6 <= -1 ? 'mất quân' : 'không thắng được gì');
 }
 /** The piece (type) that attacks the General of `x`'s side once the piece on `sq` is removed. */
 function pinnerType(p: Position, sq: number): string {
@@ -520,9 +522,24 @@ describe('unit i02 (S3.5.b)', () => {
       expect(['chariot', 'cannon'], id).toContain(by);
       expect(texts[`${id}.x`].en, id).toContain(by === 'cannon' ? 'by the Cannon' : 'by your Chariot');
       expect(texts[`${id}.x`].vi, id).toContain(by === 'cannon' ? 'bởi Pháo' : 'bởi Xe của bạn');
-      expect(texts[`${id}.x`].en, id).toContain(`attacks the ${PN[victim.type].en}, which is pinned`);
+      expect(texts[`${id}.x`].en, id).toContain('gives check. The piece that blocks it is pinned');
+      expect(texts[`${id}.x`].vi, id).toContain('chiếu. Quân chặn nước chiếu bị ghim');
       expect(texts[`${id}.x`].en, id).toContain(formatMove(mv(p, first), p, 'traditional', 'en'));
       expect(texts[`${id}.x`].vi, id).toContain(formatMove(mv(p, first), p, 'traditional', 'vi'));
+      // the claim of the texts, at the moment they are shown: the first move gives check, the General is not pinned-to anything yet, so every best reply
+      // (every reply that does not lose more) is an interposition by a piece other than the General, and that blocker is then pinned and captured
+      const afterFirst = after(p, first);
+      expect(isGeneralAttacked(afterFirst.board, afterFirst.turn), `${id}: the first move gives check`).toBe(true);
+      const blockers = bestCombinationReplies(e, afterFirst, 1);
+      for (const r of blockers) {
+        const a = makeMove(afterFirst, r);
+        const gen = afterFirst.board.findIndex((q) => q && q.type === 'general' && q.color === afterFirst.turn);
+        expect(r.from, `${id} ${keyOf(r)} is not a General move`).not.toBe(gen);
+        expect(r.to, `${id} ${keyOf(r)} does not take the checking piece`).not.toBe(mv(p, first).to);
+        expect(isGeneralAttacked(a.board, a.turn === 'red' ? 'black' : 'red'), `${id} ${keyOf(r)} answers the check`).toBe(false);
+        expect(isPinned(a, r.to), `${id} ${keyOf(r)}: the blocker is pinned`).toBe(true);
+        expect(legalMoves(a).some((m) => m.to === r.to && isWinningMove(e, a, 2, m)), `${id} ${keyOf(r)}: the blocker is taken`).toBe(true);
+      }
       // every best reply (the player's engine replies) leaves a winning capture of a pinned piece: it never escapes
       for (const reply of bestCombinationReplies(e, after(p, first), 1)) {
         const a = makeMove(after(p, first), reply);
@@ -605,11 +622,29 @@ describe('unit i02 (S3.5.b)', () => {
       if (PIN_DEF_IDS.includes(id)) {
         // review S3.5.b (finding 7): a piece of the learner is pinned now, and the threat is a quiet move that attacks it (it cannot run away)
         const mine = [...p.board.keys()].filter((s) => p.board[s] && p.board[s]!.color === p.turn && p.board[s]!.type !== 'general' && isPinned(p, s));
-        expect(mine, `${id}: exactly one pinned piece of the learner`).toHaveLength(1);
+        expect(mine, `${id}: exactly one pinned piece of the learner (enemy pieces may be pinned by other geometry, e.g. a hobbled Horse leg)`).toHaveLength(1);
         expect(isGeneralAttacked(p.board, p.turn), id).toBe(false);
         const attacks = legalMoves(flipped).filter((m) => moveScore(flipped, m, 4) - bal(flipped) >= 2 && (mine.includes(m.to) || mine.some((s) => legalAttackers(makeMove(flipped, m).board, s, flipped.turn).length > 0)));
         expect(attacks.length, `${id}: the threat takes or attacks the pinned piece`).toBeGreaterThanOrEqual(1);
-        expect(mine.some((s) => ['chariot', 'cannon'].includes(pinnerType(p, s))), id).toBe(true);
+        expect(mine.every((s) => ['chariot', 'cannon'].includes(pinnerType(p, s))), id).toBe(true);
+        // finding 2 of attempt 3: every accepted move is one of the methods the hint and the learn card name
+        const ps = mine[0];
+        const pinnerSq = [...p.board.keys()].find((q) => p.board[q] && p.board[q]!.color !== p.turn && (() => { const b2 = p.board.slice(); b2[ps] = null; const g = b2.findIndex((z) => z && z.type === 'general' && z.color === p.turn); return pseudoLegalTargets(b2, q).includes(g); })())!;
+        expect(pinnerSq, `${id}: the pinning piece`).toBeDefined();
+        for (const row of d.table.filter((r) => isAccepted(r.class))) {
+          const m = mv(p, row.move);
+          const a = makeMove(p, m);
+          const between = (q: number) => q % 9 === ps % 9 && q % 9 === pinnerSq % 9 && Math.min(ps, pinnerSq) < q && q < Math.max(ps, pinnerSq);
+          const captures = legalMoves(a).filter((c) => c.to === ps);
+          const methods = {
+            guard: captures.length > 0 && captures.every((c) => legalMoves(makeMove(a, c)).some((r) => r.to === ps)),
+            block: between(m.to),
+            attackPinner: legalAttackers(a.board, pinnerSq, p.turn).length > 0,
+            moveGeneral: p.board[m.from]!.type === 'general' && !isPinned(a, ps),
+            check: isGeneralAttacked(a.board, a.turn),
+          };
+          expect(Object.values(methods).some(Boolean), `${id} ${row.move} is guard / block / attack the pinner / move the General / check: ${JSON.stringify(methods)}`).toBe(true);
+        }
       }
     }
   }, 3_600_000);

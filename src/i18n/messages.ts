@@ -7199,8 +7199,8 @@ export const messages = {
     vi: 'M4.6 không hiệu quả: đối phương đáp P8-4 và bạn không thắng được gì.',
   },
   'i02-c10.x': {
-    en: 'R1-2 attacks the Cannon, which is pinned: if it left its line, its General would be attacked by your Chariot. It cannot simply run away, so you take it next move.',
-    vi: 'X1/2 tấn công quân Pháo đang bị ghim: nếu nó rời đường của mình, Tướng của nó sẽ bị chiếu bởi Xe của bạn. Nó không thể đơn giản chạy đi, nên nước sau bạn ăn nó.',
+    en: 'R1-2 gives check. The piece that blocks it is pinned: if it left its line, its General would be attacked by your Chariot. It cannot simply run away, so you take it next move.',
+    vi: 'X1/2 chiếu. Quân chặn nước chiếu bị ghim: nếu nó rời đường của mình, Tướng của nó sẽ bị chiếu bởi Xe của bạn. Nó không thể đơn giản chạy đi, nên nước sau bạn ăn nó.',
   },
   'i02-c11.tempt': {
     en: '-C=5 does not stop it: your opponent answers H4+5 and wins material.',
@@ -7260,16 +7260,16 @@ export const messages = {
     vi: 'Một quân của bạn tấn công hai mục tiêu cùng lúc, nên đối phương chỉ cứu được một.',
   },
   'i02.fb.pin.error': {
-    en: 'Look for an enemy piece that is pinned, and attack it with a move after which you cannot be captured first.',
-    vi: 'Hãy tìm một quân đối phương bị ghim, và tấn công nó bằng một nước mà bạn không bị ăn trước.',
+    en: 'Look for a check after which the piece that blocks it is pinned, and make sure your checking piece cannot be captured first.',
+    vi: 'Hãy tìm một nước chiếu mà sau đó quân chặn bị ghim, và chắc chắn quân đang chiếu không bị ăn trước.',
   },
   'i02.fb.pin.key': {
     en: 'Whatever your opponent plays, you win material with your next move.',
     vi: 'Dù đối phương đi thế nào, nước sau bạn cũng thắng được quân.',
   },
   'i02.fb.pin.purpose': {
-    en: 'You attack a pinned piece: it cannot step off its line, so your opponent cannot simply save it.',
-    vi: 'Bạn tấn công một quân bị ghim: nó không rời được đường của nó, nên đối phương không thể đơn giản cứu nó.',
+    en: 'Your check forces a block, and the blocking piece is pinned: it cannot step off its line, so your opponent cannot simply save it.',
+    vi: 'Nước chiếu của bạn buộc đối phương chặn, và quân chặn bị ghim: nó không rời được đường của nó, nên đối phương không thể đơn giản cứu nó.',
   },
   'i02.h.def': {
     en: 'Ask what your opponent threatens to play next. Look for a move that takes the attacking piece, blocks it, guards the fork point, or moves one of the two targets, so that the threat no longer wins material.',
@@ -7280,12 +7280,12 @@ export const messages = {
     vi: 'Bắt đôi là tấn công hai mục tiêu cùng lúc: một nước chiếu và một quân, hoặc hai quân. Hãy tìm nước đi để một quân làm được điều đó, và chắc chắn nó không bị ăn ngay.',
   },
   'i02.h.pin': {
-    en: 'Look for an enemy piece that cannot leave its line because its General stands behind it. Attack that piece with a move that cannot be answered by moving it away.',
-    vi: 'Hãy tìm quân đối phương không rời được đường của nó vì Tướng đứng sau. Hãy tấn công quân đó bằng một nước mà đối phương không thể đáp bằng cách đưa nó đi chỗ khác.',
+    en: 'Give a check. Your opponent has to block it, and a piece that blocks in front of its own General cannot leave that line. Pick the check whose blocker you can then take.',
+    vi: 'Hãy chiếu. Đối phương phải chặn nước chiếu, và quân chặn trước Tướng của mình thì không rời được đường đó. Hãy chọn nước chiếu mà sau đó bạn ăn được quân chặn.',
   },
   'i02.h.unpin': {
-    en: 'A pinned piece cannot step off its line. Look for a move that attacks the pinning piece, blocks the line, or guards the pinned piece.',
-    vi: 'Quân bị ghim không rời được đường của nó. Hãy tìm nước tấn công quân đang ghim, chặn đường, hoặc bảo vệ quân bị ghim.',
+    en: 'A pinned piece cannot step off its line. Look for a move that guards it, blocks the line, attacks the pinning piece, moves your General off the line, or gives a check that your opponent must answer.',
+    vi: 'Quân bị ghim không rời được đường của nó. Hãy tìm nước bảo vệ nó, chặn đường, tấn công quân đang ghim, dời Tướng khỏi đường đó, hoặc chiếu để đối phương buộc phải đỡ.',
   },
   'i02.n.def.black': { en: 'Black to move. Find a move without losing material.', vi: 'Đen đi. Hãy tìm một nước đi mà không mất quân.' },
   'i02.n.def.red': { en: 'Red to move. Find a move without losing material.', vi: 'Đỏ đi. Hãy tìm một nước đi mà không mất quân.' },
@@ -7333,8 +7333,8 @@ export const messages = {
     vi: 'Thắng quân sau hai nước. Hãy tìm một nước đi khiến một quân tấn công hai mục tiêu cùng lúc.',
   },
   'i02.p.pin': {
-    en: 'Win material in two moves. One enemy piece is pinned to its General: attack it.',
-    vi: 'Thắng quân sau hai nước. Có một quân đối phương bị ghim vào Tướng: hãy tấn công nó.',
+    en: 'Win material in two moves. Look for a check after which the piece that blocks it is pinned.',
+    vi: 'Thắng quân sau hai nước. Hãy tìm một nước chiếu mà sau đó quân chặn nước chiếu bị ghim.',
   },
   'i02.p.unpin': {
     en: 'One of your pieces is pinned, and your opponent threatens to win it. Find the move that deals with the threat without losing material.',
@@ -7382,8 +7382,8 @@ export const messages = {
     vi: 'P7/1 chiếu: Pháo tấn công Tướng qua quân Tượng. Đối phương chỉ có thể dời Tượng đi, và khi đó chính Tướng là ngòi cho Pháo, hoặc dời Tướng đi, và khi đó Tượng là ngòi. Dù đỡ thế nào Pháo cũng ăn được quân Xe phía sau, vì mọi cách đỡ đều tạo ngòi cho Pháo.',
   },
   'i02l1-06.tempt': {
-    en: 'H5+6 does not work: your opponent answers R5=6 and you lose material.',
-    vi: 'M5.6 không hiệu quả: đối phương đáp X5-6 và bạn mất quân.',
+    en: 'H5+6 does not work: your opponent answers R5=6 and you get checkmated.',
+    vi: 'M5.6 không hiệu quả: đối phương đáp X5-6 và bạn bị chiếu bí.',
   },
   'i02l1-06.x': {
     en: 'H5+7 gives check and attacks the Chariot at the same time. Your opponent has to deal with the check, so you take the Chariot next move.',
@@ -7473,25 +7473,25 @@ export const messages = {
     vi: 'Quân Xe ở cột 6 của bạn bị Xe đối phương ghim vào Tướng. Câu nào đúng?',
   },
   'i02l2-07.tempt': {
-    en: 'R9+2 does not work: your opponent answers R6=4 and you lose material.',
-    vi: 'X9.2 không hiệu quả: đối phương đáp X6-4 và bạn mất quân.',
+    en: 'R9+2 does not work: your opponent answers R6=4 and you get checkmated.',
+    vi: 'X9.2 không hiệu quả: đối phương đáp X6-4 và bạn bị chiếu bí.',
   },
   'i02l2-07.x': {
-    en: 'R9=5 attacks the Cannon, which is pinned: if it left its line, its General would be attacked by your Chariot. It cannot simply run away, so you take it next move.',
-    vi: 'X9-5 tấn công quân Pháo đang bị ghim: nếu nó rời đường của mình, Tướng của nó sẽ bị chiếu bởi Xe của bạn. Nó không thể đơn giản chạy đi, nên nước sau bạn ăn nó.',
+    en: 'R9=5 gives check. The piece that blocks it is pinned: if it left its line, its General would be attacked by your Chariot. It cannot simply run away, so you take it next move.',
+    vi: 'X9-5 chiếu. Quân chặn nước chiếu bị ghim: nếu nó rời đường của mình, Tướng của nó sẽ bị chiếu bởi Xe của bạn. Nó không thể đơn giản chạy đi, nên nước sau bạn ăn nó.',
   },
   'i02l2-08.tempt': {
     en: 'R7=5 does not work: your opponent answers A4-5 and you win nothing.',
     vi: 'X7-5 không hiệu quả: đối phương đáp S4/5 và bạn không thắng được gì.',
   },
   'i02l2-08.x': {
-    en: 'R7=4 attacks the Horse, which is pinned: if it left its line, its General would be attacked by your Chariot. It cannot simply run away, so you take it next move.',
-    vi: 'X7-4 tấn công quân Mã đang bị ghim: nếu nó rời đường của mình, Tướng của nó sẽ bị chiếu bởi Xe của bạn. Nó không thể đơn giản chạy đi, nên nước sau bạn ăn nó.',
+    en: 'R7=4 gives check. The piece that blocks it is pinned: if it left its line, its General would be attacked by your Chariot. It cannot simply run away, so you take it next move.',
+    vi: 'X7-4 chiếu. Quân chặn nước chiếu bị ghim: nếu nó rời đường của mình, Tướng của nó sẽ bị chiếu bởi Xe của bạn. Nó không thể đơn giản chạy đi, nên nước sau bạn ăn nó.',
   },
   'i02l2.title': { en: 'Pins', vi: 'Ghim quân' },
   'i02l3-01.text': {
-    en: 'Not every fork wins, and you can often stop one before it happens. Here your opponent threatens R3+2 with the Chariot: it would attack two things of yours at once. Ask what your opponent can play next, then look for a move that takes the forking piece, makes the fork point unsafe for it, or moves one of the two targets so that nothing is left to win. A fork also fails when the forking piece can be captured at once, so check that before you fear it, or before you try it yourself. A pin works the same way against you: a pinned piece that is attacked cannot step off its line, so guard it, block the attack, attack the pinning piece, or move your General off the line to free it.',
-    vi: 'Không phải đòn bắt đôi nào cũng thắng, và bạn thường chặn được nó trước khi nó xảy ra. Ở đây đối phương định đi X3.2 bằng quân Xe: nó sẽ cùng lúc tấn công hai mục tiêu của bạn. Hãy hỏi đối phương có thể đi nước nào tiếp theo, rồi tìm nước ăn quân định bắt đôi, khiến điểm bắt đôi không an toàn với nó, hoặc dời một trong hai mục tiêu để không còn gì để ăn. Đòn bắt đôi cũng thất bại khi quân bắt đôi bị ăn ngay, nên hãy kiểm tra điều đó trước khi sợ nó, hoặc trước khi tự dùng nó. Ghim quân cũng đe dọa bạn theo cách đó: quân bị ghim đang bị tấn công thì không rời khỏi đường của nó được, nên hãy bảo vệ nó, chặn đường tấn công, tấn công quân đang ghim, hoặc dời Tướng khỏi đường đó để giải phóng nó.',
+    en: 'Not every fork wins, and you can often stop one before it happens. Here your opponent threatens R3+2 with the Chariot: it would attack two things of yours at once. Ask what your opponent can play next, then look for a move that takes the forking piece, makes the fork point unsafe for it, or moves one of the two targets so that nothing is left to win. A fork also fails when the forking piece can be captured at once, so check that before you fear it, or before you try it yourself. A pin works the same way against you: a pinned piece that is attacked cannot step off its line, so guard it, block the attack, attack the pinning piece, move your General off the line to free it, or give a check that your opponent must answer.',
+    vi: 'Không phải đòn bắt đôi nào cũng thắng, và bạn thường chặn được nó trước khi nó xảy ra. Ở đây đối phương định đi X3.2 bằng quân Xe: nó sẽ cùng lúc tấn công hai mục tiêu của bạn. Hãy hỏi đối phương có thể đi nước nào tiếp theo, rồi tìm nước ăn quân định bắt đôi, khiến điểm bắt đôi không an toàn với nó, hoặc dời một trong hai mục tiêu để không còn gì để ăn. Đòn bắt đôi cũng thất bại khi quân bắt đôi bị ăn ngay, nên hãy kiểm tra điều đó trước khi sợ nó, hoặc trước khi tự dùng nó. Ghim quân cũng đe dọa bạn theo cách đó: quân bị ghim đang bị tấn công thì không rời khỏi đường của nó được, nên hãy bảo vệ nó, chặn đường tấn công, tấn công quân đang ghim, dời Tướng khỏi đường đó để giải phóng nó, hoặc chiếu để đối phương buộc phải đỡ.',
   },
   'i02l3-04.tempt': {
     en: 'H2-3 does not stop it: your opponent answers R8-1 and wins material.',
@@ -7526,8 +7526,8 @@ export const messages = {
     vi: 'X2-8 cùng lúc tấn công ba quân: quân Mã và cả hai quân Pháo. Đối phương chỉ cứu được một quân, nên bạn ăn một quân khác.',
   },
   'i02l3-08.tempt': {
-    en: 'K6=5 does not stop it: your opponent answers R9-1 and wins material.',
-    vi: 'Tg6-5 không chặn được: đối phương đáp X9/1 và thắng quân.',
+    en: 'K6=5 steps off the line, but the Cannon is still attacked and nothing guards it: your opponent answers R9-1 with check and wins material.',
+    vi: 'Tg6-5 rời khỏi đường, nhưng quân Pháo vẫn bị tấn công mà không có quân nào bảo vệ: đối phương đáp X9/1 chiếu và thắng quân.',
   },
   'i02l3-08.tempt.row': {
     en: 'This does not stop the threat: your opponent has a reply that wins material or gives mate.',

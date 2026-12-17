@@ -224,7 +224,7 @@ export function defenceOf(p: Position): { fork: ForkInfo[]; parries: string[]; l
 }
 
 /**
- * `pinthreat` profile (finding 7 of the S3.5.b review): Red (to move) has exactly one pinned piece besides the General, it is attacked, and Black
+ * `pinthreat` profile (finding 7 of the S3.5.b review): the defender has exactly one pinned piece besides the General (enemy pieces may be pinned by other geometry, e.g. a hobbled Horse leg), it is attacked, and Black
  * has a move that wins ≥ 2 at depth 4 by taking it or attacking it. Red has nothing simple of its own (no move gains ≥ 2 at depth 2 or 4), some
  * move parries (guard h = 3, keeps the material at depth 4 and 6 plies, no reply then gains a point within 4 plies), the parries are at most 1/3
  * of the guard-passing moves (or exactly one), and every other guard-passing move loses ≥ 1 at 6 plies.
