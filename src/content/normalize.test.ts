@@ -91,8 +91,8 @@ describe('normalize', () => {
     // + the 21 new items of unit b09 (S3.3.b: b09l1, b09l2, b09l4: 6 learn cards + 15 practice items; b09l3 + b09-g1 are the pilot).
     // + the 29 items of unit b10 (S3.3.c: 4 lessons, 5 learn cards + 20 practice items + the tasks b10-g1–g4).
     // + the 19 items of unit i01 (S3.5.a: 3 lessons, 3 learn cards + 15 practice items + the task i01-g1; positions from distinct seeded games).
-    // + the 24 items of unit i02 (S3.5.b: 3 lessons, 4 learn cards + 20 practice items; the u9l1 items it reuses are the 4 intended pairs below, the unit pool item and the derived items differ).
-    expect(entries).toHaveLength(588);
+    // + the 25 items of unit i02 (S3.5.b: 3 lessons, 4 learn cards + 21 practice items; the u9l1 items it reuses are the 4 intended pairs below, the unit pool item and the derived items differ).
+    expect(entries).toHaveLength(589);
     const isNew = (ref: string) => /^[biaem]\d\d/.test(ref);
     // i08-g1 (S2.15, `line` → `play` from the initial position) joins the same intended group.
     // b01 (S3.1.a) adds three intended learn cards of the initial position: b01l1-01 and b01l2-01 reuse u1l1#1 and

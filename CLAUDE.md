@@ -510,17 +510,17 @@ Tests live next to the code as `*.test.ts(x)`. Component tests start with
   `docs/curriculum-upgrade/coverage.md` ("Intermediate").
 - Unit `i02` (S3.5.b, `verified` until the content review; `reviewed` + record `reviews/i02.json` then, in the preview until the level release S3.8) is
   `src/content/lessons/i02-forks-and-pins.json` + `assessment/i02-check.json` (16 items: i02l1 5 · i02l2 5 · i02l3 6, 6 own + 2 interleaved items
-  per form, two attempts; the 6 defence items are `critical`) + the unit pool item `i02-p01` (MU1: the second Cannon fork of `u9l1`). No practical task
+  per form, two attempts; the 6 defence items are `critical`; prompts `i02.n.*` state what they grade) + the unit pool item `i02-p01` (MU1: the second Cannon fork of `u9l1`). No practical task
   (02 i02). Lessons: forks (8 practice: `u9l1#1`–`#4` reused as `combination` items, a Black twin of `#4`, a Black Soldier fork, a neutral Chariot fork, a
   contrast `choice` where the fork loses the forker, `i02.m1`), pins (2 learn cards, 6 practice: `select-squares` of the pinned piece, `choice` items
-  `i02.m2` / `i02.m3`, two pin wins), defence (6 practice: two `choice`, three `decision` with the item guard `{h: 3}`, a TR fork as Black in a
-  self-play position). Reuse of `u9l1` (T2): `#0`–`#2`, `#4` keep their positions, `#3` / `#5` are Cannon forks whose POS Soldier moved (derived,
+  `i02.m2` / `i02.m3`, two pin wins), defence (7 practice: two `choice`, four `decision` with the item guard `{h: 3}` (three fork defences and `i02l3-08`, a pinned piece
+  that is attacked: guard it, block, attack the pinner or move the General off the line), a TR fork as Black in a self-play position). Reuse of `u9l1` (T2): `#0`–`#2`, `#4` keep their positions, `#3` / `#5` are Cannon forks whose POS Soldier moved (derived,
   `edit-pieces`; the MOTIF text says the Cannon checks and every defence supplies the screen), `#4` has a derived Black twin. Pattern positions are
-  pure functions of a seed: `src/content/i02-patterns.ts` (TEST-ONLY: `samplePosition`, `sampleFork`, `sampleTrap`, `samplePin`; source seed `"<n>:<profile>[:<piece>][:flip][:black]"`,
-  `flip` = the defender to move, `black` = colour-swapped); `npx tsx scripts/generate-i02.ts <fork|build-horse|build-chariot|build-soldier|trap|defence|fakefork|pinwin|pin-chariot|pin-general|pin-cannon>`
+  pure functions of a seed: `src/content/i02-patterns.ts` (TEST-ONLY: `samplePosition`, `sampleFork`, `sampleTrap`, `samplePin`, `samplePinThreat`; source seed `"<n>:<profile>[:<piece>][:flip][:black]"`,
+  `flip` = the defender to move, `black` = colour-swapped); `npx tsx scripts/generate-i02.ts <fork|build-horse|build-chariot|build-soldier|trap|defence|pinthreat|fakefork|pinwin|pin-chariot|pin-general|pin-cannon>`
   searches seeds (dev-time). Tactic rules (`pilot-i02.test.ts`): a fork item's first move attacks two things (two pieces, or a check and a piece), the forker
-  cannot be captured at once and the combination wins ≥ 2 against every defence; a contrast fork loses to the capture of the forker; a pin win captures a piece that
-  is pinned by a Chariot; a defence decision follows the i01 / b10 table rule with the guard at h = 3 (accepted = all parries; one parry = `alternatives: false`,
+  cannot be captured at once and the combination wins ≥ 2 against every defence; every fork / pin combination has no mover mate within 2, ≤ 3 accepted first moves and wins ≥ 2 at 6 and 8 plies (a generated pattern also without a mate in the line), and its tempting text is true at 6 plies; contrast choices: the right fork wins at 6 and 8 plies and no legal move gains ≥ 1 more at 6 plies; a contrast fork loses to the capture of the forker; a pin win captures a piece that
+  is pinned by a Chariot or a Cannon; a pin defence (`pinthreat`: `i02l3-08`, pool `i02-c16`) has exactly one pinned piece of the learner, which the opponent can take or attack; a defence decision follows the i01 / b10 table rule with the guard at h = 3 (accepted = all parries; one parry = `alternatives: false`,
   else ≤ 1/3 of the guard-passing moves) and pool items add that no guard-passing non-accepted move gains ≥ 1 at 6 plies. Counts: `docs/curriculum-upgrade/coverage.md` ("Intermediate").
 - Pilot `i08` (S2.15: `i08l3` + `i08-g1`, Red) is `src/content/lessons/i08-central-cannon.json` (`verified` until review);
   `src/content/pilot-i08.test.ts` pins its ladder, deviations, contrasts and the material safety of accepted moves / replies.

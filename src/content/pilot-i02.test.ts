@@ -16,10 +16,10 @@
 // i02 has no practical task (02 i02: "Practical task —"), so there is no §5.7 check.
 import { describe, expect, it } from 'vitest';
 import {
-  isGeneralAttacked, legalMoves, makeMove, materialBalance, moveScore, opposite, parseFen, parseSquare, PIECE_VALUES, pseudoLegalTargets,
+  hasForcedWin, isGeneralAttacked, legalMoves, makeMove, materialBalance, moveScore, opposite, parseFen, parseSquare, PIECE_VALUES, pseudoLegalTargets,
   searchScore, squareName, START_FEN, toFen, type Move, type PieceType, type Position,
 } from '../engine';
-import { searchAtLeast } from '../analysis/search';
+import { searchAtLeast, searchMove } from '../analysis/search';
 import { legalAttackers, legalTargetsOf } from '../analysis/features';
 import { assembleCheckForm } from '../assessment/checks';
 import { positionOf } from '../lessons/answers';
@@ -33,7 +33,7 @@ import { nearDuplicate } from './near-duplicate';
 import { normalKey, swapColours } from './normalize';
 import { poolFiles } from './pools';
 import { allUnits } from './index';
-import { samplePin, samplePosition, sampleFork, sampleTrap, type ForkPiece, type PinKind } from './i02-patterns';
+import { samplePin, samplePinThreat, samplePosition, sampleFork, sampleTrap, type ForkPiece, type PinKind } from './i02-patterns';
 import type { AssessmentItem, ChoiceExercise, CombinationExercise, DecisionExercise, Exercise, LearnExercise, SelectSquaresExercise, Unit } from './types';
 
 const i02 = allUnits.find((u) => u.id === 'i02') as Unit;
@@ -70,6 +70,16 @@ const mirrorSq = (s: string) => `${s[0]}${9 - Number(s[1])}`;
 /** Gain of the mover of `key` after the move and 3 more plies with capture quiescence (the combination judge: win-material, 2 moves). */
 const gain4 = (p: Position, key: string) => moveScore(p, mv(p, key), 4) - bal(p);
 const gain2 = (p: Position, key: string) => moveScore(p, mv(p, key), 2) - bal(p);
+/** Gain of the mover of `key` over `depth` plies (the move + depth − 1; exact, from the analysis search; a forced mate shows as ±99 9xx). */
+const gainAt = (p: Position, key: string, depth: number) => {
+  const r = searchMove(p, mv(p, key), { depth, maxNodes: 4e8 });
+  expect(r.complete, `${key} at ${depth} plies`).toBe(true);
+  return r.score - bal(p);
+};
+/** A finite material gain (no forced mate in the line). */
+const finite = (g: number) => Math.abs(g) < 1000;
+/** 03 §4.1 / review S3.5.b: the mover has no forced mate within 2 moves (a fork or pin item must be won by the pattern, not by a mate). */
+const noMoverMate = (p: Position) => !hasForcedWin(p, 1) && !hasForcedWin(p, 2);
 /** 6-ply null-window facts (the move + 5 plies after it, as `searchMove`) for the mover: loses ≥ 1, keeps ≥ 0. */
 const six = (p: Position, key: string, threshold: number) => {
   const r = searchAtLeast(makeMove(p, mv(p, key)), -bal(p) + threshold, { depth: 5, maxNodes: 5e8 });
@@ -96,6 +106,8 @@ function patternPosition(seed: string): { pos: Position; first?: string } {
     const b = sampleFork(Number(n), profile.slice(6) as ForkPiece);
     pos = b?.pos ?? null;
     first = b?.first;
+  } else if (profile === 'pinthreat') {
+    pos = samplePinThreat(Number(n))?.pos ?? null;
   } else if (profile.startsWith('pin-')) {
     const letter = ops.find((o) => /^[RNCP]$/.test(o));
     pos = samplePin(Number(n), profile.slice(4) as PinKind, letter)?.pos ?? null;
@@ -141,13 +153,30 @@ const PN: Record<PieceType, { en: string; vi: string }> = {
 // @@TESTS-START
 const FORK_IDS = ['i02l1-02', 'i02l1-03', 'i02l1-04', 'i02l1-05', 'i02l1-06', 'i02l1-07', 'i02l1-08', 'i02-p01', 'i02-c01', 'i02-c02', 'i02-c03', 'i02l3-07'];
 const CONTRAST_IDS = ['i02l1-09', 'i02-c04', 'i02-c05'];
-const PINWIN_IDS = ['i02l2-07', 'i02l2-08', 'i02-c09', 'i02-c10'];
-const PIN_SELECT_IDS = ['i02l2-03', 'i02l2-04', 'i02-c06', 'i02-c07', 'i02-c08'];
+const PINWIN_IDS = ['i02l2-07', 'i02l2-08', 'i02-c10'];
+const PIN_SELECT_IDS = ['i02l2-03', 'i02l2-04', 'i02-c06', 'i02-c07', 'i02-c08', 'i02-c09'];
 const DEF_DECISION_IDS = own.filter((e) => e.type === 'decision').map((e) => e.id!);
+/** The defence items about a pinned piece (finding 7): break the pin, or avoid it. */
+const PIN_DEF_IDS = ['i02l3-08', 'i02-c16'];
 const DEF_CHOICE_IDS = own.filter((e) => e.type === 'choice' && (e.id!.startsWith('i02l3') || pool.some((i) => i.id === e.id && i.objective === 'i02l3'))).map((e) => e.id!);
 /** The first move of the stored line of a combination item. */
 const firstOf = (e: Exercise) => `${(e as CombinationExercise).solution[0].from}-${(e as CombinationExercise).solution[0].to}`;
 const comboOf = (id: string) => byId(id) as CombinationExercise;
+/** The tempting alternative of a combination: rejected, gains nothing (≤ 0 at 4 and at 6 plies), the text claims what is true at 6 plies and names the opponent's best reply. */
+function checkTempting(id: string, e: CombinationExercise, p: Position) {
+  const t = e.feedback!.temptingAlternative;
+  expect(checkCombinationMove(e, 0, p, mv(p, t.move)), id).toBe('wrong');
+  const g4 = gain4(p, t.move);
+  const g6 = gainAt(p, t.move, 6);
+  expect(g4, `${id} tempting at 4 plies`).toBeLessThanOrEqual(0);
+  expect(g6, `${id} tempting at 6 plies`).toBeLessThanOrEqual(0);
+  const br = bestReplyKeys(p, t.move);
+  for (const lang of ['en', 'vi'] as const) {
+    expect(texts[t.text][lang], `${id} ${lang}`).toContain(formatMove(mv(p, t.move), p, 'traditional', lang));
+    expect(br.keys.some((k) => texts[t.text][lang].includes(formatMove(mv(br.after, k), br.after, 'traditional', lang))), `${id} ${lang} best reply`).toBe(true);
+  }
+  expect(texts[t.text].en, id).toContain(g6 <= -1 ? 'lose material' : 'win nothing');
+}
 /** The piece (type) that attacks the General of `x`'s side once the piece on `sq` is removed. */
 function pinnerType(p: Position, sq: number): string {
   const x = p.board[sq]!;
@@ -164,7 +193,7 @@ const isPinned = (p: Position, sq: number) => legalTargetsOf(p.board, sq).length
 const names = (squares: number[]) => squares.map(squareName).sort();
 
 describe('unit i02 (S3.5.b)', () => {
-  it('follows 02 i02: three lessons, learn cards first, ladders G2 G2 G2 G1 G1 G1 G0 G0 / G2 G2 G1 G1 G1 G0 / G2 G2 G1 G1 G0 TR, both colours, strands TC and DE', () => {
+  it('follows 02 i02: three lessons, learn cards first, ladders G2 G2 G2 G1 G1 G1 G0 G0 / G2 G2 G1 G1 G1 G0 / G2 G2 G1 G1 G1 G0 TR, both colours, strands TC and DE', () => {
     expect(i02.track).toBe('intermediate');
     expect(i02.lessons.map((l) => l.id)).toEqual(['i02l1', 'i02l2', 'i02l3']);
     expect(i02.lessons.map((l) => l.exercises.filter((e) => e.type === 'learn').length)).toEqual([1, 2, 1]);
@@ -176,7 +205,7 @@ describe('unit i02 (S3.5.b)', () => {
     expect(i02.lessons.map((l) => l.exercises.filter((e) => e.type !== 'learn').map((e) => e.assist ?? 'TR'))).toEqual([
       ['G2', 'G2', 'G2', 'G1', 'G1', 'G1', 'G0', 'G0'],
       ['G2', 'G2', 'G1', 'G1', 'G1', 'G0'],
-      ['G2', 'G2', 'G1', 'G1', 'G0', 'TR'],
+      ['G2', 'G2', 'G1', 'G1', 'G1', 'G0', 'TR'],
     ]);
     expect(practice.every((e) => e.nature === 'tactic' && e.critical === false)).toBe(true);
     expect(i02.lessons.map((l) => [...new Set(l.exercises.filter((e) => e.type !== 'learn').map((e) => e.strand))].sort())).toEqual([['TC'], ['TC'], ['DE', 'TC']]);
@@ -357,25 +386,31 @@ describe('unit i02 (S3.5.b)', () => {
       // hints on the ladder: G2 / G1 have one, G0 / TR and pool items none; the prompt of G0 / TR is neutral
       if (e.assist === 'G2' || e.assist === 'G1') expect(e.hints, id).toBeDefined();
       else expect(e.hints, id).toBeUndefined();
-      // the tempting alternative is rejected, gains nothing (≤ 0), and its text names the opponent's actual best reply
-      if (e.feedback) {
-        const t = e.feedback.temptingAlternative;
-        expect(checkCombinationMove(e, 0, p, mv(p, t.move)), id).toBe('wrong');
-        expect(gain4(p, t.move), id).toBeLessThanOrEqual(0);
-        const br = bestReplyKeys(p, t.move);
-        for (const lang of ['en', 'vi'] as const) {
-          expect(texts[t.text][lang], `${id} ${lang}`).toContain(formatMove(mv(p, t.move), p, 'traditional', lang));
-          expect(br.keys.some((k) => texts[t.text][lang].includes(formatMove(mv(br.after, k), br.after, 'traditional', lang))), `${id} ${lang} best reply`).toBe(true);
-        }
-        if (gain4(p, t.move) <= -1) expect(texts[t.text].en, id).toContain('lose material');
-        else expect(texts[t.text].en, id).toContain('win nothing');
-      }
+      // the tempting alternative is rejected, gains nothing within 6 plies (review S3.5.b), and its text names the opponent's actual best reply
+      if (e.feedback) checkTempting(id, e, p);
     }
     // the Black share of the forks: Soldier (i02l1-04), the twin and the neutral items are Black
     expect(['i02l1-04', 'i02l1-07', 'i02-c02', 'i02-c03', 'i02l3-07'].every((id) => byId(id).side === 'black')).toBe(true);
     // the forkers: every piece type of the design forks (Horse, Chariot, Cannon, Soldier)
     const types = new Set(FORK_IDS.map((id) => forkFacts(positionOf(byId(id)), firstOf(byId(id))).piece));
     expect([...types].sort()).toEqual(['cannon', 'chariot', 'horse', 'soldier']);
+  }, 1_800_000);
+
+  it('every fork and pin combination: the mover has no forced mate within 2, at most 3 first moves are accepted, the solution wins ≥ 2 at 6 and 8 plies without a mate (review S3.5.b)', () => {
+    for (const id of [...FORK_IDS, ...PINWIN_IDS]) {
+      const e = comboOf(id);
+      const p = positionOf(e);
+      expect(noMoverMate(p), `${id}: the mover has a forced mate within 2`).toBe(true);
+      const accepted = legalMoves(p).filter((m) => checkCombinationMove(e, 0, p, m) === 'correct');
+      expect(accepted.length, `${id}: accepted first moves ${accepted.map(keyOf)}`).toBeLessThanOrEqual(3);
+      expect(accepted.map(keyOf), id).toContain(firstOf(e));
+      for (const depth of [6, 8]) {
+        const g = gainAt(p, firstOf(e), depth);
+        expect(g, `${id} gains ${g} at ${depth} plies`).toBeGreaterThanOrEqual(2);
+        // a generated pattern position is won by the pattern, not by a mate behind the horizon (the explanation says "you take it next move")
+        if (e.source!.generator === 'i02-patterns') expect(finite(g), `${id} wins by a mate at ${depth} plies`).toBe(true);
+      }
+    }
   }, 1_800_000);
 
   it('contrast choices (i02.m1): one fork wins, the forks offered as wrong answers attack two things but lose the forker (and material) to a capture', () => {
@@ -388,11 +423,20 @@ describe('unit i02 (S3.5.b)', () => {
       const rf = forkFacts(p, right.move!);
       expect(rf.safe && rf.targets.length + (rf.check ? 1 : 0) >= 2, id).toBe(true);
       expect(gain4(p, right.move!), id).toBeGreaterThanOrEqual(2);
+      // review S3.5.b: the fork still wins at 6 and 8 plies (no refutation behind the horizon), without a mate, and no legal move gains ≥ 1 more at 6 plies
+      expect(noMoverMate(p), `${id}: the mover has a forced mate within 2`).toBe(true);
+      const g6 = gainAt(p, right.move!, 6);
+      for (const depth of [6, 8]) {
+        const g = gainAt(p, right.move!, depth);
+        expect(g, `${id} the fork gains ${g} at ${depth} plies`).toBeGreaterThanOrEqual(2);
+      }
+      for (const m of legalMoves(p)) expect(gainAt(p, keyOf(m), 6), `${id} ${keyOf(m)} beats the fork`).toBeLessThan(g6 + 1);
       for (const w of wrong) {
         const wf = forkFacts(p, w.move!);
         expect(wf.targets.length + (wf.check ? 1 : 0), `${id} ${w.id} looks like a fork`).toBeGreaterThanOrEqual(2);
         expect(wf.safe, `${id} ${w.id}: the forker can be captured`).toBe(false);
         expect(gain4(p, w.move!), `${id} ${w.id}`).toBeLessThanOrEqual(-1);
+        expect(gainAt(p, w.move!, 6), `${id} ${w.id} at 6 plies`).toBeLessThanOrEqual(-1);
         // the opponent takes the forker, and that reply leaves the mover at least a point down
         expect(capturesForker(p, w.move!).some((r) => r.loss <= -1), `${id} ${w.id}: capturing the forker loses material`).toBe(true);
       }
@@ -405,7 +449,7 @@ describe('unit i02 (S3.5.b)', () => {
   }, 1_800_000);
 
   it('pin items: select-squares answers are the pinned piece’s legal points along its line; the pin kind is the one the item says', () => {
-    const kinds: Record<string, string> = { 'i02l2-03': 'chariot', 'i02l2-04': 'general', 'i02-c06': 'chariot', 'i02-c07': 'general', 'i02-c08': 'cannon' };
+    const kinds: Record<string, string> = { 'i02l2-03': 'chariot', 'i02l2-04': 'general', 'i02-c06': 'chariot', 'i02-c07': 'general', 'i02-c08': 'cannon', 'i02-c09': 'chariot' };
     for (const id of PIN_SELECT_IDS) {
       const e = byId(id) as SelectSquaresExercise;
       const p = positionOf(e);
@@ -458,7 +502,7 @@ describe('unit i02 (S3.5.b)', () => {
     expect(g.options.map((o) => o.correct)).toEqual([true, false, false]);
   });
 
-  it('pin wins: the first move attacks a pinned piece that cannot get away, and the captured piece is pinned by a Chariot after the defender’s reply', () => {
+  it('pin wins: the first move attacks a pinned piece that cannot get away, and the captured piece is pinned by a Chariot or a Cannon after the defender’s reply', () => {
     for (const id of PINWIN_IDS) {
       const e = comboOf(id);
       const p = positionOf(e);
@@ -472,7 +516,10 @@ describe('unit i02 (S3.5.b)', () => {
       const finish = mv(a2, `${e.solution[2].from}-${e.solution[2].to}`);
       const victim = a2.board[finish.to]!;
       expect(isPinned(a2, finish.to), `${id}: the captured ${victim.type} is pinned`).toBe(true);
-      expect(pinnerType(a2, finish.to), id).toBe('chariot');
+      const by = pinnerType(a2, finish.to);
+      expect(['chariot', 'cannon'], id).toContain(by);
+      expect(texts[`${id}.x`].en, id).toContain(by === 'cannon' ? 'by the Cannon' : 'by your Chariot');
+      expect(texts[`${id}.x`].vi, id).toContain(by === 'cannon' ? 'bởi Pháo' : 'bởi Xe của bạn');
       expect(texts[`${id}.x`].en, id).toContain(`attacks the ${PN[victim.type].en}, which is pinned`);
       expect(texts[`${id}.x`].en, id).toContain(formatMove(mv(p, first), p, 'traditional', 'en'));
       expect(texts[`${id}.x`].vi, id).toContain(formatMove(mv(p, first), p, 'traditional', 'vi'));
@@ -481,16 +528,13 @@ describe('unit i02 (S3.5.b)', () => {
         const a = makeMove(after(p, first), reply);
         expect(legalMoves(a).some((m) => a.board[m.to] && isPinned(a, m.to) && isWinningMove(e, a, 2, m)), `${id} after ${keyOf(reply)}`).toBe(true);
       }
-      const t = e.feedback!.temptingAlternative;
-      expect(checkCombinationMove(e, 0, p, mv(p, t.move)), id).toBe('wrong');
-      const br = bestReplyKeys(p, t.move);
-      for (const lang of ['en', 'vi'] as const) expect(br.keys.some((k) => texts[t.text][lang].includes(formatMove(mv(br.after, k), br.after, 'traditional', lang))), `${id} ${lang}`).toBe(true);
+      checkTempting(id, e, p);
     }
-    expect(['i02l2-07', 'i02-c09'].every((id) => byId(id).side === 'black')).toBe(true);
+    expect(byId('i02l2-07').side).toBe('black');
   }, 1_800_000);
 
   it('defence decisions: guard h = 3, accepted rows are all the parries (guard + material at depth 4 and 6 plies), ≤ 1/3 of the guard-passing moves or exactly one, refusals lose, trades are dubious', () => {
-    expect(DEF_DECISION_IDS.length).toBeGreaterThanOrEqual(4);
+    expect(DEF_DECISION_IDS.length).toBeGreaterThanOrEqual(6);
     for (const id of DEF_DECISION_IDS) {
       const d = byId(id) as DecisionExercise;
       const p = positionOf(d);
@@ -507,7 +551,7 @@ describe('unit i02 (S3.5.b)', () => {
       expect(accepted.length, id).toBeGreaterThanOrEqual(1);
       expect(d.alternatives === false, id).toBe(accepted.length === 1);
       if (accepted.length > 1) expect(accepted.length * 3, id).toBeLessThanOrEqual(passing.length);
-      if (id.startsWith('i02l3')) expect(texts[d.prompt].en, id).toMatch(/without losing material/);
+      if (id.startsWith('i02l3') || pool.some((i) => i.id === id && i.objective === 'i02l3')) expect(texts[d.prompt].en, id).toMatch(/without losing material/);
       for (const row of d.table) {
         const tag = `${id} ${row.move}`;
         const ok = guardOk(d, p, row.move);
@@ -544,7 +588,7 @@ describe('unit i02 (S3.5.b)', () => {
       const row = d.table.find((r) => r.move === t.move)!;
       expect(row.class, id).toBe('error');
       expect(guardOk(d, p, t.move), id).toBe(false);
-      expect(row.misconception, id).toBe('i02.m1');
+      expect(row.misconception, id).toBe((d.misconceptions ?? [])[0]); // the fork defences tag i02.m1, the pin defences none
       const br = bestReplyKeys(p, t.move);
       for (const lang of ['en', 'vi'] as const) {
         expect(texts[t.text][lang], `${id} ${lang}`).toContain(formatMove(mv(p, t.move), p, 'traditional', lang));
@@ -555,21 +599,30 @@ describe('unit i02 (S3.5.b)', () => {
         expect(accepted.map((r) => r.move), id).toContain(d.hints.move);
         expect(d.assist, id).toBe('G1');
       }
-      // the opponent threatens a fork: with the learner's side to pass, the opponent has a quiet move that wins ≥ 2 (the threat the item is about)
+      // the opponent threatens a fork or an attack on a pinned piece: with the learner's side to pass, the opponent has a quiet move that wins ≥ 2 (the threat the item is about)
       const flipped: Position = { ...p, turn: opposite(p.turn) };
-      expect(legalMoves(flipped).some((m) => !flipped.board[m.to] && moveScore(flipped, m, 4) - bal(flipped) >= 2), `${id}: a fork is threatened`).toBe(true);
+      expect(legalMoves(flipped).some((m) => !flipped.board[m.to] && moveScore(flipped, m, 4) - bal(flipped) >= 2), `${id}: a threat to win material`).toBe(true);
+      if (PIN_DEF_IDS.includes(id)) {
+        // review S3.5.b (finding 7): a piece of the learner is pinned now, and the threat is a quiet move that attacks it (it cannot run away)
+        const mine = [...p.board.keys()].filter((s) => p.board[s] && p.board[s]!.color === p.turn && p.board[s]!.type !== 'general' && isPinned(p, s));
+        expect(mine, `${id}: exactly one pinned piece of the learner`).toHaveLength(1);
+        expect(isGeneralAttacked(p.board, p.turn), id).toBe(false);
+        const attacks = legalMoves(flipped).filter((m) => moveScore(flipped, m, 4) - bal(flipped) >= 2 && (mine.includes(m.to) || mine.some((s) => legalAttackers(makeMove(flipped, m).board, s, flipped.turn).length > 0)));
+        expect(attacks.length, `${id}: the threat takes or attacks the pinned piece`).toBeGreaterThanOrEqual(1);
+        expect(mine.some((s) => ['chariot', 'cannon'].includes(pinnerType(p, s))), id).toBe(true);
+      }
     }
   }, 3_600_000);
 
   it('defence choices: the correct move parries (guard h = 3, keeps the material at 4 and 6 plies, the opponent then has no winning move); the wrong moves fail the guard', () => {
-    expect(DEF_CHOICE_IDS.length).toBeGreaterThanOrEqual(7);
+    expect(DEF_CHOICE_IDS.length).toBeGreaterThanOrEqual(6);
     for (const id of DEF_CHOICE_IDS) {
       const c = byId(id) as ChoiceExercise;
       const p = positionOf(c);
       expect(c.options, id).toHaveLength(3);
       expect(c.options.filter((o) => o.correct), id).toHaveLength(1);
       expect(c.assist === 'G2' || c.assist === 'G0', id).toBe(true);
-      expect(texts[c.prompt].en, id).toMatch(/without losing material|Which move is best/);
+      expect(texts[c.prompt].en, id).toMatch(/without losing material|does not lose material/);
       for (const o of c.options) {
         const tag = `${id} ${o.id}`;
         const guard = syncSafety()(p, mv(p, o.move!), { itemId: id, override: { h: 3 } });
@@ -584,6 +637,13 @@ describe('unit i02 (S3.5.b)', () => {
           expect(ok, tag).toBe(false);
           expect(o.misconception, tag).toBe('i02.m1');
         }
+      }
+      // review S3.5.b: no guard-passing move gains ≥ 1 more than the correct option at 6 plies (the answer is the best move)
+      const right = gainAt(p, c.options.find((o) => o.correct)!.move!, 6);
+      for (const m of legalMoves(p)) {
+        const gv = syncSafety()(p, m, { itemId: id, override: { h: 3 } });
+        if (!(gv.status === 'checked' && gv.safe)) continue;
+        expect(gainAt(p, keyOf(m), 6), `${id} ${keyOf(m)} beats the correct option`).toBeLessThan(right + 1);
       }
       // the opponent has a quiet winning move if the learner passes: the threat is a fork
       const flipped: Position = { ...p, turn: opposite(p.turn) };

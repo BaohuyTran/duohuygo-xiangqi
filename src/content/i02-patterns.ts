@@ -1,7 +1,8 @@
 // TEST-ONLY / dev-time (never imported by app code): the seeded position samplers of unit i02 (S3.5.b, forks and pins).
 // Every "pattern" position of i02 is a pure function of its seed: `samplePosition(seed)` (Red to move, a sparse but plausible
 // random position, as scripts/generate-puzzles.ts), `sampleFork(seed, piece)` (a constructed fork), `sampleTrap(seed)` (a constructed contrast: a real
-// fork next to a fork that is captured with check) and `samplePin(seed, kind)` (a constructed pin on a file). The search for
+// fork next to a fork that is captured with check), `samplePin(seed, kind)` (a constructed pin on a file) and `samplePinThreat(seed)`
+// (a constructed pin defence: Red's piece is pinned on a file and a Black Chariot is one move from attacking it). The search for
 // seeds that make a fork / pin win lives in scripts/generate-i02.ts; src/content/pilot-i02.test.ts re-creates the positions
 // from the seeds recorded in the items' `source` and proves the patterns with the engine. A Black item is the same pattern
 // colour-swapped (`swapColours`); its seed is written "<n>:black".
@@ -10,6 +11,7 @@ import { legalTargetsOf } from '../analysis/features';
 import { isGeneralAttacked, legalMoves, positionFromPieces, pseudoLegalTargets, squareName, type Position } from '../engine';
 
 export const GENERATOR_VERSION = '1';
+
 
 function mulberry32(seed: number) {
   let a = seed >>> 0;
@@ -322,3 +324,64 @@ export function sampleTrap(seed: number): { pos: Position; real: string; trap: s
   return { pos, real: `${O2}-${F2}`, trap: `${O}-${F}` };
 }
 
+
+
+/**
+ * A constructed pin defence (the pattern of `i02l3-08`), Red to move: one Red piece (Chariot, Cannon or Horse) stands on the General's
+ * file between the General and a Black Chariot, so it is pinned; a second Black Chariot stands one move from a point on the pinned piece's
+ * rank from which it attacks it (the pinned piece cannot step off the file), and the rest is seeded filler. The caller keeps a seed
+ * only when the engine proves the defence (scripts/generate-i02.ts `pindef`). Returns the pinned point and the threatening first move.
+ */
+export function samplePinThreat(seed: number): { pos: Position; pinned: string; threat: string } | null {
+  const rng = mulberry32(seed * 6700417 + 91);
+  const int = (n: number) => Math.floor(rng() * n);
+  const pick = <T,>(xs: readonly T[]): T => xs[int(xs.length)];
+  const pieces: Record<string, string> = {};
+  const free = (s: string) => !pieces[s];
+  const gf = 3 + int(3);
+  const gr = int(3);
+  pieces[sq(gf, gr)] = 'K';
+  const xr = gr + 1 + int(3);
+  const X = pick(['N', 'R', 'C', 'N']);
+  pieces[sq(gf, xr)] = X;
+  // the pinning Chariot on the same file, behind the pinned piece (clear line)
+  const pr = xr + 2 + int(Math.max(1, 8 - xr));
+  if (pr > 9) return null;
+  pieces[sq(gf, pr)] = 'r';
+  // the Black General (not on the pinned file)
+  const bf = pick([3, 4, 5].filter((f) => f !== gf));
+  pieces[sq(bf, pick([7, 8, 9]))] = 'k';
+  // the threatening Chariot: on a file tf away from gf, on a rank ≠ xr; one move along its file reaches (tf, xr); the rank to X is clear
+  const tf = pick(Array.from({ length: 9 }, (_, i) => i).filter((f) => f !== gf && Math.abs(f - gf) >= 2));
+  const tr = pick(Array.from({ length: 10 }, (_, i) => i).filter((r) => r !== xr && Math.abs(r - xr) >= 2));
+  if (!free(sq(tf, tr)) || !free(sq(tf, xr))) return null;
+  pieces[sq(tf, tr)] = 'r';
+  const place = (l: string, squares: readonly string[]) => {
+    for (let t = 0; t < 20; t++) {
+      const s = pick(squares);
+      if (free(s) && s[0] !== 'abcdefghi'[gf]) {
+        pieces[s] = l;
+        return;
+      }
+    }
+  };
+  for (let i = int(3); i > 0; i--) place('a', BLACK.advisor);
+  for (let i = int(3); i > 0; i--) place('b', BLACK.elephant);
+  for (let i = int(3); i > 0; i--) place('p', BLACK.soldier);
+  for (let i = int(3); i > 0; i--) place('A', RED.advisor);
+  for (let i = int(3); i > 0; i--) place('B', RED.elephant);
+  for (let i = int(3); i > 0; i--) place(pick(['R', 'N', 'C', 'P']), RED.any);
+  let pos: Position;
+  try {
+    pos = positionFromPieces(pieces, 'red');
+  } catch {
+    return null;
+  }
+  if (placementProblems(pos.board).length > 0) return null;
+  if (isGeneralAttacked(pos.board, 'black') || isGeneralAttacked(pos.board, 'red')) return null;
+  if (legalMoves(pos).length < 12 || legalMoves({ ...pos, turn: 'black' }).length < 4) return null;
+  const pinned = sq(gf, xr);
+  const s = pos.board.findIndex((_, i) => squareName(i) === pinned);
+  if (legalTargetsOf(pos.board, s).length >= pseudoLegalTargets(pos.board, s).length) return null;
+  return { pos, pinned, threat: `${sq(tf, tr)}-${sq(tf, xr)}` };
+}

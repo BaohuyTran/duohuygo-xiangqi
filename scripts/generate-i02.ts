@@ -10,13 +10,20 @@
 //   pinwin    Red has a quiet move that wins ≥ 2 points, no capture wins 2 at depth 2, and after it an enemy piece that is
 //             pinned is legally attacked.
 // A Black item is the same pattern colour-swapped (ranks flipped, colours exchanged); its seed is written "<n>:black".
+//   pinthreat a constructed pin defence (`samplePinThreat`): Red's piece is pinned on a file and attacked, the defender has nothing simple of its
+//             own, some move parries and every other guard-passing move loses at least a point at 6 plies (finding 7 of the S3.5.b review).
+// Every fork / pin item (`fork`, `build-*`, `pinwin`, `trap`, `fakefork`) must also pass `patternChecks` (review S3.5.b): the mover has no forced
+// mate within 2, at most 3 first moves win (the accepted ones), the first move still wins ≥ 2 at 6 and at 8 plies without a forced mate.
 // Output: one JSON line per kept seed on stdout (FEN with Red to move, the moves, the pieces). Dev-time only.
 //
 // Run: npx tsx scripts/generate-i02.ts <fork|fakefork|pinwin> [--from N] [--count M] [--piece horse|chariot|cannon|soldier]
 //      [--max-winning K]   (seeds from..from+count−1, default 0..20000)
 import { legalAttackers, legalTargetsOf } from '../src/analysis/features';
-import { sampleFork, samplePin, samplePosition, sampleTrap, type ForkPiece, type PinKind } from '../src/content/i02-patterns';
+import { sampleFork, samplePin, samplePinThreat, samplePosition, sampleTrap, type ForkPiece, type PinKind } from '../src/content/i02-patterns';
+import { searchMove } from '../src/analysis/search';
+import { syncSafety } from '../src/lessons/decision-table';
 import {
+  hasForcedWin,
   isGeneralAttacked,
   legalMoves,
   makeMove,
@@ -32,6 +39,29 @@ import {
 
 const key = (m: Move) => `${squareName(m.from)}-${squareName(m.to)}`;
 const bal = (p: Position) => materialBalance(p.board, p.turn);
+
+
+/** Gain of the mover of `move` over `depth` plies (the move + depth − 1); NaN when the search was cut. */
+export function gainAt(p: Position, move: string, depth: number): number {
+  const m = legalMoves(p).find((x) => key(x) === move);
+  if (!m) return NaN;
+  const r = searchMove(p, m, { depth, maxNodes: 4e8 });
+  return r.complete ? r.score - bal(p) : NaN;
+}
+
+/**
+ * The extra conditions of a fork / pin combination (review S3.5.b): no forced mate within 2 for the mover (the pattern, not a mate, wins),
+ * at most `maxWinning` first moves win (the accepted ones, ≥ 2 at depth 4) and `move` wins ≥ 2 at 6 and at 8 plies with no forced mate in the line.
+ */
+export function patternChecks(p: Position, move: string, maxWinning = 3): { ok: boolean; mate: boolean; winning: number; g6: number; g8: number } {
+  const mate = hasForcedWin(p, 1) || hasForcedWin(p, 2);
+  const b = bal(p);
+  const winning = legalMoves(p).filter((m) => moveScore(p, m, 4) - b >= 2).length;
+  const g6 = gainAt(p, move, 6);
+  const g8 = gainAt(p, move, 8);
+  const good = (g: number) => g >= 2 && g < 1000;
+  return { ok: !mate && winning <= maxWinning && good(g6) && good(g8), mate, winning, g6, g8 };
+}
 
 export interface ForkInfo {
   move: string;
@@ -193,6 +223,50 @@ export function defenceOf(p: Position): { fork: ForkInfo[]; parries: string[]; l
   return { fork: r.forks, parries, legal: ms.length };
 }
 
+/**
+ * `pinthreat` profile (finding 7 of the S3.5.b review): Red (to move) has exactly one pinned piece besides the General, it is attacked, and Black
+ * has a move that wins ≥ 2 at depth 4 by taking it or attacking it. Red has nothing simple of its own (no move gains ≥ 2 at depth 2 or 4), some
+ * move parries (guard h = 3, keeps the material at depth 4 and 6 plies, no reply then gains a point within 4 plies), the parries are at most 1/3
+ * of the guard-passing moves (or exactly one), and every other guard-passing move loses ≥ 1 at 6 plies.
+ */
+export function pinDefenceOf(bp: Position): { legal: number; pass: number; accepted: string[]; threats: string[] } | null {
+  if (isGeneralAttacked(bp.board, bp.turn)) return null;
+  const opp: Position = { ...bp, turn: bp.turn === 'red' ? 'black' : 'red' };
+  const pinned: number[] = [];
+  for (let s = 0; s < 90; s++) {
+    const x = bp.board[s];
+    if (!x || x.color !== bp.turn || x.type === 'general') continue;
+    if (legalTargetsOf(bp.board, s).length < pseudoLegalTargets(bp.board, s).length) pinned.push(s);
+  }
+  if (pinned.length !== 1) return null;
+  const ob = bal(opp);
+  const threats: string[] = [];
+  for (const m of legalMoves(opp)) {
+    if (moveScore(opp, m, 4) - ob < 2) continue;
+    if (m.to === pinned[0] || legalAttackers(makeMove(opp, m).board, pinned[0], opp.turn).length > 0) threats.push(key(m));
+  }
+  if (!threats.length) return null;
+  const bb = bal(bp);
+  const ms = legalMoves(bp);
+  if (ms.length < 12) return null;
+  if (ms.some((m) => moveScore(bp, m, 2) - bb >= 2 || moveScore(bp, m, 4) - bb >= 2)) return null;
+  const pass = ms.filter((m) => {
+    const v = syncSafety()(bp, m, { itemId: 'i02l3-x', override: { h: 3 } });
+    return v.status === 'checked' && v.safe;
+  });
+  if (pass.length < 4) return null;
+  const accepted: string[] = [];
+  for (const m of pass) {
+    const g4 = moveScore(bp, m, 4) - bb;
+    const g6 = searchMove(bp, m, { depth: 6, maxNodes: 4e7 }).score - bb;
+    const a = makeMove(bp, m);
+    if (g4 >= 0 && g6 >= 0 && legalMoves(a).every((r) => moveScore(a, r, 4) - materialBalance(a.board, a.turn) < 1)) accepted.push(key(m));
+    else if (g6 > -1) return null;
+  }
+  if (!accepted.length || (accepted.length > 1 && accepted.length * 3 > pass.length)) return null;
+  return { legal: ms.length, pass: pass.length, accepted, threats };
+}
+
 function main() {
   const args = process.argv.slice(2);
   const profile = args[0];
@@ -200,7 +274,7 @@ function main() {
     const i = args.indexOf(name);
     return i >= 0 ? args[i + 1] : undefined;
   };
-  if (!['fork', 'trap', 'build-horse', 'build-chariot', 'build-soldier', 'defence', 'fakefork', 'pinwin', 'pin-chariot', 'pin-general', 'pin-cannon'].includes(profile)) throw new Error('usage: generate-i02.ts <fork|fakefork|pinwin> [--from N] [--count M] [--piece P] [--max-winning K]');
+  if (!['fork', 'trap', 'build-horse', 'build-chariot', 'build-soldier', 'defence', 'pinthreat', 'fakefork', 'pinwin', 'pin-chariot', 'pin-general', 'pin-cannon'].includes(profile)) throw new Error('usage: generate-i02.ts <fork|fakefork|pinwin> [--from N] [--count M] [--piece P] [--max-winning K]');
   const from = Number(flag('--from') ?? 0);
   const count = Number(flag('--count') ?? 20000);
   const maxWinning = Number(flag('--max-winning') ?? 3);
@@ -217,7 +291,7 @@ function main() {
       if (!caps.some((c) => c.check && c.loss <= -1)) continue;
       const rr = forksOf(t.pos, 'horse');
       const good = rr?.forks.filter((f) => f.move === t.real && f.safe && f.minGain >= 4) ?? [];
-      if (!rr || !good.length || rr.winning > 3) continue;
+      if (!rr || !good.length || rr.winning > 3 || !patternChecks(t.pos, t.real).ok) continue;
       // a contrast item needs two forks that lose (the trap and one more) next to the real one
       const fakes = fakeForksOf(t.pos).filter((f) => f.refuted);
       if (fakes.length < 2) continue;
@@ -235,7 +309,15 @@ function main() {
       if (legalAttackers(aft.board, m.to, aft.turn).length > 0 || moveScore(b.pos, m, 4) - bal(b.pos) < 2) continue;
       const r = forksOf(b.pos, profile.slice(6));
       const good = r?.forks.filter((f) => f.move === b.first && f.safe && f.minGain >= Number(flag('--min-gain') ?? 4)) ?? [];
-      if (r && good.length && r.winning <= maxWinning) console.log(JSON.stringify({ seed, profile, fen: toFen(b.pos), winning: r.winning, forks: good }));
+      const checks = good.length ? patternChecks(b.pos, b.first) : null;
+      if (r && good.length && r.winning <= maxWinning && checks?.ok) console.log(JSON.stringify({ seed, profile, fen: toFen(b.pos), winning: r.winning, g6: checks.g6, g8: checks.g8, forks: good }));
+      continue;
+    }
+    if (profile === 'pinthreat') {
+      const sp = samplePinThreat(seed);
+      if (!sp) continue;
+      const d = pinDefenceOf(sp.pos);
+      if (d) console.log(JSON.stringify({ seed, profile, fen: toFen(sp.pos), pinned: sp.pinned, legal: d.legal, pass: d.pass, accepted: d.accepted, threats: d.threats }));
       continue;
     }
     if (profile.startsWith('pin-')) {
@@ -255,18 +337,20 @@ function main() {
     } else if (profile === 'fork') {
       const r = forksOf(p, flag('--piece'));
       if (r && args.includes('--crisp')) r.forks = r.forks.filter((f) => f.safe && f.minGain >= 4);
+      if (r) r.forks = r.forks.filter((f) => patternChecks(p, f.move).ok);
       if (r && r.forks.length && r.winning <= maxWinning) console.log(JSON.stringify({ seed, profile, fen: toFen(p), winning: r.winning, forks: r.forks }));
     } else if (profile === 'fakefork') {
       let f = fakeForksOf(p);
       const r = forksOf(p);
       if (args.includes('--strict')) {
         f = f.filter((x) => x.refuted);
-        if (f.length < 2 || !f.some((x) => x.refutedWithCheck) || !r || !r.forks.some((x) => x.safe && x.minGain >= 4 && x.g4 < 50)) continue;
+        if (f.length < 2 || !f.some((x) => x.refutedWithCheck) || !r || !r.forks.some((x) => x.safe && x.minGain >= 4 && x.g4 < 50 && gainAt(p, x.move, 6) >= 2 && gainAt(p, x.move, 8) >= 2)) continue;
       }
       if (f.length && r) console.log(JSON.stringify({ seed, profile, fen: toFen(p), fake: f, forks: r.forks, winning: r.winning }));
     } else {
       let w = pinWinsOf(p);
       if (args.includes('--crisp')) w = w.filter((x) => x.captured && x.g4 >= 3.5 && x.g4 < 20 && ['chariot', 'cannon', 'general'].includes(x.by));
+      w = w.filter((x) => patternChecks(p, x.move).ok);
       if (w.length) console.log(JSON.stringify({ seed, profile, fen: toFen(p), pinWins: w }));
     }
   }
