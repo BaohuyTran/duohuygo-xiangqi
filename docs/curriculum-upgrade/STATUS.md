@@ -5,7 +5,7 @@ Procedure: [DRIVER.md](./DRIVER.md) · Work items: [BACKLOG.md](./BACKLOG.md) ·
 ## Current position
 
 - **Step:** 3 — Curriculum production (step 2 gate passed 2026-11-12; merged into `main`)
-- **Active items:** S3.5 Intermediate A (i01–i04), one unit per PR. REL-1 is live (S3.4.c merged as 1f32550 and deployed). S3.5.a `i01` reviewed, in the PR.
+- **Active items:** S3.5 Intermediate A (i01–i04), one unit per PR. REL-1 is live (S3.4.c merged as 1f32550 and deployed). S3.5.a `i01` merged (#19). S3.5.b `i02` (forks and pins) `reviewed` (content review attempt 4 APPROVE), in PR.
 - **Branch:** `claude/pensive-albattani-i4h0ji` (base `main` @ `1f32550`).
 
 ## Agent ownership
@@ -72,6 +72,10 @@ Procedure: [DRIVER.md](./DRIVER.md) · Work items: [BACKLOG.md](./BACKLOG.md) ·
   placement not covered by 07 §4.1 — two unpromoted Black Soldiers on file a in `u13l2#4` — rule
   "one own Soldier per file before the river" proposed (decision D5).
 
+- 2026-12-17 — **S3.5.b**: unit `i02` (forks and pins; 3 lessons, 21 practice items, the unit pool item `i02-p01`, no practical task) + check
+  pool `i02-check` (16 items, two 8-item forms; the 6 defence items are `critical`); `reviewed`, records `reviews/i02.json` (content
+  review attempt 4 APPROVE; pin defence `i02l3-08` / `i02-c16` added in review; pin wins are check-block wins). Reuse of `u9l1` per 05 §4 (the Cannon forks `#3` / `#5` with their POS Soldier moved and the MOTIF text rewritten; a Black twin of `#4`).
+  Pattern positions come from seeds of `src/content/i02-patterns.ts` (`scripts/generate-i02.ts`), the defence TR item from a recorded self-play game.
 - 2026-12-13 — **S3.5.a**: unit `i01` (piece activity; 3 lessons, 16 practice items, plan task `i01-g1`) + check pool
   `i01-check` (16 items, two 8-item forms); `reviewed`, records `reviews/i01.json` (content review attempt 3 APPROVE).
   `i01-g1` passes §5.7 at 20 seeds. Pool rule: no guard-passing non-accepted move gains ≥ 1 over the best accepted one at 6 plies.

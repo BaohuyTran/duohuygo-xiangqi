@@ -351,14 +351,15 @@ or without the Black game the exam is not reachable (pilot-xb.test.ts). `xb-r1`'
 
 ## Intermediate (`intermediate`)
 
-Updated by S3.5.a (`i01`; i02–i04 follow in S3.5.b–d). Counts are taken from `src/content/lessons/i01-piece-activity.json` and
-`src/content/assessment/i01-check.json`.
+Updated by S3.5.a (`i01`) and S3.5.b (`i02`); i03–i04 follow in S3.5.c–d. Counts are taken from `src/content/lessons/i01-piece-activity.json`,
+`src/content/lessons/i02-forks-and-pins.json` and the check pools `src/content/assessment/i01-check.json` / `i02-check.json`.
 
 ### Practice items per unit
 
-| Unit | Status | Lessons | Learn cards | Practice | select-squares | choice | move | capture | decision | line | play / review | Black | Quiet | G2 | G1 | G0 | TR | Strands |
-| --- | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | --- |
-| i01 | reviewed (S3.5.a) | 3 | 3 | 16 | 2 | 4 | 0 | 0 | 9 | 0 | 1 | 10 (63 %) | 16 (100 %) | 6 | 6 | 3 | 1 (task `i01-g1`) | PA 11, OD 5 |
+| Unit | Status | Lessons | Learn cards | Practice | select-squares | choice | move | capture | combination | decision | line | play / review | Black | Quiet | G2 | G1 | G0 | TR | Strands |
+| --- | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | --- |
+| i01 | reviewed (S3.5.a) | 3 | 3 | 16 | 2 | 4 | 0 | 0 | 0 | 9 | 0 | 1 | 10 (63 %) | 16 (100 %) | 6 | 6 | 3 | 1 (task `i01-g1`) | PA 11, OD 5 |
+| i02 | reviewed (S3.5.b) | 3 | 4 | 21 | 2 | 5 | 0 | 0 | 10 | 4 | 0 | 0 | 11 (52 %) | 0 (0 %) | 7 | 9 | 4 | 1 (`i02l3-07`) | TC 15, DE 6 |
 
 ### Per lesson
 
@@ -380,23 +381,73 @@ missed gain = free captures like Basic, missed mate 1). Table rule (the b09 / b1
 keeps the material at 6 plies (the move + 5, as `searchMove`; > −1), 1/3 or less of the guard-passing moves, 8 at most; an authored `error` fails the guard or loses ≥ 1 at
 6 plies (the same count); a −½ trade is an authored `dubious` (`i01.r.trade`); a predicate-meeting move losing at depth 4 is `i01.r.risky`.
 
+### Per lesson (i02)
+
+| Lesson | Learn | Practice | Types | Ladder (non-learn, in order) | Black | Quiet | Reuse (05 §4) |
+| --- | ---: | ---: | --- | --- | ---: | ---: | --- |
+| i02l1 | 1 | 8 | combination 7, choice 1 | G2 G2 G2 G1 G1 G1 G0 G0 | 3 | 0 | `u9l1#0`–`#4` (core); `#3` POS-fixed, `#4` Black twin |
+| i02l2 | 2 | 6 | select-squares 2, choice 2, combination 2 | G2 G2 G1 G1 G1 G0 | 3 | 0 | — (new) |
+| i02l3 | 1 | 7 | choice 2, decision 4, combination 1 | G2 G2 G1 G1 G1 G0 TR | 5 | 0 | — (new) |
+
+i02 follows 02 i02 ("Forks and pins", TC + DE, both colours, making and avoiding). It has **no practical task** ("Practical task —"), so there is no §5.7
+check; transfer is the TR item `i02l3-07` (a Black fork in a full-board self-play position, neutral prompt) and the unannounced fork / pin items of the check pool.
+Every item is `nature: tactic`. Lesson sizes: 8 / 6 / 7 practice items (the ladder minimums of 02 §5.2: G2 7, G1 8, G0 4, TR 1). i02l3 teaches and assesses defending against a pin as well as a fork (02 i02: "avoid forks and break pins when defending"): `i02l3-01` ends on the pin sentence and `i02l3-08` (G1, `decision`) is a pinned piece that is attacked.
+
+**Reuse (05-migration.md §3/§4, T2).** The only rows that map to i02 are those of `u9l1` (`u9l2` / `u11l1` go to i03, `u11l2` / `u10l1` to i04; `u9l3` to i07).
+`u9l1#0` (learn card) and `#1`, `#2`, `#4` keep their positions (T2 checks the normal form); `#3` and `#5` are the Cannon forks with an unreachable Red Soldier
+(POS: d1 → c3 in `i02l1-05`, h3 → i3 in the unit-pool item `i02-p01`; `derived` + `edit-pieces`), and their explanations are rewritten (MOTIF: the Cannon checks, and
+every defence supplies the screen for the capture behind; `pilot-i02.test.ts` proves that after EVERY defence the Cannon can take). FB: every item has its own
+explanation and four feedback parts; LEAK: the prompts that name the idea are G2 / G1 only, the G0 / TR / pool prompts are neutral; HINT: one hint text on the
+ladder (`i02.h.fork` / `i02.h.pin`), none of the stored legacy hint keys. BLK: one colour-swapped twin (`i02l1-07` of `#4`, one Advisor moved so that it is not a
+duplicate) and the new Black items (Soldier fork, neutral forks, pin items). The puzzles `wm-07` and `wm-10` stay puzzles. `u9l1#5` goes to the unit pool (MU1).
+
+**Sources.** Pattern positions are pure functions of a seed (`src/content/i02-patterns.ts`, generator `i02-patterns`, source seed `"<n>:<profile>[:<piece>][:flip][:black]"`):
+`build-horse` / `build-chariot` / `build-soldier` (a constructed fork: origin, fork point, two Black targets, seeded filler), `trap` (a constructed contrast: a real Horse fork, plus a Chariot fork that a Black Horse captures WITH check), `fork` / `fakefork` / `pinwin` (a seeded
+sparse position), `pin-chariot` / `pin-general` / `pin-cannon` (a constructed pin on a file), `pinthreat` (a constructed pin defence: Red's piece is pinned on a file by a Black Chariot, which attacks it); `flip` = the defender to move, `black` = colour swap. A seed is kept by
+`scripts/generate-i02.ts` only when the engine proves the pattern (a crisp fork: quiet first move, two things attacked, the forker cannot be captured, every best defence leaves
+a capture that wins ≥ 2, nothing simpler: no capture wins 2 at depth 2; review S3.5.b adds: the mover has no forced mate within 2, at most 3 first moves win, and the first move still wins ≥ 2 at 6 and 8 plies, without a mate in the line for a generated pattern; `patternChecks` in the generator). `i02l3-07` is a recorded self-play game (generator `i02-selfplay`; the move sequence is pinned in the test).
+The defence positions are fork positions with the defender to move, kept when the defender has nothing simple of its own and some move parries; the pin defences (`i02l3-08`, `i02-c16`) are `pinthreat` positions with exactly one pinned piece besides the General.
+
+**Rules checked by `pilot-i02.test.ts`.** Fork items: the first move attacks two things (two pieces, or a check and a piece), the forker cannot be captured at once, the
+combination wins ≥ 2 against every defence, and every best defence leaves a winning capture; the mover has no forced mate within 2 and at most 3 first moves are accepted, the solution wins ≥ 2 at 6 and 8 plies; the tempting alternative is rejected, gains nothing (≤ 0 at 4 and at 6 plies), its text claims "lose material" or "win nothing" as the 6-ply search says and names the opponent's
+real best reply in traditional notation (en + vi). Contrast choices: the forks offered as wrong answers attack two things but a capture of the forker leaves the mover a point or more down (also at 6 plies); the right fork wins ≥ 2 at 6 and 8 plies and no legal move gains ≥ 1 more at 6 plies.
+Pin items: the select-squares answer is the pinned piece's legal points along its line (the Chariot may capture the pinner), the kind is the one the text says (Chariot, facing Generals, two pieces in front of a
+Cannon, where moving either leaves one screen), and a pin win is a check-block win (no enemy piece is pinned before the first move): the first move gives check, every best reply is an interposition by a piece other than the General, and that blocker is then pinned by a Chariot or a Cannon and captured; a General step aside still loses ≥ 2 (the texts name both answers). Defence decisions: guard `{h: 3}`; accepted rows = all
+parries (guard + ≥ 0 at depth 4 + ≥ 0 at 6 plies, and afterwards the opponent has no move winning ≥ 2 within 4 plies); a single parry is `alternatives: false`, otherwise ≤ 1/3 of the guard-passing moves;
+an authored `error` fails the guard or loses ≥ 1 at 6 plies; pool items add that no guard-passing non-accepted move gains ≥ 1 at 6 plies; the defender has no winning move of its own. The pin defences add that exactly one piece of the learner is pinned (enemy pieces may be pinned by other geometry, e.g. a hobbled Horse leg, and are not counted), the opponent has a winning move that takes or attacks it, a pinning Chariot or Cannon is behind it, and every accepted move is one of the methods the hint and learn card name (guard it, block the line, attack the pinning piece, move the General off the line, or a check; `i02l3-08`: only the counter-check b6-f6, its tempting row says the General step leaves the Cannon unguarded); choices add that no guard-passing move gains ≥ 1 more than the correct option at 6 plies.
+Prompts state every criterion the grading uses ("without losing material" in the defence prompts).
+
 ### Misconceptions
 
 | Id | Misconception | Learn card | Tagged wrong answers |
 | --- | --- | --- | --- |
 | i01.m1 | Active = advanced as far as possible | i01l3-01 | tempting rows of i01l1-04–06, i01l3-04–06, i01-c03/c04/c06, c12–c14; wrong options of i01l3-02/03, i01-c15/c16 (and the second wrong option of i01l2-02/03) |
 | i01.m2 | More attackers is always better (two pieces blocking each other's lines) | i01l2-01 | tempting + `blocks` rows of i01l2-04–06, i01-c07–c09; the blocking options of i01l2-02/03, i01-c10/c11 |
+| i02.m1 | Every fork wins (the forker may simply be captured; a fork can be stopped before it happens) | i02l3-01 | the fake forks of the contrast choices i02l1-09, i02-c04 / c05; the wrong options and tempting rows of the fork defence items i02l3-02–06, i02-c11–c15 (a move that leaves the fork standing); the pin defence decisions i02l3-08 and i02-c16 carry no tag (their rows are not about forks) |
+| i02.m2 | A pinned piece cannot capture at all (it cannot move) | i02l2-01 | the wrong options of i02l2-06 |
+| i02.m3 | A Cannon cannot pin | i02l2-02 | the wrong options of i02l2-05 |
 
 ### Check pool
 
-| Pool | Status | Items | Form | By objective | select-squares | choice | capture | decision | move | Black | Quiet | Critical |
-| --- | --- | ---: | --- | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
-| i01-check | `reviewed` (2 pilot + 14 new) | 16 | 6 own + 2 interleaved Basic items (two attempts, a third waits for new items) | i01l1 5 · i01l2 5 · i01l3 6 | 1 | 4 | 0 | 11 | 0 | 6 | 16 | 5 |
+| Pool | Status | Items | Form | By objective | select-squares | choice | capture | combination | decision | move | Black | Quiet | Critical |
+| --- | --- | ---: | --- | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
+| i01-check | `reviewed` (2 pilot + 14 new) | 16 | 6 own + 2 interleaved Basic items (two attempts, a third waits for new items) | i01l1 5 · i01l2 5 · i01l3 6 | 1 | 4 | 0 | 0 | 11 | 0 | 6 | 16 | 5 |
+| i02-check | `reviewed` (16 new) | 16 | 6 own + 2 interleaved items of earlier units (two attempts, a third waits for new items) | i02l1 5 · i02l2 5 · i02l3 6 | 4 | 6 | 0 | 4 | 2 | 0 | 9 | 0 | 6 |
 
 The two S2.16 pilot items `i01-c01` (i01l1, Black) and `i01-c02` (i01l3, Red) are kept unchanged (`reviewed`, their records in
 `reviews/i01.json`); i01-c03 to i01-c16 are new. The critical items are the contrast items of i01l3 (c12–c16: activation that loses
 material); the pilot c02 is not critical. Pool decisions carry no predicate (their `objective` is the lesson id, every accepted row is
 authored); prompts are the neutral `a03.n.*` / `i01.n.c.*` ones; no hints, no highlights.
+
+`i02-check` (S3.5.b, `reviewed`, records `reviews/i02.json`; no pilot items): 16 items = 4 `combination` (forks 3, pin win 1) + 6 `choice` (contrast forks 2, defence 4) + 4 `select-squares`
+(pinned piece) + 2 `decision` (defence: `i02-c11` a fork, `i02-c16` a pinned piece that is attacked); by objective i02l1 5 (3 neutral fork combinations, 2 contrast choices) · i02l2 5 (4 select-squares,
+1 pin win) · i02l3 6 (2 decisions, 4 choices). 9 of 16 are Black (6 own + 2 interleaved per form, ≥ 3 Black). The six defence items of i02l3 are `critical` (03 §4.1: not losing material to a threatened fork
+or to the loss of a pinned piece); no
+`quiet` item (the unit is a tactic unit with primary strand TC, so the 1/4 quiet rule of PA / OD / DE units does not apply; DE items are the defence ones). Prompts are the neutral
+`i02.n.*` ones, and each states what the grading uses: "Win material within two moves" (`i02.n.mat.*`), "Find a move without losing material" (`i02.n.def.*`, decisions), "Which of these moves
+does not lose material?" (`i02.n.defc.*`, choices); none names a fork or a pin; no hints, no highlights. Interleaving takes items of earlier units (Basic, `i01-check`). A pool defence `decision` carries no predicate (its
+`objective` is the lesson id, every accepted row is authored) and no guard-passing non-accepted move gains ≥ 1 over the best accepted move at 6 plies; for a pool defence or contrast `choice` no
+guard-passing (defence) or legal (contrast) move gains ≥ 1 more than the correct option at 6 plies.
 
 ### Practical tasks
 
