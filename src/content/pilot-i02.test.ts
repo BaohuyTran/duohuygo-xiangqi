@@ -213,7 +213,7 @@ describe('unit i02 (S3.5.b)', () => {
     expect(i02.lessons.map((l) => [...new Set(l.exercises.filter((e) => e.type !== 'learn').map((e) => e.strand))].sort())).toEqual([['TC'], ['TC'], ['DE', 'TC']]);
     expect(practice.filter((e) => e.side === 'black').length * 3).toBeGreaterThanOrEqual(practice.length);
     expect(practice.filter((e) => e.side === 'red').length * 3).toBeGreaterThanOrEqual(practice.length);
-    expect(own.every((e) => e.status === 'verified' && e.version === 1)).toBe(true);
+    expect(own.every((e) => e.status === 'reviewed' && e.version === 1)).toBe(true);
     // Move items at G1 / G0 / TR carry the four feedback parts, and the tempting move is a legal move the item rejects.
     for (const e of lessonItems.filter((x) => ['combination', 'decision'].includes(x.type) && ['G1', 'G0', 'TR'].includes(x.assist ?? 'TR'))) {
       expect(e.feedback, e.id).toMatchObject({ purpose: expect.any(String), keyReply: expect.any(String), commonError: expect.any(String) });
@@ -701,7 +701,7 @@ describe('i02 check pool (03 §4.1–§4.3)', () => {
   it('16 items: objectives 5 · 5 · 6, all G0, neutral prompts, no hints or highlights, tactic items, both colours, six critical defence items', () => {
     expect(pool).toHaveLength(16);
     expect(poolFiles['i02-check']).toMatchObject({ id: 'i02-check', kind: 'check', unit: 'i02', primaryStrand: 'TC' });
-    expect(pool.every((i) => i.status === 'verified')).toBe(true);
+    expect(pool.every((i) => i.status === 'reviewed')).toBe(true);
     expect(['i02l1', 'i02l2', 'i02l3'].map((l) => pool.filter((i) => i.objective === l).length)).toEqual([5, 5, 6]);
     expect(pool.every((i) => i.unit === 'i02' && i.assist === 'G0' && i.version === 1)).toBe(true);
     for (const i of pool as (AssessmentItem & { hints?: unknown; highlight?: unknown; prompt?: string; explanation?: string })[]) {

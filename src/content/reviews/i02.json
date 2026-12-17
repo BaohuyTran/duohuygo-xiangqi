@@ -1,0 +1,1181 @@
+{
+  "unit": "i02",
+  "records": [
+    {
+      "id": "i02l1-01",
+      "version": 1,
+      "contentHash": "d7e4d903276e32e6211f5a1244a9dfb41012ab684991cedc250db7d7edd85e3e",
+      "author": "implementer-S3.5.b",
+      "checks": [
+        {
+          "name": "content validator + pool validator + release test + pilot-i02",
+          "tool": "npx vitest run src/content",
+          "result": "pass",
+          "at": "2026-12-17"
+        }
+      ],
+      "reviews": [
+        {
+          "role": "content-reviewer",
+          "by": "content-reviewer-S3.5.b",
+          "at": "2026-12-17",
+          "verdict": "approve",
+          "scope": [
+            "chess",
+            "en",
+            "vi"
+          ],
+          "notes": "Attempt 1 changes requested (i02l1-09 fork not winning at 6 plies; mates in 1 in i02l2-08 / i02-c02; prompts omitted the two-move horizon and the material condition; c04 / c16 correct option not best; no pin defence). Attempt 2 (f2a440f): positions replaced, prompts state criteria, pin defence i02l3-08 / c16 added; pin-win texts claimed a pin before move 1 and the i02l3-08 hint named failing methods. Attempt 3 (a86428c): texts reworded; pin-win texts said the check forces a block although the General can step aside. Attempt 4 APPROVE (08d908e: texts name both answers, General-step test)."
+        }
+      ]
+    },
+    {
+      "id": "i02l1-02",
+      "version": 1,
+      "contentHash": "3d7a28fc8bcaf6e2b33c46c95bb50f92bffec900b429b10e3af1f14d5a8b3170",
+      "author": "implementer-S3.5.b",
+      "checks": [
+        {
+          "name": "content validator + pool validator + release test + pilot-i02",
+          "tool": "npx vitest run src/content",
+          "result": "pass",
+          "at": "2026-12-17"
+        }
+      ],
+      "reviews": [
+        {
+          "role": "content-reviewer",
+          "by": "content-reviewer-S3.5.b",
+          "at": "2026-12-17",
+          "verdict": "approve",
+          "scope": [
+            "chess",
+            "en",
+            "vi"
+          ],
+          "notes": "Attempt 1 changes requested (i02l1-09 fork not winning at 6 plies; mates in 1 in i02l2-08 / i02-c02; prompts omitted the two-move horizon and the material condition; c04 / c16 correct option not best; no pin defence). Attempt 2 (f2a440f): positions replaced, prompts state criteria, pin defence i02l3-08 / c16 added; pin-win texts claimed a pin before move 1 and the i02l3-08 hint named failing methods. Attempt 3 (a86428c): texts reworded; pin-win texts said the check forces a block although the General can step aside. Attempt 4 APPROVE (08d908e: texts name both answers, General-step test)."
+        }
+      ]
+    },
+    {
+      "id": "i02l1-03",
+      "version": 1,
+      "contentHash": "d7dc48c638526cd142b33e527d369dcb5b562b61ed3370302572d94fb1bba3a2",
+      "author": "implementer-S3.5.b",
+      "checks": [
+        {
+          "name": "content validator + pool validator + release test + pilot-i02",
+          "tool": "npx vitest run src/content",
+          "result": "pass",
+          "at": "2026-12-17"
+        }
+      ],
+      "reviews": [
+        {
+          "role": "content-reviewer",
+          "by": "content-reviewer-S3.5.b",
+          "at": "2026-12-17",
+          "verdict": "approve",
+          "scope": [
+            "chess",
+            "en",
+            "vi"
+          ],
+          "notes": "Attempt 1 changes requested (i02l1-09 fork not winning at 6 plies; mates in 1 in i02l2-08 / i02-c02; prompts omitted the two-move horizon and the material condition; c04 / c16 correct option not best; no pin defence). Attempt 2 (f2a440f): positions replaced, prompts state criteria, pin defence i02l3-08 / c16 added; pin-win texts claimed a pin before move 1 and the i02l3-08 hint named failing methods. Attempt 3 (a86428c): texts reworded; pin-win texts said the check forces a block although the General can step aside. Attempt 4 APPROVE (08d908e: texts name both answers, General-step test)."
+        }
+      ]
+    },
+    {
+      "id": "i02l1-04",
+      "version": 1,
+      "contentHash": "b9090680b2764122cd5e0cfbc255c35761a9dea2076020ae8aa824c9364c11cc",
+      "author": "implementer-S3.5.b",
+      "checks": [
+        {
+          "name": "content validator + pool validator + release test + pilot-i02",
+          "tool": "npx vitest run src/content",
+          "result": "pass",
+          "at": "2026-12-17"
+        }
+      ],
+      "reviews": [
+        {
+          "role": "content-reviewer",
+          "by": "content-reviewer-S3.5.b",
+          "at": "2026-12-17",
+          "verdict": "approve",
+          "scope": [
+            "chess",
+            "en",
+            "vi"
+          ],
+          "notes": "Attempt 1 changes requested (i02l1-09 fork not winning at 6 plies; mates in 1 in i02l2-08 / i02-c02; prompts omitted the two-move horizon and the material condition; c04 / c16 correct option not best; no pin defence). Attempt 2 (f2a440f): positions replaced, prompts state criteria, pin defence i02l3-08 / c16 added; pin-win texts claimed a pin before move 1 and the i02l3-08 hint named failing methods. Attempt 3 (a86428c): texts reworded; pin-win texts said the check forces a block although the General can step aside. Attempt 4 APPROVE (08d908e: texts name both answers, General-step test)."
+        }
+      ]
+    },
+    {
+      "id": "i02l1-05",
+      "version": 1,
+      "contentHash": "72f70a310f0d4ee71934d62df185a45d12ede3b11e1ac88dd1050536382ff3f2",
+      "author": "implementer-S3.5.b",
+      "checks": [
+        {
+          "name": "content validator + pool validator + release test + pilot-i02",
+          "tool": "npx vitest run src/content",
+          "result": "pass",
+          "at": "2026-12-17"
+        }
+      ],
+      "reviews": [
+        {
+          "role": "content-reviewer",
+          "by": "content-reviewer-S3.5.b",
+          "at": "2026-12-17",
+          "verdict": "approve",
+          "scope": [
+            "chess",
+            "en",
+            "vi"
+          ],
+          "notes": "Attempt 1 changes requested (i02l1-09 fork not winning at 6 plies; mates in 1 in i02l2-08 / i02-c02; prompts omitted the two-move horizon and the material condition; c04 / c16 correct option not best; no pin defence). Attempt 2 (f2a440f): positions replaced, prompts state criteria, pin defence i02l3-08 / c16 added; pin-win texts claimed a pin before move 1 and the i02l3-08 hint named failing methods. Attempt 3 (a86428c): texts reworded; pin-win texts said the check forces a block although the General can step aside. Attempt 4 APPROVE (08d908e: texts name both answers, General-step test)."
+        }
+      ]
+    },
+    {
+      "id": "i02l1-06",
+      "version": 1,
+      "contentHash": "daed3e5ad6ad3f77c79bc09236e0958db9331f94f4e926f8c2c9734eb8ab4c68",
+      "author": "implementer-S3.5.b",
+      "checks": [
+        {
+          "name": "content validator + pool validator + release test + pilot-i02",
+          "tool": "npx vitest run src/content",
+          "result": "pass",
+          "at": "2026-12-17"
+        }
+      ],
+      "reviews": [
+        {
+          "role": "content-reviewer",
+          "by": "content-reviewer-S3.5.b",
+          "at": "2026-12-17",
+          "verdict": "approve",
+          "scope": [
+            "chess",
+            "en",
+            "vi"
+          ],
+          "notes": "Attempt 1 changes requested (i02l1-09 fork not winning at 6 plies; mates in 1 in i02l2-08 / i02-c02; prompts omitted the two-move horizon and the material condition; c04 / c16 correct option not best; no pin defence). Attempt 2 (f2a440f): positions replaced, prompts state criteria, pin defence i02l3-08 / c16 added; pin-win texts claimed a pin before move 1 and the i02l3-08 hint named failing methods. Attempt 3 (a86428c): texts reworded; pin-win texts said the check forces a block although the General can step aside. Attempt 4 APPROVE (08d908e: texts name both answers, General-step test)."
+        }
+      ]
+    },
+    {
+      "id": "i02l1-07",
+      "version": 1,
+      "contentHash": "33961c081a4a226aad6cdc603e27e6e31f536bfb7439d57fc561d9560515fccb",
+      "author": "implementer-S3.5.b",
+      "checks": [
+        {
+          "name": "content validator + pool validator + release test + pilot-i02",
+          "tool": "npx vitest run src/content",
+          "result": "pass",
+          "at": "2026-12-17"
+        }
+      ],
+      "reviews": [
+        {
+          "role": "content-reviewer",
+          "by": "content-reviewer-S3.5.b",
+          "at": "2026-12-17",
+          "verdict": "approve",
+          "scope": [
+            "chess",
+            "en",
+            "vi"
+          ],
+          "notes": "Attempt 1 changes requested (i02l1-09 fork not winning at 6 plies; mates in 1 in i02l2-08 / i02-c02; prompts omitted the two-move horizon and the material condition; c04 / c16 correct option not best; no pin defence). Attempt 2 (f2a440f): positions replaced, prompts state criteria, pin defence i02l3-08 / c16 added; pin-win texts claimed a pin before move 1 and the i02l3-08 hint named failing methods. Attempt 3 (a86428c): texts reworded; pin-win texts said the check forces a block although the General can step aside. Attempt 4 APPROVE (08d908e: texts name both answers, General-step test)."
+        }
+      ]
+    },
+    {
+      "id": "i02l1-08",
+      "version": 1,
+      "contentHash": "65ef49bdb5607cbbc232a69330566c396d2a58e1c72af8e86c890e184f4e6b63",
+      "author": "implementer-S3.5.b",
+      "checks": [
+        {
+          "name": "content validator + pool validator + release test + pilot-i02",
+          "tool": "npx vitest run src/content",
+          "result": "pass",
+          "at": "2026-12-17"
+        }
+      ],
+      "reviews": [
+        {
+          "role": "content-reviewer",
+          "by": "content-reviewer-S3.5.b",
+          "at": "2026-12-17",
+          "verdict": "approve",
+          "scope": [
+            "chess",
+            "en",
+            "vi"
+          ],
+          "notes": "Attempt 1 changes requested (i02l1-09 fork not winning at 6 plies; mates in 1 in i02l2-08 / i02-c02; prompts omitted the two-move horizon and the material condition; c04 / c16 correct option not best; no pin defence). Attempt 2 (f2a440f): positions replaced, prompts state criteria, pin defence i02l3-08 / c16 added; pin-win texts claimed a pin before move 1 and the i02l3-08 hint named failing methods. Attempt 3 (a86428c): texts reworded; pin-win texts said the check forces a block although the General can step aside. Attempt 4 APPROVE (08d908e: texts name both answers, General-step test)."
+        }
+      ]
+    },
+    {
+      "id": "i02l1-09",
+      "version": 1,
+      "contentHash": "ba98fac715579a9eae729ce52fbfeec195a2e2d3c2cb8e90badf813aaef66b53",
+      "author": "implementer-S3.5.b",
+      "checks": [
+        {
+          "name": "content validator + pool validator + release test + pilot-i02",
+          "tool": "npx vitest run src/content",
+          "result": "pass",
+          "at": "2026-12-17"
+        }
+      ],
+      "reviews": [
+        {
+          "role": "content-reviewer",
+          "by": "content-reviewer-S3.5.b",
+          "at": "2026-12-17",
+          "verdict": "approve",
+          "scope": [
+            "chess",
+            "en",
+            "vi"
+          ],
+          "notes": "Attempt 1 changes requested (i02l1-09 fork not winning at 6 plies; mates in 1 in i02l2-08 / i02-c02; prompts omitted the two-move horizon and the material condition; c04 / c16 correct option not best; no pin defence). Attempt 2 (f2a440f): positions replaced, prompts state criteria, pin defence i02l3-08 / c16 added; pin-win texts claimed a pin before move 1 and the i02l3-08 hint named failing methods. Attempt 3 (a86428c): texts reworded; pin-win texts said the check forces a block although the General can step aside. Attempt 4 APPROVE (08d908e: texts name both answers, General-step test)."
+        }
+      ]
+    },
+    {
+      "id": "i02l2-01",
+      "version": 1,
+      "contentHash": "506cd508e38c37a8567772be5fac41824c84c59643ce2edf4ec67ca5132855ac",
+      "author": "implementer-S3.5.b",
+      "checks": [
+        {
+          "name": "content validator + pool validator + release test + pilot-i02",
+          "tool": "npx vitest run src/content",
+          "result": "pass",
+          "at": "2026-12-17"
+        }
+      ],
+      "reviews": [
+        {
+          "role": "content-reviewer",
+          "by": "content-reviewer-S3.5.b",
+          "at": "2026-12-17",
+          "verdict": "approve",
+          "scope": [
+            "chess",
+            "en",
+            "vi"
+          ],
+          "notes": "Attempt 1 changes requested (i02l1-09 fork not winning at 6 plies; mates in 1 in i02l2-08 / i02-c02; prompts omitted the two-move horizon and the material condition; c04 / c16 correct option not best; no pin defence). Attempt 2 (f2a440f): positions replaced, prompts state criteria, pin defence i02l3-08 / c16 added; pin-win texts claimed a pin before move 1 and the i02l3-08 hint named failing methods. Attempt 3 (a86428c): texts reworded; pin-win texts said the check forces a block although the General can step aside. Attempt 4 APPROVE (08d908e: texts name both answers, General-step test)."
+        }
+      ]
+    },
+    {
+      "id": "i02l2-02",
+      "version": 1,
+      "contentHash": "fcc124cbd117df5fcbf3440495452cb5af8cbd48d57f9e76263228c57ad658c1",
+      "author": "implementer-S3.5.b",
+      "checks": [
+        {
+          "name": "content validator + pool validator + release test + pilot-i02",
+          "tool": "npx vitest run src/content",
+          "result": "pass",
+          "at": "2026-12-17"
+        }
+      ],
+      "reviews": [
+        {
+          "role": "content-reviewer",
+          "by": "content-reviewer-S3.5.b",
+          "at": "2026-12-17",
+          "verdict": "approve",
+          "scope": [
+            "chess",
+            "en",
+            "vi"
+          ],
+          "notes": "Attempt 1 changes requested (i02l1-09 fork not winning at 6 plies; mates in 1 in i02l2-08 / i02-c02; prompts omitted the two-move horizon and the material condition; c04 / c16 correct option not best; no pin defence). Attempt 2 (f2a440f): positions replaced, prompts state criteria, pin defence i02l3-08 / c16 added; pin-win texts claimed a pin before move 1 and the i02l3-08 hint named failing methods. Attempt 3 (a86428c): texts reworded; pin-win texts said the check forces a block although the General can step aside. Attempt 4 APPROVE (08d908e: texts name both answers, General-step test)."
+        }
+      ]
+    },
+    {
+      "id": "i02l2-03",
+      "version": 1,
+      "contentHash": "8e8f56679f1f9fc7594a6e94085c938ece177d33f04b3b8e1444292f439f3b93",
+      "author": "implementer-S3.5.b",
+      "checks": [
+        {
+          "name": "content validator + pool validator + release test + pilot-i02",
+          "tool": "npx vitest run src/content",
+          "result": "pass",
+          "at": "2026-12-17"
+        }
+      ],
+      "reviews": [
+        {
+          "role": "content-reviewer",
+          "by": "content-reviewer-S3.5.b",
+          "at": "2026-12-17",
+          "verdict": "approve",
+          "scope": [
+            "chess",
+            "en",
+            "vi"
+          ],
+          "notes": "Attempt 1 changes requested (i02l1-09 fork not winning at 6 plies; mates in 1 in i02l2-08 / i02-c02; prompts omitted the two-move horizon and the material condition; c04 / c16 correct option not best; no pin defence). Attempt 2 (f2a440f): positions replaced, prompts state criteria, pin defence i02l3-08 / c16 added; pin-win texts claimed a pin before move 1 and the i02l3-08 hint named failing methods. Attempt 3 (a86428c): texts reworded; pin-win texts said the check forces a block although the General can step aside. Attempt 4 APPROVE (08d908e: texts name both answers, General-step test)."
+        }
+      ]
+    },
+    {
+      "id": "i02l2-04",
+      "version": 1,
+      "contentHash": "fa27f19041f31af5343766ae45a5b1f4cc8fd2ba8c303edbbac43c161cf29d1d",
+      "author": "implementer-S3.5.b",
+      "checks": [
+        {
+          "name": "content validator + pool validator + release test + pilot-i02",
+          "tool": "npx vitest run src/content",
+          "result": "pass",
+          "at": "2026-12-17"
+        }
+      ],
+      "reviews": [
+        {
+          "role": "content-reviewer",
+          "by": "content-reviewer-S3.5.b",
+          "at": "2026-12-17",
+          "verdict": "approve",
+          "scope": [
+            "chess",
+            "en",
+            "vi"
+          ],
+          "notes": "Attempt 1 changes requested (i02l1-09 fork not winning at 6 plies; mates in 1 in i02l2-08 / i02-c02; prompts omitted the two-move horizon and the material condition; c04 / c16 correct option not best; no pin defence). Attempt 2 (f2a440f): positions replaced, prompts state criteria, pin defence i02l3-08 / c16 added; pin-win texts claimed a pin before move 1 and the i02l3-08 hint named failing methods. Attempt 3 (a86428c): texts reworded; pin-win texts said the check forces a block although the General can step aside. Attempt 4 APPROVE (08d908e: texts name both answers, General-step test)."
+        }
+      ]
+    },
+    {
+      "id": "i02l2-05",
+      "version": 1,
+      "contentHash": "a5b32efe702868644c227afff576fb6eb5731a24258a20c5825bab1cd4f3d90b",
+      "author": "implementer-S3.5.b",
+      "checks": [
+        {
+          "name": "content validator + pool validator + release test + pilot-i02",
+          "tool": "npx vitest run src/content",
+          "result": "pass",
+          "at": "2026-12-17"
+        }
+      ],
+      "reviews": [
+        {
+          "role": "content-reviewer",
+          "by": "content-reviewer-S3.5.b",
+          "at": "2026-12-17",
+          "verdict": "approve",
+          "scope": [
+            "chess",
+            "en",
+            "vi"
+          ],
+          "notes": "Attempt 1 changes requested (i02l1-09 fork not winning at 6 plies; mates in 1 in i02l2-08 / i02-c02; prompts omitted the two-move horizon and the material condition; c04 / c16 correct option not best; no pin defence). Attempt 2 (f2a440f): positions replaced, prompts state criteria, pin defence i02l3-08 / c16 added; pin-win texts claimed a pin before move 1 and the i02l3-08 hint named failing methods. Attempt 3 (a86428c): texts reworded; pin-win texts said the check forces a block although the General can step aside. Attempt 4 APPROVE (08d908e: texts name both answers, General-step test)."
+        }
+      ]
+    },
+    {
+      "id": "i02l2-06",
+      "version": 1,
+      "contentHash": "c85ca69763c4ec096ecbe9f1b3b05d486fafacdeb25e4cad8fc68b98e1b41e49",
+      "author": "implementer-S3.5.b",
+      "checks": [
+        {
+          "name": "content validator + pool validator + release test + pilot-i02",
+          "tool": "npx vitest run src/content",
+          "result": "pass",
+          "at": "2026-12-17"
+        }
+      ],
+      "reviews": [
+        {
+          "role": "content-reviewer",
+          "by": "content-reviewer-S3.5.b",
+          "at": "2026-12-17",
+          "verdict": "approve",
+          "scope": [
+            "chess",
+            "en",
+            "vi"
+          ],
+          "notes": "Attempt 1 changes requested (i02l1-09 fork not winning at 6 plies; mates in 1 in i02l2-08 / i02-c02; prompts omitted the two-move horizon and the material condition; c04 / c16 correct option not best; no pin defence). Attempt 2 (f2a440f): positions replaced, prompts state criteria, pin defence i02l3-08 / c16 added; pin-win texts claimed a pin before move 1 and the i02l3-08 hint named failing methods. Attempt 3 (a86428c): texts reworded; pin-win texts said the check forces a block although the General can step aside. Attempt 4 APPROVE (08d908e: texts name both answers, General-step test)."
+        }
+      ]
+    },
+    {
+      "id": "i02l2-07",
+      "version": 1,
+      "contentHash": "ad1c16d9e26b01762745f2d3a12d90042717a410fe8dfa52d122feae8f441e2e",
+      "author": "implementer-S3.5.b",
+      "checks": [
+        {
+          "name": "content validator + pool validator + release test + pilot-i02",
+          "tool": "npx vitest run src/content",
+          "result": "pass",
+          "at": "2026-12-17"
+        }
+      ],
+      "reviews": [
+        {
+          "role": "content-reviewer",
+          "by": "content-reviewer-S3.5.b",
+          "at": "2026-12-17",
+          "verdict": "approve",
+          "scope": [
+            "chess",
+            "en",
+            "vi"
+          ],
+          "notes": "Attempt 1 changes requested (i02l1-09 fork not winning at 6 plies; mates in 1 in i02l2-08 / i02-c02; prompts omitted the two-move horizon and the material condition; c04 / c16 correct option not best; no pin defence). Attempt 2 (f2a440f): positions replaced, prompts state criteria, pin defence i02l3-08 / c16 added; pin-win texts claimed a pin before move 1 and the i02l3-08 hint named failing methods. Attempt 3 (a86428c): texts reworded; pin-win texts said the check forces a block although the General can step aside. Attempt 4 APPROVE (08d908e: texts name both answers, General-step test)."
+        }
+      ]
+    },
+    {
+      "id": "i02l2-08",
+      "version": 1,
+      "contentHash": "d4a5a6b9d1ad6b3de95ad321e22459a6aaceeddbd6ab240a570189626d2a5d70",
+      "author": "implementer-S3.5.b",
+      "checks": [
+        {
+          "name": "content validator + pool validator + release test + pilot-i02",
+          "tool": "npx vitest run src/content",
+          "result": "pass",
+          "at": "2026-12-17"
+        }
+      ],
+      "reviews": [
+        {
+          "role": "content-reviewer",
+          "by": "content-reviewer-S3.5.b",
+          "at": "2026-12-17",
+          "verdict": "approve",
+          "scope": [
+            "chess",
+            "en",
+            "vi"
+          ],
+          "notes": "Attempt 1 changes requested (i02l1-09 fork not winning at 6 plies; mates in 1 in i02l2-08 / i02-c02; prompts omitted the two-move horizon and the material condition; c04 / c16 correct option not best; no pin defence). Attempt 2 (f2a440f): positions replaced, prompts state criteria, pin defence i02l3-08 / c16 added; pin-win texts claimed a pin before move 1 and the i02l3-08 hint named failing methods. Attempt 3 (a86428c): texts reworded; pin-win texts said the check forces a block although the General can step aside. Attempt 4 APPROVE (08d908e: texts name both answers, General-step test)."
+        }
+      ]
+    },
+    {
+      "id": "i02l3-01",
+      "version": 1,
+      "contentHash": "5efff26881e67377f37a86355a9da8858fd347d86a166576e9453acf42ec8784",
+      "author": "implementer-S3.5.b",
+      "checks": [
+        {
+          "name": "content validator + pool validator + release test + pilot-i02",
+          "tool": "npx vitest run src/content",
+          "result": "pass",
+          "at": "2026-12-17"
+        }
+      ],
+      "reviews": [
+        {
+          "role": "content-reviewer",
+          "by": "content-reviewer-S3.5.b",
+          "at": "2026-12-17",
+          "verdict": "approve",
+          "scope": [
+            "chess",
+            "en",
+            "vi"
+          ],
+          "notes": "Attempt 1 changes requested (i02l1-09 fork not winning at 6 plies; mates in 1 in i02l2-08 / i02-c02; prompts omitted the two-move horizon and the material condition; c04 / c16 correct option not best; no pin defence). Attempt 2 (f2a440f): positions replaced, prompts state criteria, pin defence i02l3-08 / c16 added; pin-win texts claimed a pin before move 1 and the i02l3-08 hint named failing methods. Attempt 3 (a86428c): texts reworded; pin-win texts said the check forces a block although the General can step aside. Attempt 4 APPROVE (08d908e: texts name both answers, General-step test)."
+        }
+      ]
+    },
+    {
+      "id": "i02l3-02",
+      "version": 1,
+      "contentHash": "415c8e2f0937fec811cbc751838cde788421fe4a05d2d3aceabf3153ed2c0ac9",
+      "author": "implementer-S3.5.b",
+      "checks": [
+        {
+          "name": "content validator + pool validator + release test + pilot-i02",
+          "tool": "npx vitest run src/content",
+          "result": "pass",
+          "at": "2026-12-17"
+        }
+      ],
+      "reviews": [
+        {
+          "role": "content-reviewer",
+          "by": "content-reviewer-S3.5.b",
+          "at": "2026-12-17",
+          "verdict": "approve",
+          "scope": [
+            "chess",
+            "en",
+            "vi"
+          ],
+          "notes": "Attempt 1 changes requested (i02l1-09 fork not winning at 6 plies; mates in 1 in i02l2-08 / i02-c02; prompts omitted the two-move horizon and the material condition; c04 / c16 correct option not best; no pin defence). Attempt 2 (f2a440f): positions replaced, prompts state criteria, pin defence i02l3-08 / c16 added; pin-win texts claimed a pin before move 1 and the i02l3-08 hint named failing methods. Attempt 3 (a86428c): texts reworded; pin-win texts said the check forces a block although the General can step aside. Attempt 4 APPROVE (08d908e: texts name both answers, General-step test)."
+        }
+      ]
+    },
+    {
+      "id": "i02l3-03",
+      "version": 1,
+      "contentHash": "da5450b458ceff3e9f3419a92b0e4ae7d09566d1b2ce52e8d1d02bc8649d90b8",
+      "author": "implementer-S3.5.b",
+      "checks": [
+        {
+          "name": "content validator + pool validator + release test + pilot-i02",
+          "tool": "npx vitest run src/content",
+          "result": "pass",
+          "at": "2026-12-17"
+        }
+      ],
+      "reviews": [
+        {
+          "role": "content-reviewer",
+          "by": "content-reviewer-S3.5.b",
+          "at": "2026-12-17",
+          "verdict": "approve",
+          "scope": [
+            "chess",
+            "en",
+            "vi"
+          ],
+          "notes": "Attempt 1 changes requested (i02l1-09 fork not winning at 6 plies; mates in 1 in i02l2-08 / i02-c02; prompts omitted the two-move horizon and the material condition; c04 / c16 correct option not best; no pin defence). Attempt 2 (f2a440f): positions replaced, prompts state criteria, pin defence i02l3-08 / c16 added; pin-win texts claimed a pin before move 1 and the i02l3-08 hint named failing methods. Attempt 3 (a86428c): texts reworded; pin-win texts said the check forces a block although the General can step aside. Attempt 4 APPROVE (08d908e: texts name both answers, General-step test)."
+        }
+      ]
+    },
+    {
+      "id": "i02l3-04",
+      "version": 1,
+      "contentHash": "5c4d7becfe36e5f6db1dcef048c89b20187b7cd8d51c432c0dd69085d8c52aa3",
+      "author": "implementer-S3.5.b",
+      "checks": [
+        {
+          "name": "content validator + pool validator + release test + pilot-i02",
+          "tool": "npx vitest run src/content",
+          "result": "pass",
+          "at": "2026-12-17"
+        }
+      ],
+      "reviews": [
+        {
+          "role": "content-reviewer",
+          "by": "content-reviewer-S3.5.b",
+          "at": "2026-12-17",
+          "verdict": "approve",
+          "scope": [
+            "chess",
+            "en",
+            "vi"
+          ],
+          "notes": "Attempt 1 changes requested (i02l1-09 fork not winning at 6 plies; mates in 1 in i02l2-08 / i02-c02; prompts omitted the two-move horizon and the material condition; c04 / c16 correct option not best; no pin defence). Attempt 2 (f2a440f): positions replaced, prompts state criteria, pin defence i02l3-08 / c16 added; pin-win texts claimed a pin before move 1 and the i02l3-08 hint named failing methods. Attempt 3 (a86428c): texts reworded; pin-win texts said the check forces a block although the General can step aside. Attempt 4 APPROVE (08d908e: texts name both answers, General-step test)."
+        }
+      ]
+    },
+    {
+      "id": "i02l3-05",
+      "version": 1,
+      "contentHash": "a88dcca7506f89c4c7830707fa08602b79461ad99bab256abf263b774dfb06ee",
+      "author": "implementer-S3.5.b",
+      "checks": [
+        {
+          "name": "content validator + pool validator + release test + pilot-i02",
+          "tool": "npx vitest run src/content",
+          "result": "pass",
+          "at": "2026-12-17"
+        }
+      ],
+      "reviews": [
+        {
+          "role": "content-reviewer",
+          "by": "content-reviewer-S3.5.b",
+          "at": "2026-12-17",
+          "verdict": "approve",
+          "scope": [
+            "chess",
+            "en",
+            "vi"
+          ],
+          "notes": "Attempt 1 changes requested (i02l1-09 fork not winning at 6 plies; mates in 1 in i02l2-08 / i02-c02; prompts omitted the two-move horizon and the material condition; c04 / c16 correct option not best; no pin defence). Attempt 2 (f2a440f): positions replaced, prompts state criteria, pin defence i02l3-08 / c16 added; pin-win texts claimed a pin before move 1 and the i02l3-08 hint named failing methods. Attempt 3 (a86428c): texts reworded; pin-win texts said the check forces a block although the General can step aside. Attempt 4 APPROVE (08d908e: texts name both answers, General-step test)."
+        }
+      ]
+    },
+    {
+      "id": "i02l3-08",
+      "version": 1,
+      "contentHash": "7ca2211399fe4f43954b669196f1f6eaf3fd22d2c264491521928c561f32958e",
+      "author": "implementer-S3.5.b",
+      "checks": [
+        {
+          "name": "content validator + pool validator + release test + pilot-i02",
+          "tool": "npx vitest run src/content",
+          "result": "pass",
+          "at": "2026-12-17"
+        }
+      ],
+      "reviews": [
+        {
+          "role": "content-reviewer",
+          "by": "content-reviewer-S3.5.b",
+          "at": "2026-12-17",
+          "verdict": "approve",
+          "scope": [
+            "chess",
+            "en",
+            "vi"
+          ],
+          "notes": "Attempt 1 changes requested (i02l1-09 fork not winning at 6 plies; mates in 1 in i02l2-08 / i02-c02; prompts omitted the two-move horizon and the material condition; c04 / c16 correct option not best; no pin defence). Attempt 2 (f2a440f): positions replaced, prompts state criteria, pin defence i02l3-08 / c16 added; pin-win texts claimed a pin before move 1 and the i02l3-08 hint named failing methods. Attempt 3 (a86428c): texts reworded; pin-win texts said the check forces a block although the General can step aside. Attempt 4 APPROVE (08d908e: texts name both answers, General-step test)."
+        }
+      ]
+    },
+    {
+      "id": "i02l3-06",
+      "version": 1,
+      "contentHash": "d4c84f180e301d9fae372f7814cde43b3f935c448c7d5c5acdc877cd9f1dd416",
+      "author": "implementer-S3.5.b",
+      "checks": [
+        {
+          "name": "content validator + pool validator + release test + pilot-i02",
+          "tool": "npx vitest run src/content",
+          "result": "pass",
+          "at": "2026-12-17"
+        }
+      ],
+      "reviews": [
+        {
+          "role": "content-reviewer",
+          "by": "content-reviewer-S3.5.b",
+          "at": "2026-12-17",
+          "verdict": "approve",
+          "scope": [
+            "chess",
+            "en",
+            "vi"
+          ],
+          "notes": "Attempt 1 changes requested (i02l1-09 fork not winning at 6 plies; mates in 1 in i02l2-08 / i02-c02; prompts omitted the two-move horizon and the material condition; c04 / c16 correct option not best; no pin defence). Attempt 2 (f2a440f): positions replaced, prompts state criteria, pin defence i02l3-08 / c16 added; pin-win texts claimed a pin before move 1 and the i02l3-08 hint named failing methods. Attempt 3 (a86428c): texts reworded; pin-win texts said the check forces a block although the General can step aside. Attempt 4 APPROVE (08d908e: texts name both answers, General-step test)."
+        }
+      ]
+    },
+    {
+      "id": "i02l3-07",
+      "version": 1,
+      "contentHash": "4bddf4c705a1380291539ff95531ddbfe0292b3b7de59779432f067aec9ab375",
+      "author": "implementer-S3.5.b",
+      "checks": [
+        {
+          "name": "content validator + pool validator + release test + pilot-i02",
+          "tool": "npx vitest run src/content",
+          "result": "pass",
+          "at": "2026-12-17"
+        }
+      ],
+      "reviews": [
+        {
+          "role": "content-reviewer",
+          "by": "content-reviewer-S3.5.b",
+          "at": "2026-12-17",
+          "verdict": "approve",
+          "scope": [
+            "chess",
+            "en",
+            "vi"
+          ],
+          "notes": "Attempt 1 changes requested (i02l1-09 fork not winning at 6 plies; mates in 1 in i02l2-08 / i02-c02; prompts omitted the two-move horizon and the material condition; c04 / c16 correct option not best; no pin defence). Attempt 2 (f2a440f): positions replaced, prompts state criteria, pin defence i02l3-08 / c16 added; pin-win texts claimed a pin before move 1 and the i02l3-08 hint named failing methods. Attempt 3 (a86428c): texts reworded; pin-win texts said the check forces a block although the General can step aside. Attempt 4 APPROVE (08d908e: texts name both answers, General-step test)."
+        }
+      ]
+    },
+    {
+      "id": "i02-p01",
+      "version": 1,
+      "contentHash": "d0000e4aa028aa803ffc9e9082a974b66f9b53fff5e553faaeecf4f9de3faf1c",
+      "author": "implementer-S3.5.b",
+      "checks": [
+        {
+          "name": "content validator + pool validator + release test + pilot-i02",
+          "tool": "npx vitest run src/content",
+          "result": "pass",
+          "at": "2026-12-17"
+        }
+      ],
+      "reviews": [
+        {
+          "role": "content-reviewer",
+          "by": "content-reviewer-S3.5.b",
+          "at": "2026-12-17",
+          "verdict": "approve",
+          "scope": [
+            "chess",
+            "en",
+            "vi"
+          ],
+          "notes": "Attempt 1 changes requested (i02l1-09 fork not winning at 6 plies; mates in 1 in i02l2-08 / i02-c02; prompts omitted the two-move horizon and the material condition; c04 / c16 correct option not best; no pin defence). Attempt 2 (f2a440f): positions replaced, prompts state criteria, pin defence i02l3-08 / c16 added; pin-win texts claimed a pin before move 1 and the i02l3-08 hint named failing methods. Attempt 3 (a86428c): texts reworded; pin-win texts said the check forces a block although the General can step aside. Attempt 4 APPROVE (08d908e: texts name both answers, General-step test)."
+        }
+      ]
+    },
+    {
+      "id": "i02-c01",
+      "version": 1,
+      "contentHash": "3f35ee51a329d6b2f902c1b8cf311ee4807284df648bc563b3ac2a1b58b55262",
+      "author": "implementer-S3.5.b",
+      "checks": [
+        {
+          "name": "content validator + pool validator + release test + pilot-i02",
+          "tool": "npx vitest run src/content",
+          "result": "pass",
+          "at": "2026-12-17"
+        }
+      ],
+      "reviews": [
+        {
+          "role": "content-reviewer",
+          "by": "content-reviewer-S3.5.b",
+          "at": "2026-12-17",
+          "verdict": "approve",
+          "scope": [
+            "chess",
+            "en",
+            "vi"
+          ],
+          "notes": "Attempt 1 changes requested (i02l1-09 fork not winning at 6 plies; mates in 1 in i02l2-08 / i02-c02; prompts omitted the two-move horizon and the material condition; c04 / c16 correct option not best; no pin defence). Attempt 2 (f2a440f): positions replaced, prompts state criteria, pin defence i02l3-08 / c16 added; pin-win texts claimed a pin before move 1 and the i02l3-08 hint named failing methods. Attempt 3 (a86428c): texts reworded; pin-win texts said the check forces a block although the General can step aside. Attempt 4 APPROVE (08d908e: texts name both answers, General-step test)."
+        }
+      ]
+    },
+    {
+      "id": "i02-c02",
+      "version": 1,
+      "contentHash": "047c9907fd63438397b078c609d226ac617163f325900d0c32e93ec559c33723",
+      "author": "implementer-S3.5.b",
+      "checks": [
+        {
+          "name": "content validator + pool validator + release test + pilot-i02",
+          "tool": "npx vitest run src/content",
+          "result": "pass",
+          "at": "2026-12-17"
+        }
+      ],
+      "reviews": [
+        {
+          "role": "content-reviewer",
+          "by": "content-reviewer-S3.5.b",
+          "at": "2026-12-17",
+          "verdict": "approve",
+          "scope": [
+            "chess",
+            "en",
+            "vi"
+          ],
+          "notes": "Attempt 1 changes requested (i02l1-09 fork not winning at 6 plies; mates in 1 in i02l2-08 / i02-c02; prompts omitted the two-move horizon and the material condition; c04 / c16 correct option not best; no pin defence). Attempt 2 (f2a440f): positions replaced, prompts state criteria, pin defence i02l3-08 / c16 added; pin-win texts claimed a pin before move 1 and the i02l3-08 hint named failing methods. Attempt 3 (a86428c): texts reworded; pin-win texts said the check forces a block although the General can step aside. Attempt 4 APPROVE (08d908e: texts name both answers, General-step test)."
+        }
+      ]
+    },
+    {
+      "id": "i02-c03",
+      "version": 1,
+      "contentHash": "7d844372a546fb33abcf927c9ee8549150ef9f0dc9891f51e1a13d6457540545",
+      "author": "implementer-S3.5.b",
+      "checks": [
+        {
+          "name": "content validator + pool validator + release test + pilot-i02",
+          "tool": "npx vitest run src/content",
+          "result": "pass",
+          "at": "2026-12-17"
+        }
+      ],
+      "reviews": [
+        {
+          "role": "content-reviewer",
+          "by": "content-reviewer-S3.5.b",
+          "at": "2026-12-17",
+          "verdict": "approve",
+          "scope": [
+            "chess",
+            "en",
+            "vi"
+          ],
+          "notes": "Attempt 1 changes requested (i02l1-09 fork not winning at 6 plies; mates in 1 in i02l2-08 / i02-c02; prompts omitted the two-move horizon and the material condition; c04 / c16 correct option not best; no pin defence). Attempt 2 (f2a440f): positions replaced, prompts state criteria, pin defence i02l3-08 / c16 added; pin-win texts claimed a pin before move 1 and the i02l3-08 hint named failing methods. Attempt 3 (a86428c): texts reworded; pin-win texts said the check forces a block although the General can step aside. Attempt 4 APPROVE (08d908e: texts name both answers, General-step test)."
+        }
+      ]
+    },
+    {
+      "id": "i02-c04",
+      "version": 1,
+      "contentHash": "5b490c43efecabb473d9820c93039ba0de0412e2a5fe5aba7a6016c9511a0fb4",
+      "author": "implementer-S3.5.b",
+      "checks": [
+        {
+          "name": "content validator + pool validator + release test + pilot-i02",
+          "tool": "npx vitest run src/content",
+          "result": "pass",
+          "at": "2026-12-17"
+        }
+      ],
+      "reviews": [
+        {
+          "role": "content-reviewer",
+          "by": "content-reviewer-S3.5.b",
+          "at": "2026-12-17",
+          "verdict": "approve",
+          "scope": [
+            "chess",
+            "en",
+            "vi"
+          ],
+          "notes": "Attempt 1 changes requested (i02l1-09 fork not winning at 6 plies; mates in 1 in i02l2-08 / i02-c02; prompts omitted the two-move horizon and the material condition; c04 / c16 correct option not best; no pin defence). Attempt 2 (f2a440f): positions replaced, prompts state criteria, pin defence i02l3-08 / c16 added; pin-win texts claimed a pin before move 1 and the i02l3-08 hint named failing methods. Attempt 3 (a86428c): texts reworded; pin-win texts said the check forces a block although the General can step aside. Attempt 4 APPROVE (08d908e: texts name both answers, General-step test)."
+        }
+      ]
+    },
+    {
+      "id": "i02-c05",
+      "version": 1,
+      "contentHash": "b3fdce9c1e41f302de9c7edb5fb2a044f11996b3f84c4d2da79dfd51883cf4fc",
+      "author": "implementer-S3.5.b",
+      "checks": [
+        {
+          "name": "content validator + pool validator + release test + pilot-i02",
+          "tool": "npx vitest run src/content",
+          "result": "pass",
+          "at": "2026-12-17"
+        }
+      ],
+      "reviews": [
+        {
+          "role": "content-reviewer",
+          "by": "content-reviewer-S3.5.b",
+          "at": "2026-12-17",
+          "verdict": "approve",
+          "scope": [
+            "chess",
+            "en",
+            "vi"
+          ],
+          "notes": "Attempt 1 changes requested (i02l1-09 fork not winning at 6 plies; mates in 1 in i02l2-08 / i02-c02; prompts omitted the two-move horizon and the material condition; c04 / c16 correct option not best; no pin defence). Attempt 2 (f2a440f): positions replaced, prompts state criteria, pin defence i02l3-08 / c16 added; pin-win texts claimed a pin before move 1 and the i02l3-08 hint named failing methods. Attempt 3 (a86428c): texts reworded; pin-win texts said the check forces a block although the General can step aside. Attempt 4 APPROVE (08d908e: texts name both answers, General-step test)."
+        }
+      ]
+    },
+    {
+      "id": "i02-c06",
+      "version": 1,
+      "contentHash": "2b657beecf550b60d1edb8dc0e80666aef50fc551cae24798c50de7a58b49576",
+      "author": "implementer-S3.5.b",
+      "checks": [
+        {
+          "name": "content validator + pool validator + release test + pilot-i02",
+          "tool": "npx vitest run src/content",
+          "result": "pass",
+          "at": "2026-12-17"
+        }
+      ],
+      "reviews": [
+        {
+          "role": "content-reviewer",
+          "by": "content-reviewer-S3.5.b",
+          "at": "2026-12-17",
+          "verdict": "approve",
+          "scope": [
+            "chess",
+            "en",
+            "vi"
+          ],
+          "notes": "Attempt 1 changes requested (i02l1-09 fork not winning at 6 plies; mates in 1 in i02l2-08 / i02-c02; prompts omitted the two-move horizon and the material condition; c04 / c16 correct option not best; no pin defence). Attempt 2 (f2a440f): positions replaced, prompts state criteria, pin defence i02l3-08 / c16 added; pin-win texts claimed a pin before move 1 and the i02l3-08 hint named failing methods. Attempt 3 (a86428c): texts reworded; pin-win texts said the check forces a block although the General can step aside. Attempt 4 APPROVE (08d908e: texts name both answers, General-step test)."
+        }
+      ]
+    },
+    {
+      "id": "i02-c07",
+      "version": 1,
+      "contentHash": "0b05769e2ae4beb8e45b975083b6ad14529b1d8d5846da295cd17877a81514d7",
+      "author": "implementer-S3.5.b",
+      "checks": [
+        {
+          "name": "content validator + pool validator + release test + pilot-i02",
+          "tool": "npx vitest run src/content",
+          "result": "pass",
+          "at": "2026-12-17"
+        }
+      ],
+      "reviews": [
+        {
+          "role": "content-reviewer",
+          "by": "content-reviewer-S3.5.b",
+          "at": "2026-12-17",
+          "verdict": "approve",
+          "scope": [
+            "chess",
+            "en",
+            "vi"
+          ],
+          "notes": "Attempt 1 changes requested (i02l1-09 fork not winning at 6 plies; mates in 1 in i02l2-08 / i02-c02; prompts omitted the two-move horizon and the material condition; c04 / c16 correct option not best; no pin defence). Attempt 2 (f2a440f): positions replaced, prompts state criteria, pin defence i02l3-08 / c16 added; pin-win texts claimed a pin before move 1 and the i02l3-08 hint named failing methods. Attempt 3 (a86428c): texts reworded; pin-win texts said the check forces a block although the General can step aside. Attempt 4 APPROVE (08d908e: texts name both answers, General-step test)."
+        }
+      ]
+    },
+    {
+      "id": "i02-c08",
+      "version": 1,
+      "contentHash": "591961ba6dd10454c889b4a46115560806ab354466c387f51606207d6e3ee532",
+      "author": "implementer-S3.5.b",
+      "checks": [
+        {
+          "name": "content validator + pool validator + release test + pilot-i02",
+          "tool": "npx vitest run src/content",
+          "result": "pass",
+          "at": "2026-12-17"
+        }
+      ],
+      "reviews": [
+        {
+          "role": "content-reviewer",
+          "by": "content-reviewer-S3.5.b",
+          "at": "2026-12-17",
+          "verdict": "approve",
+          "scope": [
+            "chess",
+            "en",
+            "vi"
+          ],
+          "notes": "Attempt 1 changes requested (i02l1-09 fork not winning at 6 plies; mates in 1 in i02l2-08 / i02-c02; prompts omitted the two-move horizon and the material condition; c04 / c16 correct option not best; no pin defence). Attempt 2 (f2a440f): positions replaced, prompts state criteria, pin defence i02l3-08 / c16 added; pin-win texts claimed a pin before move 1 and the i02l3-08 hint named failing methods. Attempt 3 (a86428c): texts reworded; pin-win texts said the check forces a block although the General can step aside. Attempt 4 APPROVE (08d908e: texts name both answers, General-step test)."
+        }
+      ]
+    },
+    {
+      "id": "i02-c09",
+      "version": 1,
+      "contentHash": "38f048c4c9378c38c9c8039e1f0bdfb4f8119e3c3156ea90b40fffac6af51bc1",
+      "author": "implementer-S3.5.b",
+      "checks": [
+        {
+          "name": "content validator + pool validator + release test + pilot-i02",
+          "tool": "npx vitest run src/content",
+          "result": "pass",
+          "at": "2026-12-17"
+        }
+      ],
+      "reviews": [
+        {
+          "role": "content-reviewer",
+          "by": "content-reviewer-S3.5.b",
+          "at": "2026-12-17",
+          "verdict": "approve",
+          "scope": [
+            "chess",
+            "en",
+            "vi"
+          ],
+          "notes": "Attempt 1 changes requested (i02l1-09 fork not winning at 6 plies; mates in 1 in i02l2-08 / i02-c02; prompts omitted the two-move horizon and the material condition; c04 / c16 correct option not best; no pin defence). Attempt 2 (f2a440f): positions replaced, prompts state criteria, pin defence i02l3-08 / c16 added; pin-win texts claimed a pin before move 1 and the i02l3-08 hint named failing methods. Attempt 3 (a86428c): texts reworded; pin-win texts said the check forces a block although the General can step aside. Attempt 4 APPROVE (08d908e: texts name both answers, General-step test)."
+        }
+      ]
+    },
+    {
+      "id": "i02-c10",
+      "version": 1,
+      "contentHash": "b8faee428509ba658863289cca22c99be76880b9a74ab53a3768d0467eee3916",
+      "author": "implementer-S3.5.b",
+      "checks": [
+        {
+          "name": "content validator + pool validator + release test + pilot-i02",
+          "tool": "npx vitest run src/content",
+          "result": "pass",
+          "at": "2026-12-17"
+        }
+      ],
+      "reviews": [
+        {
+          "role": "content-reviewer",
+          "by": "content-reviewer-S3.5.b",
+          "at": "2026-12-17",
+          "verdict": "approve",
+          "scope": [
+            "chess",
+            "en",
+            "vi"
+          ],
+          "notes": "Attempt 1 changes requested (i02l1-09 fork not winning at 6 plies; mates in 1 in i02l2-08 / i02-c02; prompts omitted the two-move horizon and the material condition; c04 / c16 correct option not best; no pin defence). Attempt 2 (f2a440f): positions replaced, prompts state criteria, pin defence i02l3-08 / c16 added; pin-win texts claimed a pin before move 1 and the i02l3-08 hint named failing methods. Attempt 3 (a86428c): texts reworded; pin-win texts said the check forces a block although the General can step aside. Attempt 4 APPROVE (08d908e: texts name both answers, General-step test)."
+        }
+      ]
+    },
+    {
+      "id": "i02-c11",
+      "version": 1,
+      "contentHash": "1e780d870c60f21aae508176273b85fe055d0508a8b44e6f89ed2c4d7ad8691b",
+      "author": "implementer-S3.5.b",
+      "checks": [
+        {
+          "name": "content validator + pool validator + release test + pilot-i02",
+          "tool": "npx vitest run src/content",
+          "result": "pass",
+          "at": "2026-12-17"
+        }
+      ],
+      "reviews": [
+        {
+          "role": "content-reviewer",
+          "by": "content-reviewer-S3.5.b",
+          "at": "2026-12-17",
+          "verdict": "approve",
+          "scope": [
+            "chess",
+            "en",
+            "vi"
+          ],
+          "notes": "Attempt 1 changes requested (i02l1-09 fork not winning at 6 plies; mates in 1 in i02l2-08 / i02-c02; prompts omitted the two-move horizon and the material condition; c04 / c16 correct option not best; no pin defence). Attempt 2 (f2a440f): positions replaced, prompts state criteria, pin defence i02l3-08 / c16 added; pin-win texts claimed a pin before move 1 and the i02l3-08 hint named failing methods. Attempt 3 (a86428c): texts reworded; pin-win texts said the check forces a block although the General can step aside. Attempt 4 APPROVE (08d908e: texts name both answers, General-step test)."
+        }
+      ]
+    },
+    {
+      "id": "i02-c12",
+      "version": 1,
+      "contentHash": "a5828972a0cdcce4b9c34b58664eabd9caf70e12fb0e7c18db82c0c95296cf31",
+      "author": "implementer-S3.5.b",
+      "checks": [
+        {
+          "name": "content validator + pool validator + release test + pilot-i02",
+          "tool": "npx vitest run src/content",
+          "result": "pass",
+          "at": "2026-12-17"
+        }
+      ],
+      "reviews": [
+        {
+          "role": "content-reviewer",
+          "by": "content-reviewer-S3.5.b",
+          "at": "2026-12-17",
+          "verdict": "approve",
+          "scope": [
+            "chess",
+            "en",
+            "vi"
+          ],
+          "notes": "Attempt 1 changes requested (i02l1-09 fork not winning at 6 plies; mates in 1 in i02l2-08 / i02-c02; prompts omitted the two-move horizon and the material condition; c04 / c16 correct option not best; no pin defence). Attempt 2 (f2a440f): positions replaced, prompts state criteria, pin defence i02l3-08 / c16 added; pin-win texts claimed a pin before move 1 and the i02l3-08 hint named failing methods. Attempt 3 (a86428c): texts reworded; pin-win texts said the check forces a block although the General can step aside. Attempt 4 APPROVE (08d908e: texts name both answers, General-step test)."
+        }
+      ]
+    },
+    {
+      "id": "i02-c13",
+      "version": 1,
+      "contentHash": "69c1e64d88e87a437a7ad9e2a180695eddbd3ec8042203e5f0d8e688f1f34c85",
+      "author": "implementer-S3.5.b",
+      "checks": [
+        {
+          "name": "content validator + pool validator + release test + pilot-i02",
+          "tool": "npx vitest run src/content",
+          "result": "pass",
+          "at": "2026-12-17"
+        }
+      ],
+      "reviews": [
+        {
+          "role": "content-reviewer",
+          "by": "content-reviewer-S3.5.b",
+          "at": "2026-12-17",
+          "verdict": "approve",
+          "scope": [
+            "chess",
+            "en",
+            "vi"
+          ],
+          "notes": "Attempt 1 changes requested (i02l1-09 fork not winning at 6 plies; mates in 1 in i02l2-08 / i02-c02; prompts omitted the two-move horizon and the material condition; c04 / c16 correct option not best; no pin defence). Attempt 2 (f2a440f): positions replaced, prompts state criteria, pin defence i02l3-08 / c16 added; pin-win texts claimed a pin before move 1 and the i02l3-08 hint named failing methods. Attempt 3 (a86428c): texts reworded; pin-win texts said the check forces a block although the General can step aside. Attempt 4 APPROVE (08d908e: texts name both answers, General-step test)."
+        }
+      ]
+    },
+    {
+      "id": "i02-c14",
+      "version": 1,
+      "contentHash": "091d1e984d386a54d638d1b38d84b4aa2712a5b7d72c841ec17dc0ce21c9c832",
+      "author": "implementer-S3.5.b",
+      "checks": [
+        {
+          "name": "content validator + pool validator + release test + pilot-i02",
+          "tool": "npx vitest run src/content",
+          "result": "pass",
+          "at": "2026-12-17"
+        }
+      ],
+      "reviews": [
+        {
+          "role": "content-reviewer",
+          "by": "content-reviewer-S3.5.b",
+          "at": "2026-12-17",
+          "verdict": "approve",
+          "scope": [
+            "chess",
+            "en",
+            "vi"
+          ],
+          "notes": "Attempt 1 changes requested (i02l1-09 fork not winning at 6 plies; mates in 1 in i02l2-08 / i02-c02; prompts omitted the two-move horizon and the material condition; c04 / c16 correct option not best; no pin defence). Attempt 2 (f2a440f): positions replaced, prompts state criteria, pin defence i02l3-08 / c16 added; pin-win texts claimed a pin before move 1 and the i02l3-08 hint named failing methods. Attempt 3 (a86428c): texts reworded; pin-win texts said the check forces a block although the General can step aside. Attempt 4 APPROVE (08d908e: texts name both answers, General-step test)."
+        }
+      ]
+    },
+    {
+      "id": "i02-c15",
+      "version": 1,
+      "contentHash": "7be105bb18686f3b1a87640408a1f5f5ac127e525d984b78c8ecf7fbe40b81e2",
+      "author": "implementer-S3.5.b",
+      "checks": [
+        {
+          "name": "content validator + pool validator + release test + pilot-i02",
+          "tool": "npx vitest run src/content",
+          "result": "pass",
+          "at": "2026-12-17"
+        }
+      ],
+      "reviews": [
+        {
+          "role": "content-reviewer",
+          "by": "content-reviewer-S3.5.b",
+          "at": "2026-12-17",
+          "verdict": "approve",
+          "scope": [
+            "chess",
+            "en",
+            "vi"
+          ],
+          "notes": "Attempt 1 changes requested (i02l1-09 fork not winning at 6 plies; mates in 1 in i02l2-08 / i02-c02; prompts omitted the two-move horizon and the material condition; c04 / c16 correct option not best; no pin defence). Attempt 2 (f2a440f): positions replaced, prompts state criteria, pin defence i02l3-08 / c16 added; pin-win texts claimed a pin before move 1 and the i02l3-08 hint named failing methods. Attempt 3 (a86428c): texts reworded; pin-win texts said the check forces a block although the General can step aside. Attempt 4 APPROVE (08d908e: texts name both answers, General-step test)."
+        }
+      ]
+    },
+    {
+      "id": "i02-c16",
+      "version": 1,
+      "contentHash": "71e2d0654396955570e153d38fb949a029a93f7eb13a0b96de50da28243e0865",
+      "author": "implementer-S3.5.b",
+      "checks": [
+        {
+          "name": "content validator + pool validator + release test + pilot-i02",
+          "tool": "npx vitest run src/content",
+          "result": "pass",
+          "at": "2026-12-17"
+        }
+      ],
+      "reviews": [
+        {
+          "role": "content-reviewer",
+          "by": "content-reviewer-S3.5.b",
+          "at": "2026-12-17",
+          "verdict": "approve",
+          "scope": [
+            "chess",
+            "en",
+            "vi"
+          ],
+          "notes": "Attempt 1 changes requested (i02l1-09 fork not winning at 6 plies; mates in 1 in i02l2-08 / i02-c02; prompts omitted the two-move horizon and the material condition; c04 / c16 correct option not best; no pin defence). Attempt 2 (f2a440f): positions replaced, prompts state criteria, pin defence i02l3-08 / c16 added; pin-win texts claimed a pin before move 1 and the i02l3-08 hint named failing methods. Attempt 3 (a86428c): texts reworded; pin-win texts said the check forces a block although the General can step aside. Attempt 4 APPROVE (08d908e: texts name both answers, General-step test)."
+        }
+      ]
+    }
+  ]
+}

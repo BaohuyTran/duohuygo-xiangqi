@@ -508,7 +508,7 @@ Tests live next to the code as `*.test.ts(x)`. Component tests start with
   fail the guard or lose ≥ 1 at 6 plies; −½ trades are `dubious` (`i01.r.trade`). No mate claims (quiet unit). The pool items from
   i01-c03 on follow `src/content/pilot-i01.test.ts`; `pilot-a03.test.ts` applies its pool rules to i01-c01 / c02 only. Counts:
   `docs/curriculum-upgrade/coverage.md` ("Intermediate").
-- Unit `i02` (S3.5.b, `verified` until the content review; `reviewed` + record `reviews/i02.json` then, in the preview until the level release S3.8) is
+- Unit `i02` (S3.5.b; `reviewed`, record `reviews/i02.json`, in the preview until the level release S3.8) is
   `src/content/lessons/i02-forks-and-pins.json` + `assessment/i02-check.json` (16 items: i02l1 5 · i02l2 5 · i02l3 6, 6 own + 2 interleaved items
   per form, two attempts; the 6 defence items are `critical`; prompts `i02.n.*` state what they grade) + the unit pool item `i02-p01` (MU1: the second Cannon fork of `u9l1`). No practical task
   (02 i02). Lessons: forks (8 practice: `u9l1#1`–`#4` reused as `combination` items, a Black twin of `#4`, a Black Soldier fork, a neutral Chariot fork, a
