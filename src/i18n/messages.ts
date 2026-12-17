@@ -7153,6 +7153,358 @@ export const messages = {
     vi: 'X9.2 trông tích cực, nhưng sau P2.3 đối phương ăn được quân. Tiến xa không có nghĩa là hoạt động.',
   },
   // ---------- end i01 ----------
+  // ---------- New course: i02 "Forks and pins" (S3.5.b; lessons i02l1–i02l3 + check pool i02-check) ----------
+  'i02-c01.tempt': {
+    en: 'A5+6 does not work: your opponent answers +R=6 and you win nothing.',
+    vi: 'S5.6 không hiệu quả: đối phương đáp Xt-6 và bạn không thắng được gì.',
+  },
+  'i02-c01.x': {
+    en: 'H5+6 attacks both Chariots at once. Your opponent can save only one of them, so you win the other.',
+    vi: 'M5.6 cùng lúc tấn công cả hai quân Xe. Đối phương chỉ cứu được một quân, nên bạn ăn quân còn lại.',
+  },
+  'i02-c02.tempt': {
+    en: 'P6=7 does not work: your opponent answers H9+7 and you win nothing.',
+    vi: 'B6-7 không hiệu quả: đối phương đáp M9.7 và bạn không thắng được gì.',
+  },
+  'i02-c02.x': {
+    en: 'R7+4 attacks the Cannon and the Horse at once. Your opponent can save only one of them, so you win the other.',
+    vi: 'X7.4 cùng lúc tấn công quân Pháo và quân Mã. Đối phương chỉ cứu được một quân, nên bạn ăn quân còn lại.',
+  },
+  'i02-c03.tempt': {
+    en: 'E7-5 does not work: your opponent answers P6=5 and you win nothing.',
+    vi: 'T7/5 không hiệu quả: đối phương đáp B6-5 và bạn không thắng được gì.',
+  },
+  'i02-c03.x': {
+    en: 'P3=2 attacks both Horses at once. Your opponent can save only one of them, so you win the other.',
+    vi: 'B3-2 cùng lúc tấn công cả hai quân Mã. Đối phương chỉ cứu được một quân, nên bạn ăn quân còn lại.',
+  },
+  'i02-c06.x': {
+    en: 'Your Chariot is the only piece between your General and the enemy Chariot. If it stepped off the file, your General would be attacked. So it can only move along the file: 4 points, including the capture of the piece that pins it.',
+    vi: 'Xe của bạn là quân duy nhất giữa Tướng của bạn và quân Xe của đối phương. Nếu nó rời khỏi cột, Tướng của bạn sẽ bị chiếu. Vì vậy nó chỉ đi được dọc theo cột: 4 điểm, kể cả ăn quân đang ghim nó.',
+  },
+  'i02-c07.x': {
+    en: 'Your Cannon is the only piece between the two Generals. If it stepped off the file, the Generals would face each other. So it can only move along the file: 4 points.',
+    vi: 'Quân Pháo của bạn là quân duy nhất giữa hai Tướng. Nếu nó rời khỏi cột, hai Tướng sẽ đối mặt nhau. Vì vậy nó chỉ đi được dọc theo cột: 4 điểm.',
+  },
+  'i02-c08.x': {
+    en: 'Two of your pieces stand between your General and the enemy Cannon. If the Chariot stepped off the file, the other piece would be the only screen and the Cannon would attack your General. So it can only move along the file: 3 points.',
+    vi: 'Hai quân của bạn đứng giữa Tướng của bạn và Pháo đối phương. Nếu quân Xe rời khỏi cột, quân kia sẽ là ngòi duy nhất và Pháo sẽ chiếu Tướng của bạn. Vì vậy nó chỉ đi được dọc theo cột: 3 điểm.',
+  },
+  'i02-c09.tempt': {
+    en: 'R9+2 does not work: your opponent answers R6=4 and you lose material.',
+    vi: 'X9.2 không hiệu quả: đối phương đáp X6-4 và bạn mất quân.',
+  },
+  'i02-c09.x': {
+    en: 'R9=5 attacks the Cannon, which is pinned: if it left its line, its General would be attacked by your Chariot. It cannot simply run away, so you take it next move.',
+    vi: 'X9-5 tấn công quân Pháo đang bị ghim: nếu nó rời đường của mình, Tướng của nó sẽ bị chiếu bởi Xe của bạn. Nó không thể đơn giản chạy đi, nên nước sau bạn ăn nó.',
+  },
+  'i02-c10.tempt': {
+    en: 'H4+6 does not work: your opponent answers C8=4 and you win nothing.',
+    vi: 'M4.6 không hiệu quả: đối phương đáp P8-4 và bạn không thắng được gì.',
+  },
+  'i02-c10.x': {
+    en: 'R1-2 attacks the Cannon, which is pinned: if it left its line, its General would be attacked by your Chariot. It cannot simply run away, so you take it next move.',
+    vi: 'X1/2 tấn công quân Pháo đang bị ghim: nếu nó rời đường của mình, Tướng của nó sẽ bị chiếu bởi Xe của bạn. Nó không thể đơn giản chạy đi, nên nước sau bạn ăn nó.',
+  },
+  'i02-c11.tempt': {
+    en: '-C=5 does not stop it: your opponent answers H4+5 and wins material.',
+    vi: 'Ps-5 không chặn được: đối phương đáp M4.5 và thắng quân.',
+  },
+  'i02-c11.tempt.row': {
+    en: 'This does not stop the threat: your opponent has a reply that wins material or gives mate.',
+    vi: 'Nước này không chặn được đòn đe dọa: đối phương có nước đáp thắng quân hoặc chiếu bí.',
+  },
+  'i02-p01.tempt': {
+    en: 'C3=8 does not work: your opponent answers H1+2 and you lose material.',
+    vi: 'P3-8 không hiệu quả: đối phương đáp M1.2 và bạn mất quân.',
+  },
+  'i02-p01.x': {
+    en: 'C3+2 gives check: the Cannon attacks the General over the Advisor. Your opponent can only move the Advisor away, and then the General itself is the screen for the Cannon, or move the General, and then the Advisor is the screen. Either way the Cannon takes the Horse behind it, and every defence supplies the screen.',
+    vi: 'P3.2 chiếu: Pháo tấn công Tướng qua quân Sĩ. Đối phương chỉ có thể dời Sĩ đi, và khi đó chính Tướng là ngòi cho Pháo, hoặc dời Tướng đi, và khi đó Sĩ là ngòi. Dù đỡ thế nào Pháo cũng ăn được quân Mã phía sau, vì mọi cách đỡ đều tạo ngòi cho Pháo.',
+  },
+  'i02.c.def': {
+    en: 'Your opponent threatens to win material with a fork. Which move stops it without losing material?',
+    vi: 'Đối phương đang định thắng quân bằng một đòn bắt đôi. Nước nào chặn được nó mà không mất quân?',
+  },
+  'i02.c.fork': {
+    en: 'Which of these moves wins material whatever your opponent replies?',
+    vi: 'Nước nào trong các nước này thắng được quân dù đối phương đáp thế nào?',
+  },
+  'i02.desc': {
+    en: 'Win material by attacking two things at once, recognise pinned pieces, and defend against both.',
+    vi: 'Thắng quân bằng cách tấn công hai mục tiêu cùng lúc, nhận ra quân bị ghim, và biết phòng thủ trước cả hai.',
+  },
+  'i02.fb.def.error': {
+    en: 'Before you move, ask what your opponent threatens to play next, and find a move that stops it without giving up material.',
+    vi: 'Trước khi đi, hãy hỏi đối phương định đi nước nào tiếp theo, và tìm nước chặn được nó mà không bỏ quân.',
+  },
+  'i02.fb.def.key': { en: 'Your opponent’s best reply wins nothing.', vi: 'Nước đáp tốt nhất của đối phương không thắng được gì.' },
+  'i02.fb.def.purpose': {
+    en: 'Your move stops the threat: after it, your opponent has no move that wins material.',
+    vi: 'Nước của bạn chặn được đòn đe dọa: sau nó, đối phương không còn nước nào thắng được quân.',
+  },
+  'i02.fb.fork.error': {
+    en: 'Look for a move after which one piece attacks two things at once, and check that your opponent cannot simply capture that piece.',
+    vi: 'Hãy tìm nước đi để một quân tấn công hai mục tiêu cùng lúc, và kiểm tra đối phương không ăn ngay được quân đó.',
+  },
+  'i02.fb.fork.key': {
+    en: 'Whatever your opponent plays, you win material with your next move.',
+    vi: 'Dù đối phương đi thế nào, nước sau bạn cũng thắng được quân.',
+  },
+  'i02.fb.fork.purpose': {
+    en: 'One piece of yours attacks two things at once, so your opponent can save only one of them.',
+    vi: 'Một quân của bạn tấn công hai mục tiêu cùng lúc, nên đối phương chỉ cứu được một.',
+  },
+  'i02.fb.pin.error': {
+    en: 'Look for an enemy piece that is pinned, and attack it with a move after which you cannot be captured first.',
+    vi: 'Hãy tìm một quân đối phương bị ghim, và tấn công nó bằng một nước mà bạn không bị ăn trước.',
+  },
+  'i02.fb.pin.key': {
+    en: 'Whatever your opponent plays, you win material with your next move.',
+    vi: 'Dù đối phương đi thế nào, nước sau bạn cũng thắng được quân.',
+  },
+  'i02.fb.pin.purpose': {
+    en: 'You attack a pinned piece: it cannot step off its line, so your opponent cannot simply save it.',
+    vi: 'Bạn tấn công một quân bị ghim: nó không rời được đường của nó, nên đối phương không thể đơn giản cứu nó.',
+  },
+  'i02.h.def': {
+    en: 'Ask what your opponent threatens to play next. Look for a move that takes the attacking piece, blocks it, guards the fork point, or moves one of the two targets, so that the threat no longer wins material.',
+    vi: 'Hãy hỏi đối phương định đi nước nào tiếp theo. Tìm nước ăn quân tấn công, chặn nó, bảo vệ điểm bắt đôi, hoặc dời một trong hai mục tiêu, để mối đe dọa không còn thắng được quân.',
+  },
+  'i02.h.fork': {
+    en: 'A fork attacks two things at once: a check and a piece, or two pieces. Look for a move after which one piece does that, and make sure it cannot simply be captured.',
+    vi: 'Bắt đôi là tấn công hai mục tiêu cùng lúc: một nước chiếu và một quân, hoặc hai quân. Hãy tìm nước đi để một quân làm được điều đó, và chắc chắn nó không bị ăn ngay.',
+  },
+  'i02.h.pin': {
+    en: 'Look for an enemy piece that cannot leave its line because its General stands behind it. Attack that piece with a move that cannot be answered by moving it away.',
+    vi: 'Hãy tìm quân đối phương không rời được đường của nó vì Tướng đứng sau. Hãy tấn công quân đó bằng một nước mà đối phương không thể đáp bằng cách đưa nó đi chỗ khác.',
+  },
+  'i02.n.mat.black': { en: 'Black to move. Win material.', vi: 'Đen đi. Hãy thắng quân.' },
+  'i02.n.mat.red': { en: 'Red to move. Win material.', vi: 'Đỏ đi. Hãy thắng quân.' },
+  'i02.n.ss.black': {
+    en: 'Black to move. Tap every point the selected piece can legally move to.',
+    vi: 'Đen đi. Chạm vào mọi điểm quân được chọn có thể đi hợp lệ.',
+  },
+  'i02.n.ss.red': {
+    en: 'Red to move. Tap every point the selected piece can legally move to.',
+    vi: 'Đỏ đi. Chạm vào mọi điểm quân được chọn có thể đi hợp lệ.',
+  },
+  'i02.o.def.miss': {
+    en: 'This does not stop the threat: your opponent has a reply that wins material or gives mate.',
+    vi: 'Nước này không chặn được đòn đe dọa: đối phương có nước đáp thắng quân hoặc chiếu bí.',
+  },
+  'i02.o.def.right': {
+    en: 'Right: after this move your opponent has no move that wins material.',
+    vi: 'Đúng: sau nước này đối phương không còn nước nào thắng được quân.',
+  },
+  'i02.o.fork.fake': {
+    en: 'This also attacks two things, but your opponent simply captures the attacking piece, and you lose material.',
+    vi: 'Nước này cũng tấn công hai mục tiêu, nhưng đối phương chỉ cần ăn quân đang tấn công, và bạn mất quân.',
+  },
+  'i02.o.fork.right': {
+    en: 'Right: this piece attacks two things at once, and your opponent cannot capture it.',
+    vi: 'Đúng: quân này tấn công hai mục tiêu cùng lúc, và đối phương không ăn được nó.',
+  },
+  'i02.p.def': {
+    en: 'Your opponent threatens to win material with a fork. Find the move that stops it without losing material.',
+    vi: 'Đối phương đang định thắng quân bằng một đòn bắt đôi. Hãy tìm nước chặn được nó mà không mất quân.',
+  },
+  'i02.p.def0': { en: 'Your move. Find the best move without losing material.', vi: 'Đến lượt bạn. Hãy tìm nước đi tốt nhất mà không mất quân.' },
+  'i02.p.fork': {
+    en: 'Win material in two moves. Look for one move that attacks two things at once.',
+    vi: 'Thắng quân sau hai nước. Hãy tìm một nước đi khiến một quân tấn công hai mục tiêu cùng lúc.',
+  },
+  'i02.p.pin': {
+    en: 'Win material in two moves. One enemy piece is pinned to its General: attack it.',
+    vi: 'Thắng quân sau hai nước. Có một quân đối phương bị ghim vào Tướng: hãy tấn công nó.',
+  },
+  'i02.r.fails': {
+    en: 'This does not stop the threat: your opponent has a reply that wins material or gives mate.',
+    vi: 'Nước này không chặn được đòn đe dọa: đối phương có nước đáp thắng quân hoặc chiếu bí.',
+  },
+  'i02.r.later': {
+    en: 'Nothing is lost at once, but after the best replies you are down material.',
+    vi: 'Chưa mất gì ngay, nhưng sau các nước đáp hay nhất, bạn bị thiệt quân.',
+  },
+  'i02.r.stops': {
+    en: 'Good: after this move, your opponent has no move that wins material.',
+    vi: 'Tốt: sau nước này, đối phương không còn nước nào thắng được quân.',
+  },
+  'i02.ss.pin.g2': {
+    en: 'The selected piece is pinned to its General. Tap every point it can legally move to.',
+    vi: 'Quân được chọn đang bị ghim vào Tướng. Chạm vào mọi điểm nó có thể đi hợp lệ.',
+  },
+  'i02.title': { en: 'Forks and pins', vi: 'Bắt đôi và ghim quân' },
+  'i02l1-01.text': {
+    en: 'A fork attacks two things at once, and your opponent can answer only one of them. The strongest fork is a check that also attacks a piece. Here your Horse jumps H5+3: it gives check to the General and attacks the Cannon in the same move. Your opponent has to answer the check, so you take the Cannon next move. Every piece can fork: Horse, Chariot, Cannon and Soldier.',
+    vi: 'Bắt đôi là tấn công hai mục tiêu cùng lúc, và đối phương chỉ đỡ được một. Đòn mạnh nhất là nước chiếu đồng thời đe dọa một quân. Ở đây Mã của bạn nhảy M5.3: vừa chiếu Tướng vừa tấn công quân Pháo. Đối phương phải đỡ nước chiếu, nên nước sau bạn ăn quân Pháo. Quân nào cũng bắt đôi được: Mã, Xe, Pháo và Tốt.',
+  },
+  'i02l1-02.x': {
+    en: 'H6+7 gives check and attacks the Cannon at the same time. Your opponent has to deal with the check, so you take the Cannon next move.',
+    vi: 'M6.7 vừa chiếu vừa tấn công quân Pháo. Đối phương phải lo đỡ nước chiếu, nên nước sau bạn ăn quân Pháo.',
+  },
+  'i02l1-03.x': {
+    en: 'R5-1 gives check along the rank, and the Black Chariot stands on the same rank behind the General. The General has to step off the rank, and then your Chariot takes the Chariot that stood behind it.',
+    vi: 'X5/1 chiếu dọc hàng ngang, và Xe Đen đứng cùng hàng phía sau Tướng. Tướng buộc phải bước ra khỏi hàng, rồi Xe của bạn ăn quân Xe đứng sau nó.',
+  },
+  'i02l1-04.x': {
+    en: 'P8=7 attacks both Horses at once. Your opponent can save only one of them, so you win the other.',
+    vi: 'B8-7 cùng lúc tấn công cả hai quân Mã. Đối phương chỉ cứu được một quân, nên bạn ăn quân còn lại.',
+  },
+  'i02l1-05.tempt': {
+    en: 'C7=4 does not work: your opponent answers K6-1 and you lose material.',
+    vi: 'P7-4 không hiệu quả: đối phương đáp Tg6/1 và bạn mất quân.',
+  },
+  'i02l1-05.x': {
+    en: 'C7-1 gives check: the Cannon attacks the General over the Elephant. Your opponent can only move the Elephant away, and then the General itself is the screen for the Cannon, or move the General, and then the Elephant is the screen. Either way the Cannon takes the Chariot behind it, and every defence supplies the screen.',
+    vi: 'P7/1 chiếu: Pháo tấn công Tướng qua quân Tượng. Đối phương chỉ có thể dời Tượng đi, và khi đó chính Tướng là ngòi cho Pháo, hoặc dời Tướng đi, và khi đó Tượng là ngòi. Dù đỡ thế nào Pháo cũng ăn được quân Xe phía sau, vì mọi cách đỡ đều tạo ngòi cho Pháo.',
+  },
+  'i02l1-06.tempt': {
+    en: 'H5+6 does not work: your opponent answers R5=6 and you lose material.',
+    vi: 'M5.6 không hiệu quả: đối phương đáp X5-6 và bạn mất quân.',
+  },
+  'i02l1-06.x': {
+    en: 'H5+7 gives check and attacks the Chariot at the same time. Your opponent has to deal with the check, so you take the Chariot next move.',
+    vi: 'M5.7 vừa chiếu vừa tấn công quân Xe. Đối phương phải lo đỡ nước chiếu, nên nước sau bạn ăn quân Xe.',
+  },
+  'i02l1-07.tempt': {
+    en: 'H5-6 does not work: your opponent answers R5=4 and you lose material.',
+    vi: 'M5/6 không hiệu quả: đối phương đáp X5-4 và bạn mất quân.',
+  },
+  'i02l1-07.x': {
+    en: 'H5+3 gives check and attacks the Chariot at the same time. Your opponent has to deal with the check, so you take the Chariot next move.',
+    vi: 'M5.3 vừa chiếu vừa tấn công quân Xe. Đối phương phải lo đỡ nước chiếu, nên nước sau bạn ăn quân Xe.',
+  },
+  'i02l1-08.tempt': {
+    en: 'P7+1 does not work: your opponent answers K4-1 and you win nothing.',
+    vi: 'B7.1 không hiệu quả: đối phương đáp Tg4/1 và bạn không thắng được gì.',
+  },
+  'i02l1-08.x': {
+    en: 'R1+2 attacks the Cannon and the Horse at once. Your opponent can save only one of them, so you win the other.',
+    vi: 'X1.2 cùng lúc tấn công quân Pháo và quân Mã. Đối phương chỉ cứu được một quân, nên bạn ăn quân còn lại.',
+  },
+  'i02l1.title': { en: 'Forks', vi: 'Bắt đôi' },
+  'i02l2-01.text': {
+    en: 'A pinned piece is one that cannot leave a line because its own General stands behind it. Your Chariot on file 6 is the only piece between your General and the enemy Chariot: if it stepped off the file, that Chariot would attack your General, so those moves are illegal. A pinned piece can still move along the line, and it may capture the piece that pins it: the marked points are the 7 points this Chariot has. A piece standing alone between the two Generals is pinned in the same way.',
+    vi: 'Quân bị ghim là quân không rời được một đường vì Tướng của nó đứng phía sau. Xe ở cột 6 của bạn là quân duy nhất giữa Tướng của bạn và Xe đối phương: nếu nó rời khỏi cột, Xe kia sẽ chiếu Tướng của bạn, nên những nước đó không hợp lệ. Quân bị ghim vẫn đi được dọc theo đường đó và có thể ăn quân đang ghim nó: các điểm được đánh dấu là 7 điểm Xe này đi được. Một quân đứng một mình giữa hai Tướng cũng bị ghim như vậy.',
+  },
+  'i02l2-02.text': {
+    en: 'A Cannon pins in a different way. Two of your pieces stand between your General and the enemy Cannon: this Chariot on file 5 and a second Chariot. If either one left the file, the other would become the only screen, and the Cannon would attack your General. So both are pinned: the marked Chariot has only the 3 points along the file. With just one piece in between, the Cannon would already be giving check.',
+    vi: 'Pháo ghim theo cách khác. Hai quân của bạn đứng giữa Tướng của bạn và Pháo đối phương: quân Xe này ở cột 5 và một quân Xe thứ hai. Nếu một trong hai rời khỏi cột, quân kia sẽ thành ngòi duy nhất và Pháo sẽ chiếu Tướng của bạn. Vì vậy cả hai đều bị ghim: quân Xe được đánh dấu chỉ có 3 điểm đi dọc theo cột. Nếu chỉ có một quân ở giữa, Pháo đã đang chiếu rồi.',
+  },
+  'i02l2-03.x': {
+    en: 'Your Chariot is the only piece between your General and the enemy Chariot. If it stepped off the file, your General would be attacked. So it can only move along the file: 5 points, including the capture of the piece that pins it.',
+    vi: 'Xe của bạn là quân duy nhất giữa Tướng của bạn và quân Xe của đối phương. Nếu nó rời khỏi cột, Tướng của bạn sẽ bị chiếu. Vì vậy nó chỉ đi được dọc theo cột: 5 điểm, kể cả ăn quân đang ghim nó.',
+  },
+  'i02l2-04.x': {
+    en: 'Your Cannon is the only piece between the two Generals. If it stepped off the file, the Generals would face each other. So it can only move along the file: 3 points.',
+    vi: 'Quân Pháo của bạn là quân duy nhất giữa hai Tướng. Nếu nó rời khỏi cột, hai Tướng sẽ đối mặt nhau. Vì vậy nó chỉ đi được dọc theo cột: 3 điểm.',
+  },
+  'i02l2-05.a.f': {
+    en: 'Right: with two pieces in between, each one holds the line. If one leaves, the other becomes the screen and your General is attacked.',
+    vi: 'Đúng: có hai quân ở giữa, mỗi quân giữ đường đó. Nếu một quân rời đi, quân kia thành ngòi và Tướng của bạn bị chiếu.',
+  },
+  'i02l2-05.a.t': {
+    en: 'Both pieces are pinned: if either left the file, the other would be the only screen and the Cannon would attack your General.',
+    vi: 'Cả hai quân đều bị ghim: nếu một quân rời khỏi cột, quân kia sẽ là ngòi duy nhất và Pháo sẽ chiếu Tướng của bạn.',
+  },
+  'i02l2-05.b.f': {
+    en: 'No: a Cannon pins when two pieces stand between it and the General. Moving one of them off the file would leave the other as the screen, and that move would be illegal.',
+    vi: 'Không: Pháo ghim được khi có hai quân đứng giữa nó và Tướng. Dời một quân khỏi cột sẽ để quân kia làm ngòi, và nước đó không hợp lệ.',
+  },
+  'i02l2-05.b.t': { en: 'Neither is pinned: a Cannon cannot pin anything.', vi: 'Không quân nào bị ghim: Pháo không ghim được quân nào.' },
+  'i02l2-05.c.f': {
+    en: 'No: the Cannon attacks nothing now, but only because two pieces stand in the way. If one moved off the file, the other would be the screen, so that move is illegal.',
+    vi: 'Không: bây giờ Pháo không tấn công gì, nhưng chỉ vì có hai quân chắn đường. Nếu một quân rời khỏi cột, quân kia sẽ làm ngòi, nên nước đó không hợp lệ.',
+  },
+  'i02l2-05.c.t': {
+    en: 'Neither is pinned: with two pieces in front of it, the Cannon attacks nothing, so either piece may go anywhere.',
+    vi: 'Không quân nào bị ghim: có hai quân chắn trước, Pháo không tấn công gì, nên quân nào cũng đi được tới bất cứ đâu.',
+  },
+  'i02l2-05.prompt': {
+    en: 'Your Chariot on file 4 and your Soldier stand on the same file, between your General and an enemy Cannon. Which statement is true?',
+    vi: 'Xe của bạn ở cột 4 và quân Tốt của bạn đứng cùng cột, giữa Tướng của bạn và một Pháo đối phương. Câu nào đúng?',
+  },
+  'i02l2-06.a.f': {
+    en: 'Right: a pinned piece only has to stay on the line, so it may move along it and capture the pinner.',
+    vi: 'Đúng: quân bị ghim chỉ cần ở lại trên đường đó, nên nó đi dọc theo đường và ăn được quân đang ghim.',
+  },
+  'i02l2-06.a.t': {
+    en: 'It can move along the file, and it can capture the Chariot that pins it.',
+    vi: 'Nó đi được dọc theo cột, và có thể ăn quân Xe đang ghim nó.',
+  },
+  'i02l2-06.b.f': {
+    en: 'No: a pinned piece can capture, as long as the capture keeps it on the line. Here it can take the Chariot that pins it.',
+    vi: 'Không: quân bị ghim vẫn ăn được quân, miễn là nước ăn giữ nó trên đường đó. Ở đây nó ăn được quân Xe đang ghim.',
+  },
+  'i02l2-06.b.t': {
+    en: 'It can move along the file, but it cannot capture anything.',
+    vi: 'Nó đi được dọc theo cột, nhưng không ăn được quân nào.',
+  },
+  'i02l2-06.c.f': {
+    en: 'No: it has legal moves along the file. Only the moves that leave the file are illegal.',
+    vi: 'Không: nó có các nước đi hợp lệ dọc theo cột. Chỉ những nước rời khỏi cột mới không hợp lệ.',
+  },
+  'i02l2-06.c.t': { en: 'It cannot move at all.', vi: 'Nó hoàn toàn không đi được.' },
+  'i02l2-06.prompt': {
+    en: 'Your Chariot on file 6 is pinned to your General by an enemy Chariot. Which statement is true?',
+    vi: 'Quân Xe ở cột 6 của bạn bị Xe đối phương ghim vào Tướng. Câu nào đúng?',
+  },
+  'i02l2-07.tempt': {
+    en: 'H7-8 does not work: your opponent answers E7-9 and you win nothing.',
+    vi: 'M7/8 không hiệu quả: đối phương đáp T7/9 và bạn không thắng được gì.',
+  },
+  'i02l2-07.x': {
+    en: 'R5=4 attacks the Horse, which is pinned: if it left its line, its General would be attacked by your Chariot. It cannot simply run away, so you take it next move.',
+    vi: 'X5-4 tấn công quân Mã đang bị ghim: nếu nó rời đường của mình, Tướng của nó sẽ bị chiếu bởi Xe của bạn. Nó không thể đơn giản chạy đi, nên nước sau bạn ăn nó.',
+  },
+  'i02l2-08.tempt': {
+    en: 'C4=5 does not work: your opponent answers K6=5 and you win nothing.',
+    vi: 'P4-5 không hiệu quả: đối phương đáp Tg6-5 và bạn không thắng được gì.',
+  },
+  'i02l2-08.x': {
+    en: 'R8-1 attacks the Chariot, which is pinned: if it left its line, its General would be attacked by your Chariot. It cannot simply run away, so you take it next move.',
+    vi: 'X8/1 tấn công quân Xe đang bị ghim: nếu nó rời đường của mình, Tướng của nó sẽ bị chiếu bởi Xe của bạn. Nó không thể đơn giản chạy đi, nên nước sau bạn ăn nó.',
+  },
+  'i02l2.title': { en: 'Pins', vi: 'Ghim quân' },
+  'i02l3-01.text': {
+    en: 'Not every fork wins, and you can often stop one before it happens. Here your opponent threatens R3+2 with the Chariot: it would attack two things of yours at once. Ask what your opponent can play next, then look for a move that takes the forking piece, makes the fork point unsafe for it, or moves one of the two targets so that nothing is left to win. A fork also fails when the forking piece can be captured at once, so check that before you fear it, or before you try it yourself.',
+    vi: 'Không phải đòn bắt đôi nào cũng thắng, và bạn thường chặn được nó trước khi nó xảy ra. Ở đây đối phương định đi X3.2 bằng quân Xe: nó sẽ cùng lúc tấn công hai mục tiêu của bạn. Hãy hỏi đối phương có thể đi nước nào tiếp theo, rồi tìm nước ăn quân định bắt đôi, khiến điểm bắt đôi không an toàn với nó, hoặc dời một trong hai mục tiêu để không còn gì để ăn. Đòn bắt đôi cũng thất bại khi quân bắt đôi bị ăn ngay, nên hãy kiểm tra điều đó trước khi sợ nó, hoặc trước khi tự dùng nó.',
+  },
+  'i02l3-04.tempt': {
+    en: 'H2-3 does not stop it: your opponent answers R8-1 and wins material.',
+    vi: 'M2/3 không chặn được: đối phương đáp X8/1 và thắng quân.',
+  },
+  'i02l3-04.tempt.row': {
+    en: 'This does not stop the threat: your opponent has a reply that wins material or gives mate.',
+    vi: 'Nước này không chặn được đòn đe dọa: đối phương có nước đáp thắng quân hoặc chiếu bí.',
+  },
+  'i02l3-05.tempt': {
+    en: 'H1-3 does not stop it: your opponent answers -P+1 and wins material.',
+    vi: 'M1/3 không chặn được: đối phương đáp Bs.1 và thắng quân.',
+  },
+  'i02l3-05.tempt.row': {
+    en: 'This does not stop the threat: your opponent has a reply that wins material or gives mate.',
+    vi: 'Nước này không chặn được đòn đe dọa: đối phương có nước đáp thắng quân hoặc chiếu bí.',
+  },
+  'i02l3-06.tempt': {
+    en: 'K4=5 does not stop it: your opponent answers R9=5 and wins material.',
+    vi: 'Tg4-5 không chặn được: đối phương đáp X9-5 và thắng quân.',
+  },
+  'i02l3-06.tempt.row': {
+    en: 'This does not stop the threat: your opponent has a reply that wins material or gives mate.',
+    vi: 'Nước này không chặn được đòn đe dọa: đối phương có nước đáp thắng quân hoặc chiếu bí.',
+  },
+  'i02l3-07.tempt': {
+    en: 'R2=4 does not work: your opponent answers E7+5 and you win nothing.',
+    vi: 'X2-4 không hiệu quả: đối phương đáp T7.5 và bạn không thắng được gì.',
+  },
+  'i02l3-07.x': {
+    en: 'R2=8 attacks three pieces at once: the Horse and both Cannons. Your opponent can save only one of them, so you win another.',
+    vi: 'X2-8 cùng lúc tấn công ba quân: quân Mã và cả hai quân Pháo. Đối phương chỉ cứu được một quân, nên bạn ăn một quân khác.',
+  },
+  'i02l3.title': { en: 'Defending forks and pins', vi: 'Phòng thủ trước bắt đôi và ghim quân' },
+  // ---------- end i02 ----------
 } satisfies Record<string, Entry>;
 
 export type MessageKey = keyof typeof messages;

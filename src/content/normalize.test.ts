@@ -91,7 +91,8 @@ describe('normalize', () => {
     // + the 21 new items of unit b09 (S3.3.b: b09l1, b09l2, b09l4: 6 learn cards + 15 practice items; b09l3 + b09-g1 are the pilot).
     // + the 29 items of unit b10 (S3.3.c: 4 lessons, 5 learn cards + 20 practice items + the tasks b10-g1–g4).
     // + the 19 items of unit i01 (S3.5.a: 3 lessons, 3 learn cards + 15 practice items + the task i01-g1; positions from distinct seeded games).
-    expect(entries).toHaveLength(564);
+    // + the 24 items of unit i02 (S3.5.b: 3 lessons, 4 learn cards + 20 practice items; the u9l1 items it reuses are the 4 intended pairs below, the unit pool item and the derived items differ).
+    expect(entries).toHaveLength(588);
     const isNew = (ref: string) => /^[biaem]\d\d/.test(ref);
     // i08-g1 (S2.15, `line` → `play` from the initial position) joins the same intended group.
     // b01 (S3.1.a) adds three intended learn cards of the initial position: b01l1-01 and b01l2-01 reuse u1l1#1 and
@@ -107,13 +108,13 @@ describe('normalize', () => {
     // (T2: the reused position is the legacy one).
     const legacyRefs = new Map(everyUnit.flatMap((u) => u.lessons.flatMap((l) => l.exercises)).filter((e) => e.id && e.source?.legacyRef).map((e) => [e.id!, e.source!.legacyRef!]));
     const groups = duplicateGroups(entries).filter((g) => g.some(isNew));
-    const reusePair = (g: string[]) => g.length === 2 && /^b0[2-6]/.test(g[1]) && legacyRefs.get(g[1]) === g[0];
+    const reusePair = (g: string[]) => g.length === 2 && /^(b0[2-6]|i02l1)/.test(g[1]) && legacyRefs.get(g[1]) === g[0];
     expect(groups.filter(reusePair).map((g) => g[1]).sort()).toEqual([
       'b02l1-01', 'b02l1-02', 'b02l1-03', 'b02l1-04', 'b02l1-05', 'b02l1-06', 'b02l2-01', 'b02l2-02', 'b02l3-01',
       'b02l3-02', 'b02l3-04', 'b02l3-05', 'b02l3-06', 'b03l1-01', 'b03l1-03', 'b03l1-05', 'b03l2-01', 'b03l2-02',
       'b03l2-04', 'b03l2-06', 'b03l3-02', 'b04l1-01', 'b04l1-02', 'b04l1-04', 'b04l1-06', 'b04l2-01', 'b04l2-02',
       'b04l2-04', 'b05l1-01', 'b05l1-04', 'b05l1-05', 'b05l1-06', 'b05l2-01', 'b05l2-03', 'b05l2-04', 'b05l2-05',
-      'b05l2-06', 'b05l2-07', 'b05l2-08', 'b05l3-01', 'b06l2-06',
+      'b05l2-06', 'b05l2-07', 'b05l2-08', 'b05l3-01', 'b06l2-06', 'i02l1-01', 'i02l1-02', 'i02l1-03', 'i02l1-06',
     ]);
     expect(groups.filter((g) => !reusePair(g))).toEqual([
       ['u1l1#0', 'u1l1#1', 'b01l1-01', 'b01l2-01', 'b01l2-02', 'b09-g1', 'b10l1-01', 'b10-g1', 'b10-g4', 'i08-g1'],

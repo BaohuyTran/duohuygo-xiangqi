@@ -139,9 +139,9 @@ function laterState(id: 'REL-4' | 'REL-5', extra: Record<string, Unit> = {}): { 
 
 describe('unit order', () => {
   it('orders units by track rank, then file name; the pilot b09 lands inside the basics block', () => {
-    // Pilots b09 (S2.14), i08 (S2.15), a03 (S2.16) and a07 (S2.17) and unit i01 (S3.5.a, `reviewed`) land at the end of their track's block (file names sort after the legacy NN-…).
+    // Pilots b09 (S2.14), i08 (S2.15), a03 (S2.16) and a07 (S2.17) and units i01 (S3.5.a, `reviewed`) and i02 (S3.5.b, `verified`) land at the end of their track's block (file names sort after the legacy NN-…).
     // b01–b10 (all `reviewed`, in the preview) sort in the basics block.
-    expect(ids(allUnits)).toEqual(['b01', 'b02', 'b03', 'b04', 'b05', 'b06', 'b07', 'b08', 'b09', 'b10', 'u7', 'u8', 'u9', 'u10', 'i01', 'i08', 'u11', 'u12', 'a03', 'a07', 'u13', 'u14', 'u15']);
+    expect(ids(allUnits)).toEqual(['b01', 'b02', 'b03', 'b04', 'b05', 'b06', 'b07', 'b08', 'b09', 'b10', 'u7', 'u8', 'u9', 'u10', 'i01', 'i02', 'i08', 'u11', 'u12', 'a03', 'a07', 'u13', 'u14', 'u15']);
     expect(trackOrderProblems(allUnits)).toEqual([]);
     expect([...new Set(allUnits.map(trackOf))]).toEqual(TRACK_ORDER);
   });
@@ -218,11 +218,11 @@ describe('release states', () => {
 // ---------- T1 (05 §8.10) ----------
 
 describe('T1: content matches exactly one release state', () => {
-  it('today: REL-1 (Basic b01–b10 published, u1–u4 retired, LEGACY_MAP version 2; pilots i08, a03, a07 and the reviewed unit i01 loaded) and nothing else, and it is CURRENT_RELEASE', () => {
+  it('today: REL-1 (Basic b01–b10 published, u1–u4 retired, LEGACY_MAP version 2; pilots i08, a03, a07, the reviewed unit i01 and the verified unit i02 loaded) and nothing else, and it is CURRENT_RELEASE', () => {
     expect(releaseProblems(allUnits, RELEASE_STATES['REL-1'], shipped)).toEqual([]);
     expect(matchingStates(allUnits, shipped)).toEqual([CURRENT_RELEASE]);
     expect(CURRENT_RELEASE).toBe('REL-1');
-    expect(releaseProblems(allUnits, RELEASE_STATES['REL-0'], shipped).join('\n')).toMatch(/no new-course unit may be loaded \(found b01, b02, b03, b04, b05, b06, b07, b08, b09, b10, i01, i08, a03, a07\)/);
+    expect(releaseProblems(allUnits, RELEASE_STATES['REL-0'], shipped).join('\n')).toMatch(/no new-course unit may be loaded \(found b01, b02, b03, b04, b05, b06, b07, b08, b09, b10, i01, i02, i08, a03, a07\)/);
     // The legacy content before REL-1 (u1–u4 live, no new-course unit, map version 1) is exactly REL-0.
     expect(matchingStates(legacyUnits, legacy)).toEqual(['REL-0']);
     expect(matchingStates(liveUnits, shipped)).toEqual([]);
