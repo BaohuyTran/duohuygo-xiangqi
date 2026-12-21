@@ -1,0 +1,1473 @@
+{
+  "id": "i03-check",
+  "kind": "check",
+  "unit": "i03",
+  "primaryStrand": "TC",
+  "version": 1,
+  "items": [
+    {
+      "type": "combination",
+      "id": "i03-c01",
+      "version": 1,
+      "status": "verified",
+      "source": {
+        "kind": "generated",
+        "generator": "i03-patterns",
+        "generatorVersion": "1",
+        "seed": "10110:rook"
+      },
+      "side": "red",
+      "strand": "TC",
+      "nature": "tactic",
+      "critical": false,
+      "assist": "G0",
+      "misconceptions": [],
+      "fen": "3k2b2/9/C2N5/8r/9/9/9/3R4B/9/3K5 w - - 0 1",
+      "unit": "i03",
+      "objective": "i03l1",
+      "prompt": "i03.n.mate.red",
+      "goal": "checkmate",
+      "moves": 2,
+      "solution": [
+        {
+          "from": "d7",
+          "to": "f6"
+        },
+        {
+          "from": "d9",
+          "to": "e9"
+        },
+        {
+          "from": "d2",
+          "to": "d9"
+        }
+      ],
+      "explanation": "i03-c01.x",
+      "feedback": {
+        "purpose": "i03.fb.mate.purpose",
+        "keyReply": "i03.fb.mate.key",
+        "commonError": "i03.fb.disc.error",
+        "temptingAlternative": {
+          "move": "d7-e9",
+          "text": "i03-c01.tempt"
+        }
+      }
+    },
+    {
+      "type": "combination",
+      "id": "i03-c02",
+      "version": 1,
+      "status": "verified",
+      "source": {
+        "kind": "generated",
+        "generator": "i03-patterns",
+        "generatorVersion": "1",
+        "seed": "74654:screen:swap"
+      },
+      "side": "black",
+      "strand": "TC",
+      "nature": "tactic",
+      "critical": false,
+      "assist": "G0",
+      "misconceptions": [],
+      "fen": "9/3k5/3ab4/9/4c4/6nR1/9/9/5K3/3AN4 b - - 0 1",
+      "unit": "i03",
+      "objective": "i03l1",
+      "prompt": "i02.n.mat.black",
+      "goal": "win-material",
+      "moves": 2,
+      "solution": [
+        {
+          "from": "g4",
+          "to": "e3"
+        },
+        {
+          "from": "f1",
+          "to": "f2"
+        },
+        {
+          "from": "e5",
+          "to": "e0"
+        }
+      ],
+      "explanation": "i03-c02.x",
+      "feedback": {
+        "purpose": "i03.fb.disc.purpose",
+        "keyReply": "i03.fb.disc.key",
+        "commonError": "i03.fb.disc.error",
+        "temptingAlternative": {
+          "move": "g4-h6",
+          "text": "i03-c02.tempt"
+        }
+      }
+    },
+    {
+      "type": "combination",
+      "id": "i03-c03",
+      "version": 1,
+      "status": "verified",
+      "source": {
+        "kind": "generated",
+        "generator": "i03-patterns",
+        "generatorVersion": "1",
+        "seed": "78966:piece"
+      },
+      "side": "red",
+      "strand": "TC",
+      "nature": "tactic",
+      "critical": false,
+      "assist": "G0",
+      "misconceptions": [],
+      "fen": "3c1a3/4k4/bn1N5/6p2/9/1rB6/3R5/5A3/9/5K3 w - - 0 1",
+      "unit": "i03",
+      "objective": "i03l1",
+      "prompt": "i02.n.mat.red",
+      "goal": "win-material",
+      "moves": 2,
+      "solution": [
+        {
+          "from": "d7",
+          "to": "f6"
+        },
+        {
+          "from": "e8",
+          "to": "f8"
+        },
+        {
+          "from": "d3",
+          "to": "d9"
+        }
+      ],
+      "explanation": "i03-c03.x",
+      "feedback": {
+        "purpose": "i03.fb.disc.purpose",
+        "keyReply": "i03.fb.disc.key",
+        "commonError": "i03.fb.disc.error",
+        "temptingAlternative": {
+          "move": "d7-e9",
+          "text": "i03-c03.tempt"
+        }
+      }
+    },
+    {
+      "type": "choice",
+      "id": "i03-c04",
+      "version": 1,
+      "status": "verified",
+      "source": {
+        "kind": "generated",
+        "generator": "i03-patterns",
+        "generatorVersion": "1",
+        "seed": "6206:contrast"
+      },
+      "side": "red",
+      "strand": "TC",
+      "nature": "tactic",
+      "critical": false,
+      "assist": "G0",
+      "misconceptions": [
+        "i03.m2"
+      ],
+      "fen": "4k4/2n2r3/9/9/2N3b2/9/9/2R1C4/4K4/9 w - - 0 1",
+      "unit": "i03",
+      "objective": "i03l1",
+      "prompt": "i03.n.contrast.red",
+      "options": [
+        {
+          "id": "a",
+          "move": "c5-e4",
+          "correct": true,
+          "feedback": "i03.o.disc"
+        },
+        {
+          "id": "b",
+          "move": "c5-d7",
+          "correct": false,
+          "misconception": "i03.m2",
+          "feedback": "i03.o.none"
+        },
+        {
+          "id": "c",
+          "move": "c5-b7",
+          "correct": false,
+          "misconception": "i03.m2",
+          "feedback": "i03.o.none"
+        }
+      ]
+    },
+    {
+      "type": "choice",
+      "id": "i03-c05",
+      "version": 1,
+      "status": "verified",
+      "source": {
+        "kind": "generated",
+        "generator": "i03-patterns",
+        "generatorVersion": "1",
+        "seed": "110356:contrast:swap"
+      },
+      "side": "black",
+      "strand": "TC",
+      "nature": "tactic",
+      "critical": false,
+      "assist": "G0",
+      "misconceptions": [
+        "i03.m2"
+      ],
+      "fen": "9/4k4/3r1c3/9/2R6/3n5/6P2/6R2/3N5/5K3 b - - 0 1",
+      "unit": "i03",
+      "objective": "i03l1",
+      "prompt": "i03.n.contrast.black",
+      "options": [
+        {
+          "id": "a",
+          "move": "d4-f5",
+          "correct": true,
+          "feedback": "i03.o.disc"
+        },
+        {
+          "id": "b",
+          "move": "d4-e6",
+          "correct": false,
+          "misconception": "i03.m2",
+          "feedback": "i03.o.none"
+        },
+        {
+          "id": "c",
+          "move": "d4-e2",
+          "correct": false,
+          "misconception": "i03.m2",
+          "feedback": "i03.o.loss"
+        }
+      ]
+    },
+    {
+      "type": "select-squares",
+      "id": "i03-c06",
+      "version": 1,
+      "status": "verified",
+      "source": {
+        "kind": "generated",
+        "generator": "i03-patterns",
+        "generatorVersion": "1",
+        "seed": "33589:answer:swap"
+      },
+      "side": "red",
+      "strand": "DE",
+      "nature": "tactic",
+      "critical": false,
+      "assist": "G0",
+      "misconceptions": [],
+      "fen": "5k3/9/4c4/9/6b2/3N5/9/R3c1n1B/4K4/5r3 w - - 1 1",
+      "unit": "i03",
+      "objective": "i03l2",
+      "square": "e1",
+      "prompt": "i02.n.ss.red",
+      "explanation": "i03-c06.x"
+    },
+    {
+      "type": "choice",
+      "id": "i03-c07",
+      "version": 1,
+      "status": "verified",
+      "source": {
+        "kind": "generated",
+        "generator": "i03-patterns",
+        "generatorVersion": "1",
+        "seed": "34938:answer"
+      },
+      "side": "black",
+      "strand": "DE",
+      "nature": "tactic",
+      "critical": false,
+      "assist": "G0",
+      "misconceptions": [
+        "i03.m1"
+      ],
+      "fen": "9/4k4/1rN1C4/2n6/2b3p2/4C1B1R/9/9/4A4/3K5 b - - 1 1",
+      "unit": "i03",
+      "objective": "i03l2",
+      "prompt": "i03.n.answer.black",
+      "options": [
+        {
+          "id": "a",
+          "text": "i03.o.king",
+          "correct": true,
+          "feedback": "i03.o.king.yes"
+        },
+        {
+          "id": "b",
+          "correct": false,
+          "misconception": "i03.m1",
+          "text": "i03-c07.0",
+          "feedback": "i03.o.cannon"
+        },
+        {
+          "id": "c",
+          "correct": false,
+          "misconception": "i03.m1",
+          "text": "i03-c07.1",
+          "feedback": "i03.o.horse"
+        }
+      ]
+    },
+    {
+      "type": "select-squares",
+      "id": "i03-c08",
+      "version": 1,
+      "status": "verified",
+      "source": {
+        "kind": "generated",
+        "generator": "i03-patterns",
+        "generatorVersion": "1",
+        "seed": "34966:answer"
+      },
+      "side": "black",
+      "strand": "DE",
+      "nature": "tactic",
+      "critical": false,
+      "assist": "G0",
+      "misconceptions": [],
+      "fen": "5a2R/3k5/2rC1N3/9/5n3/3C5/9/9/3K5/5A3 b - - 1 1",
+      "unit": "i03",
+      "objective": "i03l2",
+      "square": "d8",
+      "prompt": "i02.n.ss.black",
+      "explanation": "i03-c08.x"
+    },
+    {
+      "type": "decision",
+      "id": "i03-c09",
+      "version": 1,
+      "status": "verified",
+      "source": {
+        "kind": "generated",
+        "generator": "i03-patterns",
+        "generatorVersion": "1",
+        "seed": "34229:answer"
+      },
+      "side": "black",
+      "strand": "DE",
+      "nature": "tactic",
+      "critical": false,
+      "assist": "G0",
+      "misconceptions": [],
+      "fen": "2b4n1/4k4/3aC1Nr1/2n6/9/9/4C4/9/9/N2K5 b - - 1 1",
+      "unit": "i03",
+      "objective": "i03l2",
+      "prompt": "i02.n.def.black",
+      "guard": {
+        "h": 3
+      },
+      "table": [
+        {
+          "move": "e8-f8",
+          "class": "error",
+          "source": "authored",
+          "reason": "i03.r.answer.fails"
+        },
+        {
+          "move": "e8-d8",
+          "class": "error",
+          "source": "authored",
+          "reason": "i03.r.answer.fails"
+        },
+        {
+          "move": "e8-e7",
+          "class": "target",
+          "source": "authored",
+          "reason": "i03.r.answer.ok"
+        }
+      ],
+      "alternatives": false,
+      "feedback": {
+        "purpose": "i03.fb.answer.purpose",
+        "keyReply": "i03.fb.answer.key",
+        "commonError": "i03.fb.answer.error",
+        "temptingAlternative": {
+          "move": "e8-f8",
+          "text": "i03-c09.tempt"
+        }
+      }
+    },
+    {
+      "type": "combination",
+      "id": "i03-c10",
+      "version": 1,
+      "status": "verified",
+      "source": {
+        "kind": "generated",
+        "generator": "i03-patterns",
+        "generatorVersion": "1",
+        "seed": "9958:double:swap"
+      },
+      "side": "black",
+      "strand": "TC",
+      "nature": "tactic",
+      "critical": false,
+      "assist": "G0",
+      "misconceptions": [],
+      "fen": "9/5k3/b8/9/3c5/3p2B2/3n2P2/4C4/3K5/c4A3 b - - 0 1",
+      "unit": "i03",
+      "objective": "i03l2",
+      "prompt": "i03.n.mate.black",
+      "goal": "checkmate",
+      "moves": 2,
+      "solution": [
+        {
+          "from": "d3",
+          "to": "b2"
+        },
+        {
+          "from": "d1",
+          "to": "e1"
+        },
+        {
+          "from": "b2",
+          "to": "c0"
+        }
+      ],
+      "explanation": "i03-c10.x",
+      "feedback": {
+        "purpose": "i03.fb.double.purpose",
+        "keyReply": "i03.fb.mate.key",
+        "commonError": "i03.fb.double.error",
+        "temptingAlternative": {
+          "move": "d3-e1",
+          "text": "i03-c10.tempt"
+        }
+      }
+    },
+    {
+      "type": "decision",
+      "id": "i03-c11",
+      "version": 1,
+      "status": "verified",
+      "source": {
+        "kind": "generated",
+        "generator": "i03-patterns",
+        "generatorVersion": "1",
+        "seed": "2000539:bat:ch"
+      },
+      "side": "black",
+      "strand": "DE",
+      "nature": "tactic",
+      "critical": true,
+      "assist": "G0",
+      "misconceptions": [
+        "i03.m3"
+      ],
+      "fen": "4k4/1r7/3n5/9/2b6/4N4/9/B2A5/3KR4/9 b - - 0 1",
+      "unit": "i03",
+      "objective": "i03l3",
+      "prompt": "i02.n.def.black",
+      "guard": {
+        "h": 3
+      },
+      "table": [
+        {
+          "move": "b8-a8",
+          "class": "error",
+          "source": "authored",
+          "reason": "i02.r.fails",
+          "misconception": "i03.m3"
+        },
+        {
+          "move": "b8-b0",
+          "class": "error",
+          "source": "authored",
+          "reason": "i02.r.fails",
+          "misconception": "i03.m3"
+        },
+        {
+          "move": "b8-b1",
+          "class": "sound",
+          "source": "authored",
+          "reason": "i03.r.check"
+        },
+        {
+          "move": "b8-b2",
+          "class": "error",
+          "source": "authored",
+          "reason": "i02.r.fails",
+          "misconception": "i03.m3"
+        },
+        {
+          "move": "b8-b3",
+          "class": "error",
+          "source": "authored",
+          "reason": "i02.r.fails",
+          "misconception": "i03.m3"
+        },
+        {
+          "move": "b8-b4",
+          "class": "error",
+          "source": "authored",
+          "reason": "i02.r.fails",
+          "misconception": "i03.m3"
+        },
+        {
+          "move": "b8-b5",
+          "class": "error",
+          "source": "authored",
+          "reason": "i02.r.fails",
+          "misconception": "i03.m3"
+        },
+        {
+          "move": "b8-b6",
+          "class": "error",
+          "source": "authored",
+          "reason": "i02.r.fails",
+          "misconception": "i03.m3"
+        },
+        {
+          "move": "b8-b7",
+          "class": "error",
+          "source": "authored",
+          "reason": "i02.r.fails",
+          "misconception": "i03.m3"
+        },
+        {
+          "move": "b8-b9",
+          "class": "error",
+          "source": "authored",
+          "reason": "i02.r.fails",
+          "misconception": "i03.m3"
+        },
+        {
+          "move": "b8-c8",
+          "class": "error",
+          "source": "authored",
+          "reason": "i02.r.fails",
+          "misconception": "i03.m3"
+        },
+        {
+          "move": "b8-d8",
+          "class": "error",
+          "source": "authored",
+          "reason": "i02.r.fails",
+          "misconception": "i03.m3"
+        },
+        {
+          "move": "b8-e8",
+          "class": "sound",
+          "source": "authored",
+          "reason": "i03.r.block"
+        },
+        {
+          "move": "b8-f8",
+          "class": "error",
+          "source": "authored",
+          "reason": "i02.r.fails",
+          "misconception": "i03.m3"
+        },
+        {
+          "move": "b8-g8",
+          "class": "error",
+          "source": "authored",
+          "reason": "i02.r.fails",
+          "misconception": "i03.m3"
+        },
+        {
+          "move": "b8-h8",
+          "class": "error",
+          "source": "authored",
+          "reason": "i02.r.fails",
+          "misconception": "i03.m3"
+        },
+        {
+          "move": "b8-i8",
+          "class": "error",
+          "source": "authored",
+          "reason": "i02.r.fails",
+          "misconception": "i03.m3"
+        },
+        {
+          "move": "c5-a7",
+          "class": "error",
+          "source": "authored",
+          "reason": "i02.r.fails",
+          "misconception": "i03.m3"
+        },
+        {
+          "move": "c5-e7",
+          "class": "target",
+          "source": "authored",
+          "reason": "i03.r.block"
+        },
+        {
+          "move": "d7-b6",
+          "class": "error",
+          "source": "authored",
+          "reason": "i02.r.fails",
+          "misconception": "i03.m3"
+        },
+        {
+          "move": "d7-c9",
+          "class": "error",
+          "source": "authored",
+          "reason": "i02.r.fails",
+          "misconception": "i03.m3"
+        },
+        {
+          "move": "d7-e5",
+          "class": "error",
+          "source": "authored",
+          "reason": "i02.r.fails",
+          "misconception": "i03.m3"
+        },
+        {
+          "move": "d7-f6",
+          "class": "error",
+          "source": "authored",
+          "reason": "i02.r.fails",
+          "misconception": "i03.m3"
+        },
+        {
+          "move": "d7-f8",
+          "class": "error",
+          "source": "authored",
+          "reason": "i02.r.fails",
+          "misconception": "i03.m3"
+        },
+        {
+          "move": "e9-d9",
+          "class": "sound",
+          "source": "authored",
+          "reason": "i03.r.target"
+        },
+        {
+          "move": "e9-e8",
+          "class": "error",
+          "source": "authored",
+          "reason": "i02.r.fails",
+          "misconception": "i03.m3"
+        },
+        {
+          "move": "e9-f9",
+          "class": "sound",
+          "source": "authored",
+          "reason": "i03.r.target"
+        }
+      ],
+      "feedback": {
+        "purpose": "i03.fb.battery.purpose",
+        "keyReply": "i03.fb.battery.key",
+        "commonError": "i03.fb.battery.error",
+        "temptingAlternative": {
+          "move": "c5-a7",
+          "text": "i03-c11.tempt"
+        }
+      },
+      "hints": {
+        "idea": "i03.h.battery",
+        "move": "c5-e7"
+      }
+    },
+    {
+      "type": "decision",
+      "id": "i03-c12",
+      "version": 1,
+      "status": "verified",
+      "source": {
+        "kind": "generated",
+        "generator": "i03-patterns",
+        "generatorVersion": "1",
+        "seed": "2000327:bat:co:swap"
+      },
+      "side": "red",
+      "strand": "DE",
+      "nature": "tactic",
+      "critical": true,
+      "assist": "G0",
+      "misconceptions": [
+        "i03.m2"
+      ],
+      "fen": "5k3/4c4/7c1/6P2/7C1/5C1r1/8R/7R1/3KN4/9 w - - 0 1",
+      "unit": "i03",
+      "objective": "i03l3",
+      "prompt": "i02.n.def.red",
+      "guard": {
+        "h": 3
+      },
+      "table": [
+        {
+          "move": "d1-d0",
+          "class": "error",
+          "source": "authored",
+          "reason": "i02.r.fails",
+          "misconception": "i03.m2"
+        },
+        {
+          "move": "d1-d2",
+          "class": "error",
+          "source": "authored",
+          "reason": "i02.r.fails",
+          "misconception": "i03.m2"
+        },
+        {
+          "move": "e1-d3",
+          "class": "error",
+          "source": "authored",
+          "reason": "i02.r.fails",
+          "misconception": "i03.m2"
+        },
+        {
+          "move": "e1-f3",
+          "class": "error",
+          "source": "authored",
+          "reason": "i02.r.fails",
+          "misconception": "i03.m2"
+        },
+        {
+          "move": "e1-g0",
+          "class": "error",
+          "source": "authored",
+          "reason": "i02.r.fails",
+          "misconception": "i03.m2"
+        },
+        {
+          "move": "e1-g2",
+          "class": "error",
+          "source": "authored",
+          "reason": "i02.r.fails",
+          "misconception": "i03.m2"
+        },
+        {
+          "move": "f4-a4",
+          "class": "error",
+          "source": "authored",
+          "reason": "i02.r.fails",
+          "misconception": "i03.m2"
+        },
+        {
+          "move": "f4-b4",
+          "class": "error",
+          "source": "authored",
+          "reason": "i02.r.fails",
+          "misconception": "i03.m2"
+        },
+        {
+          "move": "f4-c4",
+          "class": "error",
+          "source": "authored",
+          "reason": "i02.r.fails",
+          "misconception": "i03.m2"
+        },
+        {
+          "move": "f4-d4",
+          "class": "error",
+          "source": "authored",
+          "reason": "i02.r.fails",
+          "misconception": "i03.m2"
+        },
+        {
+          "move": "f4-e4",
+          "class": "error",
+          "source": "authored",
+          "reason": "i02.r.fails",
+          "misconception": "i03.m2"
+        },
+        {
+          "move": "f4-f0",
+          "class": "error",
+          "source": "authored",
+          "reason": "i02.r.fails",
+          "misconception": "i03.m2"
+        },
+        {
+          "move": "f4-f1",
+          "class": "error",
+          "source": "authored",
+          "reason": "i02.r.fails",
+          "misconception": "i03.m2"
+        },
+        {
+          "move": "f4-f2",
+          "class": "error",
+          "source": "authored",
+          "reason": "i02.r.fails",
+          "misconception": "i03.m2"
+        },
+        {
+          "move": "f4-f3",
+          "class": "error",
+          "source": "authored",
+          "reason": "i02.r.fails",
+          "misconception": "i03.m2"
+        },
+        {
+          "move": "f4-f5",
+          "class": "error",
+          "source": "authored",
+          "reason": "i02.r.fails",
+          "misconception": "i03.m2"
+        },
+        {
+          "move": "f4-f6",
+          "class": "error",
+          "source": "authored",
+          "reason": "i02.r.fails",
+          "misconception": "i03.m2"
+        },
+        {
+          "move": "f4-f7",
+          "class": "error",
+          "source": "authored",
+          "reason": "i02.r.fails",
+          "misconception": "i03.m2"
+        },
+        {
+          "move": "f4-f8",
+          "class": "error",
+          "source": "authored",
+          "reason": "i02.r.fails",
+          "misconception": "i03.m2"
+        },
+        {
+          "move": "f4-g4",
+          "class": "error",
+          "source": "authored",
+          "reason": "i02.r.fails",
+          "misconception": "i03.m2"
+        },
+        {
+          "move": "g6-f6",
+          "class": "error",
+          "source": "authored",
+          "reason": "i02.r.fails",
+          "misconception": "i03.m2"
+        },
+        {
+          "move": "g6-g7",
+          "class": "error",
+          "source": "authored",
+          "reason": "i02.r.fails",
+          "misconception": "i03.m2"
+        },
+        {
+          "move": "g6-h6",
+          "class": "error",
+          "source": "authored",
+          "reason": "i02.r.fails",
+          "misconception": "i03.m2"
+        },
+        {
+          "move": "h2-a2",
+          "class": "error",
+          "source": "authored",
+          "reason": "i02.r.fails",
+          "misconception": "i03.m2"
+        },
+        {
+          "move": "h2-b2",
+          "class": "error",
+          "source": "authored",
+          "reason": "i02.r.fails",
+          "misconception": "i03.m2"
+        },
+        {
+          "move": "h2-c2",
+          "class": "error",
+          "source": "authored",
+          "reason": "i02.r.fails",
+          "misconception": "i03.m2"
+        },
+        {
+          "move": "h2-d2",
+          "class": "error",
+          "source": "authored",
+          "reason": "i02.r.fails",
+          "misconception": "i03.m2"
+        },
+        {
+          "move": "h2-e2",
+          "class": "error",
+          "source": "authored",
+          "reason": "i02.r.fails",
+          "misconception": "i03.m2"
+        },
+        {
+          "move": "h2-f2",
+          "class": "error",
+          "source": "authored",
+          "reason": "i02.r.fails",
+          "misconception": "i03.m2"
+        },
+        {
+          "move": "h2-g2",
+          "class": "error",
+          "source": "authored",
+          "reason": "i02.r.fails",
+          "misconception": "i03.m2"
+        },
+        {
+          "move": "h2-h0",
+          "class": "error",
+          "source": "authored",
+          "reason": "i02.r.fails",
+          "misconception": "i03.m2"
+        },
+        {
+          "move": "h2-h1",
+          "class": "error",
+          "source": "authored",
+          "reason": "i02.r.fails",
+          "misconception": "i03.m2"
+        },
+        {
+          "move": "h2-h3",
+          "class": "error",
+          "source": "authored",
+          "reason": "i02.r.fails",
+          "misconception": "i03.m2"
+        },
+        {
+          "move": "h2-h4",
+          "class": "target",
+          "source": "authored",
+          "reason": "i03.r.takefront"
+        },
+        {
+          "move": "h2-i2",
+          "class": "error",
+          "source": "authored",
+          "reason": "i02.r.fails",
+          "misconception": "i03.m2"
+        },
+        {
+          "move": "h5-a5",
+          "class": "error",
+          "source": "authored",
+          "reason": "i02.r.fails",
+          "misconception": "i03.m2"
+        },
+        {
+          "move": "h5-b5",
+          "class": "error",
+          "source": "authored",
+          "reason": "i02.r.fails",
+          "misconception": "i03.m2"
+        },
+        {
+          "move": "h5-c5",
+          "class": "error",
+          "source": "authored",
+          "reason": "i02.r.fails",
+          "misconception": "i03.m2"
+        },
+        {
+          "move": "h5-d5",
+          "class": "error",
+          "source": "authored",
+          "reason": "i02.r.fails",
+          "misconception": "i03.m2"
+        },
+        {
+          "move": "h5-e5",
+          "class": "error",
+          "source": "authored",
+          "reason": "i02.r.fails",
+          "misconception": "i03.m2"
+        },
+        {
+          "move": "h5-f5",
+          "class": "error",
+          "source": "authored",
+          "reason": "i02.r.fails",
+          "misconception": "i03.m2"
+        },
+        {
+          "move": "h5-g5",
+          "class": "error",
+          "source": "authored",
+          "reason": "i02.r.fails",
+          "misconception": "i03.m2"
+        },
+        {
+          "move": "h5-h6",
+          "class": "error",
+          "source": "authored",
+          "reason": "i02.r.fails",
+          "misconception": "i03.m2"
+        },
+        {
+          "move": "h5-i5",
+          "class": "error",
+          "source": "authored",
+          "reason": "i02.r.fails",
+          "misconception": "i03.m2"
+        },
+        {
+          "move": "i3-a3",
+          "class": "error",
+          "source": "authored",
+          "reason": "i02.r.fails",
+          "misconception": "i03.m2"
+        },
+        {
+          "move": "i3-b3",
+          "class": "error",
+          "source": "authored",
+          "reason": "i02.r.fails",
+          "misconception": "i03.m2"
+        },
+        {
+          "move": "i3-c3",
+          "class": "error",
+          "source": "authored",
+          "reason": "i02.r.fails",
+          "misconception": "i03.m2"
+        },
+        {
+          "move": "i3-d3",
+          "class": "error",
+          "source": "authored",
+          "reason": "i02.r.fails",
+          "misconception": "i03.m2"
+        },
+        {
+          "move": "i3-e3",
+          "class": "error",
+          "source": "authored",
+          "reason": "i02.r.fails",
+          "misconception": "i03.m2"
+        },
+        {
+          "move": "i3-f3",
+          "class": "error",
+          "source": "authored",
+          "reason": "i02.r.fails",
+          "misconception": "i03.m2"
+        },
+        {
+          "move": "i3-g3",
+          "class": "error",
+          "source": "authored",
+          "reason": "i02.r.fails",
+          "misconception": "i03.m2"
+        },
+        {
+          "move": "i3-h3",
+          "class": "error",
+          "source": "authored",
+          "reason": "i02.r.fails",
+          "misconception": "i03.m2"
+        },
+        {
+          "move": "i3-i0",
+          "class": "error",
+          "source": "authored",
+          "reason": "i02.r.fails",
+          "misconception": "i03.m2"
+        },
+        {
+          "move": "i3-i1",
+          "class": "error",
+          "source": "authored",
+          "reason": "i02.r.fails",
+          "misconception": "i03.m2"
+        },
+        {
+          "move": "i3-i2",
+          "class": "error",
+          "source": "authored",
+          "reason": "i02.r.fails",
+          "misconception": "i03.m2"
+        },
+        {
+          "move": "i3-i4",
+          "class": "error",
+          "source": "authored",
+          "reason": "i02.r.fails",
+          "misconception": "i03.m2"
+        },
+        {
+          "move": "i3-i5",
+          "class": "error",
+          "source": "authored",
+          "reason": "i02.r.fails",
+          "misconception": "i03.m2"
+        },
+        {
+          "move": "i3-i6",
+          "class": "error",
+          "source": "authored",
+          "reason": "i02.r.fails",
+          "misconception": "i03.m2"
+        },
+        {
+          "move": "i3-i7",
+          "class": "error",
+          "source": "authored",
+          "reason": "i02.r.fails",
+          "misconception": "i03.m2"
+        },
+        {
+          "move": "i3-i8",
+          "class": "error",
+          "source": "authored",
+          "reason": "i02.r.fails",
+          "misconception": "i03.m2"
+        },
+        {
+          "move": "i3-i9",
+          "class": "sound",
+          "source": "authored",
+          "reason": "i03.r.check"
+        }
+      ],
+      "feedback": {
+        "purpose": "i03.fb.battery.purpose",
+        "keyReply": "i03.fb.battery.key",
+        "commonError": "i03.fb.cannonout.error",
+        "temptingAlternative": {
+          "move": "g6-f6",
+          "text": "i03-c12.tempt"
+        }
+      },
+      "hints": {
+        "idea": "i03.h.battery",
+        "move": "h2-h4"
+      }
+    },
+    {
+      "type": "decision",
+      "id": "i03-c13",
+      "version": 1,
+      "status": "verified",
+      "source": {
+        "kind": "generated",
+        "generator": "i03-patterns",
+        "generatorVersion": "1",
+        "seed": "15000767:bat:co"
+      },
+      "side": "black",
+      "strand": "DE",
+      "nature": "tactic",
+      "critical": true,
+      "assist": "G0",
+      "misconceptions": [
+        "i03.m2"
+      ],
+      "fen": "4n4/3k5/9/r8/n5b2/9/3N5/3N1K2B/9/3C1A3 b - - 0 1",
+      "unit": "i03",
+      "objective": "i03l3",
+      "prompt": "i02.n.def.black",
+      "guard": {
+        "h": 3
+      },
+      "table": [
+        {
+          "move": "a5-b3",
+          "class": "error",
+          "source": "authored",
+          "reason": "i02.r.fails",
+          "misconception": "i03.m2"
+        },
+        {
+          "move": "a5-c4",
+          "class": "error",
+          "source": "authored",
+          "reason": "i02.r.fails",
+          "misconception": "i03.m2"
+        },
+        {
+          "move": "a5-c6",
+          "class": "error",
+          "source": "authored",
+          "reason": "i02.r.fails",
+          "misconception": "i03.m2"
+        },
+        {
+          "move": "a6-a7",
+          "class": "error",
+          "source": "authored",
+          "reason": "i02.r.fails",
+          "misconception": "i03.m2"
+        },
+        {
+          "move": "a6-a8",
+          "class": "error",
+          "source": "authored",
+          "reason": "i02.r.fails",
+          "misconception": "i03.m2"
+        },
+        {
+          "move": "a6-a9",
+          "class": "error",
+          "source": "authored",
+          "reason": "i02.r.fails",
+          "misconception": "i03.m2"
+        },
+        {
+          "move": "a6-b6",
+          "class": "error",
+          "source": "authored",
+          "reason": "i02.r.fails",
+          "misconception": "i03.m2"
+        },
+        {
+          "move": "a6-c6",
+          "class": "error",
+          "source": "authored",
+          "reason": "i02.r.fails",
+          "misconception": "i03.m2"
+        },
+        {
+          "move": "a6-d6",
+          "class": "error",
+          "source": "authored",
+          "reason": "i02.r.fails",
+          "misconception": "i03.m2"
+        },
+        {
+          "move": "a6-e6",
+          "class": "error",
+          "source": "authored",
+          "reason": "i02.r.fails",
+          "misconception": "i03.m2"
+        },
+        {
+          "move": "a6-f6",
+          "class": "sound",
+          "source": "authored",
+          "reason": "i03.r.check"
+        },
+        {
+          "move": "a6-g6",
+          "class": "error",
+          "source": "authored",
+          "reason": "i02.r.fails",
+          "misconception": "i03.m2"
+        },
+        {
+          "move": "a6-h6",
+          "class": "error",
+          "source": "authored",
+          "reason": "i02.r.fails",
+          "misconception": "i03.m2"
+        },
+        {
+          "move": "a6-i6",
+          "class": "error",
+          "source": "authored",
+          "reason": "i02.r.fails",
+          "misconception": "i03.m2"
+        },
+        {
+          "move": "d8-d7",
+          "class": "error",
+          "source": "authored",
+          "reason": "i02.r.fails",
+          "misconception": "i03.m2"
+        },
+        {
+          "move": "d8-d9",
+          "class": "error",
+          "source": "authored",
+          "reason": "i02.r.fails",
+          "misconception": "i03.m2"
+        },
+        {
+          "move": "d8-e8",
+          "class": "sound",
+          "source": "authored",
+          "reason": "i03.r.target"
+        },
+        {
+          "move": "e9-c8",
+          "class": "error",
+          "source": "authored",
+          "reason": "i02.r.fails",
+          "misconception": "i03.m2"
+        },
+        {
+          "move": "e9-d7",
+          "class": "target",
+          "source": "authored",
+          "reason": "i03.r.screen"
+        },
+        {
+          "move": "e9-f7",
+          "class": "error",
+          "source": "authored",
+          "reason": "i02.r.fails",
+          "misconception": "i03.m2"
+        },
+        {
+          "move": "e9-g8",
+          "class": "error",
+          "source": "authored",
+          "reason": "i02.r.fails",
+          "misconception": "i03.m2"
+        },
+        {
+          "move": "g5-e7",
+          "class": "error",
+          "source": "authored",
+          "reason": "i02.r.fails",
+          "misconception": "i03.m2"
+        },
+        {
+          "move": "g5-i7",
+          "class": "error",
+          "source": "authored",
+          "reason": "i02.r.fails",
+          "misconception": "i03.m2"
+        }
+      ],
+      "feedback": {
+        "purpose": "i03.fb.battery.purpose",
+        "keyReply": "i03.fb.battery.key",
+        "commonError": "i03.fb.cannonout.error",
+        "temptingAlternative": {
+          "move": "a5-b3",
+          "text": "i03-c13.tempt"
+        }
+      },
+      "hints": {
+        "idea": "i03.h.battery",
+        "move": "e9-d7"
+      }
+    },
+    {
+      "type": "choice",
+      "id": "i03-c14",
+      "version": 1,
+      "status": "verified",
+      "source": {
+        "kind": "generated",
+        "generator": "i03-patterns",
+        "generatorVersion": "1",
+        "seed": "8000575:bat:ch:swap"
+      },
+      "side": "red",
+      "strand": "DE",
+      "nature": "tactic",
+      "critical": true,
+      "assist": "G0",
+      "misconceptions": [
+        "i03.m2"
+      ],
+      "fen": "9/4r4/b2ank3/3c5/9/1R7/2C6/3A5/9/4K4 w - - 0 1",
+      "unit": "i03",
+      "objective": "i03l3",
+      "prompt": "i02.n.defc.red",
+      "options": [
+        {
+          "id": "a",
+          "move": "c3-c7",
+          "correct": true,
+          "feedback": "i03-c14.ok"
+        },
+        {
+          "id": "b",
+          "move": "b4-d4",
+          "correct": false,
+          "feedback": "i02.r.fails",
+          "misconception": "i03.m2"
+        },
+        {
+          "id": "c",
+          "move": "e0-e1",
+          "correct": false,
+          "feedback": "i02.r.fails",
+          "misconception": "i03.m2"
+        }
+      ]
+    },
+    {
+      "type": "choice",
+      "id": "i03-c15",
+      "version": 1,
+      "status": "verified",
+      "source": {
+        "kind": "generated",
+        "generator": "i03-patterns",
+        "generatorVersion": "1",
+        "seed": "10004157:bat:ci"
+      },
+      "side": "black",
+      "strand": "DE",
+      "nature": "tactic",
+      "critical": true,
+      "assist": "G0",
+      "misconceptions": [
+        "i03.m2"
+      ],
+      "fen": "5a1c1/5r3/5k2b/8n/9/6B1N/7C1/9/4K4/9 b - - 0 1",
+      "unit": "i03",
+      "objective": "i03l3",
+      "prompt": "i02.n.defc.black",
+      "options": [
+        {
+          "id": "a",
+          "move": "f8-h8",
+          "correct": true,
+          "feedback": "i03-c15.ok"
+        },
+        {
+          "id": "b",
+          "move": "h9-h6",
+          "correct": false,
+          "feedback": "i02.r.fails",
+          "misconception": "i03.m2"
+        },
+        {
+          "id": "c",
+          "move": "f8-c8",
+          "correct": false,
+          "feedback": "i02.r.fails",
+          "misconception": "i03.m2"
+        }
+      ]
+    },
+    {
+      "type": "choice",
+      "id": "i03-c16",
+      "version": 1,
+      "status": "verified",
+      "source": {
+        "kind": "generated",
+        "generator": "i03-patterns",
+        "generatorVersion": "1",
+        "seed": "35000286:bat:ch:swap"
+      },
+      "side": "red",
+      "strand": "DE",
+      "nature": "tactic",
+      "critical": true,
+      "assist": "G0",
+      "misconceptions": [
+        "i03.m3"
+      ],
+      "fen": "9/3r5/b4k3/4R1N2/3n5/1C4B2/9/9/3KA4/9 w - - 0 1",
+      "unit": "i03",
+      "objective": "i03l3",
+      "prompt": "i02.n.defc.red",
+      "options": [
+        {
+          "id": "a",
+          "move": "b4-d4",
+          "correct": true,
+          "feedback": "i03-c16.ok"
+        },
+        {
+          "id": "b",
+          "move": "d1-d2",
+          "correct": false,
+          "feedback": "i02.r.fails",
+          "misconception": "i03.m3"
+        },
+        {
+          "id": "c",
+          "move": "g6-h8",
+          "correct": false,
+          "feedback": "i02.r.fails",
+          "misconception": "i03.m3"
+        }
+      ]
+    }
+  ]
+}

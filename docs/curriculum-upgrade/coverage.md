@@ -351,8 +351,8 @@ or without the Black game the exam is not reachable (pilot-xb.test.ts). `xb-r1`'
 
 ## Intermediate (`intermediate`)
 
-Updated by S3.5.a (`i01`) and S3.5.b (`i02`); i03–i04 follow in S3.5.c–d. Counts are taken from `src/content/lessons/i01-piece-activity.json`,
-`src/content/lessons/i02-forks-and-pins.json` and the check pools `src/content/assessment/i01-check.json` / `i02-check.json`.
+Updated through S3.5.c (`i03`). Counts come from `i01-piece-activity.json`, `i02-forks-and-pins.json` and `i03-discovered-attacks.json`
+in `src/content/lessons` and the matching `src/content/assessment/i01-check.json`, `i02-check.json` and `i03-check.json`.
 
 ### Practice items per unit
 
@@ -360,6 +360,7 @@ Updated by S3.5.a (`i01`) and S3.5.b (`i02`); i03–i04 follow in S3.5.c–d. Co
 | --- | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | --- |
 | i01 | reviewed (S3.5.a) | 3 | 3 | 16 | 2 | 4 | 0 | 0 | 0 | 9 | 0 | 1 | 10 (63 %) | 16 (100 %) | 6 | 6 | 3 | 1 (task `i01-g1`) | PA 11, OD 5 |
 | i02 | reviewed (S3.5.b) | 3 | 4 | 21 | 2 | 5 | 0 | 0 | 10 | 4 | 0 | 0 | 11 (52 %) | 0 (0 %) | 7 | 9 | 4 | 1 (`i02l3-07`) | TC 15, DE 6 |
+| i03 | verified (S3.5.c) | 3 | 6 | 22 | 1 | 4 | 0 | 0 | 11 | 6 | 0 | 0 | 11 (50 %) | 0 (0 %) | 7 | 9 | 5 | 1 (`i03l3-08`) | TC 12, DE 10 |
 
 ### Per lesson
 
@@ -417,6 +418,46 @@ parries (guard + ≥ 0 at depth 4 + ≥ 0 at 6 plies, and afterwards the opponen
 an authored `error` fails the guard or loses ≥ 1 at 6 plies; pool items add that no guard-passing non-accepted move gains ≥ 1 at 6 plies; the defender has no winning move of its own. The pin defences add that exactly one piece of the learner is pinned (enemy pieces may be pinned by other geometry, e.g. a hobbled Horse leg, and are not counted), the opponent has a winning move that takes or attacks it, a pinning Chariot or Cannon is behind it, and every accepted move is one of the methods the hint and learn card name (guard it, block the line, attack the pinning piece, move the General off the line, or a check; `i02l3-08`: only the counter-check b6-f6, its tempting row says the General step leaves the Cannon unguarded); choices add that no guard-passing move gains ≥ 1 more than the correct option at 6 plies.
 Prompts state every criterion the grading uses ("without losing material" in the defence prompts).
 
+### Per lesson (i03)
+
+| Lesson | Learn | Practice | Types | Ladder (non-learn, in order) | Black | Quiet | Reuse (05 §4) |
+| --- | ---: | ---: | --- | --- | ---: | ---: | --- |
+| i03l1 | 2 | 8 | combination 7, choice 1 | G2 G2 G2 G1 G1 G1 G0 G0 | 4 | 0 | `u11l1#0`–`#2` and a Black twin of `#2` |
+| i03l2 | 3 | 7 | combination 4, choice 1, select-squares 1, decision 1 | G2 G2 G1 G1 G1 G0 G0 | 3 | 0 | `u9l2#0`–`#3` |
+| i03l3 | 1 | 7 | choice 2, decision 5 | G2 G2 G1 G1 G1 G0 TR | 4 | 0 | — (new) |
+
+All 22 practice items are tactics. Giving check and winning material are TC. Answering double check and defusing a battery are DE.
+The 3 additional MU1 items are Red G1 combinations. There is no practical task in 02 i03.
+**Deviation from 02 i03.** Combinations have no highlight field, so the learn cards draw the full line and G2 combinations use text hints naming the pieces to look for.
+
+**Reuse (05 §4, T2).** The ten legacy positions supply two learn cards and eight mates in two. FB, LEAK and HINT are addressed with
+new explanations and prompts, guided hints and neutral independent items. No legacy text keys remain. BLK adds `i03l1-08` by swapping
+the colours of `u11l1#2` and moving the Soldier from c6 to a6 on the swapped board. MU1 uses `u11l1#3`, `#5`, `#4` in that order.
+POS moves the unreachable Soldier on f3 in `#4` one point to e3. The solution still works.
+
+**Double-check exception.** The General usually has to move. In `i03l2-07` (`u9l2#3`), after e5-d5 the Chariot checks and screens
+the Cannon. The only answer e8-d7 both blocks the Chariot and supplies a second screen. Then d5-d7 mates. Card `i03l2-03`
+shows a different legal block before this exercise. Neither check-pool answer choices nor decisions rely on this exception.
+
+**Sources.** `src/content/i03-patterns.ts` builds sparse positions from `<seed>:<profile>[:def][:swap]`. `def` passes the turn
+to the defender and `swap` flips ranks and exchanges colours. `scripts/generate-i03.ts` searches bounded ranges. The one transfer position,
+`i03l3-08`, uses `i03-selfplay` seed 80023, a branch of opening seed 1020. The test replays 27 plies from the start, leaving 26 pieces
+and Black to play. The only winning threat is c6-e6. Black can meet it by counter-checking with a8-f8.
+
+**Proofs in `pilot-i03.test.ts`.** Each combination has a unique first move. The mate tests exclude a shorter win and check every
+reply. A quiet material discovery makes two threats, needs the rear piece, wins at least two points at 4, 6 and 8 plies and leaves
+a winning capture against every best defence. The contrast choices compare every legal move at six plies. The tests verify the
+named tempting moves and best replies in both languages, both checks and all legal General moves, including the failed captures and blocks.
+
+In each of the 13 battery defences, passing allows only discoveries by the same two pieces to win at four plies. The defender has
+no two-point win at two or four plies. The unique parry passes the guard at h = 3, holds at 4 and 6 plies and leaves no one-point
+reply within 4 plies. The pilot also checks stability at 8 plies. No better guard-passing move is rejected. Each decision uses
+`alternatives: false`. An error fails the guard or loses at least one point at six plies. The six marginal trades in `i03l3-07`
+are authored dubious. Ten defences are quiet (nine move the target and one attacks the rear piece). Three give counter-check.
+
+**Addition to 02 i03.** `i03.m3` records the belief that a battery is harmless until the front piece moves. The learner sees the
+threat before it happens on `i03l3-01`. Missed Cannon lines use the more specific screen misconception `i03.m2`.
+
 ### Misconceptions
 
 | Id | Misconception | Learn card | Tagged wrong answers |
@@ -426,6 +467,9 @@ Prompts state every criterion the grading uses ("without losing material" in the
 | i02.m1 | Every fork wins (the forker may simply be captured; a fork can be stopped before it happens) | i02l3-01 | the fake forks of the contrast choices i02l1-09, i02-c04 / c05; the wrong options and tempting rows of the fork defence items i02l3-02–06, i02-c11–c15 (a move that leaves the fork standing); the pin defence decisions i02l3-08 and i02-c16 carry no tag (their rows are not about forks) |
 | i02.m2 | A pinned piece cannot capture at all (it cannot move) | i02l2-01 | the wrong options of i02l2-06 |
 | i02.m3 | A Cannon cannot pin | i02l2-02 | the wrong options of i02l2-05 |
+| i03.m1 | One capture or block answers any double check | i03l2-02 | wrong statements in i03l2-06 and i03-c07, rejected rows of i03l2-09 and i03-c09 |
+| i03.m2 | Only Chariots make discoveries | i03l1-02 | contrast distractors in i03l1-09 and i03-c04/c05, missed Cannon batteries in i03l3-03–05, 07–08 and i03-c12/c13/c16 |
+| i03.m3 | The battery is harmless until the front piece moves | i03l3-01 | missed Chariot batteries in i03l3-02/06 and i03-c11/c14/c15 |
 
 ### Check pool
 
@@ -433,6 +477,11 @@ Prompts state every criterion the grading uses ("without losing material" in the
 | --- | --- | ---: | --- | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
 | i01-check | `reviewed` (2 pilot + 14 new) | 16 | 6 own + 2 interleaved Basic items (two attempts, a third waits for new items) | i01l1 5 · i01l2 5 · i01l3 6 | 1 | 4 | 0 | 0 | 11 | 0 | 6 | 16 | 5 |
 | i02-check | `reviewed` (16 new) | 16 | 6 own + 2 interleaved items of earlier units (two attempts, a third waits for new items) | i02l1 5 · i02l2 5 · i02l3 6 | 4 | 6 | 0 | 4 | 2 | 0 | 9 | 0 | 6 |
+| i03-check | `verified` (16 new) | 16 | 6 own + 2 earlier items per form, two attempts | i03l1 5 · i03l2 5 · i03l3 6 | 2 | 6 | 0 | 4 | 4 | 0 | 9 | 0 | 6 |
+
+`i03-check` uses 3 discoveries and 2 contrasts, 2 General selections, 1 statement choice, 1 escape decision and 1 double-check
+mate, then 3 decisions and 3 choices on batteries. All 6 battery items are critical. All 16 items use neutral G0 prompts and
+have no hints or highlights. The pilot checks near duplicates and builds two unexposed forms with earlier Basic, i01 and i02 pools.
 
 The two S2.16 pilot items `i01-c01` (i01l1, Black) and `i01-c02` (i01l3, Red) are kept unchanged (`reviewed`, their records in
 `reviews/i01.json`); i01-c03 to i01-c16 are new. The critical items are the contrast items of i01l3 (c12–c16: activation that loses
@@ -458,3 +507,5 @@ a further improvement), so every node is selective (≤ 1/3 of the guard-passing
 that differ at the third move. §5.7 at 20 seeds (`npx tsx scripts/verify-practical.ts i01 --runs 20`, 2026-12-13): reference 20/20
 (score 100), N1 fails 20/20, N2 fails 20/20, voided 0, item 3 n/a by ruling F (objective necessary, ≥ 3 selective tree nodes,
 second plan passes 20/20): all checks passed.
+
+`i03` has no practical task. Its transfer item is the full-board defence `i03l3-08`.
