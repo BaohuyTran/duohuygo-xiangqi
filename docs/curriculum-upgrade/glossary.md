@@ -90,6 +90,10 @@ The Vietnamese names already in `src/i18n/messages.ts` are Verified there for Tr
 | Vietnamese | Chinese | English used in the course | Meaning |
 | --- | --- | --- | --- |
 | Lộ mặt Tướng | 将帅对面 (对面笑, 白脸将) | Facing Generals | The two Generals may never face each other on an open file; a General "attacks" along its open file. Puzzle theme key `theme.flying-general` reads "Facing Generals" (05 §5); the key id is unchanged. |
+| Đòn mở | 闪击 | Discovered attack | One piece moves and opens a new attack by a friendly Chariot or Cannon. A Cannon needs exactly one screen. |
+| Chiếu mở | 闪将 | Discovered check | The piece behind gives check. The piece that moved does not check. |
+| Chiếu kép | 双将 | Double check | Two pieces check at once. When a Chariot screens a Cannon, one block can stop both. |
+| Thế đòn mở | — | Battery | A Chariot or Cannon and another friendly piece poised to open a winning attack. |
 | Pháo đầu | 中炮 | Central Cannon | Red Cannon to the central file (C2=5, `h2-e2`) |
 | Bình phong mã | 屏风马 | Screen Horses | Black develops both Horses toward the centre (`h9-g7`, `b9-c7`) |
 | Thuận pháo | 顺炮 | Same-direction Cannons | Black answers C2=5 with C8=5 (`h7-e7`) |

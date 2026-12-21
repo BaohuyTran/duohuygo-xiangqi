@@ -7535,6 +7535,460 @@ export const messages = {
   },
   'i02l3.title': { en: 'Defending forks and pins', vi: 'Phòng thủ trước bắt đôi và ghim quân' },
   // ---------- end i02 ----------
+  // ---------- i03 Discovered attacks and double check ----------
+  'i03-c01.tempt': {
+    en: 'After H6+5, your opponent replies K4=5 and you lose material.',
+    vi: 'Sau M6.5, đối phương đáp Tg4-5 và bạn mất quân.',
+  },
+  'i03-c01.x': {
+    en: 'H6-4 moves your Horse aside so your Chariot gives check. The only reply is K4=5. Your Chariot advances to the point the General just left for mate.',
+    vi: 'M6/4 đưa Mã ra khỏi đường Xe để Xe chiếu. Đối phương chỉ có thể đáp Tg4-5. Xe tiến đến điểm Tướng vừa rời để chiếu bí.',
+  },
+  'i03-c02.tempt': {
+    en: 'After H7-8, your opponent replies R2+2 and you lose material.',
+    vi: 'Sau M7/8, đối phương đáp X2.2 và bạn mất quân.',
+  },
+  'i03-c02.x': {
+    en: 'H7+5 gives check with your Horse and makes it the screen for your Cannon to attack the enemy Horse. Every reply loses material. If the General steps forward, your Cannon takes the enemy Horse.',
+    vi: 'M7.5 đưa Mã lên chiếu và làm ngòi cho Pháo tấn công Mã đối phương. Đối phương đỡ cách nào cũng mất quân. Nếu Tướng tiến lên, Pháo của bạn ăn Mã đối phương.',
+  },
+  'i03-c03.tempt': {
+    en: 'After A5+4, your opponent replies R2=4. The Chariot takes your Horse. You lose material.',
+    vi: 'Sau S5.4, đối phương đáp X2-4. Xe đối phương ăn Mã của bạn. Bạn mất quân.',
+  },
+  'i03-c03.x': {
+    en: 'H6-4 gives check with your Horse and opens the file for your Chariot. If one opposing Chariot blocks your Horse’s leg with R2=6, R6+6 takes the other Chariot.',
+    vi: 'M6/4 vừa chiếu bằng Mã vừa mở đường cho Xe. Nếu một Xe đối phương chặn chân Mã bằng X2-6, X6.6 ăn Xe còn lại.',
+  },
+  'i03-c06.x': {
+    en: 'Your General must escape both the Horse and the rear Cannon. The Chariot covers the point behind your General and one point to the side. Only two points are safe, including the one where your General takes the front Cannon.',
+    vi: 'Tướng phải thoát cả hai nước chiếu của Mã và Pháo sau. Xe đối phương khống chế điểm ngay sau Tướng và một điểm bên cạnh. Chỉ có hai điểm an toàn, trong đó có điểm Tướng ăn Pháo trước.',
+  },
+  'i03-c07.0': {
+    en: 'Take the Horse with the Chariot: R2=3',
+    vi: 'Dùng Xe ăn Mã: X2-3',
+  },
+  'i03-c07.1': {
+    en: 'Block the Cannon with the Horse: H3+5',
+    vi: 'Dùng Mã chặn Pháo: M3.5',
+  },
+  'i03-c08.x': {
+    en: 'Your General must escape both the Horse and the rear Cannon. A step back leaves the General in check from that Cannon, and a step outward leaves the palace. The two safe moves are to take the front Cannon or step toward the center.',
+    vi: 'Tướng phải thoát cả hai nước chiếu của Mã và Pháo sau. Lùi một bước thì Tướng vẫn bị Pháo chiếu, còn đi ngang ra ngoài thì Tướng ra khỏi cung. Tướng chỉ có hai điểm an toàn, một điểm để ăn Pháo trước và một điểm ở giữa cung.',
+  },
+  'i03-c09.tempt': {
+    en: 'After K5=6, your opponent replies +C=2 and you lose material.',
+    vi: 'Sau Tg5-6, đối phương đáp Pt-2 và bạn mất quân.',
+  },
+  'i03-c10.tempt': {
+    en: 'After H4+5, your opponent replies K6=5 and you lose material.',
+    vi: 'Sau M4.5, đối phương đáp Tg6-5 và bạn mất quân.',
+  },
+  'i03-c10.x': {
+    en: 'H4+2 gives check with your Horse and leaves just your Soldier as a screen for your Cannon to give check too. The only reply is K6=5. The same Horse jumps to the back rank for mate.',
+    vi: 'M4.2 đưa Mã lên chiếu và chỉ để lại Tốt làm ngòi cho Pháo cùng chiếu. Đối phương chỉ có thể đáp Tg6-5. Chính quân Mã đó nhảy đến hàng cuối của đối phương để chiếu bí.',
+  },
+  'i03-c11.tempt': {
+    en: 'After E3-1, your opponent replies H5+4. The Horse opens the central file for the Chariot to give check. You lose material.',
+    vi: 'Sau T3/1, đối phương đáp M5.4. Mã mở cột giữa cho Xe chiếu. Bạn mất quân.',
+  },
+  'i03-c12.tempt': {
+    en: 'After P3=4, your opponent replies R8=6. The Chariot takes your Cannon and leaves your other Cannon as a screen against your Chariot. You lose material.',
+    vi: 'Sau B3-4, đối phương đáp X8-6. Xe ăn một Pháo của bạn. Pháo còn lại của bạn làm ngòi cho Pháo đối phương tấn công Xe của bạn. Bạn mất quân.',
+  },
+  'i03-c13.tempt': {
+    en: 'After H1+2, your opponent replies +H+7. One Horse moves away, leaving the other as a screen for the Cannon to give check. You lose material.',
+    vi: 'Sau M1.2, đối phương đáp Mt.7. Một Mã rời đi, để Mã còn lại làm ngòi cho Pháo chiếu. Bạn mất quân.',
+  },
+  'i03-c14.ok': {
+    en: 'H7+8 moves your Horse off the opposing Cannon’s file. Even if the opposing Horse moves into place as a screen, the Cannon can’t attack your Horse.',
+    vi: 'M7.8 đưa Mã của bạn ra khỏi cột có Pháo đối phương. Dù Mã đối phương nhảy vào làm ngòi, Pháo vẫn không thể tấn công Mã của bạn.',
+  },
+  'i03-c15.ok': {
+    en: 'R6=8 puts your Chariot between the two Cannons. If the opposing Horse moves in as a screen, there will be two screens. Then the opposing Cannon cannot take yours.',
+    vi: 'X6-8 đưa Xe của bạn vào giữa hai Pháo. Nếu Mã đối phương vào làm ngòi thì sẽ có hai ngòi. Khi đó, Pháo đối phương không thể ăn Pháo của bạn.',
+  },
+  'i03-c16.ok': {
+    en: 'C8=6 puts your Cannon between the opposing Chariot and your Horse. Even when the opposing Horse moves away, your Cannon still blocks the Chariot.',
+    vi: 'P8-6 đưa Pháo vào giữa Xe đối phương và Mã của bạn. Dù Mã đối phương rời đi, Pháo của bạn vẫn chặn Xe.',
+  },
+  'i03-p01.tempt': {
+    en: 'After H6-7, your opponent replies R1+3 and you win nothing.',
+    vi: 'Sau M6/7, đối phương đáp X1.3 và bạn không thắng được gì.',
+  },
+  'i03-p01.x': {
+    en: 'H6-5 makes your Horse the screen for your Cannon to give check. Your opponent must play E7-5 to put a second piece between the Cannon and the General. Your Chariot on the left advances to the General’s rank for mate.',
+    vi: 'M6/5 đưa Mã vào làm ngòi cho Pháo chiếu. Đối phương buộc phải đi T7/5 để có thêm một quân giữa Pháo và Tướng. Xe bên trái của bạn tiến lên ngang hàng với Tướng đối phương để chiếu bí.',
+  },
+  'i03-p02.tempt': {
+    en: 'After P6=7, your opponent replies R3=4 and you lose material.',
+    vi: 'Sau B6-7, đối phương đáp X3-4 và bạn mất quân.',
+  },
+  'i03-p02.x': {
+    en: 'P6+1 makes your Soldier the screen for your Cannon to give check. The General must move with K6-1 or K6+1. Either way, your Chariot advances to the General’s new rank for mate.',
+    vi: 'B6.1 đưa Tốt lên làm ngòi cho Pháo chiếu. Tướng buộc phải đi Tg6/1 hoặc Tg6.1. Dù Tướng đi nước nào, Xe của bạn cũng tiến lên ngang hàng với Tướng để chiếu bí.',
+  },
+  'i03-p03.tempt': {
+    en: 'After H6+5, your opponent replies K6=5 and you win nothing.',
+    vi: 'Sau M6.5, đối phương đáp Tg6-5 và bạn không thắng được gì.',
+  },
+  'i03-p03.x': {
+    en: 'H6-4 makes your Horse the screen for your Cannon to give check. The only reply is K6=5. Your other Horse jumps out of the corner to give mate.',
+    vi: 'M6/4 đưa Mã vào làm ngòi cho Pháo chiếu. Đối phương chỉ có thể đáp Tg6-5. Mã còn lại của bạn nhảy ra khỏi góc bàn cờ để chiếu bí.',
+  },
+  'i03.c.battery': {
+    en: 'Your opponent threatens a discovered attack. Which move stops it without losing material?',
+    vi: 'Đối phương dọa dùng đòn mở. Nước nào ngăn được đòn mở mà không mất quân?',
+  },
+  'i03.c.disc': {
+    en: 'Which move wins material in two moves against any reply?',
+    vi: 'Nước nào giúp bạn thắng quân trong hai nước dù đối phương đáp thế nào?',
+  },
+  'i03.desc': {
+    en: 'Move one piece to open an attack by another, give and answer a double check, and defuse the danger before it comes.',
+    vi: 'Đi một quân để mở đường tấn công cho quân khác, biết chiếu kép và đỡ chiếu kép, và hóa giải mối nguy trước khi nó đến.',
+  },
+  'i03.fb.answer.error': {
+    en: 'Which moves stop both checks? After each one, look for a capture or another check by your opponent.',
+    vi: 'Những nước nào đỡ được cả hai nước chiếu? Sau mỗi nước, hãy xem đối phương có thể ăn quân nào hoặc chiếu tiếp ra sao.',
+  },
+  'i03.fb.answer.key': {
+    en: 'If your General steps to either side, your opponent can win material or give mate.',
+    vi: 'Dù Tướng đi ngang sang bên nào, đối phương cũng có thể thắng quân hoặc chiếu bí.',
+  },
+  'i03.fb.answer.purpose': {
+    en: 'Your General takes the front Cannon and escapes the Horse’s check. The rear Cannon loses its screen, so both checks stop.',
+    vi: 'Tướng của bạn ăn Pháo trước và thoát nước chiếu của Mã. Pháo sau mất ngòi nên cả hai nước chiếu đều được hóa giải.',
+  },
+  'i03.fb.battery.error': {
+    en: 'Find the opposing Chariot. What would it attack if the piece in front moved away?',
+    vi: 'Hãy tìm Xe đối phương. Nếu quân phía trước rời đi, Xe sẽ tấn công quân nào?',
+  },
+  'i03.fb.battery.key': {
+    en: 'Even with the best reply, your opponent cannot win material.',
+    vi: 'Dù đáp bằng nước tốt nhất, đối phương cũng không thắng được quân.',
+  },
+  'i03.fb.battery.purpose': {
+    en: 'Your move stops the discovered attack, so your opponent cannot win material with it.',
+    vi: 'Nước đi của bạn ngăn được đòn mở, nên đối phương không thể dùng nó để thắng quân.',
+  },
+  'i03.fb.cannonout.error': {
+    en: 'Count the pieces between the opposing Cannon and its target. If one of the two moves away, the other becomes the screen.',
+    vi: 'Hãy đếm số quân giữa Pháo đối phương và mục tiêu. Nếu một trong hai quân rời đi, quân còn lại sẽ làm ngòi.',
+  },
+  'i03.fb.disc.error': {
+    en: 'Look at the lines of your Chariots and Cannons. Is one of your own pieces all that stands in the way, or all that is missing as a screen? Then check what that piece does from its new point.',
+    vi: 'Hãy nhìn các đường của Xe và Pháo của bạn. Có phải chỉ một quân của chính bạn đang chắn đường, hoặc chỉ thiếu một quân làm ngòi? Rồi xem quân đó làm được gì từ điểm mới.',
+  },
+  'i03.fb.disc.key': {
+    en: 'Whatever your opponent plays, you win material with your next move.',
+    vi: 'Dù đối phương đi thế nào, nước sau bạn cũng thắng được quân.',
+  },
+  'i03.fb.disc.purpose': {
+    en: 'Your move opens an attack by a piece that did not move, and there is a second threat as well. Your opponent cannot answer both.',
+    vi: 'Nước của bạn mở đường tấn công cho một quân không di chuyển, và còn có một mối đe dọa thứ hai. Đối phương không đỡ được cả hai.',
+  },
+  'i03.fb.double.error': {
+    en: 'Look for a move that gives check itself and also opens a check by a second piece.',
+    vi: 'Hãy tìm một nước vừa tự nó chiếu, vừa mở đường cho quân thứ hai chiếu.',
+  },
+  'i03.fb.double.purpose': {
+    en: 'Two pieces give check at once, so very few answers are left, and none of them saves the General.',
+    vi: 'Hai quân cùng chiếu một lúc, nên còn rất ít cách đỡ, và không cách nào cứu được Tướng.',
+  },
+  'i03.fb.mate.key': {
+    en: 'Every answer to the check is followed by checkmate.',
+    vi: 'Đỡ cách nào thì nước sau cũng là chiếu bí.',
+  },
+  'i03.fb.mate.purpose': {
+    en: 'The check comes from a piece that did not move. Your opponent must answer it, and your next move is checkmate.',
+    vi: 'Nước chiếu đến từ một quân không di chuyển. Đối phương buộc phải đỡ, và nước sau của bạn là chiếu bí.',
+  },
+  'i03.fb.out.error': {
+    en: 'Two of your pieces stand between your Cannon and the enemy General. That gives your Cannon one screen too many. Which of the two can move off the file and make a threat of its own?',
+    vi: 'Có hai quân của bạn nằm giữa Pháo của bạn và Tướng đối phương. Như vậy Pháo thừa một ngòi. Quân nào trong hai quân đó có thể rời cột này và đồng thời tấn công một quân đối phương?',
+  },
+  'i03.h.battery': {
+    en: 'Find the opposing Chariot or Cannon. Which piece can open its attack? You can move the target away, block the line or add a screen so a Cannon has two. You can also take the front piece, attack the front piece, or give check.',
+    vi: 'Hãy tìm Xe hoặc Pháo đối phương. Quân nào có thể mở đường tấn công cho Xe hoặc Pháo đó? Bạn có thể đưa mục tiêu ra khỏi đường tấn công, chặn đường hoặc thêm một ngòi để Pháo có hai ngòi. Bạn cũng có thể ăn quân phía trước, tấn công quân phía trước, hoặc chiếu lại.',
+  },
+  'i03.h.disc': {
+    en: 'Find your Chariot or Cannon that would attack something if one of your other pieces moved. Then pick the move of that piece that also makes a threat of its own.',
+    vi: 'Hãy tìm quân Xe hoặc Pháo của bạn sẽ tấn công được một mục tiêu nếu một quân khác của bạn di chuyển. Rồi chọn nước đi của quân đó mà chính nó cũng tạo ra một mối đe dọa.',
+  },
+  'i03.h.double': {
+    en: 'Find a move after which two of your pieces attack the General at once: the piece that moves, and a Cannon or Chariot whose attack it opens.',
+    vi: 'Hãy tìm nước đi mà sau đó hai quân của bạn cùng tấn công Tướng: quân vừa đi, và một quân Pháo hoặc Xe được nó mở đường.',
+  },
+  'i03.h.mate': {
+    en: 'Look along the line from your Chariot or Cannon to the General. Which piece could leave that line or step onto it to give check with the piece behind it?',
+    vi: 'Nhìn đường từ Xe hoặc Pháo của bạn đến Tướng đối phương. Quân nào có thể rời đường hoặc bước vào đường để quân phía sau chiếu?',
+  },
+  'i03.n.answer.black': {
+    en: 'Black to move. Which of these answers to the check is legal?',
+    vi: 'Đen đi. Trong các cách đỡ chiếu sau, cách nào hợp lệ?',
+  },
+  'i03.n.contrast.black': {
+    en: 'Black to move. Which move wins material in two moves?',
+    vi: 'Đen đi. Nước nào thắng quân trong hai nước?',
+  },
+  'i03.n.contrast.red': {
+    en: 'Red to move. Which move wins material in two moves?',
+    vi: 'Đỏ đi. Nước nào thắng quân trong hai nước?',
+  },
+  'i03.n.mate.black': {
+    en: 'Black to move. Checkmate in two moves.',
+    vi: 'Đen đi. Hãy chiếu bí trong hai nước.',
+  },
+  'i03.n.mate.red': {
+    en: 'Red to move. Checkmate in two moves.',
+    vi: 'Đỏ đi. Hãy chiếu bí trong hai nước.',
+  },
+  'i03.o.cannon': {
+    en: 'The Cannon still checks.',
+    vi: 'Pháo vẫn chiếu.',
+  },
+  'i03.o.disc': {
+    en: 'Your Horse clears the way for your Chariot to attack and gives your Cannon a screen to check the General. Your opponent cannot stop both threats.',
+    vi: 'Mã của bạn vừa mở đường cho Xe tấn công vừa làm ngòi cho Pháo chiếu. Đối phương không thể đỡ cả hai đòn.',
+  },
+  'i03.o.horse': {
+    en: 'The Horse still checks.',
+    vi: 'Mã vẫn chiếu.',
+  },
+  'i03.o.king': {
+    en: 'Move the General',
+    vi: 'Di chuyển Tướng',
+  },
+  'i03.o.king.yes': {
+    en: 'Here only a General move answers both checks.',
+    vi: 'Ở đây chỉ nước đi của Tướng mới đỡ được cả hai nước chiếu.',
+  },
+  'i03.o.loss': {
+    en: 'Your Horse gives check, but your Cannon still has no screen. Your opponent can answer the check and win material.',
+    vi: 'Mã của bạn chiếu nhưng Pháo vẫn thiếu ngòi. Đối phương có thể đỡ chiếu rồi thắng quân.',
+  },
+  'i03.o.none': {
+    en: 'Your Horse opens the line for your Chariot, but your Cannon still has no screen. You win nothing in two moves.',
+    vi: 'Mã mở đường cho Xe nhưng Pháo của bạn vẫn thiếu ngòi. Bạn không thắng được gì trong hai nước.',
+  },
+  'i03.o.rook': {
+    en: 'The Chariot still checks.',
+    vi: 'Xe vẫn chiếu.',
+  },
+  'i03.p.answer': {
+    en: 'How can you answer this double check?',
+    vi: 'Bạn đỡ nước chiếu kép này bằng cách nào?',
+  },
+  'i03.p.battery': {
+    en: 'Stop your opponent’s discovered attack without losing material.',
+    vi: 'Hãy ngăn đòn mở của đối phương mà không mất quân.',
+  },
+  'i03.p.disc.mat': {
+    en: 'Win material in two moves. Look for a move that opens an attack by another piece.',
+    vi: 'Thắng quân trong hai nước. Hãy tìm một nước đi mở đường tấn công cho một quân khác.',
+  },
+  'i03.p.disc.mate': {
+    en: 'Checkmate in two moves. Look for a move that lets another piece give check.',
+    vi: 'Chiếu bí trong hai nước. Hãy tìm một nước đi để một quân khác chiếu Tướng.',
+  },
+  'i03.p.double': {
+    en: 'Checkmate in two moves. Look for a double check.',
+    vi: 'Chiếu bí trong hai nước. Hãy tìm nước chiếu kép.',
+  },
+  'i03.p.ss': {
+    en: 'Two pieces check your General. Tap every point it can legally move to.',
+    vi: 'Hai quân cùng chiếu Tướng của bạn. Chạm vào mọi điểm Tướng có thể đi hợp lệ.',
+  },
+  'i03.r.answer.fails': {
+    en: 'This gets out of check, but your opponent has a reply that wins material or gives mate.',
+    vi: 'Nước này thoát chiếu, nhưng đối phương có nước đáp thắng quân hoặc chiếu bí.',
+  },
+  'i03.r.answer.ok': {
+    en: 'Your General takes the front Cannon, leaving the rear Cannon without a screen. You escape both checks without losing material.',
+    vi: 'Tướng của bạn ăn Pháo trước khiến Pháo sau mất ngòi. Bạn thoát cả hai nước chiếu mà không mất quân.',
+  },
+  'i03.r.attack': {
+    en: 'You attack the front piece. The discovered attack no longer wins material.',
+    vi: 'Bạn tấn công quân phía trước. Đòn mở không còn thắng được quân.',
+  },
+  'i03.r.block': {
+    en: 'Your piece blocks the Chariot’s line even after the front piece moves away.',
+    vi: 'Quân của bạn vẫn chặn đường Xe đối phương sau khi quân phía trước rời đi.',
+  },
+  'i03.r.check': {
+    en: 'Your opponent must answer your check. The discovered attack no longer wins material.',
+    vi: 'Đối phương phải đỡ chiếu. Đòn mở không còn thắng được quân.',
+  },
+  'i03.r.screen': {
+    en: 'You add a screen. The opposing Cannon would have two screens and needs exactly one.',
+    vi: 'Bạn thêm một ngòi. Pháo đối phương sẽ có hai ngòi trong khi chỉ cần đúng một ngòi.',
+  },
+  'i03.r.takefront': {
+    en: 'You take the front piece before it can open the Cannon’s attack.',
+    vi: 'Bạn ăn quân phía trước nên quân đó không kịp mở đường cho Pháo đối phương.',
+  },
+  'i03.r.target': {
+    en: 'You move your General off the line of attack.',
+    vi: 'Bạn đưa Tướng ra khỏi đường tấn công.',
+  },
+  'i03.r.trade': {
+    en: 'You risk a small loss of material. Check what each side takes after the attack.',
+    vi: 'Bạn có thể bị thiệt quân một chút. Hãy xem mỗi bên ăn được quân gì sau đòn tấn công.',
+  },
+  'i03.title': {
+    en: 'Discovered attacks and double check',
+    vi: 'Đòn mở và chiếu kép',
+  },
+  'i03l1-01.text': {
+    en: 'In a discovered check one piece moves, and a different piece gives the check. Here the Horse has jumped off the file, and the Chariot behind it now attacks the General. The check must be answered first, so the piece that moved is free to do damage. Here there is no answer left: it is checkmate.',
+    vi: 'Chiếu mở là khi một quân di chuyển nhưng một quân khác lại chiếu Tướng. Ở đây Mã vừa nhảy ra khỏi cột, và Xe phía sau nó giờ tấn công Tướng. Đối phương phải đỡ nước chiếu trước, nên quân vừa đi được tự do gây thiệt hại. Ở đây không còn cách đỡ nào: chiếu bí.',
+  },
+  'i03l1-02.text': {
+    en: 'A Cannon can also make a discovered attack. It needs exactly one screen, so you can move a piece onto an empty line or move one of two pieces off it. Here H6-4 makes your Horse the screen. Your Cannon now attacks the enemy Horse.',
+    vi: 'Pháo cũng có thể tạo đòn mở. Pháo cần đúng một ngòi, nên bạn có thể đưa một quân vào giữa Pháo và mục tiêu hoặc rút bớt một quân khi có hai quân ở giữa. Ở đây M6/4 đưa Mã của bạn vào làm ngòi. Pháo của bạn giờ tấn công Mã đối phương.',
+  },
+  'i03l1-03.x': {
+    en: 'With C5-3 your Cannon takes the Soldier and clears the rank for your Chariot to give check. Only A5-4 blocks the check. Your Chariot takes the Advisor for mate.',
+    vi: 'Với P5/3, Pháo ăn Tốt và mở đường ngang cho Xe chiếu. Chỉ có S5/4 chặn được nước chiếu. Xe của bạn ăn Sĩ chiếu bí.',
+  },
+  'i03l1-04.x': {
+    en: 'H5+3 moves your Horse off the central file so your Chariot gives check. Your opponent must block with C3=5. Your Chariot takes the Cannon for mate.',
+    vi: 'M5.3 đưa Mã ra khỏi cột giữa để Xe chiếu. Đối phương buộc phải chặn bằng P3-5. Xe của bạn ăn Pháo chiếu bí.',
+  },
+  'i03l1-05.x': {
+    en: 'H5-3 opens the central file for your Chariot to give check. Your Horse also attacks the opposing Horse. After K5=4, your Horse takes it with H3+4.',
+    vi: 'M5/3 mở cột giữa cho Xe chiếu. Mã của bạn cũng tấn công Mã đối phương. Sau Tg5-4, Mã của bạn ăn Mã đối phương bằng M3.4.',
+  },
+  'i03l1-06.tempt': {
+    en: 'After H7-8, your opponent replies H7+6 and you lose material.',
+    vi: 'Sau M7/8, đối phương đáp M7.6 và bạn mất quân.',
+  },
+  'i03l1-06.x': {
+    en: 'H7+5 gives your Cannon a screen to check the General. Your Horse also attacks the enemy Horse, so every reply loses material. If the Advisor steps in to block, your Horse takes the enemy Horse.',
+    vi: 'M7.5 đưa Mã vào làm ngòi cho Pháo chiếu. Mã của bạn còn tấn công Mã đối phương nên đối phương đỡ cách nào cũng mất quân. Nếu Sĩ lên chặn, Mã của bạn ăn Mã đối phương.',
+  },
+  'i03l1-07.tempt': {
+    en: 'After K6=5, your opponent replies C1-2. Your Horse still stands between your Cannon and the opposing General along with your Soldier. You win nothing.',
+    vi: 'Sau Tg6-5, đối phương đáp P1/2. Mã và Tốt của bạn vẫn nằm giữa Pháo của bạn và Tướng đối phương. Bạn không thắng được gì.',
+  },
+  'i03l1-07.x': {
+    en: 'H5-3 leaves only your Soldier as a screen, so your Cannon gives check. Your Horse attacks the opposing Horse. If the Advisor blocks with A4-5, H3+4 takes that Horse.',
+    vi: 'M5/3 chỉ để lại Tốt làm ngòi nên Pháo của bạn chiếu. Mã của bạn tấn công Mã đối phương. Nếu Sĩ chặn bằng S4/5, M3.4 ăn Mã đối phương.',
+  },
+  'i03l1-08.tempt': {
+    en: 'After R2=3, your opponent replies R8+4 and you lose material.',
+    vi: 'Sau X2-3, đối phương đáp X8.4 và bạn mất quân.',
+  },
+  'i03l1-08.x': {
+    en: 'H5+7 moves your Horse off the central file so your Chariot gives check. Your opponent must block with C7=5. Your Chariot takes the Cannon for mate.',
+    vi: 'M5.7 đưa Mã ra khỏi cột giữa để Xe chiếu. Đối phương buộc phải chặn bằng P7-5. Xe của bạn ăn Pháo chiếu bí.',
+  },
+  'i03l1-10.tempt': {
+    en: 'After R7=8, your opponent replies C5+7. The Cannon uses your Horse as a screen to take your Chariot. You lose material.',
+    vi: 'Sau X7-8, đối phương đáp P5.7. Pháo dùng Mã của bạn làm ngòi để ăn Xe của bạn. Bạn mất quân.',
+  },
+  'i03l1-10.x': {
+    en: 'H5-3 gives check with your Horse and opens the central file for your Chariot. C3=7 blocks your Horse’s leg. R5+7 takes the other Cannon.',
+    vi: 'M5/3 vừa chiếu bằng Mã vừa mở cột giữa cho Xe. P3-7 chặn chân Mã của bạn. X5.7 ăn Pháo còn lại.',
+  },
+  'i03l1.title': {
+    en: 'Discovered attacks',
+    vi: 'Đòn mở',
+  },
+  'i03l2-01.text': {
+    en: 'In double check two pieces check the General at once. Here the Chariot checks and also serves as the screen for the Cannon behind it. There is no reply. It is checkmate.',
+    vi: 'Chiếu kép là khi hai quân cùng chiếu Tướng. Ở đây Xe vừa chiếu vừa làm ngòi cho Pháo phía sau chiếu. Không còn cách đỡ. Đây là chiếu bí.',
+  },
+  'i03l2-02.text': {
+    en: 'A Horse and a Chariot give double check. If your Chariot takes the Horse with R2=7, the enemy Chariot still checks. If your Horse blocks the Chariot with H7-5, the enemy Horse still checks. Your General must move to one of the two marked points.',
+    vi: 'Mã và Xe đối phương chiếu kép. Nếu Xe của bạn ăn Mã bằng X2-7, Xe đối phương vẫn chiếu. Nếu Mã của bạn chặn Xe bằng M7/5, Mã đối phương vẫn chiếu. Tướng của bạn phải đi đến một trong hai điểm được đánh dấu.',
+  },
+  'i03l2-03.text': {
+    en: 'The General usually has to move in double check. Here the enemy Chariot gives check and serves as the screen for the Cannon on the same file. R8=5 stops both checks because your Chariot blocks the enemy Chariot and gives the Cannon a second screen. If a piece other than your General takes the checking Chariot, it becomes the new screen and the Cannon still checks.',
+    vi: 'Khi bị chiếu kép, Tướng thường phải di chuyển. Ở đây Xe đối phương vừa chiếu vừa làm ngòi cho Pháo trên cùng một cột. X8-5 đỡ được cả hai nước chiếu vì Xe của bạn vừa chặn Xe đối phương vừa tạo thêm một ngòi cho Pháo. Nếu một quân khác ngoài Tướng ăn Xe đang chiếu, quân đó trở thành ngòi mới và Pháo vẫn chiếu.',
+  },
+  'i03l2-04.x': {
+    en: 'R4+2 gives check with your Chariot and makes it the screen for your Cannon to give check too. The General must move with K4+1. Your Horse jumps to the point the Chariot left and gives mate.',
+    vi: 'X4.2 đưa Xe lên chiếu và làm ngòi cho Pháo cùng chiếu. Tướng buộc phải đi Tg4.1. Mã nhảy đến điểm Xe vừa rời để chiếu bí.',
+  },
+  'i03l2-05.x': {
+    en: 'P6=5 gives check with your Soldier and makes it the screen for your Cannon to give check too. The only reply is K5=4. Your Chariot moves across to the General’s new file for mate.',
+    vi: 'B6-5 đưa Tốt sang chiếu và làm ngòi cho Pháo cùng chiếu. Đối phương chỉ có thể đáp Tg5-4. Xe đi ngang đến cột Tướng vừa sang để chiếu bí.',
+  },
+  'i03l2-06.0': {
+    en: 'Take the Horse with the Chariot: R9=3',
+    vi: 'Dùng Xe ăn Mã: X9-3',
+  },
+  'i03l2-06.1': {
+    en: 'Block the Chariot with the Elephant: E7-5',
+    vi: 'Dùng Tượng chặn Xe: T7/5',
+  },
+  'i03l2-07.tempt': {
+    en: 'After R5=4, your opponent replies R9-1 and you win nothing.',
+    vi: 'Sau X5-4, đối phương đáp X9/1 và bạn không thắng được gì.',
+  },
+  'i03l2-07.x': {
+    en: 'R5=6 gives double check with your Chariot and the Cannon behind it. Only A5+4 stops both checks, as the Advisor blocks the Chariot and gives the Cannon a second screen. Your Chariot takes the Advisor for mate.',
+    vi: 'X5-6 đưa Xe sang làm ngòi cho Pháo, tạo thành nước chiếu kép. Chỉ S5.4 đỡ được cả hai nước chiếu vì Sĩ vừa chặn Xe vừa tạo thêm một ngòi cho Pháo. Xe của bạn ăn Sĩ chiếu bí.',
+  },
+  'i03l2-08.x': {
+    en: 'Your General must escape both the Horse and the Chariot. The Chariot still attacks the points directly ahead and behind. Only the two points to either side are safe.',
+    vi: 'Tướng của bạn phải thoát cả hai nước chiếu của Mã và Xe. Xe vẫn khống chế hai điểm ngay trước và sau Tướng. Chỉ hai điểm hai bên Tướng là an toàn.',
+  },
+  'i03l2-09.tempt': {
+    en: 'After K5=4, your opponent replies +C=1 and you lose material.',
+    vi: 'Sau Tg5-4, đối phương đáp Pt-1 và bạn mất quân.',
+  },
+  'i03l2-10.tempt': {
+    en: 'After H6+5, your opponent replies K4=5 and you lose material.',
+    vi: 'Sau M6.5, đối phương đáp Tg4-5 và bạn mất quân.',
+  },
+  'i03l2-10.x': {
+    en: 'H6+8 gives check with your Horse and clears the file for your Chariot to give check too. The only reply is K4=5. Your Chariot moves to the central file for mate.',
+    vi: 'M6.8 vừa dùng Mã chiếu vừa mở đường cho Xe cùng chiếu. Đối phương chỉ có thể đáp Tg4-5. Xe đi ngang vào cột giữa chiếu bí.',
+  },
+  'i03l2.title': {
+    en: 'Double check',
+    vi: 'Chiếu kép',
+  },
+  'i03l3-01.text': {
+    en: 'A battery pairs a Chariot or Cannon with a friendly piece that can open its attack. Here your opponent threatens H3+5. The Horse becomes a screen for the Cannon to give check. How can you stop a discovered attack? You can move the target away, block the line or add a screen so a Cannon has two. You can also take the front piece, attack the front piece, or give check.',
+    vi: 'Trong thế đòn mở, một quân có thể mở đường tấn công cho Xe hoặc Pháo cùng bên. Ở đây, đối phương dọa đi M3.5. Mã làm ngòi cho Pháo chiếu. Làm sao để ngăn đòn mở? Bạn có thể đưa mục tiêu ra khỏi đường tấn công, chặn đường hoặc thêm một ngòi để Pháo có hai ngòi. Bạn cũng có thể ăn quân phía trước, tấn công quân phía trước, hoặc chiếu lại.',
+  },
+  'i03l3-02.ok': {
+    en: 'C5=6 puts your Cannon between the opposing Chariot and your General. When the Horse moves away, your Cannon still blocks the check.',
+    vi: 'P5-6 đưa Pháo vào giữa Xe đối phương và Tướng của bạn. Khi Mã rời đi, Pháo vẫn chặn đường chiếu.',
+  },
+  'i03l3-03.ok': {
+    en: 'C4=6 adds your Cannon to the file. When the opposing Horse moves away, your Cannon and the opposing Soldier remain. With two screens, the opposing Cannon cannot give check.',
+    vi: 'P4-6 đưa Pháo của bạn vào cùng cột. Khi Mã đối phương rời đi, Pháo của bạn và Tốt đối phương vẫn còn đó. Với hai ngòi, Pháo đối phương không thể chiếu.',
+  },
+  'i03l3-04.tempt': {
+    en: 'After +C+1, your opponent replies +C+2. The front Cannon takes your rear Cannon and opens an attack on your Chariot. You lose material.',
+    vi: 'Sau Pt.1, đối phương đáp Pt.2. Pháo trước ăn Pháo sau của bạn và mở đường tấn công Xe của bạn. Bạn mất quân.',
+  },
+  'i03l3-05.tempt': {
+    en: 'After R9=8, your opponent plays H4+3: the Horse moves away, the Chariot gives check, and you get checkmated.',
+    vi: 'Sau X9-8, đối phương đi M4.3: Mã rời đi, Xe chiếu, và bạn bị chiếu bí.',
+  },
+  'i03l3-06.tempt': {
+    en: 'After +H+6, your opponent replies H5+4. The Horse opens the central file for the Chariot to give check. You lose material.',
+    vi: 'Sau Mt.6, đối phương đáp M5.4. Mã mở cột giữa cho Xe chiếu. Bạn mất quân.',
+  },
+  'i03l3-07.tempt': {
+    en: 'After R5=3, your opponent replies H4+3. The Horse opens the file for the Chariot to give check. You lose material.',
+    vi: 'Sau X5-3, đối phương đáp M4.3. Mã mở đường cho Xe chiếu. Bạn mất quân.',
+  },
+  'i03l3-08.tempt': {
+    en: 'After R8-1, your opponent replies C7=9. The Cannon takes one of your Horses. The Chariot now attacks your other Horse. You lose material.',
+    vi: 'Sau X8/1, đối phương đáp P7-9. Pháo ăn một trong hai Mã của bạn. Giờ Xe tấn công Mã còn lại của bạn. Bạn mất quân.',
+  },
+  'i03l3.title': {
+    en: 'Defusing a battery',
+    vi: 'Hóa giải thế đòn mở',
+  },
+  // ---------- end i03 ----------
 } satisfies Record<string, Entry>;
 
 export type MessageKey = keyof typeof messages;

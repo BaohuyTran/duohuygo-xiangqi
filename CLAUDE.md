@@ -75,6 +75,8 @@ vite-plugin-pwa (manifest + Workbox service worker, `registerType: 'autoUpdate'`
 ├── scripts/
 │   ├── generate-icons.mjs  # Dependency-free placeholder icon generator
 │   ├── generate-i02.ts     # Dev-time seed search of the i02 fork / pin / defence patterns (S3.5.b; uses src/content/i02-patterns.ts)
+│   ├── generate-i03.ts     # Dev-time search for discoveries, double checks and battery defences (S3.5.c); `defences` prints the stored battery defences
+│   ├── i03-defset.ts       # Dev-time helpers of the battery search: complete accepted set of a defence (used by generate-i03.ts)
 │   ├── review-hash.ts      # Prints id / version / contentHash of a unit's items for review records
 │   ├── ui-check.mjs        # Phone-size Playwright smoke check of the built app (used by the tester)
 │   ├── ui-fixtures/        # Test-only Black-orientation page for ui:check + the S2.19 preview fixture page (own vite configs; never in the app build)
@@ -132,6 +134,10 @@ vite-plugin-pwa (manifest + Workbox service worker, `registerType: 'autoUpdate'`
     │   ├── reviews/        # <unitId>.json review records + hash.ts (contentHash), gate.ts (release test), index.ts (TEST-ONLY loader; never import from app code)
     │   ├── drafts/         # Unreviewed material; never loaded by any glob
     │   ├── i02-patterns.ts # TEST-ONLY seeded samplers of the i02 pattern positions (`samplePosition`, `sampleFork`, `sampleTrap`, `samplePin`); pure functions of a seed, pinned in pilot-i02.test.ts
+    │   ├── i03-patterns.ts # TEST-ONLY seeded i03 patterns (`sample`, batteries `battery` / `methodOf`, `discoveries`, `netWinFailure`, self-play `game`)
+    │   ├── i03-test-lib.ts # TEST-ONLY helpers shared by the two i03 pilot tests (loaders, gains, guard, tempting-text check)
+    │   ├── pilot-i03.test.ts # Proofs for lessons/i03-discovered-attacks.json and assessment/i03-check.json (combinations, mates, contrasts, answer decisions)
+    │   ├── pilot-i03-defence.test.ts # The 13 battery defences of i03 (complete accepted sets, methods, variety targets); slow: run per item
     │   ├── retired-legacy/ # TEST-ONLY frozen copies of the retired legacy units u1–u4 (u1.json …); `retired-legacy.ts` loads them (+ `preRel1Units`, the pre-REL-1 course injected by App tests). Never imported by app code
     │   └── index.ts        # EAGER loader (tests/scripts only): `allUnits`, `units` (path Home shows), `COURSE_PREVIEW`, `allLessons`, `findLesson`
     ├── lessons/
@@ -522,6 +528,16 @@ Tests live next to the code as `*.test.ts(x)`. Component tests start with
   cannot be captured at once and the combination wins ≥ 2 against every defence; every fork / pin combination has no mover mate within 2, ≤ 3 accepted first moves and wins ≥ 2 at 6 and 8 plies (a generated pattern also without a mate in the line), and its tempting text is true at 6 plies; contrast choices: the right fork wins at 6 and 8 plies and no legal move gains ≥ 1 more at 6 plies; a contrast fork loses to the capture of the forker; a pin win is a check-block win (the
   first move gives check, every best reply interposes, the blocker is pinned by a Chariot or a Cannon and captured, a General step still loses ≥ 2 and the texts name both answers; nothing is pinned before the first move); a pin defence (`pinthreat`: `i02l3-08`, pool `i02-c16`) has exactly one pinned piece of the learner (Chariot / Cannon line pin), which the opponent can take or attack, and every accepted move is one of the methods its hint names; a defence decision follows the i01 / b10 table rule with the guard at h = 3 (accepted = all parries; one parry = `alternatives: false`,
   else ≤ 1/3 of the guard-passing moves) and pool items add that no guard-passing non-accepted move gains ≥ 1 at 6 plies. Counts: `docs/curriculum-upgrade/coverage.md` ("Intermediate").
+- Unit `i03` (S3.5.c; `reviewed`, record `reviews/i03.json`, in the preview until the level release S3.8) is `src/content/lessons/i03-discovered-attacks.json` + `assessment/i03-check.json`.
+  The lessons cover discoveries (8 practice), double check (7) and battery defence (7). The unit pool has 3 further discovered mates.
+  Reuse follows 05 §4 for `u11l1` and `u9l2`. The Advisor block in `i03l2-07` answers both checks because the Chariot is the Cannon’s screen.
+  No practical task. The transfer item `i03l3-08` is Black to move at ply 67 (29 pieces) of the seeded self-play game 2600007. The 16 check items split 5 / 5 / 6 by objective,
+  the last 6 critical (the battery defences). Two forms each use 6 own and 2 earlier items. Tests: `pilot-i03.test.ts` (combinations, mates, contrasts, answer decisions, texts) and `pilot-i03-defence.test.ts`
+  (the 13 battery defences: one battery, COMPLETE accepted set at guard `{h: 3}`, >= 0 at 4, 6 and 8 plies, no one-point reply within 4 plies; the variety targets; run it per item with `-t "i03l3-04 "`, the
+  depth-8 searches take minutes), sharing `src/content/i03-test-lib.ts`. Rules beyond i02: win-material combinations and contrasts keep the learner >= 2 points up ON THE BOARD after every best reply and the
+  recapture (A7/D, `netWinFailure`); with several accepted moves the accepted ones are at most 1/3 of the LEGAL moves; every battery method on the card and hint is accepted in some lesson item;
+  a Chariot battery is tagged `i03.m3`, a Cannon battery `i03.m2` (never crossed). `npx tsx scripts/generate-i03.ts bat:ch --from N --count M` searches batteries (`scripts/i03-defset.ts` computes the complete
+  accepted set); `screen:def` and the other profiles search the combinations. See `docs/curriculum-upgrade/coverage.md` (Intermediate) for the tables and counts.
 - Pilot `i08` (S2.15: `i08l3` + `i08-g1`, Red) is `src/content/lessons/i08-central-cannon.json` (`verified` until review);
   `src/content/pilot-i08.test.ts` pins its ladder, deviations, contrasts and the material safety of accepted moves / replies.
 - Pilot `a03` (S2.16: `a03l1`–`a03l3` + `a03-g1`, both colours) is `src/content/lessons/a03-improving-pieces.json`, with the

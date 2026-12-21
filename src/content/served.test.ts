@@ -1,5 +1,5 @@
 import { existsSync, readFileSync } from 'node:fs';
-import { dirname, join, resolve } from 'node:path';
+import { dirname, join, resolve, sep } from 'node:path';
 import { describe, expect, it } from 'vitest';
 import { allUnits } from './index';
 import { allPools, poolLevel, servablePools } from './pools';
@@ -85,7 +85,9 @@ describe('the app bundle reaches no eager loader of new-course content', () => {
     }
   };
   walk(join(src, 'main.tsx'));
-  const rel = [...reached].map((f) => f.slice(src.length + 1));
+  /** Path below src/ with `/` separators on every platform, so the checks below also bite on Windows. */
+  const below = (file: string) => file.slice(src.length + 1).split(sep).join('/');
+  const rel = [...reached].map(below);
 
   it('walks the app (main.tsx → App → Home …)', () => {
     expect(rel).toEqual(expect.arrayContaining(['App.tsx', 'components/Home.tsx', 'components/assessmentRuns.ts', 'content/served.ts', 'content/pool-select.ts']));
@@ -100,7 +102,7 @@ describe('the app bundle reaches no eager loader of new-course content', () => {
     const eager: string[] = [];
     for (const f of reached) {
       if (!/\.tsx?$/.test(f)) continue;
-      for (const m of readFileSync(f, 'utf8').matchAll(/import\.meta\.glob(?:<[^>]*>)?\(\s*(\[[^\]]*\]|'[^']*')\s*,\s*\{[^}]*eager:\s*true/g)) eager.push(`${f.slice(src.length + 1)}: ${m[1]}`);
+      for (const m of readFileSync(f, 'utf8').matchAll(/import\.meta\.glob(?:<[^>]*>)?\(\s*(\[[^\]]*\]|'[^']*')\s*,\s*\{[^}]*eager:\s*true/g)) eager.push(`${below(f)}: ${m[1]}`);
     }
     expect(eager.sort()).toEqual(["content/served.ts: './lessons/[0-9]*.json'", "puzzles/catalog.ts: '../content/puzzles/*.json'"]);
   });

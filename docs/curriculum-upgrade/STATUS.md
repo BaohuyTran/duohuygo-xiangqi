@@ -2,11 +2,17 @@
 
 Procedure: [DRIVER.md](./DRIVER.md) · Work items: [BACKLOG.md](./BACKLOG.md) · Decisions: [DECISIONS.md](./DECISIONS.md)
 
+## Resume here: S3.5.c unit i03 approved (content review attempt 3), in PR (2026-12-21)
+
+Unit i03 is `reviewed` (records `src/content/reviews/i03.json`, 47 records), in the course preview, and the preview-path tests and the walkthrough list it. Nothing is open for the unit itself; the PR to `main` is the next step (checks, auto-merge, deploy, smoke). Delete this section when the PR is merged.
+
+Follow-ups from the reviewer's non-blocking notes (next PR): the card / hint wording "take the front piece, attack the front piece" is repetitive; the accepted moves of `i03-c12` are deep wins from 5 plies; the contrast items `i03l1-09`, `i03-c04` and `i03-c05` share one idea.
+
 ## Current position
 
 - **Step:** 3 — Curriculum production (step 2 gate passed 2026-11-12; merged into `main`)
-- **Active items:** S3.5 Intermediate A (i01–i04), one unit per PR. REL-1 is live (S3.4.c merged as 1f32550 and deployed). S3.5.a `i01` merged (#19). S3.5.b `i02` (forks and pins) `reviewed` (content review attempt 4 APPROVE), in PR.
-- **Branch:** `claude/pensive-albattani-i4h0ji` (base `main` @ `1f32550`).
+- **Active items:** S3.5 Intermediate A (i01–i04), one unit per PR. REL-1 is live. S3.5.a `i01` and S3.5.b `i02` are merged. S3.5.c `i03` is approved (content review attempt 3) and in PR (see "Resume here").
+- **Branch:** `claude/pensive-albattani-i4h0ji` (base `main` @ `651b0c3`).
 
 ## Agent ownership
 
@@ -19,6 +25,8 @@ Procedure: [DRIVER.md](./DRIVER.md) · Work items: [BACKLOG.md](./BACKLOG.md) ·
 | state docs, git | driver | `STATUS.md`, `DECISIONS.md`, `BACKLOG.md`, `DRIVER.md` |
 
 ## Completed work and evidence
+
+- 2026-12-21 — **S3.5.c** `i03` (discovered attacks and double check), content review attempt 3 APPROVE; `reviewed`, records `reviews/i03.json` (47). Three lessons with 6 learn cards and 22 practice items, 3 unit-pool mates and the check pool `i03-check` (16 items, 6 critical battery defences). Attempt 1 (2026-12-20): the 13 battery defences accepted one move each, wrong tags and horizons. Attempt 2: defences rebuilt with complete accepted sets and varied methods, net-win rule A7/D; changes requested (card and hint advised attacking the rear piece; `i03-c14` was a double discovery). Attempt 3: "attack the front piece" wording, single-discovery rule, new `i03-c14`. i03 joined the preview-path tests and the walkthrough.
 
 - 2026-10-22 — Phase set-up: driver procedure, state documents, `content-reviewer` agent, `Base:` ref note in the
   agent files. Baseline on `f20ea5b`: `npm ci`, lint, build and `npm test` all pass.
