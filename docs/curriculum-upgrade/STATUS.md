@@ -2,84 +2,16 @@
 
 Procedure: [DRIVER.md](./DRIVER.md) · Work items: [BACKLOG.md](./BACKLOG.md) · Decisions: [DECISIONS.md](./DECISIONS.md)
 
-## Resume here: S3.5.c unit i03, fix round 2 of 3 (WIP, 2026-12-21)
+## Resume here: S3.5.c unit i03 approved (content review attempt 3), in PR (2026-12-21)
 
-Read this first if you have no earlier context. The rest of this file is history.
+Unit i03 is `reviewed` (records `src/content/reviews/i03.json`, 47 records), in the course preview, and the preview-path tests and the walkthrough list it. Nothing is open for the unit itself; the PR to `main` is the next step (checks, auto-merge, deploy, smoke). Delete this section when the PR is merged.
 
-**Where it stands.** Unit i03 "Discovered attacks and double check" is committed as work in progress on `claude/pensive-albattani-i4h0ji`
-(base `main` @ 651b0c3): `src/content/lessons/i03-discovered-attacks.json` (lessons i03l1–i03l3 + unit pool i03-p01..p03),
-`src/content/assessment/i03-check.json` (i03-c01..c16), the `i03*` texts in `src/i18n/messages.ts`, `src/content/i03-patterns.ts`,
-`src/content/i03-test-lib.ts`, `src/content/pilot-i03.test.ts`, `src/content/pilot-i03-defence.test.ts`, `scripts/generate-i03.ts`,
-`scripts/i03-defset.ts`. All 47 items are `verified`, version 1. Attempt 1 (written by one agent) got content review CHANGES_REQUESTED.
-Fix round 2 (attempt 2 of 3) was stopped mid-way by an owner pause: its new positions and texts are written but **no test has run on
-them**. The JSON files parse and every text key exists; nothing else is proven.
-
-**Open findings (all must be closed and proven in attempt 2).**
-- **F1 — battery defences too uniform** (i03l3-02..08, i03-c11..c16). Attempt 1 accepted one move everywhere, mostly the General
-  stepping aside. Round 2 replaced all 13 with new positions. Targets for the 13 together: (1) ≥ 6 items (≥ 3 lesson, ≥ 2 pool)
-  accept ≥ 2 moves, ≥ 4 of them moves of ≥ 2 different methods; (2) methods accepted: block in ≥ 3 items, capture front or rear
-  in ≥ 2, change Cannon screens in ≥ 2, move the target in some; every method that card i03l3-01 and hint `i03.h.battery` name is
-  accepted in some lesson item, the others are removed from card and hint; (3) the General stepping aside is the only accepted idea
-  in ≤ 3 items; (4) a `cannon-out` battery in the lesson and in the pool, Chariot and Cannon batteries in both; (5) no two items
-  share rear piece, front piece, target, file and answer up to mirror / colour swap; (6) ≤ 4 items where only one legal move passes
-  the guard; (7) i03l3-08 (TR, Black) is a full-board position (≥ 20 pieces) from recorded seeded self-play with no forced last move,
-  defused by block, capture, screen change or moving the target, a method already practised at G1/G0 (a counter-check never the
-  only answer); (8) wrong choice options are natural tries that mishandle the battery. The right choice option and accepted rows
-  get specific feedback (method and pieces), and `i03.fb.battery.purpose` must be true for every accepted move it is shown for.
-  The tests for these targets are in `pilot-i03-defence.test.ts`.
-- **F2 — i03l1-09** had no horizon in the prompt; `i03.c.disc` now says "in two moves" (en + vi). Done, not yet tested.
-- **F3 — i03l1-07** (cannon-out): uses its own common-error text `i03.fb.out.error`. Done, not yet tested.
-- **F4 — i03l2-09, i03-c09**: the wrong `i03.m1` tags are removed (rows and item). Done; the misconception table in coverage.md is not updated yet.
-- **F5 — "win in two moves"** (found after the review): i03l1-09, i03l1-10, i03-c05 claimed a win in two moves, but against the best
-  reply the learner was not ahead on the board after the second move. Their positions were replaced. New rule A7/D for every
-  win-material combination and contrast item, in the generator (`netWinFailure` in `i03-patterns.ts`) and in `pilot-i03.test.ts`:
-  after EVERY best reply there is an accepted second move after which the learner is ≥ 2 points up ON THE BOARD compared with the
-  start, and still ≥ 2 after the opponent's best recapture; the stored line ends with such a move. All i02 items already meet it.
-- **Doubt, to check: i03-c14** is a Chariot battery (seed `8000575:bat:ch:swap`) but its wrong options and item carry `i03.m2`
-  ("only Chariots make discoveries", the Cannon misconception); every other Chariot battery uses `i03.m3` ("a battery is harmless
-  until its front piece moves"). Probably the tag should be `i03.m3`.
-- Unused text key `i03.r.takerear` in messages.ts: use it or remove it.
-
-**Rules that stay (from the original brief).** Defence decisions: guard `{h: 3}`; accepted = ALL parries = moves that pass the guard,
-are ≥ 0 at 4, 6 and 8 plies and leave no reply gaining ≥ 1 within 4 plies; amended selectivity: with several accepted moves, accepted
-≤ 1/3 of the LEGAL moves (a07 precedent), one accepted move needs `alternatives: false`; an authored `error` fails the guard or loses
-≥ 1 at 6 plies; −½ trades are authored `dubious` with a reason; no guard-passing non-accepted move or option gains ≥ 1 more than the
-accepted one at 6 plies. After a pass, EVERY winning enemy move is a discovery by the same rear and front piece, so "threatens a
-discovered attack" is true. Win-material combinations: non-capturing discovery, two threats by two pieces, the rear piece is
-necessary (without it < 2 at depth 4), no capture ≥ 2 at depth 2, no mover mate within 2, ≤ 3 accepted first moves, ≥ 2 at 4, 6 and 8
-plies without a mate, plus A7/D above. Mate items: no mate in 1, mate after every reply, i03l1 checks only by a piece that did not
-move, i03l2 exactly two checkers. Double check is taught only from i03l2 on, and no text may say a double check can never be blocked
-(i03l2-07, legacy `u9l2#3`: one Advisor block answers both checks because the Chariot is the Cannon's screen; card i03l2-03 teaches
-it first). Texts: every prompt states what it grades, every text is true for every move or reply it is shown after, a wrong-answer
-text never names an accepted move, decoy / deflection / overload / named mates are not used; Vietnamese uses "ăn" for capture
-(never "bắt"), "chặn" for block, "ngòi" for screen. Positions are seeded and engine-proven, never copied. Agreed deviation: the
-battery line is drawn on the learn cards (combinations have no highlight field) and guided combinations use text hints.
-
-**Still to update.** `docs/curriculum-upgrade/coverage.md` (i03 tables still describe attempt 1: recount by script, add a table of
-the 13 defences by method, the amended selectivity rule, the F4 misconception table); this STATUS entry and "Current position";
-the i03 bullet in `CLAUDE.md` (both pilot test files, `i03-test-lib.ts`, `i03-defset.ts`, folder tree); delete `scripts/tmp-*.ts`
-(scratch authoring scripts of round 2, committed only so nothing is lost). `src/content/served.test.ts` has a small Windows
-path-separator fix that belongs in this PR.
-
-**Next steps.**
-1. `npm ci`, then run `npx vitest run src/content/pilot-i03.test.ts src/content/pilot-i03-defence.test.ts` (clear `node_modules/.vitest-cache`
-   and `node_modules/.vite/vitest` after JSON changes). Fix every failure in the content or generator, never by weakening a test;
-   re-prove with the same depths. If a target cannot be met after a real search, report it instead of relaxing it.
-2. Finish the updates above, then `npm run lint`, `npm run typecheck`, `npm run build`, `npm test`. Expected and allowed until the
-   approval: `release.test.ts` (unit-order and T1 lists) and `normalize.test.ts` (position count and the seven intended reuse pairs
-   i03l1-01/03/04, i03l2-01/04/05/07) fail only because they list the loaded units.
-3. Independent content review by an agent that wrote none of this work (`.claude/agents/content-reviewer.md`), attempt 2 of 3,
-   with this section as the finding list. A third failed attempt means the item stays WIP (curriculum DRIVER step 8).
-4. Only after a real APPROVE: items → `reviewed`; `src/content/reviews/i03.json` with id, version and contentHash from
-   `npx tsx scripts/review-hash.ts i03`; add i03 to the preview-path tests (`release.test.ts`, `assessmentRuns.test.ts`,
-   `normalize.test.ts`) and to `scripts/ui-walkthrough/walkthrough.ts`; full checks incl. `npm run ui:check`,
-   `npm run ui:check -- --preview --flows course,check` and `npm run offline:check`.
-5. Open the PR to `main`; required checks and the AI review gate the auto-merge; done only after merge + deploy + smoke.
+Follow-ups from the reviewer's non-blocking notes (next PR): the card / hint wording "take the front piece, attack the front piece" is repetitive; the accepted moves of `i03-c12` are deep wins from 5 plies; the contrast items `i03l1-09`, `i03-c04` and `i03-c05` share one idea.
 
 ## Current position
 
 - **Step:** 3 — Curriculum production (step 2 gate passed 2026-11-12; merged into `main`)
-- **Active items:** S3.5 Intermediate A (i01–i04), one unit per PR. REL-1 is live. S3.5.a `i01` and S3.5.b `i02` are merged. S3.5.c `i03` is in fix round 2 of 3, work in progress (see "Resume here").
+- **Active items:** S3.5 Intermediate A (i01–i04), one unit per PR. REL-1 is live. S3.5.a `i01` and S3.5.b `i02` are merged. S3.5.c `i03` is approved (content review attempt 3) and in PR (see "Resume here").
 - **Branch:** `claude/pensive-albattani-i4h0ji` (base `main` @ `651b0c3`).
 
 ## Agent ownership
@@ -94,9 +26,7 @@ path-separator fix that belongs in this PR.
 
 ## Completed work and evidence
 
-- 2026-12-20 — **S3.5.c** `i03` (discovered attacks and double check), awaiting content review. Three lessons with 6 learn cards and
-  22 practice items, 3 unit-pool mates and 16 check items. The test pins the single-block exception, the seeded Black transfer game and
-  the defence tables. All items remain `verified`, outside the preview.
+- 2026-12-21 — **S3.5.c** `i03` (discovered attacks and double check), content review attempt 3 APPROVE; `reviewed`, records `reviews/i03.json` (47). Three lessons with 6 learn cards and 22 practice items, 3 unit-pool mates and the check pool `i03-check` (16 items, 6 critical battery defences). Attempt 1 (2026-12-20): the 13 battery defences accepted one move each, wrong tags and horizons. Attempt 2: defences rebuilt with complete accepted sets and varied methods, net-win rule A7/D; changes requested (card and hint advised attacking the rear piece; `i03-c14` was a double discovery). Attempt 3: "attack the front piece" wording, single-discovery rule, new `i03-c14`. i03 joined the preview-path tests and the walkthrough.
 
 - 2026-10-22 — Phase set-up: driver procedure, state documents, `content-reviewer` agent, `Base:` ref note in the
   agent files. Baseline on `f20ea5b`: `npm ci`, lint, build and `npm test` all pass.

@@ -12,7 +12,7 @@
           "type": "learn",
           "id": "i03l1-01",
           "version": 1,
-          "status": "verified",
+          "status": "reviewed",
           "source": {
             "kind": "legacy",
             "legacyRef": "u11l1#0"
@@ -33,7 +33,7 @@
           "type": "learn",
           "id": "i03l1-02",
           "version": 1,
-          "status": "verified",
+          "status": "reviewed",
           "source": {
             "kind": "generated",
             "generator": "i03-patterns",
@@ -60,7 +60,7 @@
           "type": "combination",
           "id": "i03l1-03",
           "version": 1,
-          "status": "verified",
+          "status": "reviewed",
           "source": {
             "kind": "legacy",
             "legacyRef": "u11l1#1"
@@ -98,7 +98,7 @@
           "type": "combination",
           "id": "i03l1-04",
           "version": 1,
-          "status": "verified",
+          "status": "reviewed",
           "source": {
             "kind": "legacy",
             "legacyRef": "u11l1#2"
@@ -136,7 +136,7 @@
           "type": "combination",
           "id": "i03l1-05",
           "version": 1,
-          "status": "verified",
+          "status": "reviewed",
           "source": {
             "kind": "generated",
             "generator": "i03-patterns",
@@ -176,7 +176,7 @@
           "type": "combination",
           "id": "i03l1-06",
           "version": 1,
-          "status": "verified",
+          "status": "reviewed",
           "source": {
             "kind": "generated",
             "generator": "i03-patterns",
@@ -225,12 +225,12 @@
           "type": "combination",
           "id": "i03l1-07",
           "version": 1,
-          "status": "verified",
+          "status": "reviewed",
           "source": {
             "kind": "generated",
             "generator": "i03-patterns",
             "generatorVersion": "1",
-            "seed": "87398:out"
+            "seed": "163896:out"
           },
           "side": "red",
           "strand": "TC",
@@ -238,22 +238,22 @@
           "critical": false,
           "assist": "G1",
           "misconceptions": [],
-          "fen": "3k5/9/b2N5/6c2/3P2r2/9/9/B2C5/3K5/1N7 w - - 0 1",
+          "fen": "4k4/5n3/3aN4/c8/4P4/9/9/4C4/3K5/9 w - - 0 1",
           "prompt": "i03.p.disc.mat",
           "goal": "win-material",
           "moves": 2,
           "solution": [
             {
+              "from": "e7",
+              "to": "g6"
+            },
+            {
               "from": "d7",
-              "to": "e5"
+              "to": "e8"
             },
             {
               "from": "g6",
-              "to": "d6"
-            },
-            {
-              "from": "d2",
-              "to": "d6"
+              "to": "f8"
             }
           ],
           "hints": [
@@ -265,7 +265,7 @@
             "keyReply": "i03.fb.disc.key",
             "commonError": "i03.fb.out.error",
             "temptingAlternative": {
-              "move": "d7-e9",
+              "move": "d1-e1",
               "text": "i03l1-07.tempt"
             }
           }
@@ -274,7 +274,7 @@
           "type": "combination",
           "id": "i03l1-08",
           "version": 1,
-          "status": "verified",
+          "status": "reviewed",
           "source": {
             "kind": "derived",
             "derivedFrom": "u11l1#2",
@@ -325,7 +325,7 @@
           "type": "choice",
           "id": "i03l1-09",
           "version": 1,
-          "status": "verified",
+          "status": "reviewed",
           "source": {
             "kind": "generated",
             "generator": "i03-patterns",
@@ -369,7 +369,7 @@
           "type": "combination",
           "id": "i03l1-10",
           "version": 1,
-          "status": "verified",
+          "status": "reviewed",
           "source": {
             "kind": "generated",
             "generator": "i03-patterns",
@@ -421,7 +421,7 @@
           "type": "learn",
           "id": "i03l2-01",
           "version": 1,
-          "status": "verified",
+          "status": "reviewed",
           "source": {
             "kind": "legacy",
             "legacyRef": "u9l2#0"
@@ -444,7 +444,7 @@
           "type": "learn",
           "id": "i03l2-02",
           "version": 1,
-          "status": "verified",
+          "status": "reviewed",
           "source": {
             "kind": "generated",
             "generator": "i03-patterns",
@@ -463,7 +463,7 @@
           "type": "learn",
           "id": "i03l2-03",
           "version": 1,
-          "status": "verified",
+          "status": "reviewed",
           "source": {
             "kind": "generated",
             "generator": "i03-patterns",
@@ -487,7 +487,7 @@
           "type": "combination",
           "id": "i03l2-04",
           "version": 1,
-          "status": "verified",
+          "status": "reviewed",
           "source": {
             "kind": "legacy",
             "legacyRef": "u9l2#1"
@@ -525,7 +525,7 @@
           "type": "combination",
           "id": "i03l2-05",
           "version": 1,
-          "status": "verified",
+          "status": "reviewed",
           "source": {
             "kind": "legacy",
             "legacyRef": "u9l2#2"
@@ -563,7 +563,7 @@
           "type": "choice",
           "id": "i03l2-06",
           "version": 1,
-          "status": "verified",
+          "status": "reviewed",
           "source": {
             "kind": "generated",
             "generator": "i03-patterns",
@@ -607,7 +607,7 @@
           "type": "combination",
           "id": "i03l2-07",
           "version": 1,
-          "status": "verified",
+          "status": "reviewed",
           "source": {
             "kind": "legacy",
             "legacyRef": "u9l2#3"
@@ -654,7 +654,7 @@
           "type": "select-squares",
           "id": "i03l2-08",
           "version": 1,
-          "status": "verified",
+          "status": "reviewed",
           "source": {
             "kind": "generated",
             "generator": "i03-patterns",
@@ -676,7 +676,7 @@
           "type": "decision",
           "id": "i03l2-09",
           "version": 1,
-          "status": "verified",
+          "status": "reviewed",
           "source": {
             "kind": "generated",
             "generator": "i03-patterns",
@@ -729,7 +729,7 @@
           "type": "combination",
           "id": "i03l2-10",
           "version": 1,
-          "status": "verified",
+          "status": "reviewed",
           "source": {
             "kind": "generated",
             "generator": "i03-patterns",
@@ -781,7 +781,7 @@
           "type": "learn",
           "id": "i03l3-01",
           "version": 1,
-          "status": "verified",
+          "status": "reviewed",
           "source": {
             "kind": "generated",
             "generator": "i03-patterns",
@@ -808,7 +808,7 @@
           "type": "choice",
           "id": "i03l3-02",
           "version": 1,
-          "status": "verified",
+          "status": "reviewed",
           "source": {
             "kind": "generated",
             "generator": "i03-patterns",
@@ -852,7 +852,7 @@
           "type": "choice",
           "id": "i03l3-03",
           "version": 1,
-          "status": "verified",
+          "status": "reviewed",
           "source": {
             "kind": "generated",
             "generator": "i03-patterns",
@@ -896,7 +896,7 @@
           "type": "decision",
           "id": "i03l3-04",
           "version": 1,
-          "status": "verified",
+          "status": "reviewed",
           "source": {
             "kind": "generated",
             "generator": "i03-patterns",
@@ -1130,7 +1130,7 @@
           "type": "decision",
           "id": "i03l3-05",
           "version": 1,
-          "status": "verified",
+          "status": "reviewed",
           "source": {
             "kind": "generated",
             "generator": "i03-patterns",
@@ -1411,7 +1411,7 @@
           "type": "decision",
           "id": "i03l3-06",
           "version": 1,
-          "status": "verified",
+          "status": "reviewed",
           "source": {
             "kind": "generated",
             "generator": "i03-patterns",
@@ -1558,16 +1558,16 @@
             },
             {
               "move": "h4-g4",
+              "class": "dubious",
+              "source": "authored",
+              "reason": "i03.r.trade"
+            },
+            {
+              "move": "h4-h5",
               "class": "error",
               "source": "authored",
               "reason": "i02.r.fails",
               "misconception": "i03.m3"
-            },
-            {
-              "move": "h4-h5",
-              "class": "dubious",
-              "source": "authored",
-              "reason": "i03.r.trade"
             },
             {
               "move": "h4-h6",
@@ -1578,17 +1578,15 @@
             },
             {
               "move": "h4-h7",
-              "class": "error",
+              "class": "dubious",
               "source": "authored",
-              "reason": "i02.r.fails",
-              "misconception": "i03.m3"
+              "reason": "i03.r.trade"
             },
             {
               "move": "h4-i4",
-              "class": "error",
+              "class": "dubious",
               "source": "authored",
-              "reason": "i02.r.fails",
-              "misconception": "i03.m3"
+              "reason": "i03.r.trade"
             },
             {
               "move": "h8-f7",
@@ -1620,10 +1618,9 @@
             },
             {
               "move": "i7-g5",
-              "class": "error",
+              "class": "dubious",
               "source": "authored",
-              "reason": "i02.r.fails",
-              "misconception": "i03.m3"
+              "reason": "i03.r.trade"
             }
           ],
           "feedback": {
@@ -1644,7 +1641,7 @@
           "type": "decision",
           "id": "i03l3-07",
           "version": 1,
-          "status": "verified",
+          "status": "reviewed",
           "source": {
             "kind": "generated",
             "generator": "i03-patterns",
@@ -1891,7 +1888,7 @@
           "type": "decision",
           "id": "i03l3-08",
           "version": 1,
-          "status": "verified",
+          "status": "reviewed",
           "source": {
             "kind": "generated",
             "generator": "i03-selfplay",
@@ -2158,10 +2155,9 @@
             },
             {
               "move": "h2-h7",
-              "class": "error",
+              "class": "dubious",
               "source": "authored",
-              "reason": "i02.r.fails",
-              "misconception": "i03.m3"
+              "reason": "i03.r.trade"
             },
             {
               "move": "h2-h8",
@@ -2193,9 +2189,10 @@
             },
             {
               "move": "i7-g8",
-              "class": "dubious",
+              "class": "error",
               "source": "authored",
-              "reason": "i03.r.trade"
+              "reason": "i02.r.fails",
+              "misconception": "i03.m3"
             },
             {
               "move": "i7-h5",
@@ -2227,10 +2224,9 @@
             },
             {
               "move": "i8-i2",
-              "class": "error",
+              "class": "dubious",
               "source": "authored",
-              "reason": "i02.r.fails",
-              "misconception": "i03.m3"
+              "reason": "i03.r.trade"
             },
             {
               "move": "i8-i9",
@@ -2263,7 +2259,7 @@
       "type": "combination",
       "id": "i03-p01",
       "version": 1,
-      "status": "verified",
+      "status": "reviewed",
       "source": {
         "kind": "legacy",
         "legacyRef": "u11l1#3"
@@ -2310,7 +2306,7 @@
       "type": "combination",
       "id": "i03-p02",
       "version": 1,
-      "status": "verified",
+      "status": "reviewed",
       "source": {
         "kind": "legacy",
         "legacyRef": "u11l1#5"
@@ -2357,7 +2353,7 @@
       "type": "combination",
       "id": "i03-p03",
       "version": 1,
-      "status": "verified",
+      "status": "reviewed",
       "source": {
         "kind": "derived",
         "derivedFrom": "u11l1#4",

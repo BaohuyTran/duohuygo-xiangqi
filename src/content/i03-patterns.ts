@@ -41,7 +41,7 @@ export function discoveries(p: Position, move: string) {
       const mid = line(rear, target).slice(1, -1);
       const change = mid.filter((s) => q.board[s]).length - mid.filter((s) => p.board[s]).length;
       if (!change || (change < 0 && mid.includes(m.to))) return [];
-      const kind = r.type === 'chariot' ? 'chariot' : change > 0 ? 'cannon-in' : 'cannon-out';
+      const kind: Battery['kind'] = r.type === 'chariot' ? 'chariot' : change > 0 ? 'cannon-in' : 'cannon-out';
       return [{ rear, front: m.from, target, kind }];
     });
   });
@@ -206,6 +206,8 @@ export function battery(p: Position, own = true, fast = false): Battery | null {
   if (!disc.some((m) => gain(a, m) >= 2)) return null;
   const wins = moves.filter((m) => gain(a, m) >= 2);
   if (!wins.length) return null;
+  // single-discovery rule: every winning move newly opens exactly ONE rear piece (no double discovery)
+  if (wins.some((m) => discoveries(a, key(m)).length !== 1)) return null;
   const found = discoveries(a, key(wins[0]));
   const d = found.find((x) => wins.every((m) => discoveries(a, key(m)).some((y) => y.rear === x.rear && y.front === x.front)));
   if (!d) return null;
@@ -215,7 +217,7 @@ export function battery(p: Position, own = true, fast = false): Battery | null {
   return { rear: d.rear, front: d.front, target: d.target, targets, kind: d.kind, wins: wins.map(key) };
 }
 
-export type Method = 'block' | 'screen' | 'capture rear' | 'capture front' | 'move target' | 'counter-check' | 'attack' | 'guard' | 'other';
+export type Method = 'block' | 'screen' | 'capture rear' | 'capture front' | 'move target' | 'counter-check' | 'attack front' | 'attack rear' | 'guard' | 'other';
 
 /**
  * How a defender move deals with a battery (one label, first match): take the rear or the front piece, move the
@@ -235,7 +237,8 @@ export function methodOf(p: Position, m: Move, b: Battery): Method {
   if (mid.includes(m.to) && m.to !== b.front) return b.kind === 'chariot' ? 'block' : 'screen';
   if (checkers(z).length) return 'counter-check';
   const reach = legalTargetsOf(z.board, m.to);
-  if (reach.includes(b.rear) || reach.includes(b.front)) return 'attack';
+  if (reach.includes(b.rear)) return 'attack rear';
+  if (reach.includes(b.front)) return 'attack front';
   const defends = (board: Position['board'], from: number) => {
     const t = board.slice();
     t[b.target] = { color: opposite(p.turn), type: 'soldier' };

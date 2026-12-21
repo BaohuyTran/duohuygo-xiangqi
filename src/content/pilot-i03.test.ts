@@ -55,7 +55,7 @@ describe('unit i03 (S3.5.c)', () => {
     ]);
     expect(practice.filter((e) => e.side === 'black').length * 3).toBeGreaterThanOrEqual(practice.length);
     expect(practice.filter((e) => e.side === 'red').length * 3).toBeGreaterThanOrEqual(practice.length);
-    expect(own.every((e) => e.status === 'verified' && e.version === 1)).toBe(true);
+    expect(own.every((e) => e.status === 'reviewed' && e.version === 1)).toBe(true);
     // Move items at G1 / G0 / TR carry the four feedback parts, and the tempting move is a legal move the item rejects.
     for (const e of lessonItems.filter(
       (x) => ['combination', 'decision'].includes(x.type) && ['G1', 'G0', 'TR'].includes(x.assist ?? 'TR'),
@@ -76,7 +76,7 @@ describe('i03 check pool (03 §4.1–§4.3)', () => {
   it('16 items: objectives 5 · 5 · 6, all G0, neutral prompts, no hints or highlights, tactic items, both colours, six critical defence items', () => {
     expect(pool).toHaveLength(16);
     expect(poolFiles['i03-check']).toMatchObject({ id: 'i03-check', kind: 'check', unit: 'i03', primaryStrand: 'TC' });
-    expect(pool.every((i) => i.status === 'verified')).toBe(true);
+    expect(pool.every((i) => i.status === 'reviewed')).toBe(true);
     expect(['i03l1', 'i03l2', 'i03l3'].map((l) => pool.filter((i) => i.objective === l).length)).toEqual([5, 5, 6]);
     expect(pool.every((i) => i.unit === 'i03' && i.assist === 'G0' && i.version === 1)).toBe(true);
     for (const i of pool as (AssessmentItem & { hints?: unknown; highlight?: unknown; prompt?: string; explanation?: string })[]) {
@@ -336,8 +336,12 @@ for (const e of own)
           expect(d.kind).toBe(kinds[id]);
           expect(p.board[m.to]).toBeNull();
           expect(checkers(q).length).toBeLessThan(2);
-          if (id === 'i03l1-07')
-            expect(legalTargetsOf(q.board, m.to).some((t) => q.board[t]?.type === 'cannon' && q.board[t]?.color === q.turn)).toBe(true);
+          if (id === 'i03l1-07') {
+            // the explanation names a piece the moved Horse attacks besides the target (it speaks of the enemy Horse)
+            const named = legalTargetsOf(q.board, m.to).filter((t) => t !== d.target && q.board[t]?.color === q.turn);
+            expect(named.some((t) => q.board[t]?.type === 'horse')).toBe(true);
+            expect(texts[e.explanation!].en).toContain('attacks the opposing Horse');
+          }
           expect(legalTargetsOf(q.board, m.to).some((t) => t !== d.target && q.board[t]?.color === q.turn)).toBe(true);
           const board = p.board.slice();
           board[d.rear] = null;
@@ -399,7 +403,8 @@ for (const id of contrasts)
         expect(p.board[wm.from]?.type).toBe('horse');
         expect(discoveries(p, o.move!).some((d) => d.kind === 'chariot')).toBe(true);
         expect(discoveries(p, o.move!).some((d) => d.kind === 'cannon-in')).toBe(false);
-        expect(checkers(after(p, o.move!)).length).toBe(g < 0 ? 1 : 0);
+        // the `.loss` text says the Horse gives check; the `.none` text says nothing about check (it may or may not)
+        if (g < 0) expect(checkers(after(p, o.move!)).length).toBe(1);
       }
     },
     240000,
@@ -463,7 +468,9 @@ for (const e of own)
         .filter((s) => p.board[s]);
       expect(between.every((s) => p.board[s]?.color === p.turn)).toBe(true);
       const expected = d.kind === 'cannon-out' ? 'i03.fb.out.error' : 'i03.fb.disc.error';
-      expect(e.feedback?.commonError).toBe(expected);
+      // the common-error text is shown only at G1 / G0 (a G2 item carries no feedback block)
+      if (e.assist !== 'G2') expect(e.feedback?.commonError).toBe(expected);
+      else expect(e.feedback).toBeUndefined();
       // 'i03.fb.disc.error' speaks of one own piece in the way (Chariot) or one missing as a screen (Cannon stepping in)
       if (expected === 'i03.fb.disc.error') expect(between.length).toBe(d.kind === 'chariot' ? 1 : 0);
       else expect(between).toHaveLength(2);

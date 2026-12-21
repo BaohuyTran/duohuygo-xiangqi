@@ -52,7 +52,7 @@ export function defset(p: Position, full: boolean, fast = false) {
     g6: searchMove(p, m, { depth: 6, maxNodes: 4e8 }).score - materialBalance(p.board, p.turn),
   }));
   const guardPass = full ? moves.filter((m) => guardOf(p, m)).length : undefined;
-  if (rows.some((r) => r.method === 'other')) return;
+  if (rows.some((r) => r.method === 'other' || r.method === 'attack rear')) return;
   return { b, legal: moves.length, guardPass, dubious, accepted: rows };
 }
 

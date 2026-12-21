@@ -360,7 +360,7 @@ in `src/content/lessons` and the matching `src/content/assessment/i01-check.json
 | --- | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | --- |
 | i01 | reviewed (S3.5.a) | 3 | 3 | 16 | 2 | 4 | 0 | 0 | 0 | 9 | 0 | 1 | 10 (63 %) | 16 (100 %) | 6 | 6 | 3 | 1 (task `i01-g1`) | PA 11, OD 5 |
 | i02 | reviewed (S3.5.b) | 3 | 4 | 21 | 2 | 5 | 0 | 0 | 10 | 4 | 0 | 0 | 11 (52 %) | 0 (0 %) | 7 | 9 | 4 | 1 (`i02l3-07`) | TC 15, DE 6 |
-| i03 | verified (S3.5.c) | 3 | 6 | 22 | 1 | 4 | 0 | 0 | 11 | 6 | 0 | 0 | 11 (50 %) | 0 (0 %) | 7 | 9 | 5 | 1 (`i03l3-08`) | TC 12, DE 10 |
+| i03 | reviewed (S3.5.c) | 3 | 6 | 22 | 1 | 4 | 0 | 0 | 11 | 6 | 0 | 0 | 11 (50 %) | 0 (0 %) | 7 | 9 | 5 | 1 (`i03l3-08`) | TC 12, DE 10 |
 
 ### Per lesson
 
@@ -439,24 +439,54 @@ POS moves the unreachable Soldier on f3 in `#4` one point to e3. The solution st
 the Cannon. The only answer e8-d7 both blocks the Chariot and supplies a second screen. Then d5-d7 mates. Card `i03l2-03`
 shows a different legal block before this exercise. Neither check-pool answer choices nor decisions rely on this exception.
 
-**Sources.** `src/content/i03-patterns.ts` builds sparse positions from `<seed>:<profile>[:def][:swap]`. `def` passes the turn
-to the defender and `swap` flips ranks and exchanges colours. `scripts/generate-i03.ts` searches bounded ranges. The one transfer position,
-`i03l3-08`, uses `i03-selfplay` seed 80023, a branch of opening seed 1020. The test replays 27 plies from the start, leaving 26 pieces
-and Black to play. The only winning threat is c6-e6. Black can meet it by counter-checking with a8-f8.
+**Sources.** `src/content/i03-patterns.ts` builds sparse positions from `<seed>:<profile>[:def][:swap]` (batteries: `<n>:bat:<ch|ci|co>[+][:swap]`, the defender to move).
+`def` passes the turn to the defender and `swap` flips ranks and exchanges colours. `scripts/generate-i03.ts` searches bounded ranges (`defset` in `scripts/i03-defset.ts` computes the
+complete accepted set of a battery). The one transfer position, `i03l3-08`, is position 67 of the `i03-selfplay` game of seed 2600007 (Black to move, 29 pieces); `pilot-i03-defence.test.ts` replays it from the start. Red threatens to move the Cannon c7 (c7-a7 takes a Horse) and so open the Chariot b7 onto the Horse i7; Black defuses it by the block R4-2 (d5-d7).
 
 **Proofs in `pilot-i03.test.ts`.** Each combination has a unique first move. The mate tests exclude a shorter win and check every
 reply. A quiet material discovery makes two threats, needs the rear piece, wins at least two points at 4, 6 and 8 plies and leaves
 a winning capture against every best defence. The contrast choices compare every legal move at six plies. The tests verify the
 named tempting moves and best replies in both languages, both checks and all legal General moves, including the failed captures and blocks.
 
-In each of the 13 battery defences, passing allows only discoveries by the same two pieces to win at four plies. The defender has
-no two-point win at two or four plies. The unique parry passes the guard at h = 3, holds at 4 and 6 plies and leaves no one-point
-reply within 4 plies. The pilot also checks stability at 8 plies. No better guard-passing move is rejected. Each decision uses
-`alternatives: false`. An error fails the guard or loses at least one point at six plies. The six marginal trades in `i03l3-07`
-are authored dubious. Ten defences are quiet (nine move the target and one attacks the rear piece). Three give counter-check.
+In each of the 13 battery defences (`i03l3-02` to `-08`, `i03-c11` to `-16`), passing allows only discoveries by the same two pieces to win at four plies. The defender has
+no two-point win at two or four plies. The accepted set is COMPLETE: every move that passes the guard at h = 3, holds at 4, 6 and 8 plies and leaves no one-point reply within
+4 plies (a choice item has one right option and wrong options that fail the guard and lose at least two points at four plies). With several accepted moves, the amended selectivity rule applies: the accepted
+moves are at most 1/3 of the LEGAL moves (the a07 precedent); one accepted move needs `alternatives: false`. An error fails the guard or loses at least one point at six plies; every other
+guard-passing move is authored `dubious` with `i03.r.trade` (a small trade, never better than an accepted move by one point). Each accepted row carries the reason of its method.
+
+**The 13 defences by method** (`methodOf` in `i03-patterns.ts`; legal / guard-passing move counts; gains of the accepted moves at 4, 6 and 8 plies):
+
+| Item | Side | Seed | Battery (rear / front / target) | Legal | Guard | Accepted moves (method) |
+| --- | --- | --- | --- | ---: | ---: | --- |
+| i03l3-02 (G2 choice) | Red | `8000398:bat:ch:swap` | Chariot: Chariot / Horse / General | 33 | 3 | C5=6 (block) |
+| i03l3-03 (G2 choice) | Black | `589:bat:co` | Cannon steps out: Cannon / Horse / General | 37 | 2 | C4=6 (add a screen) |
+| i03l3-04 (G1) | Black | `3000643:bat:ci` | Cannon steps out: Cannon / Cannon / Chariot | 28 | 2 | +C=5 (counter-check), -C+2 (take the front piece) |
+| i03l3-05 (G1) | Red | `6000060:bat:ch:swap` | Chariot: Chariot / Horse / General | 35 | 4 | R9+9, R9=5 (counter-checks), C4=6 (attack the front piece), H4+6 (block) |
+| i03l3-06 (G1) | Black | `7000009:bat:ch` | Chariot: Chariot / Horse / General | 28 | 7 | K5=4 (move the target), C6=5 (block) |
+| i03l3-07 (G0) | Red | `6001203:bat:ch:swap` | Chariot: Chariot / Horse / General | 30 | 3 | K6=5 (move the target), R5=4 (counter-check), C5=6 (block) |
+| i03l3-08 (TR) | Black | `2600007` (self-play, 29 pieces) | Chariot: Chariot / Cannon / Horse | 47 | 4 | R4-2 (block) |
+| i03-c11 | Black | `2000539:bat:ch` | Chariot: Chariot / Horse / General | 27 | 5 | R2+7 (counter-check), R2=5, E3-5 (blocks), K5=4, K5=6 (move the target) |
+| i03-c12 | Red | `2000327:bat:co:swap` | Cannon steps out: Cannon / Chariot / Chariot | 61 | 2 | R2+2 (take the front piece), R1+6 (counter-check) |
+| i03-c13 | Black | `15000767:bat:co` | Cannon steps out: Cannon / Horse / General | 23 | 3 | R1=6 (counter-check), K4=5 (move the target), H5+4 (add a screen) |
+| i03-c14 (choice) | Red | `12003766:bat:ci:swap` | Cannon steps in: Cannon / Horse / Horse | 13 | 4 | H7+8 (move the target), 0 / 0 / 0 |
+| i03-c15 (choice) | Black | `10004157:bat:ci` | Cannon steps in: Cannon / Horse / Cannon | 21 | 4 | R6=8 (add a screen) |
+| i03-c16 (choice) | Red | `19:bat:ch:swap` | Chariot: Chariot / Horse / Horse | 27 | 12 | C8=6 (block) |
+
+The gains of the accepted moves at 4 / 6 / 8 plies are 0 / 0 / 0, except i03l3-03 0 / 0 / 1, i03l3-04 (+C=5 0.5 / 0.5 / 4.5, -C+2 0.5 / 4.5 / 5), i03l3-08 0 / 0.5 / 0.5 and i03-c12 (R2+2 0 / 13.5 / 13.5, R1+6 0 / 9.5 / 13.5); the numbers
+come from `search` (round 2 script run). Variety targets, all tested in `pilot-i03-defence.test.ts`: 7 items accept two or more moves (4 lesson, 3 pool), and every one of them mixes methods;
+block in 7 items, take the front piece in 2 (nobody can safely take a rear piece, so there is no text for it), add a screen in 3, move the target in 5, attack the front piece in 1, no item accepts only a General step, the three
+kinds (Chariot, Cannon steps out, Cannon steps in) occur in the lesson and the pool, no two items share rear, front, target, file and answer up to mirror and colour swap, and no item has one guard-passing move only.
+The card `i03l3-01` and the hint `i03.h.battery` name exactly the methods some lesson item accepts (move the target, block, add a screen, take the front piece, attack the front piece, give check; the card says "attack the front piece", never "attack the Chariot or Cannon", because every accepted attack hits the front piece and the moves that attack the rear piece are errors: `methodOf` calls them `attack rear` and no item accepts one, tested). The Cannon steps out / steps in
+kinds are named by what the Cannon's screens do; the sampler profile in a seed (`ch`, `ci`, `co`) is only a starting shape.
+
+**Win-material rule A7/D.** Every win-material combination and contrast of i03 (`i03l1-05` to `-07`, `-09`, `-10`, `i03-c02` to `-05`) must, after EVERY best reply, have an accepted second move after which the learner is
+at least two points up on the board compared with the start and still two points up after the opponent's best recapture (`netWinFailure`, checked by the generator and by `pilot-i03.test.ts`).
+
+**Single-discovery rule (round 3).** After a pass, every winning enemy move newly opens exactly ONE rear piece (`discoveries(...)` has length 1): the unit teaches one front piece and one rear piece. `battery()` (generator filter) and
+`pilot-i03-defence.test.ts` (all 13 items) enforce it. The first `i03-c14` was a double discovery (Cannon and Chariot opened by the same Horse) and was replaced by `12003766:bat:ci:swap`.
 
 **Addition to 02 i03.** `i03.m3` records the belief that a battery is harmless until the front piece moves. The learner sees the
-threat before it happens on `i03l3-01`. Missed Cannon lines use the more specific screen misconception `i03.m2`.
+threat before it happens on `i03l3-01`. Missed Cannon lines use the more specific screen misconception `i03.m2`. A Chariot battery never carries `i03.m2` and a Cannon battery never carries `i03.m3` (tested).
 
 ### Misconceptions
 
@@ -467,9 +497,9 @@ threat before it happens on `i03l3-01`. Missed Cannon lines use the more specifi
 | i02.m1 | Every fork wins (the forker may simply be captured; a fork can be stopped before it happens) | i02l3-01 | the fake forks of the contrast choices i02l1-09, i02-c04 / c05; the wrong options and tempting rows of the fork defence items i02l3-02–06, i02-c11–c15 (a move that leaves the fork standing); the pin defence decisions i02l3-08 and i02-c16 carry no tag (their rows are not about forks) |
 | i02.m2 | A pinned piece cannot capture at all (it cannot move) | i02l2-01 | the wrong options of i02l2-06 |
 | i02.m3 | A Cannon cannot pin | i02l2-02 | the wrong options of i02l2-05 |
-| i03.m1 | One capture or block answers any double check | i03l2-02 | wrong statements in i03l2-06 and i03-c07, rejected rows of i03l2-09 and i03-c09 |
-| i03.m2 | Only Chariots make discoveries | i03l1-02 | contrast distractors in i03l1-09 and i03-c04/c05, missed Cannon batteries in i03l3-03–05, 07–08 and i03-c12/c13/c16 |
-| i03.m3 | The battery is harmless until the front piece moves | i03l3-01 | missed Chariot batteries in i03l3-02/06 and i03-c11/c14/c15 |
+| i03.m1 | One capture or block answers any double check | i03l2-02 | wrong statements in i03l2-06 and i03-c07 (the rejected rows of the answer decisions i03l2-09 and i03-c09 are General steps that fail for other reasons and carry no tag, tested) |
+| i03.m2 | Only Chariots make discoveries | i03l1-02 | contrast distractors in i03l1-09 and i03-c04/c05; missed Cannon batteries in i03l3-03, i03l3-04, i03-c12, i03-c13, i03-c14 and i03-c15 |
+| i03.m3 | The battery is harmless until the front piece moves | i03l3-01 | missed Chariot batteries in i03l3-02, i03l3-05 to i03l3-08, i03-c11 and i03-c16 |
 
 ### Check pool
 
@@ -477,7 +507,7 @@ threat before it happens on `i03l3-01`. Missed Cannon lines use the more specifi
 | --- | --- | ---: | --- | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
 | i01-check | `reviewed` (2 pilot + 14 new) | 16 | 6 own + 2 interleaved Basic items (two attempts, a third waits for new items) | i01l1 5 · i01l2 5 · i01l3 6 | 1 | 4 | 0 | 0 | 11 | 0 | 6 | 16 | 5 |
 | i02-check | `reviewed` (16 new) | 16 | 6 own + 2 interleaved items of earlier units (two attempts, a third waits for new items) | i02l1 5 · i02l2 5 · i02l3 6 | 4 | 6 | 0 | 4 | 2 | 0 | 9 | 0 | 6 |
-| i03-check | `verified` (16 new) | 16 | 6 own + 2 earlier items per form, two attempts | i03l1 5 · i03l2 5 · i03l3 6 | 2 | 6 | 0 | 4 | 4 | 0 | 9 | 0 | 6 |
+| i03-check | `reviewed` (16 new) | 16 | 6 own + 2 earlier items per form, two attempts | i03l1 5 · i03l2 5 · i03l3 6 | 2 | 6 | 0 | 4 | 4 | 0 | 9 | 0 | 6 |
 
 `i03-check` uses 3 discoveries and 2 contrasts, 2 General selections, 1 statement choice, 1 escape decision and 1 double-check
 mate, then 3 decisions and 3 choices on batteries. All 6 battery items are critical. All 16 items use neutral G0 prompts and

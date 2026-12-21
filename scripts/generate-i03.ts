@@ -2,7 +2,9 @@
 // rook, in, out, piece, screen: win material (append :def for the defending side).
 // contrast: a Cannon screen alongside an unprofitable Chariot discovery.
 // mate, double: mate in two. answer, answer:decision, block: double-check replies.
-// game: random game. transfer: seeded branch from a game (80023 is the TR item).
+// game: random game. transfer: seeded branch from a game (2600007 is the game of the TR item i03l3-08).
+// bat:<ch|ci|co>[+][:swap]: battery defences (complete accepted set, `--full` adds the guard count).
+// defences [ids…]: report of the stored battery defences (legal / guard-passing counts, accepted moves with method and gains at 4, 6, 8 plies).
 // Append :swap to pattern profiles to reverse colours. One JSON line per match.
 
 import { syncSafety } from '../src/lessons/decision-table';
@@ -12,7 +14,11 @@ import { forcedWinMoves, hasForcedWin, makeMove, materialBalance, pseudoLegalTar
 import { sample, checkers, transfer } from '../src/content/i03-patterns';
 import { legalTargetsOf } from '../src/analysis/features';
 import { searchMove } from '../src/analysis/search';
-import { defset, upperBound } from './i03-defset';
+import { defset, guardOf, upperBound } from './i03-defset';
+import { readFileSync } from 'node:fs';
+import { parseFen } from '../src/engine';
+import { formatMove } from '../src/notation/format';
+import { battery, methodOf } from '../src/content/i03-patterns';
 
 function threat(p: Position) {
   if (isGeneralAttacked(p.board, p.turn)) return;
@@ -181,6 +187,31 @@ function parry(p: Position, wins?: string[]) {
   }
   const tempt = temptation(p, wins);
   if (tempt) return { move: m, tempt };
+}
+// Report of the 13 stored battery defences (or the ids given).
+function defencesReport(ids: string[]) {
+  const lesson = JSON.parse(readFileSync('src/content/lessons/i03-discovered-attacks.json', 'utf8'));
+  const check = JSON.parse(readFileSync('src/content/assessment/i03-check.json', 'utf8'));
+  const items = [...lesson.lessons[2].exercises.filter((e: any) => e.type !== 'learn'), ...check.items.filter((e: any) => e.critical)];
+  for (const e of items.filter((x: any) => !ids.length || ids.includes(x.id))) {
+    const p = parseFen(e.fen);
+    const b = battery(p)!;
+    const bal = materialBalance(p.board, p.turn);
+    const moves = legalMoves(p);
+    const accepted: string[] =
+      e.type === 'choice' ? [e.options.find((o: any) => o.correct).move] : e.table.filter((r: any) => ['target', 'sound'].includes(r.class)).map((r: any) => r.move);
+    const g = (m: Move, d: number) => searchMove(p, m, { depth: d, maxNodes: 4e8 }).score - bal;
+    const rows = accepted.map((k) => {
+      const m = moves.find((x) => key(x) === k)!;
+      return k + ' ' + formatMove(m, p, 'traditional', 'en') + ' ' + methodOf(p, m, b) + ' g4=' + gain(p, m) + ' g6=' + g(m, 6) + ' g8=' + g(m, 8);
+    });
+    const t = (s: number) => p.board[s]?.type;
+    console.log(JSON.stringify({ id: e.id, side: e.side, seed: e.source.seed, kind: b.kind, rear: t(b.rear), front: t(b.front), target: t(b.target), legal: moves.length, guard: moves.filter((m) => guardOf(p, m)).length, accepted: rows }));
+  }
+}
+if (process.argv[2] === 'defences') {
+  defencesReport(process.argv.slice(3));
+  process.exit(0);
 }
 const arg = (s: string) => Number(process.argv[process.argv.indexOf(s) + 1]);
 const start = arg('--from') || 0;

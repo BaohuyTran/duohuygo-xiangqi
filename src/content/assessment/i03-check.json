@@ -9,7 +9,7 @@
       "type": "combination",
       "id": "i03-c01",
       "version": 1,
-      "status": "verified",
+      "status": "reviewed",
       "source": {
         "kind": "generated",
         "generator": "i03-patterns",
@@ -57,7 +57,7 @@
       "type": "combination",
       "id": "i03-c02",
       "version": 1,
-      "status": "verified",
+      "status": "reviewed",
       "source": {
         "kind": "generated",
         "generator": "i03-patterns",
@@ -105,12 +105,12 @@
       "type": "combination",
       "id": "i03-c03",
       "version": 1,
-      "status": "verified",
+      "status": "reviewed",
       "source": {
         "kind": "generated",
         "generator": "i03-patterns",
         "generatorVersion": "1",
-        "seed": "78966:piece"
+        "seed": "20804:piece"
       },
       "side": "red",
       "strand": "TC",
@@ -118,7 +118,7 @@
       "critical": false,
       "assist": "G0",
       "misconceptions": [],
-      "fen": "3c1a3/4k4/bn1N5/6p2/9/1rB6/3R5/5A3/9/5K3 w - - 0 1",
+      "fen": "3r5/4k4/1r1N5/p8/6b2/N8/3R5/9/4AK3/c8 w - - 0 1",
       "unit": "i03",
       "objective": "i03l1",
       "prompt": "i02.n.mat.red",
@@ -130,8 +130,8 @@
           "to": "f6"
         },
         {
-          "from": "e8",
-          "to": "f8"
+          "from": "b7",
+          "to": "f7"
         },
         {
           "from": "d3",
@@ -144,7 +144,7 @@
         "keyReply": "i03.fb.disc.key",
         "commonError": "i03.fb.disc.error",
         "temptingAlternative": {
-          "move": "d7-e9",
+          "move": "e1-f2",
           "text": "i03-c03.tempt"
         }
       }
@@ -153,7 +153,7 @@
       "type": "choice",
       "id": "i03-c04",
       "version": 1,
-      "status": "verified",
+      "status": "reviewed",
       "source": {
         "kind": "generated",
         "generator": "i03-patterns",
@@ -199,7 +199,7 @@
       "type": "choice",
       "id": "i03-c05",
       "version": 1,
-      "status": "verified",
+      "status": "reviewed",
       "source": {
         "kind": "generated",
         "generator": "i03-patterns",
@@ -245,7 +245,7 @@
       "type": "select-squares",
       "id": "i03-c06",
       "version": 1,
-      "status": "verified",
+      "status": "reviewed",
       "source": {
         "kind": "generated",
         "generator": "i03-patterns",
@@ -269,7 +269,7 @@
       "type": "choice",
       "id": "i03-c07",
       "version": 1,
-      "status": "verified",
+      "status": "reviewed",
       "source": {
         "kind": "generated",
         "generator": "i03-patterns",
@@ -315,7 +315,7 @@
       "type": "select-squares",
       "id": "i03-c08",
       "version": 1,
-      "status": "verified",
+      "status": "reviewed",
       "source": {
         "kind": "generated",
         "generator": "i03-patterns",
@@ -339,7 +339,7 @@
       "type": "decision",
       "id": "i03-c09",
       "version": 1,
-      "status": "verified",
+      "status": "reviewed",
       "source": {
         "kind": "generated",
         "generator": "i03-patterns",
@@ -394,7 +394,7 @@
       "type": "combination",
       "id": "i03-c10",
       "version": 1,
-      "status": "verified",
+      "status": "reviewed",
       "source": {
         "kind": "generated",
         "generator": "i03-patterns",
@@ -442,7 +442,7 @@
       "type": "decision",
       "id": "i03-c11",
       "version": 1,
-      "status": "verified",
+      "status": "reviewed",
       "source": {
         "kind": "generated",
         "generator": "i03-patterns",
@@ -658,17 +658,13 @@
           "move": "c5-a7",
           "text": "i03-c11.tempt"
         }
-      },
-      "hints": {
-        "idea": "i03.h.battery",
-        "move": "c5-e7"
       }
     },
     {
       "type": "decision",
       "id": "i03-c12",
       "version": 1,
-      "status": "verified",
+      "status": "reviewed",
       "source": {
         "kind": "generated",
         "generator": "i03-patterns",
@@ -1125,17 +1121,13 @@
           "move": "g6-f6",
           "text": "i03-c12.tempt"
         }
-      },
-      "hints": {
-        "idea": "i03.h.battery",
-        "move": "h2-h4"
       }
     },
     {
       "type": "decision",
       "id": "i03-c13",
       "version": 1,
-      "status": "verified",
+      "status": "reviewed",
       "source": {
         "kind": "generated",
         "generator": "i03-patterns",
@@ -1325,22 +1317,18 @@
           "move": "a5-b3",
           "text": "i03-c13.tempt"
         }
-      },
-      "hints": {
-        "idea": "i03.h.battery",
-        "move": "e9-d7"
       }
     },
     {
       "type": "choice",
       "id": "i03-c14",
       "version": 1,
-      "status": "verified",
+      "status": "reviewed",
       "source": {
         "kind": "generated",
         "generator": "i03-patterns",
         "generatorVersion": "1",
-        "seed": "8000575:bat:ch:swap"
+        "seed": "12003766:bat:ci:swap"
       },
       "side": "red",
       "strand": "DE",
@@ -1350,27 +1338,27 @@
       "misconceptions": [
         "i03.m2"
       ],
-      "fen": "9/4r4/b2ank3/3c5/9/1R7/2C6/3A5/9/4K4 w - - 0 1",
+      "fen": "9/2c2k3/3a5/9/3NP4/9/9/n8/9/2NAK4 w - - 0 1",
       "unit": "i03",
       "objective": "i03l3",
       "prompt": "i02.n.defc.red",
       "options": [
         {
           "id": "a",
-          "move": "c3-c7",
+          "move": "c0-b2",
           "correct": true,
           "feedback": "i03-c14.ok"
         },
         {
           "id": "b",
-          "move": "b4-d4",
+          "move": "d5-b4",
           "correct": false,
           "feedback": "i02.r.fails",
           "misconception": "i03.m2"
         },
         {
           "id": "c",
-          "move": "e0-e1",
+          "move": "e5-e6",
           "correct": false,
           "feedback": "i02.r.fails",
           "misconception": "i03.m2"
@@ -1381,7 +1369,7 @@
       "type": "choice",
       "id": "i03-c15",
       "version": 1,
-      "status": "verified",
+      "status": "reviewed",
       "source": {
         "kind": "generated",
         "generator": "i03-patterns",
@@ -1427,12 +1415,12 @@
       "type": "choice",
       "id": "i03-c16",
       "version": 1,
-      "status": "verified",
+      "status": "reviewed",
       "source": {
         "kind": "generated",
         "generator": "i03-patterns",
         "generatorVersion": "1",
-        "seed": "35000286:bat:ch:swap"
+        "seed": "19:bat:ch:swap"
       },
       "side": "red",
       "strand": "DE",
@@ -1442,27 +1430,27 @@
       "misconceptions": [
         "i03.m3"
       ],
-      "fen": "9/3r5/b4k3/4R1N2/3n5/1C4B2/9/9/3KA4/9 w - - 0 1",
+      "fen": "3rk4/4a4/3n5/1C7/9/9/9/3N5/9/3K5 w - - 0 1",
       "unit": "i03",
       "objective": "i03l3",
       "prompt": "i02.n.defc.red",
       "options": [
         {
           "id": "a",
-          "move": "b4-d4",
+          "move": "b6-d6",
           "correct": true,
           "feedback": "i03-c16.ok"
         },
         {
           "id": "b",
-          "move": "d1-d2",
+          "move": "d0-e0",
           "correct": false,
           "feedback": "i02.r.fails",
           "misconception": "i03.m3"
         },
         {
           "id": "c",
-          "move": "g6-h8",
+          "move": "d2-e4",
           "correct": false,
           "feedback": "i02.r.fails",
           "misconception": "i03.m3"

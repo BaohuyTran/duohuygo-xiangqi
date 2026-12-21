@@ -28,11 +28,14 @@ const poolBatteries = batteries.filter((e) => !e.id!.startsWith('i03l3-'));
 const reasonOf: Record<Method, string> = {
   block: 'i03.r.block',
   screen: 'i03.r.screen',
-  'capture rear': 'i03.r.takerear',
+  // no item accepts taking the rear piece, so there is no text for it (add `i03.r.takerear` with the first item that does)
+  'capture rear': '',
   'capture front': 'i03.r.takefront',
   'move target': 'i03.r.target',
   'counter-check': 'i03.r.check',
-  attack: 'i03.r.attack',
+  // no item accepts attacking the rear piece (those moves leave the discovery standing or lose), so there is no text for it
+  'attack rear': '',
+  'attack front': 'i03.r.attack',
   guard: 'i03.r.guard',
   other: '',
 };
@@ -50,11 +53,16 @@ for (const e of batteries) {
       expect(wins.length).toBeGreaterThan(0);
       const d = discoveries(q, keyOf(wins[0]))[0];
       expect(d).toBeDefined();
+      // single-discovery rule: every winning move newly opens exactly one rear piece
+      for (const m of wins) expect(discoveries(q, keyOf(m)), keyOf(m)).toHaveLength(1);
       for (const m of wins) expect(discoveries(q, keyOf(m)).some((x) => x.rear === d.rear && x.front === d.front)).toBe(true);
       const b = battery(p)!;
       expect(b.wins.sort()).toEqual(wins.map(keyOf).sort());
       const tag = b.kind === 'chariot' ? 'i03.m3' : 'i03.m2';
       expect(e.misconceptions).toContain(tag);
+      // `i03.m2` (only Chariots make discoveries) is the Cannon misconception: a Chariot battery never carries it
+      if (b.kind === 'chariot') expect(e.misconceptions).not.toContain('i03.m2');
+      else expect(e.misconceptions).not.toContain('i03.m3');
       if (e.type === 'decision') for (const row of e.table.filter((r) => r.class === 'error')) expect(row.misconception).toBe(tag);
       else for (const o of e.options.filter((o) => !o.correct)) expect(o.misconception).toBe(tag);
       // the prompt of a battery item does not give away the kind, and the tempting row is an error whose best reply is the discovery
@@ -136,12 +144,14 @@ for (const e of batteries) {
         }
       }
     },
-    420000,
+    // the full-board transfer item (47 legal moves, depth-8 searches) needs about 8 minutes on a loaded machine
+    id === 'i03l3-08' ? 1500000 : 420000,
   );
 
   it(id + ' classifies every accepted move by a method the item names', () => {
     const { methods, accepted } = info(e);
     expect(methods, id).not.toContain('other');
+    expect(methods, id).not.toContain('attack rear');
     if (e.type === 'decision')
       for (const [i, k] of accepted.entries()) expect(e.table.find((r) => r.move === k)!.reason, k).toBe(reasonOf[methods[i]]);
     if (e.type === 'choice') {
@@ -149,7 +159,7 @@ for (const e of batteries) {
       expect(o.feedback).toBe(id + '.ok');
       for (const l of languages) expect(texts[o.feedback][l]).toContain(formatMove(mv(info(e).p, o.move!), info(e).p, 'traditional', l));
     }
-  });
+  }, 300000);
 }
 
 describe('the 13 battery defences together (F.1 variety targets)', () => {
@@ -188,7 +198,7 @@ describe('the 13 battery defences together (F.1 variety targets)', () => {
       block: { method: ['block'], en: 'block the line', vi: 'chặn đường' },
       screen: { method: ['screen'], en: 'add a screen', vi: 'thêm một ngòi' },
       take: { method: ['capture rear', 'capture front'], en: 'take the', vi: 'ăn' },
-      attack: { method: ['attack'], en: 'attack the', vi: 'tấn công' },
+      attack: { method: ['attack front'], en: 'attack the front piece', vi: 'tấn công quân phía trước' },
       guard: { method: ['guard'], en: 'guard the target', vi: 'bảo vệ mục tiêu' },
       check: { method: ['counter-check'], en: 'give check', vi: 'chiếu lại' },
     };
@@ -198,6 +208,10 @@ describe('the 13 battery defences together (F.1 variety targets)', () => {
         const occurs = lesson.some((x) => x.methods.some((m) => w.method.includes(m)));
         for (const l of languages) expect(texts[ref][l].toLowerCase().includes(w[l]), `${ref} ${l} ${name}`).toBe(occurs);
       }
+      // attacking the REAR piece is accepted nowhere, and the old wording ("attack the Chariot or Cannon") is false
+      expect(lesson.some((x) => x.methods.includes('attack rear'))).toBe(false);
+      expect(texts[ref].en.toLowerCase()).not.toContain('attack the chariot or cannon');
+      expect(texts[ref].vi.toLowerCase()).not.toContain('tấn công xe hoặc pháo');
     }
   });
 

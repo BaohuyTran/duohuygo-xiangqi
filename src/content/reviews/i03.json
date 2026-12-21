@@ -1,0 +1,1321 @@
+{
+  "unit": "i03",
+  "records": [
+    {
+      "id": "i03l1-01",
+      "version": 1,
+      "contentHash": "1bd4e9a1275211863ec30b86c2033e88caa1347b17da34e3218636fcfdf9be7f",
+      "author": "implementer-S3.5.c",
+      "checks": [
+        {
+          "name": "content validator + pool validator + release test + pilot-i03",
+          "tool": "npx vitest run src/content",
+          "result": "pass",
+          "at": "2026-12-21"
+        }
+      ],
+      "reviews": [
+        {
+          "role": "content-reviewer",
+          "by": "content-reviewer-S3.5.c",
+          "at": "2026-12-21",
+          "verdict": "approve",
+          "scope": [
+            "chess",
+            "en",
+            "vi"
+          ],
+          "notes": "Attempt 1 (2026-12-20) changes requested: the 13 battery defences each accepted one move and mostly the General stepping aside; i03l1-09 prompt had no horizon; i03l1-07 common-error text did not fit; wrong i03.m1 tags on i03l2-09 / i03-c09; i03l1-09, i03l1-10 and i03-c05 did not win in two moves. Attempt 2 (2026-12-21): defences rebuilt with complete accepted sets and varied methods, net-win rule A7/D, texts rewritten; changes requested: card and hint advised attacking the rear piece; i03-c14 was a double discovery. Attempt 3 (2026-12-21): attack-the-front-piece wording, single-discovery rule, new i03-c14; approve."
+        }
+      ]
+    },
+    {
+      "id": "i03l1-02",
+      "version": 1,
+      "contentHash": "d05c9cf08f558f11cf5148bfa37d7d3661a43051c957a9cef4cf004eeeed0cca",
+      "author": "implementer-S3.5.c",
+      "checks": [
+        {
+          "name": "content validator + pool validator + release test + pilot-i03",
+          "tool": "npx vitest run src/content",
+          "result": "pass",
+          "at": "2026-12-21"
+        }
+      ],
+      "reviews": [
+        {
+          "role": "content-reviewer",
+          "by": "content-reviewer-S3.5.c",
+          "at": "2026-12-21",
+          "verdict": "approve",
+          "scope": [
+            "chess",
+            "en",
+            "vi"
+          ],
+          "notes": "Attempt 1 (2026-12-20) changes requested: the 13 battery defences each accepted one move and mostly the General stepping aside; i03l1-09 prompt had no horizon; i03l1-07 common-error text did not fit; wrong i03.m1 tags on i03l2-09 / i03-c09; i03l1-09, i03l1-10 and i03-c05 did not win in two moves. Attempt 2 (2026-12-21): defences rebuilt with complete accepted sets and varied methods, net-win rule A7/D, texts rewritten; changes requested: card and hint advised attacking the rear piece; i03-c14 was a double discovery. Attempt 3 (2026-12-21): attack-the-front-piece wording, single-discovery rule, new i03-c14; approve."
+        }
+      ]
+    },
+    {
+      "id": "i03l1-03",
+      "version": 1,
+      "contentHash": "c75c0c520bc18c42a1df57b88ab45b52d3e793abc517750679deafc648362399",
+      "author": "implementer-S3.5.c",
+      "checks": [
+        {
+          "name": "content validator + pool validator + release test + pilot-i03",
+          "tool": "npx vitest run src/content",
+          "result": "pass",
+          "at": "2026-12-21"
+        }
+      ],
+      "reviews": [
+        {
+          "role": "content-reviewer",
+          "by": "content-reviewer-S3.5.c",
+          "at": "2026-12-21",
+          "verdict": "approve",
+          "scope": [
+            "chess",
+            "en",
+            "vi"
+          ],
+          "notes": "Attempt 1 (2026-12-20) changes requested: the 13 battery defences each accepted one move and mostly the General stepping aside; i03l1-09 prompt had no horizon; i03l1-07 common-error text did not fit; wrong i03.m1 tags on i03l2-09 / i03-c09; i03l1-09, i03l1-10 and i03-c05 did not win in two moves. Attempt 2 (2026-12-21): defences rebuilt with complete accepted sets and varied methods, net-win rule A7/D, texts rewritten; changes requested: card and hint advised attacking the rear piece; i03-c14 was a double discovery. Attempt 3 (2026-12-21): attack-the-front-piece wording, single-discovery rule, new i03-c14; approve."
+        }
+      ]
+    },
+    {
+      "id": "i03l1-04",
+      "version": 1,
+      "contentHash": "082667d6ee9e0a164d124cb6bcd6c2b855845de6349631381c65542547c2776a",
+      "author": "implementer-S3.5.c",
+      "checks": [
+        {
+          "name": "content validator + pool validator + release test + pilot-i03",
+          "tool": "npx vitest run src/content",
+          "result": "pass",
+          "at": "2026-12-21"
+        }
+      ],
+      "reviews": [
+        {
+          "role": "content-reviewer",
+          "by": "content-reviewer-S3.5.c",
+          "at": "2026-12-21",
+          "verdict": "approve",
+          "scope": [
+            "chess",
+            "en",
+            "vi"
+          ],
+          "notes": "Attempt 1 (2026-12-20) changes requested: the 13 battery defences each accepted one move and mostly the General stepping aside; i03l1-09 prompt had no horizon; i03l1-07 common-error text did not fit; wrong i03.m1 tags on i03l2-09 / i03-c09; i03l1-09, i03l1-10 and i03-c05 did not win in two moves. Attempt 2 (2026-12-21): defences rebuilt with complete accepted sets and varied methods, net-win rule A7/D, texts rewritten; changes requested: card and hint advised attacking the rear piece; i03-c14 was a double discovery. Attempt 3 (2026-12-21): attack-the-front-piece wording, single-discovery rule, new i03-c14; approve."
+        }
+      ]
+    },
+    {
+      "id": "i03l1-05",
+      "version": 1,
+      "contentHash": "f419c4970b63ae3867bf16a63199f9dd8f88ae76f2b4960e4b7e19a19e62f3c7",
+      "author": "implementer-S3.5.c",
+      "checks": [
+        {
+          "name": "content validator + pool validator + release test + pilot-i03",
+          "tool": "npx vitest run src/content",
+          "result": "pass",
+          "at": "2026-12-21"
+        }
+      ],
+      "reviews": [
+        {
+          "role": "content-reviewer",
+          "by": "content-reviewer-S3.5.c",
+          "at": "2026-12-21",
+          "verdict": "approve",
+          "scope": [
+            "chess",
+            "en",
+            "vi"
+          ],
+          "notes": "Attempt 1 (2026-12-20) changes requested: the 13 battery defences each accepted one move and mostly the General stepping aside; i03l1-09 prompt had no horizon; i03l1-07 common-error text did not fit; wrong i03.m1 tags on i03l2-09 / i03-c09; i03l1-09, i03l1-10 and i03-c05 did not win in two moves. Attempt 2 (2026-12-21): defences rebuilt with complete accepted sets and varied methods, net-win rule A7/D, texts rewritten; changes requested: card and hint advised attacking the rear piece; i03-c14 was a double discovery. Attempt 3 (2026-12-21): attack-the-front-piece wording, single-discovery rule, new i03-c14; approve."
+        }
+      ]
+    },
+    {
+      "id": "i03l1-06",
+      "version": 1,
+      "contentHash": "13b30f3c876d8dfa20fc2cbc53394abb413d76c8fc5f7dfbc53007fc744d73c5",
+      "author": "implementer-S3.5.c",
+      "checks": [
+        {
+          "name": "content validator + pool validator + release test + pilot-i03",
+          "tool": "npx vitest run src/content",
+          "result": "pass",
+          "at": "2026-12-21"
+        }
+      ],
+      "reviews": [
+        {
+          "role": "content-reviewer",
+          "by": "content-reviewer-S3.5.c",
+          "at": "2026-12-21",
+          "verdict": "approve",
+          "scope": [
+            "chess",
+            "en",
+            "vi"
+          ],
+          "notes": "Attempt 1 (2026-12-20) changes requested: the 13 battery defences each accepted one move and mostly the General stepping aside; i03l1-09 prompt had no horizon; i03l1-07 common-error text did not fit; wrong i03.m1 tags on i03l2-09 / i03-c09; i03l1-09, i03l1-10 and i03-c05 did not win in two moves. Attempt 2 (2026-12-21): defences rebuilt with complete accepted sets and varied methods, net-win rule A7/D, texts rewritten; changes requested: card and hint advised attacking the rear piece; i03-c14 was a double discovery. Attempt 3 (2026-12-21): attack-the-front-piece wording, single-discovery rule, new i03-c14; approve."
+        }
+      ]
+    },
+    {
+      "id": "i03l1-07",
+      "version": 1,
+      "contentHash": "9b491c8c4c83457ec238131822d7d7d570c9ef3339009ab656095013be1cf321",
+      "author": "implementer-S3.5.c",
+      "checks": [
+        {
+          "name": "content validator + pool validator + release test + pilot-i03",
+          "tool": "npx vitest run src/content",
+          "result": "pass",
+          "at": "2026-12-21"
+        }
+      ],
+      "reviews": [
+        {
+          "role": "content-reviewer",
+          "by": "content-reviewer-S3.5.c",
+          "at": "2026-12-21",
+          "verdict": "approve",
+          "scope": [
+            "chess",
+            "en",
+            "vi"
+          ],
+          "notes": "Attempt 1 (2026-12-20) changes requested: the 13 battery defences each accepted one move and mostly the General stepping aside; i03l1-09 prompt had no horizon; i03l1-07 common-error text did not fit; wrong i03.m1 tags on i03l2-09 / i03-c09; i03l1-09, i03l1-10 and i03-c05 did not win in two moves. Attempt 2 (2026-12-21): defences rebuilt with complete accepted sets and varied methods, net-win rule A7/D, texts rewritten; changes requested: card and hint advised attacking the rear piece; i03-c14 was a double discovery. Attempt 3 (2026-12-21): attack-the-front-piece wording, single-discovery rule, new i03-c14; approve."
+        }
+      ]
+    },
+    {
+      "id": "i03l1-08",
+      "version": 1,
+      "contentHash": "057d020eac4c4d91b510e99d876fd15f806ed1acd465a2d450edfbe65f51d2a8",
+      "author": "implementer-S3.5.c",
+      "checks": [
+        {
+          "name": "content validator + pool validator + release test + pilot-i03",
+          "tool": "npx vitest run src/content",
+          "result": "pass",
+          "at": "2026-12-21"
+        }
+      ],
+      "reviews": [
+        {
+          "role": "content-reviewer",
+          "by": "content-reviewer-S3.5.c",
+          "at": "2026-12-21",
+          "verdict": "approve",
+          "scope": [
+            "chess",
+            "en",
+            "vi"
+          ],
+          "notes": "Attempt 1 (2026-12-20) changes requested: the 13 battery defences each accepted one move and mostly the General stepping aside; i03l1-09 prompt had no horizon; i03l1-07 common-error text did not fit; wrong i03.m1 tags on i03l2-09 / i03-c09; i03l1-09, i03l1-10 and i03-c05 did not win in two moves. Attempt 2 (2026-12-21): defences rebuilt with complete accepted sets and varied methods, net-win rule A7/D, texts rewritten; changes requested: card and hint advised attacking the rear piece; i03-c14 was a double discovery. Attempt 3 (2026-12-21): attack-the-front-piece wording, single-discovery rule, new i03-c14; approve."
+        }
+      ]
+    },
+    {
+      "id": "i03l1-09",
+      "version": 1,
+      "contentHash": "c0e99687588d80b2f2c981c596983d311292173417c65810b7df68499cf2ea78",
+      "author": "implementer-S3.5.c",
+      "checks": [
+        {
+          "name": "content validator + pool validator + release test + pilot-i03",
+          "tool": "npx vitest run src/content",
+          "result": "pass",
+          "at": "2026-12-21"
+        }
+      ],
+      "reviews": [
+        {
+          "role": "content-reviewer",
+          "by": "content-reviewer-S3.5.c",
+          "at": "2026-12-21",
+          "verdict": "approve",
+          "scope": [
+            "chess",
+            "en",
+            "vi"
+          ],
+          "notes": "Attempt 1 (2026-12-20) changes requested: the 13 battery defences each accepted one move and mostly the General stepping aside; i03l1-09 prompt had no horizon; i03l1-07 common-error text did not fit; wrong i03.m1 tags on i03l2-09 / i03-c09; i03l1-09, i03l1-10 and i03-c05 did not win in two moves. Attempt 2 (2026-12-21): defences rebuilt with complete accepted sets and varied methods, net-win rule A7/D, texts rewritten; changes requested: card and hint advised attacking the rear piece; i03-c14 was a double discovery. Attempt 3 (2026-12-21): attack-the-front-piece wording, single-discovery rule, new i03-c14; approve."
+        }
+      ]
+    },
+    {
+      "id": "i03l1-10",
+      "version": 1,
+      "contentHash": "3327875fadc38b215b47cbd3543d1357964fdc8db69d9e0713cfaf3d5809be0a",
+      "author": "implementer-S3.5.c",
+      "checks": [
+        {
+          "name": "content validator + pool validator + release test + pilot-i03",
+          "tool": "npx vitest run src/content",
+          "result": "pass",
+          "at": "2026-12-21"
+        }
+      ],
+      "reviews": [
+        {
+          "role": "content-reviewer",
+          "by": "content-reviewer-S3.5.c",
+          "at": "2026-12-21",
+          "verdict": "approve",
+          "scope": [
+            "chess",
+            "en",
+            "vi"
+          ],
+          "notes": "Attempt 1 (2026-12-20) changes requested: the 13 battery defences each accepted one move and mostly the General stepping aside; i03l1-09 prompt had no horizon; i03l1-07 common-error text did not fit; wrong i03.m1 tags on i03l2-09 / i03-c09; i03l1-09, i03l1-10 and i03-c05 did not win in two moves. Attempt 2 (2026-12-21): defences rebuilt with complete accepted sets and varied methods, net-win rule A7/D, texts rewritten; changes requested: card and hint advised attacking the rear piece; i03-c14 was a double discovery. Attempt 3 (2026-12-21): attack-the-front-piece wording, single-discovery rule, new i03-c14; approve."
+        }
+      ]
+    },
+    {
+      "id": "i03l2-01",
+      "version": 1,
+      "contentHash": "a861ea1bbad1e08be9ab6e399a50a99e9a87b5580b85ccaa19bb844a67ed747f",
+      "author": "implementer-S3.5.c",
+      "checks": [
+        {
+          "name": "content validator + pool validator + release test + pilot-i03",
+          "tool": "npx vitest run src/content",
+          "result": "pass",
+          "at": "2026-12-21"
+        }
+      ],
+      "reviews": [
+        {
+          "role": "content-reviewer",
+          "by": "content-reviewer-S3.5.c",
+          "at": "2026-12-21",
+          "verdict": "approve",
+          "scope": [
+            "chess",
+            "en",
+            "vi"
+          ],
+          "notes": "Attempt 1 (2026-12-20) changes requested: the 13 battery defences each accepted one move and mostly the General stepping aside; i03l1-09 prompt had no horizon; i03l1-07 common-error text did not fit; wrong i03.m1 tags on i03l2-09 / i03-c09; i03l1-09, i03l1-10 and i03-c05 did not win in two moves. Attempt 2 (2026-12-21): defences rebuilt with complete accepted sets and varied methods, net-win rule A7/D, texts rewritten; changes requested: card and hint advised attacking the rear piece; i03-c14 was a double discovery. Attempt 3 (2026-12-21): attack-the-front-piece wording, single-discovery rule, new i03-c14; approve."
+        }
+      ]
+    },
+    {
+      "id": "i03l2-02",
+      "version": 1,
+      "contentHash": "fe5b0baad8231c4d5012816b71e5de71eea0b2aef15801178d2deb2397419913",
+      "author": "implementer-S3.5.c",
+      "checks": [
+        {
+          "name": "content validator + pool validator + release test + pilot-i03",
+          "tool": "npx vitest run src/content",
+          "result": "pass",
+          "at": "2026-12-21"
+        }
+      ],
+      "reviews": [
+        {
+          "role": "content-reviewer",
+          "by": "content-reviewer-S3.5.c",
+          "at": "2026-12-21",
+          "verdict": "approve",
+          "scope": [
+            "chess",
+            "en",
+            "vi"
+          ],
+          "notes": "Attempt 1 (2026-12-20) changes requested: the 13 battery defences each accepted one move and mostly the General stepping aside; i03l1-09 prompt had no horizon; i03l1-07 common-error text did not fit; wrong i03.m1 tags on i03l2-09 / i03-c09; i03l1-09, i03l1-10 and i03-c05 did not win in two moves. Attempt 2 (2026-12-21): defences rebuilt with complete accepted sets and varied methods, net-win rule A7/D, texts rewritten; changes requested: card and hint advised attacking the rear piece; i03-c14 was a double discovery. Attempt 3 (2026-12-21): attack-the-front-piece wording, single-discovery rule, new i03-c14; approve."
+        }
+      ]
+    },
+    {
+      "id": "i03l2-03",
+      "version": 1,
+      "contentHash": "724f98e4a7c0a7541915ecf3cc47332f76cea41524f19c8c30000a13b7bc030e",
+      "author": "implementer-S3.5.c",
+      "checks": [
+        {
+          "name": "content validator + pool validator + release test + pilot-i03",
+          "tool": "npx vitest run src/content",
+          "result": "pass",
+          "at": "2026-12-21"
+        }
+      ],
+      "reviews": [
+        {
+          "role": "content-reviewer",
+          "by": "content-reviewer-S3.5.c",
+          "at": "2026-12-21",
+          "verdict": "approve",
+          "scope": [
+            "chess",
+            "en",
+            "vi"
+          ],
+          "notes": "Attempt 1 (2026-12-20) changes requested: the 13 battery defences each accepted one move and mostly the General stepping aside; i03l1-09 prompt had no horizon; i03l1-07 common-error text did not fit; wrong i03.m1 tags on i03l2-09 / i03-c09; i03l1-09, i03l1-10 and i03-c05 did not win in two moves. Attempt 2 (2026-12-21): defences rebuilt with complete accepted sets and varied methods, net-win rule A7/D, texts rewritten; changes requested: card and hint advised attacking the rear piece; i03-c14 was a double discovery. Attempt 3 (2026-12-21): attack-the-front-piece wording, single-discovery rule, new i03-c14; approve."
+        }
+      ]
+    },
+    {
+      "id": "i03l2-04",
+      "version": 1,
+      "contentHash": "165c80f499cee5ffdea1c5b6083e3c3a53c186bea8f228ab8d257d3ab2ffbd9f",
+      "author": "implementer-S3.5.c",
+      "checks": [
+        {
+          "name": "content validator + pool validator + release test + pilot-i03",
+          "tool": "npx vitest run src/content",
+          "result": "pass",
+          "at": "2026-12-21"
+        }
+      ],
+      "reviews": [
+        {
+          "role": "content-reviewer",
+          "by": "content-reviewer-S3.5.c",
+          "at": "2026-12-21",
+          "verdict": "approve",
+          "scope": [
+            "chess",
+            "en",
+            "vi"
+          ],
+          "notes": "Attempt 1 (2026-12-20) changes requested: the 13 battery defences each accepted one move and mostly the General stepping aside; i03l1-09 prompt had no horizon; i03l1-07 common-error text did not fit; wrong i03.m1 tags on i03l2-09 / i03-c09; i03l1-09, i03l1-10 and i03-c05 did not win in two moves. Attempt 2 (2026-12-21): defences rebuilt with complete accepted sets and varied methods, net-win rule A7/D, texts rewritten; changes requested: card and hint advised attacking the rear piece; i03-c14 was a double discovery. Attempt 3 (2026-12-21): attack-the-front-piece wording, single-discovery rule, new i03-c14; approve."
+        }
+      ]
+    },
+    {
+      "id": "i03l2-05",
+      "version": 1,
+      "contentHash": "ff1a66c9e315e8a3cb779b1db956f4625653c221e73e0819dfdc888bf17f08ce",
+      "author": "implementer-S3.5.c",
+      "checks": [
+        {
+          "name": "content validator + pool validator + release test + pilot-i03",
+          "tool": "npx vitest run src/content",
+          "result": "pass",
+          "at": "2026-12-21"
+        }
+      ],
+      "reviews": [
+        {
+          "role": "content-reviewer",
+          "by": "content-reviewer-S3.5.c",
+          "at": "2026-12-21",
+          "verdict": "approve",
+          "scope": [
+            "chess",
+            "en",
+            "vi"
+          ],
+          "notes": "Attempt 1 (2026-12-20) changes requested: the 13 battery defences each accepted one move and mostly the General stepping aside; i03l1-09 prompt had no horizon; i03l1-07 common-error text did not fit; wrong i03.m1 tags on i03l2-09 / i03-c09; i03l1-09, i03l1-10 and i03-c05 did not win in two moves. Attempt 2 (2026-12-21): defences rebuilt with complete accepted sets and varied methods, net-win rule A7/D, texts rewritten; changes requested: card and hint advised attacking the rear piece; i03-c14 was a double discovery. Attempt 3 (2026-12-21): attack-the-front-piece wording, single-discovery rule, new i03-c14; approve."
+        }
+      ]
+    },
+    {
+      "id": "i03l2-06",
+      "version": 1,
+      "contentHash": "a3c9e70429210e96ee2b1fe4eabbf85b3b505edbd742a2cda5136cef614bc5f8",
+      "author": "implementer-S3.5.c",
+      "checks": [
+        {
+          "name": "content validator + pool validator + release test + pilot-i03",
+          "tool": "npx vitest run src/content",
+          "result": "pass",
+          "at": "2026-12-21"
+        }
+      ],
+      "reviews": [
+        {
+          "role": "content-reviewer",
+          "by": "content-reviewer-S3.5.c",
+          "at": "2026-12-21",
+          "verdict": "approve",
+          "scope": [
+            "chess",
+            "en",
+            "vi"
+          ],
+          "notes": "Attempt 1 (2026-12-20) changes requested: the 13 battery defences each accepted one move and mostly the General stepping aside; i03l1-09 prompt had no horizon; i03l1-07 common-error text did not fit; wrong i03.m1 tags on i03l2-09 / i03-c09; i03l1-09, i03l1-10 and i03-c05 did not win in two moves. Attempt 2 (2026-12-21): defences rebuilt with complete accepted sets and varied methods, net-win rule A7/D, texts rewritten; changes requested: card and hint advised attacking the rear piece; i03-c14 was a double discovery. Attempt 3 (2026-12-21): attack-the-front-piece wording, single-discovery rule, new i03-c14; approve."
+        }
+      ]
+    },
+    {
+      "id": "i03l2-07",
+      "version": 1,
+      "contentHash": "b52aaf37eb25efa07053d5462968d616b55b4d50bec08e558006ea519ca30b32",
+      "author": "implementer-S3.5.c",
+      "checks": [
+        {
+          "name": "content validator + pool validator + release test + pilot-i03",
+          "tool": "npx vitest run src/content",
+          "result": "pass",
+          "at": "2026-12-21"
+        }
+      ],
+      "reviews": [
+        {
+          "role": "content-reviewer",
+          "by": "content-reviewer-S3.5.c",
+          "at": "2026-12-21",
+          "verdict": "approve",
+          "scope": [
+            "chess",
+            "en",
+            "vi"
+          ],
+          "notes": "Attempt 1 (2026-12-20) changes requested: the 13 battery defences each accepted one move and mostly the General stepping aside; i03l1-09 prompt had no horizon; i03l1-07 common-error text did not fit; wrong i03.m1 tags on i03l2-09 / i03-c09; i03l1-09, i03l1-10 and i03-c05 did not win in two moves. Attempt 2 (2026-12-21): defences rebuilt with complete accepted sets and varied methods, net-win rule A7/D, texts rewritten; changes requested: card and hint advised attacking the rear piece; i03-c14 was a double discovery. Attempt 3 (2026-12-21): attack-the-front-piece wording, single-discovery rule, new i03-c14; approve."
+        }
+      ]
+    },
+    {
+      "id": "i03l2-08",
+      "version": 1,
+      "contentHash": "a193b533fae0def7cfe83a1f944d64b1a836d7e14162e705a766d62551332b90",
+      "author": "implementer-S3.5.c",
+      "checks": [
+        {
+          "name": "content validator + pool validator + release test + pilot-i03",
+          "tool": "npx vitest run src/content",
+          "result": "pass",
+          "at": "2026-12-21"
+        }
+      ],
+      "reviews": [
+        {
+          "role": "content-reviewer",
+          "by": "content-reviewer-S3.5.c",
+          "at": "2026-12-21",
+          "verdict": "approve",
+          "scope": [
+            "chess",
+            "en",
+            "vi"
+          ],
+          "notes": "Attempt 1 (2026-12-20) changes requested: the 13 battery defences each accepted one move and mostly the General stepping aside; i03l1-09 prompt had no horizon; i03l1-07 common-error text did not fit; wrong i03.m1 tags on i03l2-09 / i03-c09; i03l1-09, i03l1-10 and i03-c05 did not win in two moves. Attempt 2 (2026-12-21): defences rebuilt with complete accepted sets and varied methods, net-win rule A7/D, texts rewritten; changes requested: card and hint advised attacking the rear piece; i03-c14 was a double discovery. Attempt 3 (2026-12-21): attack-the-front-piece wording, single-discovery rule, new i03-c14; approve."
+        }
+      ]
+    },
+    {
+      "id": "i03l2-09",
+      "version": 1,
+      "contentHash": "77c0d614a156524e9c096fa73e5acf2ffadb5aa2a829007dcdc5ac331c140f6c",
+      "author": "implementer-S3.5.c",
+      "checks": [
+        {
+          "name": "content validator + pool validator + release test + pilot-i03",
+          "tool": "npx vitest run src/content",
+          "result": "pass",
+          "at": "2026-12-21"
+        }
+      ],
+      "reviews": [
+        {
+          "role": "content-reviewer",
+          "by": "content-reviewer-S3.5.c",
+          "at": "2026-12-21",
+          "verdict": "approve",
+          "scope": [
+            "chess",
+            "en",
+            "vi"
+          ],
+          "notes": "Attempt 1 (2026-12-20) changes requested: the 13 battery defences each accepted one move and mostly the General stepping aside; i03l1-09 prompt had no horizon; i03l1-07 common-error text did not fit; wrong i03.m1 tags on i03l2-09 / i03-c09; i03l1-09, i03l1-10 and i03-c05 did not win in two moves. Attempt 2 (2026-12-21): defences rebuilt with complete accepted sets and varied methods, net-win rule A7/D, texts rewritten; changes requested: card and hint advised attacking the rear piece; i03-c14 was a double discovery. Attempt 3 (2026-12-21): attack-the-front-piece wording, single-discovery rule, new i03-c14; approve."
+        }
+      ]
+    },
+    {
+      "id": "i03l2-10",
+      "version": 1,
+      "contentHash": "864b090bd9b0cfbb302622585801ddb3921130195e57f65f50df0fb2953f8fc1",
+      "author": "implementer-S3.5.c",
+      "checks": [
+        {
+          "name": "content validator + pool validator + release test + pilot-i03",
+          "tool": "npx vitest run src/content",
+          "result": "pass",
+          "at": "2026-12-21"
+        }
+      ],
+      "reviews": [
+        {
+          "role": "content-reviewer",
+          "by": "content-reviewer-S3.5.c",
+          "at": "2026-12-21",
+          "verdict": "approve",
+          "scope": [
+            "chess",
+            "en",
+            "vi"
+          ],
+          "notes": "Attempt 1 (2026-12-20) changes requested: the 13 battery defences each accepted one move and mostly the General stepping aside; i03l1-09 prompt had no horizon; i03l1-07 common-error text did not fit; wrong i03.m1 tags on i03l2-09 / i03-c09; i03l1-09, i03l1-10 and i03-c05 did not win in two moves. Attempt 2 (2026-12-21): defences rebuilt with complete accepted sets and varied methods, net-win rule A7/D, texts rewritten; changes requested: card and hint advised attacking the rear piece; i03-c14 was a double discovery. Attempt 3 (2026-12-21): attack-the-front-piece wording, single-discovery rule, new i03-c14; approve."
+        }
+      ]
+    },
+    {
+      "id": "i03l3-01",
+      "version": 1,
+      "contentHash": "d3805360aaf433d2fe4f8f8b61dc6bbf566b08f6a51624d78dc95a38ee9fa74d",
+      "author": "implementer-S3.5.c",
+      "checks": [
+        {
+          "name": "content validator + pool validator + release test + pilot-i03",
+          "tool": "npx vitest run src/content",
+          "result": "pass",
+          "at": "2026-12-21"
+        }
+      ],
+      "reviews": [
+        {
+          "role": "content-reviewer",
+          "by": "content-reviewer-S3.5.c",
+          "at": "2026-12-21",
+          "verdict": "approve",
+          "scope": [
+            "chess",
+            "en",
+            "vi"
+          ],
+          "notes": "Attempt 1 (2026-12-20) changes requested: the 13 battery defences each accepted one move and mostly the General stepping aside; i03l1-09 prompt had no horizon; i03l1-07 common-error text did not fit; wrong i03.m1 tags on i03l2-09 / i03-c09; i03l1-09, i03l1-10 and i03-c05 did not win in two moves. Attempt 2 (2026-12-21): defences rebuilt with complete accepted sets and varied methods, net-win rule A7/D, texts rewritten; changes requested: card and hint advised attacking the rear piece; i03-c14 was a double discovery. Attempt 3 (2026-12-21): attack-the-front-piece wording, single-discovery rule, new i03-c14; approve."
+        }
+      ]
+    },
+    {
+      "id": "i03l3-02",
+      "version": 1,
+      "contentHash": "aad7461db52a3be19d1f19971e21408a80cf757e1f53b472e615f0913648428f",
+      "author": "implementer-S3.5.c",
+      "checks": [
+        {
+          "name": "content validator + pool validator + release test + pilot-i03",
+          "tool": "npx vitest run src/content",
+          "result": "pass",
+          "at": "2026-12-21"
+        }
+      ],
+      "reviews": [
+        {
+          "role": "content-reviewer",
+          "by": "content-reviewer-S3.5.c",
+          "at": "2026-12-21",
+          "verdict": "approve",
+          "scope": [
+            "chess",
+            "en",
+            "vi"
+          ],
+          "notes": "Attempt 1 (2026-12-20) changes requested: the 13 battery defences each accepted one move and mostly the General stepping aside; i03l1-09 prompt had no horizon; i03l1-07 common-error text did not fit; wrong i03.m1 tags on i03l2-09 / i03-c09; i03l1-09, i03l1-10 and i03-c05 did not win in two moves. Attempt 2 (2026-12-21): defences rebuilt with complete accepted sets and varied methods, net-win rule A7/D, texts rewritten; changes requested: card and hint advised attacking the rear piece; i03-c14 was a double discovery. Attempt 3 (2026-12-21): attack-the-front-piece wording, single-discovery rule, new i03-c14; approve."
+        }
+      ]
+    },
+    {
+      "id": "i03l3-03",
+      "version": 1,
+      "contentHash": "dd6cae304d526233135b5813679050cb634ecff4662a06290d291635afca5a10",
+      "author": "implementer-S3.5.c",
+      "checks": [
+        {
+          "name": "content validator + pool validator + release test + pilot-i03",
+          "tool": "npx vitest run src/content",
+          "result": "pass",
+          "at": "2026-12-21"
+        }
+      ],
+      "reviews": [
+        {
+          "role": "content-reviewer",
+          "by": "content-reviewer-S3.5.c",
+          "at": "2026-12-21",
+          "verdict": "approve",
+          "scope": [
+            "chess",
+            "en",
+            "vi"
+          ],
+          "notes": "Attempt 1 (2026-12-20) changes requested: the 13 battery defences each accepted one move and mostly the General stepping aside; i03l1-09 prompt had no horizon; i03l1-07 common-error text did not fit; wrong i03.m1 tags on i03l2-09 / i03-c09; i03l1-09, i03l1-10 and i03-c05 did not win in two moves. Attempt 2 (2026-12-21): defences rebuilt with complete accepted sets and varied methods, net-win rule A7/D, texts rewritten; changes requested: card and hint advised attacking the rear piece; i03-c14 was a double discovery. Attempt 3 (2026-12-21): attack-the-front-piece wording, single-discovery rule, new i03-c14; approve."
+        }
+      ]
+    },
+    {
+      "id": "i03l3-04",
+      "version": 1,
+      "contentHash": "07217a958270cd6507624fe18f8de60d431515173b0779c737362516b014cfdf",
+      "author": "implementer-S3.5.c",
+      "checks": [
+        {
+          "name": "content validator + pool validator + release test + pilot-i03",
+          "tool": "npx vitest run src/content",
+          "result": "pass",
+          "at": "2026-12-21"
+        }
+      ],
+      "reviews": [
+        {
+          "role": "content-reviewer",
+          "by": "content-reviewer-S3.5.c",
+          "at": "2026-12-21",
+          "verdict": "approve",
+          "scope": [
+            "chess",
+            "en",
+            "vi"
+          ],
+          "notes": "Attempt 1 (2026-12-20) changes requested: the 13 battery defences each accepted one move and mostly the General stepping aside; i03l1-09 prompt had no horizon; i03l1-07 common-error text did not fit; wrong i03.m1 tags on i03l2-09 / i03-c09; i03l1-09, i03l1-10 and i03-c05 did not win in two moves. Attempt 2 (2026-12-21): defences rebuilt with complete accepted sets and varied methods, net-win rule A7/D, texts rewritten; changes requested: card and hint advised attacking the rear piece; i03-c14 was a double discovery. Attempt 3 (2026-12-21): attack-the-front-piece wording, single-discovery rule, new i03-c14; approve."
+        }
+      ]
+    },
+    {
+      "id": "i03l3-05",
+      "version": 1,
+      "contentHash": "2e214279cfb352613aa87fedf6886222bb1f13be5e52e09945894ce65b41a6ec",
+      "author": "implementer-S3.5.c",
+      "checks": [
+        {
+          "name": "content validator + pool validator + release test + pilot-i03",
+          "tool": "npx vitest run src/content",
+          "result": "pass",
+          "at": "2026-12-21"
+        }
+      ],
+      "reviews": [
+        {
+          "role": "content-reviewer",
+          "by": "content-reviewer-S3.5.c",
+          "at": "2026-12-21",
+          "verdict": "approve",
+          "scope": [
+            "chess",
+            "en",
+            "vi"
+          ],
+          "notes": "Attempt 1 (2026-12-20) changes requested: the 13 battery defences each accepted one move and mostly the General stepping aside; i03l1-09 prompt had no horizon; i03l1-07 common-error text did not fit; wrong i03.m1 tags on i03l2-09 / i03-c09; i03l1-09, i03l1-10 and i03-c05 did not win in two moves. Attempt 2 (2026-12-21): defences rebuilt with complete accepted sets and varied methods, net-win rule A7/D, texts rewritten; changes requested: card and hint advised attacking the rear piece; i03-c14 was a double discovery. Attempt 3 (2026-12-21): attack-the-front-piece wording, single-discovery rule, new i03-c14; approve."
+        }
+      ]
+    },
+    {
+      "id": "i03l3-06",
+      "version": 1,
+      "contentHash": "77f4de37dfb4c815281d841a5958357e01c03f89f3ff8aaea4b277a85dd77510",
+      "author": "implementer-S3.5.c",
+      "checks": [
+        {
+          "name": "content validator + pool validator + release test + pilot-i03",
+          "tool": "npx vitest run src/content",
+          "result": "pass",
+          "at": "2026-12-21"
+        }
+      ],
+      "reviews": [
+        {
+          "role": "content-reviewer",
+          "by": "content-reviewer-S3.5.c",
+          "at": "2026-12-21",
+          "verdict": "approve",
+          "scope": [
+            "chess",
+            "en",
+            "vi"
+          ],
+          "notes": "Attempt 1 (2026-12-20) changes requested: the 13 battery defences each accepted one move and mostly the General stepping aside; i03l1-09 prompt had no horizon; i03l1-07 common-error text did not fit; wrong i03.m1 tags on i03l2-09 / i03-c09; i03l1-09, i03l1-10 and i03-c05 did not win in two moves. Attempt 2 (2026-12-21): defences rebuilt with complete accepted sets and varied methods, net-win rule A7/D, texts rewritten; changes requested: card and hint advised attacking the rear piece; i03-c14 was a double discovery. Attempt 3 (2026-12-21): attack-the-front-piece wording, single-discovery rule, new i03-c14; approve."
+        }
+      ]
+    },
+    {
+      "id": "i03l3-07",
+      "version": 1,
+      "contentHash": "9e130c6907ec06b11d7d2a6980405aeab6ddfb727e3587ca3325105da58831e4",
+      "author": "implementer-S3.5.c",
+      "checks": [
+        {
+          "name": "content validator + pool validator + release test + pilot-i03",
+          "tool": "npx vitest run src/content",
+          "result": "pass",
+          "at": "2026-12-21"
+        }
+      ],
+      "reviews": [
+        {
+          "role": "content-reviewer",
+          "by": "content-reviewer-S3.5.c",
+          "at": "2026-12-21",
+          "verdict": "approve",
+          "scope": [
+            "chess",
+            "en",
+            "vi"
+          ],
+          "notes": "Attempt 1 (2026-12-20) changes requested: the 13 battery defences each accepted one move and mostly the General stepping aside; i03l1-09 prompt had no horizon; i03l1-07 common-error text did not fit; wrong i03.m1 tags on i03l2-09 / i03-c09; i03l1-09, i03l1-10 and i03-c05 did not win in two moves. Attempt 2 (2026-12-21): defences rebuilt with complete accepted sets and varied methods, net-win rule A7/D, texts rewritten; changes requested: card and hint advised attacking the rear piece; i03-c14 was a double discovery. Attempt 3 (2026-12-21): attack-the-front-piece wording, single-discovery rule, new i03-c14; approve."
+        }
+      ]
+    },
+    {
+      "id": "i03l3-08",
+      "version": 1,
+      "contentHash": "17a68d75184351d4062d7ac009e9a560dc1a59ca043564d7604c42e327c16bb9",
+      "author": "implementer-S3.5.c",
+      "checks": [
+        {
+          "name": "content validator + pool validator + release test + pilot-i03",
+          "tool": "npx vitest run src/content",
+          "result": "pass",
+          "at": "2026-12-21"
+        }
+      ],
+      "reviews": [
+        {
+          "role": "content-reviewer",
+          "by": "content-reviewer-S3.5.c",
+          "at": "2026-12-21",
+          "verdict": "approve",
+          "scope": [
+            "chess",
+            "en",
+            "vi"
+          ],
+          "notes": "Attempt 1 (2026-12-20) changes requested: the 13 battery defences each accepted one move and mostly the General stepping aside; i03l1-09 prompt had no horizon; i03l1-07 common-error text did not fit; wrong i03.m1 tags on i03l2-09 / i03-c09; i03l1-09, i03l1-10 and i03-c05 did not win in two moves. Attempt 2 (2026-12-21): defences rebuilt with complete accepted sets and varied methods, net-win rule A7/D, texts rewritten; changes requested: card and hint advised attacking the rear piece; i03-c14 was a double discovery. Attempt 3 (2026-12-21): attack-the-front-piece wording, single-discovery rule, new i03-c14; approve."
+        }
+      ]
+    },
+    {
+      "id": "i03-p01",
+      "version": 1,
+      "contentHash": "232632378afa91a3e9825d1da2be248a7d2ded1545bf7fd25c4ca1da3c291b39",
+      "author": "implementer-S3.5.c",
+      "checks": [
+        {
+          "name": "content validator + pool validator + release test + pilot-i03",
+          "tool": "npx vitest run src/content",
+          "result": "pass",
+          "at": "2026-12-21"
+        }
+      ],
+      "reviews": [
+        {
+          "role": "content-reviewer",
+          "by": "content-reviewer-S3.5.c",
+          "at": "2026-12-21",
+          "verdict": "approve",
+          "scope": [
+            "chess",
+            "en",
+            "vi"
+          ],
+          "notes": "Attempt 1 (2026-12-20) changes requested: the 13 battery defences each accepted one move and mostly the General stepping aside; i03l1-09 prompt had no horizon; i03l1-07 common-error text did not fit; wrong i03.m1 tags on i03l2-09 / i03-c09; i03l1-09, i03l1-10 and i03-c05 did not win in two moves. Attempt 2 (2026-12-21): defences rebuilt with complete accepted sets and varied methods, net-win rule A7/D, texts rewritten; changes requested: card and hint advised attacking the rear piece; i03-c14 was a double discovery. Attempt 3 (2026-12-21): attack-the-front-piece wording, single-discovery rule, new i03-c14; approve."
+        }
+      ]
+    },
+    {
+      "id": "i03-p02",
+      "version": 1,
+      "contentHash": "928cd771c7be785ed65a501a55dd0efc716f58e10bb1b7575b63c943d1e62205",
+      "author": "implementer-S3.5.c",
+      "checks": [
+        {
+          "name": "content validator + pool validator + release test + pilot-i03",
+          "tool": "npx vitest run src/content",
+          "result": "pass",
+          "at": "2026-12-21"
+        }
+      ],
+      "reviews": [
+        {
+          "role": "content-reviewer",
+          "by": "content-reviewer-S3.5.c",
+          "at": "2026-12-21",
+          "verdict": "approve",
+          "scope": [
+            "chess",
+            "en",
+            "vi"
+          ],
+          "notes": "Attempt 1 (2026-12-20) changes requested: the 13 battery defences each accepted one move and mostly the General stepping aside; i03l1-09 prompt had no horizon; i03l1-07 common-error text did not fit; wrong i03.m1 tags on i03l2-09 / i03-c09; i03l1-09, i03l1-10 and i03-c05 did not win in two moves. Attempt 2 (2026-12-21): defences rebuilt with complete accepted sets and varied methods, net-win rule A7/D, texts rewritten; changes requested: card and hint advised attacking the rear piece; i03-c14 was a double discovery. Attempt 3 (2026-12-21): attack-the-front-piece wording, single-discovery rule, new i03-c14; approve."
+        }
+      ]
+    },
+    {
+      "id": "i03-p03",
+      "version": 1,
+      "contentHash": "1bebfc73f2d776a672e173c8249da88f4412427f5d5eb74c092ab36ac9de5618",
+      "author": "implementer-S3.5.c",
+      "checks": [
+        {
+          "name": "content validator + pool validator + release test + pilot-i03",
+          "tool": "npx vitest run src/content",
+          "result": "pass",
+          "at": "2026-12-21"
+        }
+      ],
+      "reviews": [
+        {
+          "role": "content-reviewer",
+          "by": "content-reviewer-S3.5.c",
+          "at": "2026-12-21",
+          "verdict": "approve",
+          "scope": [
+            "chess",
+            "en",
+            "vi"
+          ],
+          "notes": "Attempt 1 (2026-12-20) changes requested: the 13 battery defences each accepted one move and mostly the General stepping aside; i03l1-09 prompt had no horizon; i03l1-07 common-error text did not fit; wrong i03.m1 tags on i03l2-09 / i03-c09; i03l1-09, i03l1-10 and i03-c05 did not win in two moves. Attempt 2 (2026-12-21): defences rebuilt with complete accepted sets and varied methods, net-win rule A7/D, texts rewritten; changes requested: card and hint advised attacking the rear piece; i03-c14 was a double discovery. Attempt 3 (2026-12-21): attack-the-front-piece wording, single-discovery rule, new i03-c14; approve."
+        }
+      ]
+    },
+    {
+      "id": "i03-c01",
+      "version": 1,
+      "contentHash": "a8cf28dc80e3a87c90a6a61f33e59c9594b1ca78552b2db9180702eaa51f48b5",
+      "author": "implementer-S3.5.c",
+      "checks": [
+        {
+          "name": "content validator + pool validator + release test + pilot-i03",
+          "tool": "npx vitest run src/content",
+          "result": "pass",
+          "at": "2026-12-21"
+        }
+      ],
+      "reviews": [
+        {
+          "role": "content-reviewer",
+          "by": "content-reviewer-S3.5.c",
+          "at": "2026-12-21",
+          "verdict": "approve",
+          "scope": [
+            "chess",
+            "en",
+            "vi"
+          ],
+          "notes": "Attempt 1 (2026-12-20) changes requested: the 13 battery defences each accepted one move and mostly the General stepping aside; i03l1-09 prompt had no horizon; i03l1-07 common-error text did not fit; wrong i03.m1 tags on i03l2-09 / i03-c09; i03l1-09, i03l1-10 and i03-c05 did not win in two moves. Attempt 2 (2026-12-21): defences rebuilt with complete accepted sets and varied methods, net-win rule A7/D, texts rewritten; changes requested: card and hint advised attacking the rear piece; i03-c14 was a double discovery. Attempt 3 (2026-12-21): attack-the-front-piece wording, single-discovery rule, new i03-c14; approve."
+        }
+      ]
+    },
+    {
+      "id": "i03-c02",
+      "version": 1,
+      "contentHash": "3de02d458884005e5a48489e80c33e9e888608e82451ff51d670599b9ce2c8c6",
+      "author": "implementer-S3.5.c",
+      "checks": [
+        {
+          "name": "content validator + pool validator + release test + pilot-i03",
+          "tool": "npx vitest run src/content",
+          "result": "pass",
+          "at": "2026-12-21"
+        }
+      ],
+      "reviews": [
+        {
+          "role": "content-reviewer",
+          "by": "content-reviewer-S3.5.c",
+          "at": "2026-12-21",
+          "verdict": "approve",
+          "scope": [
+            "chess",
+            "en",
+            "vi"
+          ],
+          "notes": "Attempt 1 (2026-12-20) changes requested: the 13 battery defences each accepted one move and mostly the General stepping aside; i03l1-09 prompt had no horizon; i03l1-07 common-error text did not fit; wrong i03.m1 tags on i03l2-09 / i03-c09; i03l1-09, i03l1-10 and i03-c05 did not win in two moves. Attempt 2 (2026-12-21): defences rebuilt with complete accepted sets and varied methods, net-win rule A7/D, texts rewritten; changes requested: card and hint advised attacking the rear piece; i03-c14 was a double discovery. Attempt 3 (2026-12-21): attack-the-front-piece wording, single-discovery rule, new i03-c14; approve."
+        }
+      ]
+    },
+    {
+      "id": "i03-c03",
+      "version": 1,
+      "contentHash": "6b19c300f7241d28369cc5954d56bf68085a34886165d0cf7cc69358fed1ff90",
+      "author": "implementer-S3.5.c",
+      "checks": [
+        {
+          "name": "content validator + pool validator + release test + pilot-i03",
+          "tool": "npx vitest run src/content",
+          "result": "pass",
+          "at": "2026-12-21"
+        }
+      ],
+      "reviews": [
+        {
+          "role": "content-reviewer",
+          "by": "content-reviewer-S3.5.c",
+          "at": "2026-12-21",
+          "verdict": "approve",
+          "scope": [
+            "chess",
+            "en",
+            "vi"
+          ],
+          "notes": "Attempt 1 (2026-12-20) changes requested: the 13 battery defences each accepted one move and mostly the General stepping aside; i03l1-09 prompt had no horizon; i03l1-07 common-error text did not fit; wrong i03.m1 tags on i03l2-09 / i03-c09; i03l1-09, i03l1-10 and i03-c05 did not win in two moves. Attempt 2 (2026-12-21): defences rebuilt with complete accepted sets and varied methods, net-win rule A7/D, texts rewritten; changes requested: card and hint advised attacking the rear piece; i03-c14 was a double discovery. Attempt 3 (2026-12-21): attack-the-front-piece wording, single-discovery rule, new i03-c14; approve."
+        }
+      ]
+    },
+    {
+      "id": "i03-c04",
+      "version": 1,
+      "contentHash": "87954a4303f88bd8727cc8acd7ce95971989dbcabb058ebb9608e95292dfefa7",
+      "author": "implementer-S3.5.c",
+      "checks": [
+        {
+          "name": "content validator + pool validator + release test + pilot-i03",
+          "tool": "npx vitest run src/content",
+          "result": "pass",
+          "at": "2026-12-21"
+        }
+      ],
+      "reviews": [
+        {
+          "role": "content-reviewer",
+          "by": "content-reviewer-S3.5.c",
+          "at": "2026-12-21",
+          "verdict": "approve",
+          "scope": [
+            "chess",
+            "en",
+            "vi"
+          ],
+          "notes": "Attempt 1 (2026-12-20) changes requested: the 13 battery defences each accepted one move and mostly the General stepping aside; i03l1-09 prompt had no horizon; i03l1-07 common-error text did not fit; wrong i03.m1 tags on i03l2-09 / i03-c09; i03l1-09, i03l1-10 and i03-c05 did not win in two moves. Attempt 2 (2026-12-21): defences rebuilt with complete accepted sets and varied methods, net-win rule A7/D, texts rewritten; changes requested: card and hint advised attacking the rear piece; i03-c14 was a double discovery. Attempt 3 (2026-12-21): attack-the-front-piece wording, single-discovery rule, new i03-c14; approve."
+        }
+      ]
+    },
+    {
+      "id": "i03-c05",
+      "version": 1,
+      "contentHash": "bb66144d8534c5abe096b9d106e2360b1df33a57f150962d53e9319237289512",
+      "author": "implementer-S3.5.c",
+      "checks": [
+        {
+          "name": "content validator + pool validator + release test + pilot-i03",
+          "tool": "npx vitest run src/content",
+          "result": "pass",
+          "at": "2026-12-21"
+        }
+      ],
+      "reviews": [
+        {
+          "role": "content-reviewer",
+          "by": "content-reviewer-S3.5.c",
+          "at": "2026-12-21",
+          "verdict": "approve",
+          "scope": [
+            "chess",
+            "en",
+            "vi"
+          ],
+          "notes": "Attempt 1 (2026-12-20) changes requested: the 13 battery defences each accepted one move and mostly the General stepping aside; i03l1-09 prompt had no horizon; i03l1-07 common-error text did not fit; wrong i03.m1 tags on i03l2-09 / i03-c09; i03l1-09, i03l1-10 and i03-c05 did not win in two moves. Attempt 2 (2026-12-21): defences rebuilt with complete accepted sets and varied methods, net-win rule A7/D, texts rewritten; changes requested: card and hint advised attacking the rear piece; i03-c14 was a double discovery. Attempt 3 (2026-12-21): attack-the-front-piece wording, single-discovery rule, new i03-c14; approve."
+        }
+      ]
+    },
+    {
+      "id": "i03-c06",
+      "version": 1,
+      "contentHash": "c3fbba12cdfedcb94dbda29db7592ec5cbb0276dad4f44f8d53d76ea6f61da2b",
+      "author": "implementer-S3.5.c",
+      "checks": [
+        {
+          "name": "content validator + pool validator + release test + pilot-i03",
+          "tool": "npx vitest run src/content",
+          "result": "pass",
+          "at": "2026-12-21"
+        }
+      ],
+      "reviews": [
+        {
+          "role": "content-reviewer",
+          "by": "content-reviewer-S3.5.c",
+          "at": "2026-12-21",
+          "verdict": "approve",
+          "scope": [
+            "chess",
+            "en",
+            "vi"
+          ],
+          "notes": "Attempt 1 (2026-12-20) changes requested: the 13 battery defences each accepted one move and mostly the General stepping aside; i03l1-09 prompt had no horizon; i03l1-07 common-error text did not fit; wrong i03.m1 tags on i03l2-09 / i03-c09; i03l1-09, i03l1-10 and i03-c05 did not win in two moves. Attempt 2 (2026-12-21): defences rebuilt with complete accepted sets and varied methods, net-win rule A7/D, texts rewritten; changes requested: card and hint advised attacking the rear piece; i03-c14 was a double discovery. Attempt 3 (2026-12-21): attack-the-front-piece wording, single-discovery rule, new i03-c14; approve."
+        }
+      ]
+    },
+    {
+      "id": "i03-c07",
+      "version": 1,
+      "contentHash": "65a8900452afcd59f271578059592476237f56649cc39ee175ffe2676b51175f",
+      "author": "implementer-S3.5.c",
+      "checks": [
+        {
+          "name": "content validator + pool validator + release test + pilot-i03",
+          "tool": "npx vitest run src/content",
+          "result": "pass",
+          "at": "2026-12-21"
+        }
+      ],
+      "reviews": [
+        {
+          "role": "content-reviewer",
+          "by": "content-reviewer-S3.5.c",
+          "at": "2026-12-21",
+          "verdict": "approve",
+          "scope": [
+            "chess",
+            "en",
+            "vi"
+          ],
+          "notes": "Attempt 1 (2026-12-20) changes requested: the 13 battery defences each accepted one move and mostly the General stepping aside; i03l1-09 prompt had no horizon; i03l1-07 common-error text did not fit; wrong i03.m1 tags on i03l2-09 / i03-c09; i03l1-09, i03l1-10 and i03-c05 did not win in two moves. Attempt 2 (2026-12-21): defences rebuilt with complete accepted sets and varied methods, net-win rule A7/D, texts rewritten; changes requested: card and hint advised attacking the rear piece; i03-c14 was a double discovery. Attempt 3 (2026-12-21): attack-the-front-piece wording, single-discovery rule, new i03-c14; approve."
+        }
+      ]
+    },
+    {
+      "id": "i03-c08",
+      "version": 1,
+      "contentHash": "6bac05d8645dffbe9d3c6a0f279feb2eb072f0e3e656422b7998da452f787a35",
+      "author": "implementer-S3.5.c",
+      "checks": [
+        {
+          "name": "content validator + pool validator + release test + pilot-i03",
+          "tool": "npx vitest run src/content",
+          "result": "pass",
+          "at": "2026-12-21"
+        }
+      ],
+      "reviews": [
+        {
+          "role": "content-reviewer",
+          "by": "content-reviewer-S3.5.c",
+          "at": "2026-12-21",
+          "verdict": "approve",
+          "scope": [
+            "chess",
+            "en",
+            "vi"
+          ],
+          "notes": "Attempt 1 (2026-12-20) changes requested: the 13 battery defences each accepted one move and mostly the General stepping aside; i03l1-09 prompt had no horizon; i03l1-07 common-error text did not fit; wrong i03.m1 tags on i03l2-09 / i03-c09; i03l1-09, i03l1-10 and i03-c05 did not win in two moves. Attempt 2 (2026-12-21): defences rebuilt with complete accepted sets and varied methods, net-win rule A7/D, texts rewritten; changes requested: card and hint advised attacking the rear piece; i03-c14 was a double discovery. Attempt 3 (2026-12-21): attack-the-front-piece wording, single-discovery rule, new i03-c14; approve."
+        }
+      ]
+    },
+    {
+      "id": "i03-c09",
+      "version": 1,
+      "contentHash": "186a6d70c514e630ea6eb3d9d27f98ced0bd3d81170c81aa6fb5d56ac8f3cb18",
+      "author": "implementer-S3.5.c",
+      "checks": [
+        {
+          "name": "content validator + pool validator + release test + pilot-i03",
+          "tool": "npx vitest run src/content",
+          "result": "pass",
+          "at": "2026-12-21"
+        }
+      ],
+      "reviews": [
+        {
+          "role": "content-reviewer",
+          "by": "content-reviewer-S3.5.c",
+          "at": "2026-12-21",
+          "verdict": "approve",
+          "scope": [
+            "chess",
+            "en",
+            "vi"
+          ],
+          "notes": "Attempt 1 (2026-12-20) changes requested: the 13 battery defences each accepted one move and mostly the General stepping aside; i03l1-09 prompt had no horizon; i03l1-07 common-error text did not fit; wrong i03.m1 tags on i03l2-09 / i03-c09; i03l1-09, i03l1-10 and i03-c05 did not win in two moves. Attempt 2 (2026-12-21): defences rebuilt with complete accepted sets and varied methods, net-win rule A7/D, texts rewritten; changes requested: card and hint advised attacking the rear piece; i03-c14 was a double discovery. Attempt 3 (2026-12-21): attack-the-front-piece wording, single-discovery rule, new i03-c14; approve."
+        }
+      ]
+    },
+    {
+      "id": "i03-c10",
+      "version": 1,
+      "contentHash": "24222116fd08a9e3b54690ec752adb5ba575495be60160caf300b09dccd228c1",
+      "author": "implementer-S3.5.c",
+      "checks": [
+        {
+          "name": "content validator + pool validator + release test + pilot-i03",
+          "tool": "npx vitest run src/content",
+          "result": "pass",
+          "at": "2026-12-21"
+        }
+      ],
+      "reviews": [
+        {
+          "role": "content-reviewer",
+          "by": "content-reviewer-S3.5.c",
+          "at": "2026-12-21",
+          "verdict": "approve",
+          "scope": [
+            "chess",
+            "en",
+            "vi"
+          ],
+          "notes": "Attempt 1 (2026-12-20) changes requested: the 13 battery defences each accepted one move and mostly the General stepping aside; i03l1-09 prompt had no horizon; i03l1-07 common-error text did not fit; wrong i03.m1 tags on i03l2-09 / i03-c09; i03l1-09, i03l1-10 and i03-c05 did not win in two moves. Attempt 2 (2026-12-21): defences rebuilt with complete accepted sets and varied methods, net-win rule A7/D, texts rewritten; changes requested: card and hint advised attacking the rear piece; i03-c14 was a double discovery. Attempt 3 (2026-12-21): attack-the-front-piece wording, single-discovery rule, new i03-c14; approve."
+        }
+      ]
+    },
+    {
+      "id": "i03-c11",
+      "version": 1,
+      "contentHash": "936206326b974b8f78749d44ca6473e40d9e5b2d391449ea146b708d6b8761f3",
+      "author": "implementer-S3.5.c",
+      "checks": [
+        {
+          "name": "content validator + pool validator + release test + pilot-i03",
+          "tool": "npx vitest run src/content",
+          "result": "pass",
+          "at": "2026-12-21"
+        }
+      ],
+      "reviews": [
+        {
+          "role": "content-reviewer",
+          "by": "content-reviewer-S3.5.c",
+          "at": "2026-12-21",
+          "verdict": "approve",
+          "scope": [
+            "chess",
+            "en",
+            "vi"
+          ],
+          "notes": "Attempt 1 (2026-12-20) changes requested: the 13 battery defences each accepted one move and mostly the General stepping aside; i03l1-09 prompt had no horizon; i03l1-07 common-error text did not fit; wrong i03.m1 tags on i03l2-09 / i03-c09; i03l1-09, i03l1-10 and i03-c05 did not win in two moves. Attempt 2 (2026-12-21): defences rebuilt with complete accepted sets and varied methods, net-win rule A7/D, texts rewritten; changes requested: card and hint advised attacking the rear piece; i03-c14 was a double discovery. Attempt 3 (2026-12-21): attack-the-front-piece wording, single-discovery rule, new i03-c14; approve."
+        }
+      ]
+    },
+    {
+      "id": "i03-c12",
+      "version": 1,
+      "contentHash": "1a4672a36d8274791ef63f26ae4020cfe837cf46d8b5899047bf0a92a4086119",
+      "author": "implementer-S3.5.c",
+      "checks": [
+        {
+          "name": "content validator + pool validator + release test + pilot-i03",
+          "tool": "npx vitest run src/content",
+          "result": "pass",
+          "at": "2026-12-21"
+        }
+      ],
+      "reviews": [
+        {
+          "role": "content-reviewer",
+          "by": "content-reviewer-S3.5.c",
+          "at": "2026-12-21",
+          "verdict": "approve",
+          "scope": [
+            "chess",
+            "en",
+            "vi"
+          ],
+          "notes": "Attempt 1 (2026-12-20) changes requested: the 13 battery defences each accepted one move and mostly the General stepping aside; i03l1-09 prompt had no horizon; i03l1-07 common-error text did not fit; wrong i03.m1 tags on i03l2-09 / i03-c09; i03l1-09, i03l1-10 and i03-c05 did not win in two moves. Attempt 2 (2026-12-21): defences rebuilt with complete accepted sets and varied methods, net-win rule A7/D, texts rewritten; changes requested: card and hint advised attacking the rear piece; i03-c14 was a double discovery. Attempt 3 (2026-12-21): attack-the-front-piece wording, single-discovery rule, new i03-c14; approve."
+        }
+      ]
+    },
+    {
+      "id": "i03-c13",
+      "version": 1,
+      "contentHash": "3f00e4f36c268c9c02a68c844009af701fa6dc88227d3d801ed20a20028af168",
+      "author": "implementer-S3.5.c",
+      "checks": [
+        {
+          "name": "content validator + pool validator + release test + pilot-i03",
+          "tool": "npx vitest run src/content",
+          "result": "pass",
+          "at": "2026-12-21"
+        }
+      ],
+      "reviews": [
+        {
+          "role": "content-reviewer",
+          "by": "content-reviewer-S3.5.c",
+          "at": "2026-12-21",
+          "verdict": "approve",
+          "scope": [
+            "chess",
+            "en",
+            "vi"
+          ],
+          "notes": "Attempt 1 (2026-12-20) changes requested: the 13 battery defences each accepted one move and mostly the General stepping aside; i03l1-09 prompt had no horizon; i03l1-07 common-error text did not fit; wrong i03.m1 tags on i03l2-09 / i03-c09; i03l1-09, i03l1-10 and i03-c05 did not win in two moves. Attempt 2 (2026-12-21): defences rebuilt with complete accepted sets and varied methods, net-win rule A7/D, texts rewritten; changes requested: card and hint advised attacking the rear piece; i03-c14 was a double discovery. Attempt 3 (2026-12-21): attack-the-front-piece wording, single-discovery rule, new i03-c14; approve."
+        }
+      ]
+    },
+    {
+      "id": "i03-c14",
+      "version": 1,
+      "contentHash": "d40f19cd5d93959c3041ade75f6d4f3da7dd9e24dee05a38d7d63a47dd2c3fd1",
+      "author": "implementer-S3.5.c",
+      "checks": [
+        {
+          "name": "content validator + pool validator + release test + pilot-i03",
+          "tool": "npx vitest run src/content",
+          "result": "pass",
+          "at": "2026-12-21"
+        }
+      ],
+      "reviews": [
+        {
+          "role": "content-reviewer",
+          "by": "content-reviewer-S3.5.c",
+          "at": "2026-12-21",
+          "verdict": "approve",
+          "scope": [
+            "chess",
+            "en",
+            "vi"
+          ],
+          "notes": "Attempt 1 (2026-12-20) changes requested: the 13 battery defences each accepted one move and mostly the General stepping aside; i03l1-09 prompt had no horizon; i03l1-07 common-error text did not fit; wrong i03.m1 tags on i03l2-09 / i03-c09; i03l1-09, i03l1-10 and i03-c05 did not win in two moves. Attempt 2 (2026-12-21): defences rebuilt with complete accepted sets and varied methods, net-win rule A7/D, texts rewritten; changes requested: card and hint advised attacking the rear piece; i03-c14 was a double discovery. Attempt 3 (2026-12-21): attack-the-front-piece wording, single-discovery rule, new i03-c14; approve."
+        }
+      ]
+    },
+    {
+      "id": "i03-c15",
+      "version": 1,
+      "contentHash": "1e89e8a47e2523fb6bae0bd9a0dc88e356b1954ae14875bfbfe28210d4b496a7",
+      "author": "implementer-S3.5.c",
+      "checks": [
+        {
+          "name": "content validator + pool validator + release test + pilot-i03",
+          "tool": "npx vitest run src/content",
+          "result": "pass",
+          "at": "2026-12-21"
+        }
+      ],
+      "reviews": [
+        {
+          "role": "content-reviewer",
+          "by": "content-reviewer-S3.5.c",
+          "at": "2026-12-21",
+          "verdict": "approve",
+          "scope": [
+            "chess",
+            "en",
+            "vi"
+          ],
+          "notes": "Attempt 1 (2026-12-20) changes requested: the 13 battery defences each accepted one move and mostly the General stepping aside; i03l1-09 prompt had no horizon; i03l1-07 common-error text did not fit; wrong i03.m1 tags on i03l2-09 / i03-c09; i03l1-09, i03l1-10 and i03-c05 did not win in two moves. Attempt 2 (2026-12-21): defences rebuilt with complete accepted sets and varied methods, net-win rule A7/D, texts rewritten; changes requested: card and hint advised attacking the rear piece; i03-c14 was a double discovery. Attempt 3 (2026-12-21): attack-the-front-piece wording, single-discovery rule, new i03-c14; approve."
+        }
+      ]
+    },
+    {
+      "id": "i03-c16",
+      "version": 1,
+      "contentHash": "ce9bbd7c56fb0299c341e2a64bf051e5e73b906fd353f913e04a0f0b6d363910",
+      "author": "implementer-S3.5.c",
+      "checks": [
+        {
+          "name": "content validator + pool validator + release test + pilot-i03",
+          "tool": "npx vitest run src/content",
+          "result": "pass",
+          "at": "2026-12-21"
+        }
+      ],
+      "reviews": [
+        {
+          "role": "content-reviewer",
+          "by": "content-reviewer-S3.5.c",
+          "at": "2026-12-21",
+          "verdict": "approve",
+          "scope": [
+            "chess",
+            "en",
+            "vi"
+          ],
+          "notes": "Attempt 1 (2026-12-20) changes requested: the 13 battery defences each accepted one move and mostly the General stepping aside; i03l1-09 prompt had no horizon; i03l1-07 common-error text did not fit; wrong i03.m1 tags on i03l2-09 / i03-c09; i03l1-09, i03l1-10 and i03-c05 did not win in two moves. Attempt 2 (2026-12-21): defences rebuilt with complete accepted sets and varied methods, net-win rule A7/D, texts rewritten; changes requested: card and hint advised attacking the rear piece; i03-c14 was a double discovery. Attempt 3 (2026-12-21): attack-the-front-piece wording, single-discovery rule, new i03-c14; approve."
+        }
+      ]
+    }
+  ]
+}
