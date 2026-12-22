@@ -351,8 +351,9 @@ or without the Black game the exam is not reachable (pilot-xb.test.ts). `xb-r1`'
 
 ## Intermediate (`intermediate`)
 
-Updated through S3.5.c (`i03`). Counts come from `i01-piece-activity.json`, `i02-forks-and-pins.json` and `i03-discovered-attacks.json`
-in `src/content/lessons` and the matching `src/content/assessment/i01-check.json`, `i02-check.json` and `i03-check.json`.
+Updated through S3.5.d (`i04`). Counts come from `i01-piece-activity.json`, `i02-forks-and-pins.json`, `i03-discovered-attacks.json` and
+`i04-removing-defenders.json` in `src/content/lessons` and the matching `src/content/assessment/i01-check.json`, `i02-check.json`, `i03-check.json`
+and `i04-check.json`.
 
 ### Practice items per unit
 
@@ -361,6 +362,7 @@ in `src/content/lessons` and the matching `src/content/assessment/i01-check.json
 | i01 | reviewed (S3.5.a) | 3 | 3 | 16 | 2 | 4 | 0 | 0 | 0 | 9 | 0 | 1 | 10 (63 %) | 16 (100 %) | 6 | 6 | 3 | 1 (task `i01-g1`) | PA 11, OD 5 |
 | i02 | reviewed (S3.5.b) | 3 | 4 | 21 | 2 | 5 | 0 | 0 | 10 | 4 | 0 | 0 | 11 (52 %) | 0 (0 %) | 7 | 9 | 4 | 1 (`i02l3-07`) | TC 15, DE 6 |
 | i03 | reviewed (S3.5.c) | 3 | 6 | 22 | 1 | 4 | 0 | 0 | 11 | 6 | 0 | 0 | 11 (50 %) | 0 (0 %) | 7 | 9 | 5 | 1 (`i03l3-08`) | TC 12, DE 10 |
+| i04 | verified (S3.5.d) | 4 | 7 | 24 | 1 | 3 | 0 | 0 | 16 | 4 | 0 | 0 | 11 (46 %) | 5 (21 %) | 8 | 8 | 7 | 1 (`i04l4-07`) | TC 24 |
 
 ### Per lesson
 
@@ -488,6 +490,72 @@ at least two points up on the board compared with the start and still two points
 **Addition to 02 i03.** `i03.m3` records the belief that a battery is harmless until the front piece moves. The learner sees the
 threat before it happens on `i03l3-01`. Missed Cannon lines use the more specific screen misconception `i03.m2`. A Chariot battery never carries `i03.m2` and a Cannon battery never carries `i03.m3` (tested).
 
+### Per lesson (i04)
+
+| Lesson | Learn | Practice | Types | Ladder (non-learn, in order) | Black | Quiet | Reuse (05 §4) |
+| --- | ---: | ---: | --- | --- | ---: | ---: | --- |
+| i04l1 | 2 | 6 | combination 4, select-squares 1, choice 1 | G2 G2 G1 G1 G0 G0 | 3 | 0 | — (new) |
+| i04l2 | 3 | 6 | combination 6 | G2 G2 G1 G1 G0 G0 | 2 | 0 | `u10l1#0` (card), `u10l1#1`, `#2`, `u11l2#0` (card), `u11l2#1` |
+| i04l3 | 1 | 6 | combination 5, choice 1 | G2 G2 G1 G1 G0 G0 | 3 | 0 | — (new) |
+| i04l4 | 1 | 6 | choice 1, decision 4, combination 1 | G2 G2 G1 G1 G0 TR | 3 | 5 | — (new) |
+
+i04 follows 02 i04 (removing defenders, deflection, decoys and overload; strand TC only, both colours). It has no practical task. Transfer is
+the TR item `i04l4-07` (Black, 32 pieces: a check that offers a Chariot fails while the Chariot is attacked) and the unannounced items of the
+check pool, where some positions hold a working sacrifice and others do not (02 i04: "mixed set ... where only some positions contain a working
+sacrifice"). Lesson sizes 6 / 6 / 6 / 6 (the ladder minimums of 02 §5.2 with one G0 more per lesson; i04l2 needs three cards for decoy and
+deflection). The two unit-pool items (MU1) are `u11l2#2` and `#3`, decoy mates in three.
+
+**Reuse (05 §4, T2).** `u10l1#0` and `u11l2#0` are kept as the cards `i04l2-01` / `i04l2-02` (new text keys: the decoy of the General, and a
+decoy that blocks the General). `u11l2#0` shows the same position as `u11l2#1` (`i04l2-07`, later in the lesson): the card explains the idea
+without the moves, and the pair is the one intended duplicate (normalize.test.ts, pilot-i04.test.ts). `u10l1#1` / `#2` are the G2 mates
+`i04l2-04` / `-05` and `u11l2#1` the G1 mate in three `i04l2-07`: FB (own explanation, four feedback parts at G1), LEAK (G2 / G1 prompts
+name the idea, G0 prompts are the neutral `i02.n.*` / `i03.n.*` keys), HINT (`i04.h.decoy` instead of the legacy `hint.sacrifice`). No
+legacy text key remains (tested). Positions and stored lines are unchanged (T2). `u10l1#3` / `#4` stay for e02l1 (05 DV7).
+
+**Sources.** Generated positions are pure functions of a seed (`src/content/i04-patterns.ts`, generator `i04-patterns`, seed
+`"<n>:<profile>[:black]"`, `black` = colour swap of the Red position). Profiles: `rd` / `ov` / `df` build a "defended target" first (a Black
+Horse or Cannon, a Red piece attacking it, a Black piece defending it; `rd` adds a Red piece attacking the defender, which is itself
+defended, `ov` a second target of the same defender), then seeded filler; `mate` is a sparse position with Black's palace under attack.
+`classify` names the motif from the engine's main line (first accepted move, the best reply of the combination judge, a second move that
+wins ≥ 2 on the board): `remove` (the first move captures the only defender of the final target), `overload` (the first move captures one
+target, the defender recaptures and leaves the other), `deflect` (a check, an attack on the defender or an offered piece drives the defender
+away; for a mate the defender guarded the mating point), `decoy` (the General captures the offered piece and is mated there). The transfer
+item is position 35 of the `i04-selfplay` game of seed 4100081 (i03's seeded random game generator). `scripts/generate-i04.ts` searches
+seeds (`tactic`, `unsound`, `selfplay`); `scripts/i04-table.ts` computes the complete table of a decision; `scripts/i04-vet.ts` and
+`scripts/i04-nearest.ts` vet candidates (6 / 8-ply gains, tempting moves, a nearer piece that does not defend).
+
+**Rules checked by `pilot-i04.test.ts`.** Every combination has a unique first move and the stored line is the engine's (best reply,
+winning answer); a generated item re-creates its motif with `classify` (a Black item through its Red original). Removing, overloading and
+decoying start with a capture on the first move's point. Win-material items: no mate within 2 for the mover, the first move wins ≥ 2 at 6
+and at 8 plies without a mate in the line, every best reply leaves a second move ≥ 2 up on the board (A7/D), no other legal move wins ≥ 2
+at 6 plies, and the direct capture of the final target gains < 2 (it is defended). Mates: no quicker mate, mate after every reply; a
+`remove` mate shows that the final move played at once is answered by the piece the first move captures. Tempting alternatives are
+rejected, gain ≤ 0 at 4 and 6 plies, and their text names the move, a best reply and what the 6-ply search finds ("get checkmated",
+"lose material" for −1 or worse, "slightly behind" for a half-point trade, "win nothing"). The cards `i04l1-01`, `-02`, `i04l2-03`, `i04l3-01` re-create their motif and name both moves;
+`i04l1-02` (i04.m2) and the select-squares item `i04l1-04` show a nearer piece of the defending side that does not defend the target.
+Choices: one right answer (the only accepted first move, ≥ 2 at 6 plies, no move gains a point more), distractors gain < 2 at 4 plies and
+≤ 0 at 6: a capture of the defended target (b07.m1, "every capture is good") or a check (i04.m1).
+
+**"When the sacrifice fails" (`pilot-i04-sac.test.ts`, slow).** The decisions and choices of i04l4 and `i04-c13` to `-c16`: the mover is not
+in check, has no mate in 2 and no move winning ≥ 2 at 4 plies (no working sacrifice); the opponent, given the move, could mate or win ≥ 2;
+a check that offers the moved piece loses ≥ 2 at 4 and 6 plies. Guard `{h: 3}`. Table rule (as the i02 defence decisions): accepted =
+guard + ≥ 0 at 4 and 6 plies + afterwards no reply wins ≥ 2 within 4 plies; at most 1/3 of the legal moves, `alternatives: false` for a
+single one; `error` = fails the guard or loses ≥ 1 at 6 plies, a losing check that offers a piece carries `i04.m1` and `i04.r.sac`, other
+errors `i02.r.fails`; anything else is an authored `dubious` (`i04.r.trade`; none occurs). `nature: quiet` when every accepted move is quiet
+(all four lesson decisions, the three check decisions and the two choices). Choices: the right option is accepted by the same rule, the
+`i04.m1` option is a losing check that offers a piece, the `b08.m1` option is a quiet move that fails the guard and loses ≥ 2 at 4 plies.
+The TR item is replayed from the start of its self-play game.
+
+| Item | Side | Seed | Legal | Accepted (traditional notation in the texts) | Tempting check |
+| --- | --- | --- | ---: | --- | --- |
+| i04l4-03 (G2) | Black | `14810:mate:black` | 29 | 1 (a General step) | a Cannon check |
+| i04l4-04 (G1) | Red | `3097:mate` | 16 | 2 (Horse retreats) | a Horse check |
+| i04l4-06 (G0) | Red | `2203:mate` | 15 | 4 (Chariot moves along the rank) | a Chariot check |
+| i04l4-07 (TR) | Black | `4100081` (self-play, 32 pieces) | 47 | 3 (the Chariot moves along its rank) | a Chariot check |
+| i04-c13 | Red | `5802:mate` | 21 | 1 | a Chariot capture with check |
+| i04-c14 | Black | `12043:mate:black` | 20 | 2 | a Chariot check |
+| i04-c15 | Black | `17503:mate:black` | 29 | 1 | a Chariot check |
+
 ### Misconceptions
 
 | Id | Misconception | Learn card | Tagged wrong answers |
@@ -500,6 +568,8 @@ threat before it happens on `i03l3-01`. Missed Cannon lines use the more specifi
 | i03.m1 | One capture or block answers any double check | i03l2-02 | wrong statements in i03l2-06 and i03-c07 (the rejected rows of the answer decisions i03l2-09 and i03-c09 are General steps that fail for other reasons and carry no tag, tested) |
 | i03.m2 | Only Chariots make discoveries | i03l1-02 | contrast distractors in i03l1-09 and i03-c04/c05; missed Cannon batteries in i03l3-03, i03l3-04, i03-c12, i03-c13, i03-c14 and i03-c15 |
 | i03.m3 | The battery is harmless until the front piece moves | i03l3-01 | missed Chariot batteries in i03l3-02, i03l3-05 to i03l3-08, i03-c11 and i03-c16 |
+| i04.m1 | A sacrifice with check must be good | i04l4-01 | the losing check rows of the decisions i04l4-03, -04, -06, -07, i04-c13 to -c15; the check options of the choices i04l1-07, i04l3-05, i04l4-02, i04-c04, i04-c12, i04-c16 |
+| i04.m2 | The defender is the nearest piece | i04l1-02 | the select-squares item i04l1-04 (the nearest piece of the defending side does not defend) |
 
 ### Check pool
 
@@ -508,6 +578,12 @@ threat before it happens on `i03l3-01`. Missed Cannon lines use the more specifi
 | i01-check | `reviewed` (2 pilot + 14 new) | 16 | 6 own + 2 interleaved Basic items (two attempts, a third waits for new items) | i01l1 5 · i01l2 5 · i01l3 6 | 1 | 4 | 0 | 0 | 11 | 0 | 6 | 16 | 5 |
 | i02-check | `reviewed` (16 new) | 16 | 6 own + 2 interleaved items of earlier units (two attempts, a third waits for new items) | i02l1 5 · i02l2 5 · i02l3 6 | 4 | 6 | 0 | 4 | 2 | 0 | 9 | 0 | 6 |
 | i03-check | `reviewed` (16 new) | 16 | 6 own + 2 earlier items per form, two attempts | i03l1 5 · i03l2 5 · i03l3 6 | 2 | 6 | 0 | 4 | 4 | 0 | 9 | 0 | 6 |
+| i04-check | `verified` (16 new) | 16 | 6 own + 2 earlier items per form, two attempts | i04l1 4 · i04l2 4 · i04l3 4 · i04l4 4 | 0 | 3 | 0 | 10 | 3 | 0 | 8 | 4 | 4 |
+
+`i04-check`: i04l1 three remove-the-defender combinations (two material, one mate) and a choice; i04l2 two deflections (material), a decoy
+mate and a deflection mate; i04l3 three overload combinations and a choice; i04l4 three decisions and a choice where no sacrifice works, all
+four critical (02 i04: "≥ 1 item where no sacrifice works"). Neutral G0 prompts, no hints or highlights, 8 Black items; forms interleave
+the Basic, i01, i02 and i03 pools (pilot test).
 
 `i03-check` uses 3 discoveries and 2 contrasts, 2 General selections, 1 statement choice, 1 escape decision and 1 double-check
 mate, then 3 decisions and 3 choices on batteries. All 6 battery items are critical. All 16 items use neutral G0 prompts and

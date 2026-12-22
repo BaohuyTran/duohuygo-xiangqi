@@ -94,6 +94,10 @@ The Vietnamese names already in `src/i18n/messages.ts` are Verified there for Tr
 | Chiếu mở | 闪将 | Discovered check | The piece behind gives check. The piece that moved does not check. |
 | Chiếu kép | 双将 | Double check | Two pieces check at once. When a Chariot screens a Cannon, one block can stop both. |
 | Thế đòn mở | — | Battery | A Chariot or Cannon and another friendly piece poised to open a winning attack. |
+| Loại quân bảo vệ | — | Remove the defender | Capture or exchange off the only piece that guards a target, then take the target (i04l1). |
+| Đánh lạc hướng | — | Deflection | Drive a defender away from its post with a check, an attack on it or an offered piece (i04l2). |
+| Dụ quân (đòn dụ) | — | Decoy | Lure a piece, often the General, onto a bad point with a sacrifice (i04l2; legacy `u11l2.title` "Đòn dụ"). |
+| Quá tải | — | Overload | One piece guards two things; capture one and the defender cannot keep both (i04l3). |
 | Pháo đầu | 中炮 | Central Cannon | Red Cannon to the central file (C2=5, `h2-e2`) |
 | Bình phong mã | 屏风马 | Screen Horses | Black develops both Horses toward the centre (`h9-g7`, `b9-c7`) |
 | Thuận pháo | 顺炮 | Same-direction Cannons | Black answers C2=5 with C8=5 (`h7-e7`) |

@@ -2,17 +2,22 @@
 
 Procedure: [DRIVER.md](./DRIVER.md) · Work items: [BACKLOG.md](./BACKLOG.md) · Decisions: [DECISIONS.md](./DECISIONS.md)
 
-## Resume here: S3.5.c unit i03 approved (content review attempt 3), in PR (2026-12-21)
+## Resume here: S3.5.d unit i04 in progress (2026-12-22)
 
-Unit i03 is `reviewed` (records `src/content/reviews/i03.json`, 47 records), in the course preview, and the preview-path tests and the walkthrough list it. Nothing is open for the unit itself; the PR to `main` is the next step (checks, auto-merge, deploy, smoke). Delete this section when the PR is merged.
+Branch `claude/s3-5-d-i04` (from `main` @ `1d836ea`, i03 merged). Built by Claude (positions, tables, tests); en/vi copy by a Codex worker;
+independent review (content-reviewer for chess, a separate Codex run for wording) before the PR. Items stay `verified` until approved.
 
-Follow-ups from the reviewer's non-blocking notes (next PR): the card / hint wording "take the front piece, attack the front piece" is repetitive; the accepted moves of `i03-c12` are deep wins from 5 plies; the contrast items `i03l1-09`, `i03-c04` and `i03-c05` share one idea.
+Open follow-ups from the i03 review (non-blocking, not changed here: any change alters approved hashes and needs an i03 re-review): the
+card / hint wording "take the front piece, attack the front piece" is repetitive; the accepted moves of `i03-c12` are deep wins from 5 plies;
+the contrast items `i03l1-09`, `i03-c04` and `i03-c05` share one idea. The local UI checks (`ui:check`, the preview walkthrough,
+`offline:check`) do not run on the owner's Windows machine (they spawn `npx` without a shell and use `process.kill(-pid)`); CI `build-e2e`
+runs them. Owner to decide on a small separate PR.
 
 ## Current position
 
 - **Step:** 3 — Curriculum production (step 2 gate passed 2026-11-12; merged into `main`)
-- **Active items:** S3.5 Intermediate A (i01–i04), one unit per PR. REL-1 is live. S3.5.a `i01` and S3.5.b `i02` are merged. S3.5.c `i03` is approved (content review attempt 3) and in PR (see "Resume here").
-- **Branch:** `claude/pensive-albattani-i4h0ji` (base `main` @ `651b0c3`).
+- **Active items:** S3.5 Intermediate A (i01–i04), one unit per PR. REL-1 is live. S3.5.a `i01`, S3.5.b `i02` and S3.5.c `i03` (PR #21, `1d836ea`) are merged. S3.5.d `i04` is in progress (see "Resume here").
+- **Branch:** `claude/s3-5-d-i04` (base `main` @ `1d836ea`).
 
 ## Agent ownership
 

@@ -93,7 +93,9 @@ describe('normalize', () => {
     // + the 19 items of unit i01 (S3.5.a: 3 lessons, 3 learn cards + 15 practice items + the task i01-g1; positions from distinct seeded games).
     // + the 25 items of unit i02 (S3.5.b: 3 lessons, 4 learn cards + 21 practice items; the u9l1 items it reuses are the 4 intended pairs below, the unit pool item and the derived items differ).
     // + the 28 items of unit i03 (S3.5.c: 3 lessons, 6 learn cards + 22 practice items; the u11l1 and u9l2 items it reuses are the 7 intended pairs below, the unit pool items and the derived items differ).
-    expect(entries).toHaveLength(617);
+    // + the 31 items of unit i04 (S3.5.d: 4 lessons, 7 learn cards + 24 practice items; the u10l1 items it reuses are 3 intended pairs below, the u11l2 card and
+    //   exercise join the legacy group of u11l2#0 / #1 (the card shows the exercise's position), the unit pool items differ).
+    expect(entries).toHaveLength(648);
     const isNew = (ref: string) => /^[biaem]\d\d/.test(ref);
     // i08-g1 (S2.15, `line` → `play` from the initial position) joins the same intended group.
     // b01 (S3.1.a) adds three intended learn cards of the initial position: b01l1-01 and b01l2-01 reuse u1l1#1 and
@@ -111,19 +113,21 @@ describe('normalize', () => {
     const groups = duplicateGroups(entries).filter((g) => g.some(isNew));
     // The group lists entries in load order: i03 loads before u11 (track rank, then file name), so the new item may come first.
     const newIn = (g: string[]) => g.find(isNew)!;
-    const reusePair = (g: string[]) => g.length === 2 && g.filter(isNew).length === 1 && /^(b0[2-6]|i02l1|i03l[12])/.test(newIn(g)) && legacyRefs.get(newIn(g)) === g.find((r) => !isNew(r));
+    const reusePair = (g: string[]) => g.length === 2 && g.filter(isNew).length === 1 && /^(b0[2-6]|i02l1|i03l[12]|i04l2)/.test(newIn(g)) && legacyRefs.get(newIn(g)) === g.find((r) => !isNew(r));
     expect(groups.filter(reusePair).map(newIn).sort()).toEqual([
       'b02l1-01', 'b02l1-02', 'b02l1-03', 'b02l1-04', 'b02l1-05', 'b02l1-06', 'b02l2-01', 'b02l2-02', 'b02l3-01',
       'b02l3-02', 'b02l3-04', 'b02l3-05', 'b02l3-06', 'b03l1-01', 'b03l1-03', 'b03l1-05', 'b03l2-01', 'b03l2-02',
       'b03l2-04', 'b03l2-06', 'b03l3-02', 'b04l1-01', 'b04l1-02', 'b04l1-04', 'b04l1-06', 'b04l2-01', 'b04l2-02',
       'b04l2-04', 'b05l1-01', 'b05l1-04', 'b05l1-05', 'b05l1-06', 'b05l2-01', 'b05l2-03', 'b05l2-04', 'b05l2-05',
       'b05l2-06', 'b05l2-07', 'b05l2-08', 'b05l3-01', 'b06l2-06', 'i02l1-01', 'i02l1-02', 'i02l1-03', 'i02l1-06',
-      'i03l1-01', 'i03l1-03', 'i03l1-04', 'i03l2-01', 'i03l2-04', 'i03l2-05', 'i03l2-07',
+      'i03l1-01', 'i03l1-03', 'i03l1-04', 'i03l2-01', 'i03l2-04', 'i03l2-05', 'i03l2-07', 'i04l2-01', 'i04l2-04', 'i04l2-05',
     ]);
     expect(groups.filter((g) => !reusePair(g))).toEqual([
       ['u1l1#0', 'u1l1#1', 'b01l1-01', 'b01l2-01', 'b01l2-02', 'b09-g1', 'b10l1-01', 'b10-g1', 'b10-g4', 'i08-g1'],
       ['u1l1#2', 'u1l1#3', 'b01l1-03', 'b01l1-04'],
       ['b10l2-01', 'b10l2-03'],
+      // i04 (S3.5.d) keeps the legacy card u11l2#0, which shows the position of the exercise u11l2#1, as i04l2-02 / i04l2-07
+      ['i04l2-02', 'i04l2-07', 'u11l2#0', 'u11l2#1'],
     ]);
   });
 });
