@@ -1,0 +1,2045 @@
+{
+  "unit": "i05",
+  "records": [
+    {
+      "id": "i05l1-01",
+      "version": 1,
+      "contentHash": "7fd707782d1cdfba42743697b6670c18b23e059d4af654788e8400fc102c8eed",
+      "author": "implementer-S3.6.a",
+      "checks": [
+        {
+          "name": "content validator + pool validator + release test + pilot-i05 + pilot-i05-defence",
+          "tool": "npx vitest run src/content",
+          "result": "pass",
+          "at": "2026-12-22"
+        }
+      ],
+      "reviews": [
+        {
+          "role": "wording-reviewer",
+          "by": "codex-wording-reviewer-S3.6.a",
+          "at": "2026-12-22",
+          "verdict": "approve",
+          "scope": [
+            "en",
+            "vi"
+          ],
+          "notes": "Codex wording review, independent of the Codex copywriter. Attempt 1 (42c0fb7) changes requested: i05.fb.horse.purpose claimed the Horse always moves; coverage said G2 items have a hint. Attempt 2 (f19d973) changes requested: copy sound, one distance in coverage deviation 6. Attempt 3 (4763e60): approve, all 131 keys."
+        },
+        {
+          "role": "content-reviewer",
+          "by": "content-reviewer-S3.6.a",
+          "at": "2026-12-22",
+          "verdict": "approve",
+          "scope": [
+            "chess",
+            "en",
+            "vi",
+            "assessment"
+          ],
+          "notes": "Attempt 1 (42c0fb7) changes requested: i05l4-09 rejected a sound move (a poisoned capture) as losing material; i05l3-04 presented as the classic Horse behind Cannon although the Horse is only the screen. Attempt 2 (f19d973): new i05l4-09 position and stricter table rule, own prompt and explanation for i05l3-04, i05l4-10 tagged G0; approve."
+        }
+      ]
+    },
+    {
+      "id": "i05l1-02",
+      "version": 1,
+      "contentHash": "fa7bf5b1dba1a85362c6084ac88a72fbfef91c7ca95aec77fc43fc1cc5570572",
+      "author": "implementer-S3.6.a",
+      "checks": [
+        {
+          "name": "content validator + pool validator + release test + pilot-i05 + pilot-i05-defence",
+          "tool": "npx vitest run src/content",
+          "result": "pass",
+          "at": "2026-12-22"
+        }
+      ],
+      "reviews": [
+        {
+          "role": "wording-reviewer",
+          "by": "codex-wording-reviewer-S3.6.a",
+          "at": "2026-12-22",
+          "verdict": "approve",
+          "scope": [
+            "en",
+            "vi"
+          ],
+          "notes": "Codex wording review, independent of the Codex copywriter. Attempt 1 (42c0fb7) changes requested: i05.fb.horse.purpose claimed the Horse always moves; coverage said G2 items have a hint. Attempt 2 (f19d973) changes requested: copy sound, one distance in coverage deviation 6. Attempt 3 (4763e60): approve, all 131 keys."
+        },
+        {
+          "role": "content-reviewer",
+          "by": "content-reviewer-S3.6.a",
+          "at": "2026-12-22",
+          "verdict": "approve",
+          "scope": [
+            "chess",
+            "en",
+            "vi",
+            "assessment"
+          ],
+          "notes": "Attempt 1 (42c0fb7) changes requested: i05l4-09 rejected a sound move (a poisoned capture) as losing material; i05l3-04 presented as the classic Horse behind Cannon although the Horse is only the screen. Attempt 2 (f19d973): new i05l4-09 position and stricter table rule, own prompt and explanation for i05l3-04, i05l4-10 tagged G0; approve."
+        }
+      ]
+    },
+    {
+      "id": "i05l1-03",
+      "version": 1,
+      "contentHash": "6f947ed72526e82a06469557a6fe83aac37e40e5d9bd0cf5b1ffed4dd846bdbd",
+      "author": "implementer-S3.6.a",
+      "checks": [
+        {
+          "name": "content validator + pool validator + release test + pilot-i05 + pilot-i05-defence",
+          "tool": "npx vitest run src/content",
+          "result": "pass",
+          "at": "2026-12-22"
+        }
+      ],
+      "reviews": [
+        {
+          "role": "wording-reviewer",
+          "by": "codex-wording-reviewer-S3.6.a",
+          "at": "2026-12-22",
+          "verdict": "approve",
+          "scope": [
+            "en",
+            "vi"
+          ],
+          "notes": "Codex wording review, independent of the Codex copywriter. Attempt 1 (42c0fb7) changes requested: i05.fb.horse.purpose claimed the Horse always moves; coverage said G2 items have a hint. Attempt 2 (f19d973) changes requested: copy sound, one distance in coverage deviation 6. Attempt 3 (4763e60): approve, all 131 keys."
+        },
+        {
+          "role": "content-reviewer",
+          "by": "content-reviewer-S3.6.a",
+          "at": "2026-12-22",
+          "verdict": "approve",
+          "scope": [
+            "chess",
+            "en",
+            "vi",
+            "assessment"
+          ],
+          "notes": "Attempt 1 (42c0fb7) changes requested: i05l4-09 rejected a sound move (a poisoned capture) as losing material; i05l3-04 presented as the classic Horse behind Cannon although the Horse is only the screen. Attempt 2 (f19d973): new i05l4-09 position and stricter table rule, own prompt and explanation for i05l3-04, i05l4-10 tagged G0; approve."
+        }
+      ]
+    },
+    {
+      "id": "i05l1-04",
+      "version": 1,
+      "contentHash": "ae198deea4496e7a43d025127dcf518d28969f9b1a93b25d26c772664803674a",
+      "author": "implementer-S3.6.a",
+      "checks": [
+        {
+          "name": "content validator + pool validator + release test + pilot-i05 + pilot-i05-defence",
+          "tool": "npx vitest run src/content",
+          "result": "pass",
+          "at": "2026-12-22"
+        }
+      ],
+      "reviews": [
+        {
+          "role": "wording-reviewer",
+          "by": "codex-wording-reviewer-S3.6.a",
+          "at": "2026-12-22",
+          "verdict": "approve",
+          "scope": [
+            "en",
+            "vi"
+          ],
+          "notes": "Codex wording review, independent of the Codex copywriter. Attempt 1 (42c0fb7) changes requested: i05.fb.horse.purpose claimed the Horse always moves; coverage said G2 items have a hint. Attempt 2 (f19d973) changes requested: copy sound, one distance in coverage deviation 6. Attempt 3 (4763e60): approve, all 131 keys."
+        },
+        {
+          "role": "content-reviewer",
+          "by": "content-reviewer-S3.6.a",
+          "at": "2026-12-22",
+          "verdict": "approve",
+          "scope": [
+            "chess",
+            "en",
+            "vi",
+            "assessment"
+          ],
+          "notes": "Attempt 1 (42c0fb7) changes requested: i05l4-09 rejected a sound move (a poisoned capture) as losing material; i05l3-04 presented as the classic Horse behind Cannon although the Horse is only the screen. Attempt 2 (f19d973): new i05l4-09 position and stricter table rule, own prompt and explanation for i05l3-04, i05l4-10 tagged G0; approve."
+        }
+      ]
+    },
+    {
+      "id": "i05l1-05",
+      "version": 1,
+      "contentHash": "49d261f1872d48aa70051ca48cee2f695121ef600263eec3a585d99e13fba154",
+      "author": "implementer-S3.6.a",
+      "checks": [
+        {
+          "name": "content validator + pool validator + release test + pilot-i05 + pilot-i05-defence",
+          "tool": "npx vitest run src/content",
+          "result": "pass",
+          "at": "2026-12-22"
+        }
+      ],
+      "reviews": [
+        {
+          "role": "wording-reviewer",
+          "by": "codex-wording-reviewer-S3.6.a",
+          "at": "2026-12-22",
+          "verdict": "approve",
+          "scope": [
+            "en",
+            "vi"
+          ],
+          "notes": "Codex wording review, independent of the Codex copywriter. Attempt 1 (42c0fb7) changes requested: i05.fb.horse.purpose claimed the Horse always moves; coverage said G2 items have a hint. Attempt 2 (f19d973) changes requested: copy sound, one distance in coverage deviation 6. Attempt 3 (4763e60): approve, all 131 keys."
+        },
+        {
+          "role": "content-reviewer",
+          "by": "content-reviewer-S3.6.a",
+          "at": "2026-12-22",
+          "verdict": "approve",
+          "scope": [
+            "chess",
+            "en",
+            "vi",
+            "assessment"
+          ],
+          "notes": "Attempt 1 (42c0fb7) changes requested: i05l4-09 rejected a sound move (a poisoned capture) as losing material; i05l3-04 presented as the classic Horse behind Cannon although the Horse is only the screen. Attempt 2 (f19d973): new i05l4-09 position and stricter table rule, own prompt and explanation for i05l3-04, i05l4-10 tagged G0; approve."
+        }
+      ]
+    },
+    {
+      "id": "i05l1-06",
+      "version": 1,
+      "contentHash": "c237614df618c7969f2b54b436dff61b0899e06aa278a58b0f8a8afa1396d056",
+      "author": "implementer-S3.6.a",
+      "checks": [
+        {
+          "name": "content validator + pool validator + release test + pilot-i05 + pilot-i05-defence",
+          "tool": "npx vitest run src/content",
+          "result": "pass",
+          "at": "2026-12-22"
+        }
+      ],
+      "reviews": [
+        {
+          "role": "wording-reviewer",
+          "by": "codex-wording-reviewer-S3.6.a",
+          "at": "2026-12-22",
+          "verdict": "approve",
+          "scope": [
+            "en",
+            "vi"
+          ],
+          "notes": "Codex wording review, independent of the Codex copywriter. Attempt 1 (42c0fb7) changes requested: i05.fb.horse.purpose claimed the Horse always moves; coverage said G2 items have a hint. Attempt 2 (f19d973) changes requested: copy sound, one distance in coverage deviation 6. Attempt 3 (4763e60): approve, all 131 keys."
+        },
+        {
+          "role": "content-reviewer",
+          "by": "content-reviewer-S3.6.a",
+          "at": "2026-12-22",
+          "verdict": "approve",
+          "scope": [
+            "chess",
+            "en",
+            "vi",
+            "assessment"
+          ],
+          "notes": "Attempt 1 (42c0fb7) changes requested: i05l4-09 rejected a sound move (a poisoned capture) as losing material; i05l3-04 presented as the classic Horse behind Cannon although the Horse is only the screen. Attempt 2 (f19d973): new i05l4-09 position and stricter table rule, own prompt and explanation for i05l3-04, i05l4-10 tagged G0; approve."
+        }
+      ]
+    },
+    {
+      "id": "i05l1-07",
+      "version": 1,
+      "contentHash": "49aee3845feef0124f4325bde8d9f0117cb480f9b4514751bef51a0be0da7edf",
+      "author": "implementer-S3.6.a",
+      "checks": [
+        {
+          "name": "content validator + pool validator + release test + pilot-i05 + pilot-i05-defence",
+          "tool": "npx vitest run src/content",
+          "result": "pass",
+          "at": "2026-12-22"
+        }
+      ],
+      "reviews": [
+        {
+          "role": "wording-reviewer",
+          "by": "codex-wording-reviewer-S3.6.a",
+          "at": "2026-12-22",
+          "verdict": "approve",
+          "scope": [
+            "en",
+            "vi"
+          ],
+          "notes": "Codex wording review, independent of the Codex copywriter. Attempt 1 (42c0fb7) changes requested: i05.fb.horse.purpose claimed the Horse always moves; coverage said G2 items have a hint. Attempt 2 (f19d973) changes requested: copy sound, one distance in coverage deviation 6. Attempt 3 (4763e60): approve, all 131 keys."
+        },
+        {
+          "role": "content-reviewer",
+          "by": "content-reviewer-S3.6.a",
+          "at": "2026-12-22",
+          "verdict": "approve",
+          "scope": [
+            "chess",
+            "en",
+            "vi",
+            "assessment"
+          ],
+          "notes": "Attempt 1 (42c0fb7) changes requested: i05l4-09 rejected a sound move (a poisoned capture) as losing material; i05l3-04 presented as the classic Horse behind Cannon although the Horse is only the screen. Attempt 2 (f19d973): new i05l4-09 position and stricter table rule, own prompt and explanation for i05l3-04, i05l4-10 tagged G0; approve."
+        }
+      ]
+    },
+    {
+      "id": "i05l1-08",
+      "version": 1,
+      "contentHash": "bb8814e3b982f509a117f346e86dfd4503d2b79d2a16432d7ba3e15fca29e5b4",
+      "author": "implementer-S3.6.a",
+      "checks": [
+        {
+          "name": "content validator + pool validator + release test + pilot-i05 + pilot-i05-defence",
+          "tool": "npx vitest run src/content",
+          "result": "pass",
+          "at": "2026-12-22"
+        }
+      ],
+      "reviews": [
+        {
+          "role": "wording-reviewer",
+          "by": "codex-wording-reviewer-S3.6.a",
+          "at": "2026-12-22",
+          "verdict": "approve",
+          "scope": [
+            "en",
+            "vi"
+          ],
+          "notes": "Codex wording review, independent of the Codex copywriter. Attempt 1 (42c0fb7) changes requested: i05.fb.horse.purpose claimed the Horse always moves; coverage said G2 items have a hint. Attempt 2 (f19d973) changes requested: copy sound, one distance in coverage deviation 6. Attempt 3 (4763e60): approve, all 131 keys."
+        },
+        {
+          "role": "content-reviewer",
+          "by": "content-reviewer-S3.6.a",
+          "at": "2026-12-22",
+          "verdict": "approve",
+          "scope": [
+            "chess",
+            "en",
+            "vi",
+            "assessment"
+          ],
+          "notes": "Attempt 1 (42c0fb7) changes requested: i05l4-09 rejected a sound move (a poisoned capture) as losing material; i05l3-04 presented as the classic Horse behind Cannon although the Horse is only the screen. Attempt 2 (f19d973): new i05l4-09 position and stricter table rule, own prompt and explanation for i05l3-04, i05l4-10 tagged G0; approve."
+        }
+      ]
+    },
+    {
+      "id": "i05l1-09",
+      "version": 1,
+      "contentHash": "0e84a8c1cd4c9dfa17520b5f599d66afca7e9ffc8082630ef80269cdf370fdd2",
+      "author": "implementer-S3.6.a",
+      "checks": [
+        {
+          "name": "content validator + pool validator + release test + pilot-i05 + pilot-i05-defence",
+          "tool": "npx vitest run src/content",
+          "result": "pass",
+          "at": "2026-12-22"
+        }
+      ],
+      "reviews": [
+        {
+          "role": "wording-reviewer",
+          "by": "codex-wording-reviewer-S3.6.a",
+          "at": "2026-12-22",
+          "verdict": "approve",
+          "scope": [
+            "en",
+            "vi"
+          ],
+          "notes": "Codex wording review, independent of the Codex copywriter. Attempt 1 (42c0fb7) changes requested: i05.fb.horse.purpose claimed the Horse always moves; coverage said G2 items have a hint. Attempt 2 (f19d973) changes requested: copy sound, one distance in coverage deviation 6. Attempt 3 (4763e60): approve, all 131 keys."
+        },
+        {
+          "role": "content-reviewer",
+          "by": "content-reviewer-S3.6.a",
+          "at": "2026-12-22",
+          "verdict": "approve",
+          "scope": [
+            "chess",
+            "en",
+            "vi",
+            "assessment"
+          ],
+          "notes": "Attempt 1 (42c0fb7) changes requested: i05l4-09 rejected a sound move (a poisoned capture) as losing material; i05l3-04 presented as the classic Horse behind Cannon although the Horse is only the screen. Attempt 2 (f19d973): new i05l4-09 position and stricter table rule, own prompt and explanation for i05l3-04, i05l4-10 tagged G0; approve."
+        }
+      ]
+    },
+    {
+      "id": "i05l2-01",
+      "version": 1,
+      "contentHash": "b425c0acd55dbe0a5e76682bdf6714d4768db177dae6b6f2225545e93952c403",
+      "author": "implementer-S3.6.a",
+      "checks": [
+        {
+          "name": "content validator + pool validator + release test + pilot-i05 + pilot-i05-defence",
+          "tool": "npx vitest run src/content",
+          "result": "pass",
+          "at": "2026-12-22"
+        }
+      ],
+      "reviews": [
+        {
+          "role": "wording-reviewer",
+          "by": "codex-wording-reviewer-S3.6.a",
+          "at": "2026-12-22",
+          "verdict": "approve",
+          "scope": [
+            "en",
+            "vi"
+          ],
+          "notes": "Codex wording review, independent of the Codex copywriter. Attempt 1 (42c0fb7) changes requested: i05.fb.horse.purpose claimed the Horse always moves; coverage said G2 items have a hint. Attempt 2 (f19d973) changes requested: copy sound, one distance in coverage deviation 6. Attempt 3 (4763e60): approve, all 131 keys."
+        },
+        {
+          "role": "content-reviewer",
+          "by": "content-reviewer-S3.6.a",
+          "at": "2026-12-22",
+          "verdict": "approve",
+          "scope": [
+            "chess",
+            "en",
+            "vi",
+            "assessment"
+          ],
+          "notes": "Attempt 1 (42c0fb7) changes requested: i05l4-09 rejected a sound move (a poisoned capture) as losing material; i05l3-04 presented as the classic Horse behind Cannon although the Horse is only the screen. Attempt 2 (f19d973): new i05l4-09 position and stricter table rule, own prompt and explanation for i05l3-04, i05l4-10 tagged G0; approve."
+        }
+      ]
+    },
+    {
+      "id": "i05l2-02",
+      "version": 1,
+      "contentHash": "286765579498d964b306ffda79f7edd3dbbe87a1514b21f1510bfbb6084e4518",
+      "author": "implementer-S3.6.a",
+      "checks": [
+        {
+          "name": "content validator + pool validator + release test + pilot-i05 + pilot-i05-defence",
+          "tool": "npx vitest run src/content",
+          "result": "pass",
+          "at": "2026-12-22"
+        }
+      ],
+      "reviews": [
+        {
+          "role": "wording-reviewer",
+          "by": "codex-wording-reviewer-S3.6.a",
+          "at": "2026-12-22",
+          "verdict": "approve",
+          "scope": [
+            "en",
+            "vi"
+          ],
+          "notes": "Codex wording review, independent of the Codex copywriter. Attempt 1 (42c0fb7) changes requested: i05.fb.horse.purpose claimed the Horse always moves; coverage said G2 items have a hint. Attempt 2 (f19d973) changes requested: copy sound, one distance in coverage deviation 6. Attempt 3 (4763e60): approve, all 131 keys."
+        },
+        {
+          "role": "content-reviewer",
+          "by": "content-reviewer-S3.6.a",
+          "at": "2026-12-22",
+          "verdict": "approve",
+          "scope": [
+            "chess",
+            "en",
+            "vi",
+            "assessment"
+          ],
+          "notes": "Attempt 1 (42c0fb7) changes requested: i05l4-09 rejected a sound move (a poisoned capture) as losing material; i05l3-04 presented as the classic Horse behind Cannon although the Horse is only the screen. Attempt 2 (f19d973): new i05l4-09 position and stricter table rule, own prompt and explanation for i05l3-04, i05l4-10 tagged G0; approve."
+        }
+      ]
+    },
+    {
+      "id": "i05l2-03",
+      "version": 1,
+      "contentHash": "53be9fa4e60f092a695caf255036e1c6a323cc8d843e6e3f52237a69e7155dc9",
+      "author": "implementer-S3.6.a",
+      "checks": [
+        {
+          "name": "content validator + pool validator + release test + pilot-i05 + pilot-i05-defence",
+          "tool": "npx vitest run src/content",
+          "result": "pass",
+          "at": "2026-12-22"
+        }
+      ],
+      "reviews": [
+        {
+          "role": "wording-reviewer",
+          "by": "codex-wording-reviewer-S3.6.a",
+          "at": "2026-12-22",
+          "verdict": "approve",
+          "scope": [
+            "en",
+            "vi"
+          ],
+          "notes": "Codex wording review, independent of the Codex copywriter. Attempt 1 (42c0fb7) changes requested: i05.fb.horse.purpose claimed the Horse always moves; coverage said G2 items have a hint. Attempt 2 (f19d973) changes requested: copy sound, one distance in coverage deviation 6. Attempt 3 (4763e60): approve, all 131 keys."
+        },
+        {
+          "role": "content-reviewer",
+          "by": "content-reviewer-S3.6.a",
+          "at": "2026-12-22",
+          "verdict": "approve",
+          "scope": [
+            "chess",
+            "en",
+            "vi",
+            "assessment"
+          ],
+          "notes": "Attempt 1 (42c0fb7) changes requested: i05l4-09 rejected a sound move (a poisoned capture) as losing material; i05l3-04 presented as the classic Horse behind Cannon although the Horse is only the screen. Attempt 2 (f19d973): new i05l4-09 position and stricter table rule, own prompt and explanation for i05l3-04, i05l4-10 tagged G0; approve."
+        }
+      ]
+    },
+    {
+      "id": "i05l2-04",
+      "version": 1,
+      "contentHash": "f3412c24c743a4eb12b44fc50acdc91216af74ef74574d6d1a1abcaf29de641a",
+      "author": "implementer-S3.6.a",
+      "checks": [
+        {
+          "name": "content validator + pool validator + release test + pilot-i05 + pilot-i05-defence",
+          "tool": "npx vitest run src/content",
+          "result": "pass",
+          "at": "2026-12-22"
+        }
+      ],
+      "reviews": [
+        {
+          "role": "wording-reviewer",
+          "by": "codex-wording-reviewer-S3.6.a",
+          "at": "2026-12-22",
+          "verdict": "approve",
+          "scope": [
+            "en",
+            "vi"
+          ],
+          "notes": "Codex wording review, independent of the Codex copywriter. Attempt 1 (42c0fb7) changes requested: i05.fb.horse.purpose claimed the Horse always moves; coverage said G2 items have a hint. Attempt 2 (f19d973) changes requested: copy sound, one distance in coverage deviation 6. Attempt 3 (4763e60): approve, all 131 keys."
+        },
+        {
+          "role": "content-reviewer",
+          "by": "content-reviewer-S3.6.a",
+          "at": "2026-12-22",
+          "verdict": "approve",
+          "scope": [
+            "chess",
+            "en",
+            "vi",
+            "assessment"
+          ],
+          "notes": "Attempt 1 (42c0fb7) changes requested: i05l4-09 rejected a sound move (a poisoned capture) as losing material; i05l3-04 presented as the classic Horse behind Cannon although the Horse is only the screen. Attempt 2 (f19d973): new i05l4-09 position and stricter table rule, own prompt and explanation for i05l3-04, i05l4-10 tagged G0; approve."
+        }
+      ]
+    },
+    {
+      "id": "i05l2-05",
+      "version": 1,
+      "contentHash": "2cd2cca674220905fe6b5267e209cff3383590bbe7ba05cc209d9381c0702cae",
+      "author": "implementer-S3.6.a",
+      "checks": [
+        {
+          "name": "content validator + pool validator + release test + pilot-i05 + pilot-i05-defence",
+          "tool": "npx vitest run src/content",
+          "result": "pass",
+          "at": "2026-12-22"
+        }
+      ],
+      "reviews": [
+        {
+          "role": "wording-reviewer",
+          "by": "codex-wording-reviewer-S3.6.a",
+          "at": "2026-12-22",
+          "verdict": "approve",
+          "scope": [
+            "en",
+            "vi"
+          ],
+          "notes": "Codex wording review, independent of the Codex copywriter. Attempt 1 (42c0fb7) changes requested: i05.fb.horse.purpose claimed the Horse always moves; coverage said G2 items have a hint. Attempt 2 (f19d973) changes requested: copy sound, one distance in coverage deviation 6. Attempt 3 (4763e60): approve, all 131 keys."
+        },
+        {
+          "role": "content-reviewer",
+          "by": "content-reviewer-S3.6.a",
+          "at": "2026-12-22",
+          "verdict": "approve",
+          "scope": [
+            "chess",
+            "en",
+            "vi",
+            "assessment"
+          ],
+          "notes": "Attempt 1 (42c0fb7) changes requested: i05l4-09 rejected a sound move (a poisoned capture) as losing material; i05l3-04 presented as the classic Horse behind Cannon although the Horse is only the screen. Attempt 2 (f19d973): new i05l4-09 position and stricter table rule, own prompt and explanation for i05l3-04, i05l4-10 tagged G0; approve."
+        }
+      ]
+    },
+    {
+      "id": "i05l2-06",
+      "version": 1,
+      "contentHash": "4b506f31ce544b47b417ad132bf8c978466c083c87dba365129982e74dcb7a2d",
+      "author": "implementer-S3.6.a",
+      "checks": [
+        {
+          "name": "content validator + pool validator + release test + pilot-i05 + pilot-i05-defence",
+          "tool": "npx vitest run src/content",
+          "result": "pass",
+          "at": "2026-12-22"
+        }
+      ],
+      "reviews": [
+        {
+          "role": "wording-reviewer",
+          "by": "codex-wording-reviewer-S3.6.a",
+          "at": "2026-12-22",
+          "verdict": "approve",
+          "scope": [
+            "en",
+            "vi"
+          ],
+          "notes": "Codex wording review, independent of the Codex copywriter. Attempt 1 (42c0fb7) changes requested: i05.fb.horse.purpose claimed the Horse always moves; coverage said G2 items have a hint. Attempt 2 (f19d973) changes requested: copy sound, one distance in coverage deviation 6. Attempt 3 (4763e60): approve, all 131 keys."
+        },
+        {
+          "role": "content-reviewer",
+          "by": "content-reviewer-S3.6.a",
+          "at": "2026-12-22",
+          "verdict": "approve",
+          "scope": [
+            "chess",
+            "en",
+            "vi",
+            "assessment"
+          ],
+          "notes": "Attempt 1 (42c0fb7) changes requested: i05l4-09 rejected a sound move (a poisoned capture) as losing material; i05l3-04 presented as the classic Horse behind Cannon although the Horse is only the screen. Attempt 2 (f19d973): new i05l4-09 position and stricter table rule, own prompt and explanation for i05l3-04, i05l4-10 tagged G0; approve."
+        }
+      ]
+    },
+    {
+      "id": "i05l2-07",
+      "version": 1,
+      "contentHash": "cb78543776da58c085e5da26e785ae3ab7fc42b6f0dac94cd7536c5d80ac239e",
+      "author": "implementer-S3.6.a",
+      "checks": [
+        {
+          "name": "content validator + pool validator + release test + pilot-i05 + pilot-i05-defence",
+          "tool": "npx vitest run src/content",
+          "result": "pass",
+          "at": "2026-12-22"
+        }
+      ],
+      "reviews": [
+        {
+          "role": "wording-reviewer",
+          "by": "codex-wording-reviewer-S3.6.a",
+          "at": "2026-12-22",
+          "verdict": "approve",
+          "scope": [
+            "en",
+            "vi"
+          ],
+          "notes": "Codex wording review, independent of the Codex copywriter. Attempt 1 (42c0fb7) changes requested: i05.fb.horse.purpose claimed the Horse always moves; coverage said G2 items have a hint. Attempt 2 (f19d973) changes requested: copy sound, one distance in coverage deviation 6. Attempt 3 (4763e60): approve, all 131 keys."
+        },
+        {
+          "role": "content-reviewer",
+          "by": "content-reviewer-S3.6.a",
+          "at": "2026-12-22",
+          "verdict": "approve",
+          "scope": [
+            "chess",
+            "en",
+            "vi",
+            "assessment"
+          ],
+          "notes": "Attempt 1 (42c0fb7) changes requested: i05l4-09 rejected a sound move (a poisoned capture) as losing material; i05l3-04 presented as the classic Horse behind Cannon although the Horse is only the screen. Attempt 2 (f19d973): new i05l4-09 position and stricter table rule, own prompt and explanation for i05l3-04, i05l4-10 tagged G0; approve."
+        }
+      ]
+    },
+    {
+      "id": "i05l2-08",
+      "version": 1,
+      "contentHash": "90e165264840d743820f44ba7b007ce877a11753487ce95869796839437e61ae",
+      "author": "implementer-S3.6.a",
+      "checks": [
+        {
+          "name": "content validator + pool validator + release test + pilot-i05 + pilot-i05-defence",
+          "tool": "npx vitest run src/content",
+          "result": "pass",
+          "at": "2026-12-22"
+        }
+      ],
+      "reviews": [
+        {
+          "role": "wording-reviewer",
+          "by": "codex-wording-reviewer-S3.6.a",
+          "at": "2026-12-22",
+          "verdict": "approve",
+          "scope": [
+            "en",
+            "vi"
+          ],
+          "notes": "Codex wording review, independent of the Codex copywriter. Attempt 1 (42c0fb7) changes requested: i05.fb.horse.purpose claimed the Horse always moves; coverage said G2 items have a hint. Attempt 2 (f19d973) changes requested: copy sound, one distance in coverage deviation 6. Attempt 3 (4763e60): approve, all 131 keys."
+        },
+        {
+          "role": "content-reviewer",
+          "by": "content-reviewer-S3.6.a",
+          "at": "2026-12-22",
+          "verdict": "approve",
+          "scope": [
+            "chess",
+            "en",
+            "vi",
+            "assessment"
+          ],
+          "notes": "Attempt 1 (42c0fb7) changes requested: i05l4-09 rejected a sound move (a poisoned capture) as losing material; i05l3-04 presented as the classic Horse behind Cannon although the Horse is only the screen. Attempt 2 (f19d973): new i05l4-09 position and stricter table rule, own prompt and explanation for i05l3-04, i05l4-10 tagged G0; approve."
+        }
+      ]
+    },
+    {
+      "id": "i05l3-01",
+      "version": 1,
+      "contentHash": "3d194d3aa9412c806f30ed1cbc219b863d9a07251bc7bd6191458f83fb35b383",
+      "author": "implementer-S3.6.a",
+      "checks": [
+        {
+          "name": "content validator + pool validator + release test + pilot-i05 + pilot-i05-defence",
+          "tool": "npx vitest run src/content",
+          "result": "pass",
+          "at": "2026-12-22"
+        }
+      ],
+      "reviews": [
+        {
+          "role": "wording-reviewer",
+          "by": "codex-wording-reviewer-S3.6.a",
+          "at": "2026-12-22",
+          "verdict": "approve",
+          "scope": [
+            "en",
+            "vi"
+          ],
+          "notes": "Codex wording review, independent of the Codex copywriter. Attempt 1 (42c0fb7) changes requested: i05.fb.horse.purpose claimed the Horse always moves; coverage said G2 items have a hint. Attempt 2 (f19d973) changes requested: copy sound, one distance in coverage deviation 6. Attempt 3 (4763e60): approve, all 131 keys."
+        },
+        {
+          "role": "content-reviewer",
+          "by": "content-reviewer-S3.6.a",
+          "at": "2026-12-22",
+          "verdict": "approve",
+          "scope": [
+            "chess",
+            "en",
+            "vi",
+            "assessment"
+          ],
+          "notes": "Attempt 1 (42c0fb7) changes requested: i05l4-09 rejected a sound move (a poisoned capture) as losing material; i05l3-04 presented as the classic Horse behind Cannon although the Horse is only the screen. Attempt 2 (f19d973): new i05l4-09 position and stricter table rule, own prompt and explanation for i05l3-04, i05l4-10 tagged G0; approve."
+        }
+      ]
+    },
+    {
+      "id": "i05l3-02",
+      "version": 1,
+      "contentHash": "1106a3a856622463ec5e66a84e442e54a9ef396a839341e74b30a4529734f129",
+      "author": "implementer-S3.6.a",
+      "checks": [
+        {
+          "name": "content validator + pool validator + release test + pilot-i05 + pilot-i05-defence",
+          "tool": "npx vitest run src/content",
+          "result": "pass",
+          "at": "2026-12-22"
+        }
+      ],
+      "reviews": [
+        {
+          "role": "wording-reviewer",
+          "by": "codex-wording-reviewer-S3.6.a",
+          "at": "2026-12-22",
+          "verdict": "approve",
+          "scope": [
+            "en",
+            "vi"
+          ],
+          "notes": "Codex wording review, independent of the Codex copywriter. Attempt 1 (42c0fb7) changes requested: i05.fb.horse.purpose claimed the Horse always moves; coverage said G2 items have a hint. Attempt 2 (f19d973) changes requested: copy sound, one distance in coverage deviation 6. Attempt 3 (4763e60): approve, all 131 keys."
+        },
+        {
+          "role": "content-reviewer",
+          "by": "content-reviewer-S3.6.a",
+          "at": "2026-12-22",
+          "verdict": "approve",
+          "scope": [
+            "chess",
+            "en",
+            "vi",
+            "assessment"
+          ],
+          "notes": "Attempt 1 (42c0fb7) changes requested: i05l4-09 rejected a sound move (a poisoned capture) as losing material; i05l3-04 presented as the classic Horse behind Cannon although the Horse is only the screen. Attempt 2 (f19d973): new i05l4-09 position and stricter table rule, own prompt and explanation for i05l3-04, i05l4-10 tagged G0; approve."
+        }
+      ]
+    },
+    {
+      "id": "i05l3-03",
+      "version": 1,
+      "contentHash": "6d910011c4f064c415f02d1eccbcdd4e026d7bd2e65efbbf3a9954db9123e5d1",
+      "author": "implementer-S3.6.a",
+      "checks": [
+        {
+          "name": "content validator + pool validator + release test + pilot-i05 + pilot-i05-defence",
+          "tool": "npx vitest run src/content",
+          "result": "pass",
+          "at": "2026-12-22"
+        }
+      ],
+      "reviews": [
+        {
+          "role": "wording-reviewer",
+          "by": "codex-wording-reviewer-S3.6.a",
+          "at": "2026-12-22",
+          "verdict": "approve",
+          "scope": [
+            "en",
+            "vi"
+          ],
+          "notes": "Codex wording review, independent of the Codex copywriter. Attempt 1 (42c0fb7) changes requested: i05.fb.horse.purpose claimed the Horse always moves; coverage said G2 items have a hint. Attempt 2 (f19d973) changes requested: copy sound, one distance in coverage deviation 6. Attempt 3 (4763e60): approve, all 131 keys."
+        },
+        {
+          "role": "content-reviewer",
+          "by": "content-reviewer-S3.6.a",
+          "at": "2026-12-22",
+          "verdict": "approve",
+          "scope": [
+            "chess",
+            "en",
+            "vi",
+            "assessment"
+          ],
+          "notes": "Attempt 1 (42c0fb7) changes requested: i05l4-09 rejected a sound move (a poisoned capture) as losing material; i05l3-04 presented as the classic Horse behind Cannon although the Horse is only the screen. Attempt 2 (f19d973): new i05l4-09 position and stricter table rule, own prompt and explanation for i05l3-04, i05l4-10 tagged G0; approve."
+        }
+      ]
+    },
+    {
+      "id": "i05l3-04",
+      "version": 1,
+      "contentHash": "246f732f5b2b98f0ceddcf7774f31d1a5edc70117dc3a3843be2b68f2331b46f",
+      "author": "implementer-S3.6.a",
+      "checks": [
+        {
+          "name": "content validator + pool validator + release test + pilot-i05 + pilot-i05-defence",
+          "tool": "npx vitest run src/content",
+          "result": "pass",
+          "at": "2026-12-22"
+        }
+      ],
+      "reviews": [
+        {
+          "role": "wording-reviewer",
+          "by": "codex-wording-reviewer-S3.6.a",
+          "at": "2026-12-22",
+          "verdict": "approve",
+          "scope": [
+            "en",
+            "vi"
+          ],
+          "notes": "Codex wording review, independent of the Codex copywriter. Attempt 1 (42c0fb7) changes requested: i05.fb.horse.purpose claimed the Horse always moves; coverage said G2 items have a hint. Attempt 2 (f19d973) changes requested: copy sound, one distance in coverage deviation 6. Attempt 3 (4763e60): approve, all 131 keys."
+        },
+        {
+          "role": "content-reviewer",
+          "by": "content-reviewer-S3.6.a",
+          "at": "2026-12-22",
+          "verdict": "approve",
+          "scope": [
+            "chess",
+            "en",
+            "vi",
+            "assessment"
+          ],
+          "notes": "Attempt 1 (42c0fb7) changes requested: i05l4-09 rejected a sound move (a poisoned capture) as losing material; i05l3-04 presented as the classic Horse behind Cannon although the Horse is only the screen. Attempt 2 (f19d973): new i05l4-09 position and stricter table rule, own prompt and explanation for i05l3-04, i05l4-10 tagged G0; approve."
+        }
+      ]
+    },
+    {
+      "id": "i05l3-05",
+      "version": 1,
+      "contentHash": "dc043c6f77943c4976b2a5349ed8ca1f6fbeb2ffc9b65d5bf491c0aa2ea19dd8",
+      "author": "implementer-S3.6.a",
+      "checks": [
+        {
+          "name": "content validator + pool validator + release test + pilot-i05 + pilot-i05-defence",
+          "tool": "npx vitest run src/content",
+          "result": "pass",
+          "at": "2026-12-22"
+        }
+      ],
+      "reviews": [
+        {
+          "role": "wording-reviewer",
+          "by": "codex-wording-reviewer-S3.6.a",
+          "at": "2026-12-22",
+          "verdict": "approve",
+          "scope": [
+            "en",
+            "vi"
+          ],
+          "notes": "Codex wording review, independent of the Codex copywriter. Attempt 1 (42c0fb7) changes requested: i05.fb.horse.purpose claimed the Horse always moves; coverage said G2 items have a hint. Attempt 2 (f19d973) changes requested: copy sound, one distance in coverage deviation 6. Attempt 3 (4763e60): approve, all 131 keys."
+        },
+        {
+          "role": "content-reviewer",
+          "by": "content-reviewer-S3.6.a",
+          "at": "2026-12-22",
+          "verdict": "approve",
+          "scope": [
+            "chess",
+            "en",
+            "vi",
+            "assessment"
+          ],
+          "notes": "Attempt 1 (42c0fb7) changes requested: i05l4-09 rejected a sound move (a poisoned capture) as losing material; i05l3-04 presented as the classic Horse behind Cannon although the Horse is only the screen. Attempt 2 (f19d973): new i05l4-09 position and stricter table rule, own prompt and explanation for i05l3-04, i05l4-10 tagged G0; approve."
+        }
+      ]
+    },
+    {
+      "id": "i05l3-06",
+      "version": 1,
+      "contentHash": "274b075b7c8f19ef39865bedb2b3c7acd1eb06eb60bcfa9ad90925269b3813b6",
+      "author": "implementer-S3.6.a",
+      "checks": [
+        {
+          "name": "content validator + pool validator + release test + pilot-i05 + pilot-i05-defence",
+          "tool": "npx vitest run src/content",
+          "result": "pass",
+          "at": "2026-12-22"
+        }
+      ],
+      "reviews": [
+        {
+          "role": "wording-reviewer",
+          "by": "codex-wording-reviewer-S3.6.a",
+          "at": "2026-12-22",
+          "verdict": "approve",
+          "scope": [
+            "en",
+            "vi"
+          ],
+          "notes": "Codex wording review, independent of the Codex copywriter. Attempt 1 (42c0fb7) changes requested: i05.fb.horse.purpose claimed the Horse always moves; coverage said G2 items have a hint. Attempt 2 (f19d973) changes requested: copy sound, one distance in coverage deviation 6. Attempt 3 (4763e60): approve, all 131 keys."
+        },
+        {
+          "role": "content-reviewer",
+          "by": "content-reviewer-S3.6.a",
+          "at": "2026-12-22",
+          "verdict": "approve",
+          "scope": [
+            "chess",
+            "en",
+            "vi",
+            "assessment"
+          ],
+          "notes": "Attempt 1 (42c0fb7) changes requested: i05l4-09 rejected a sound move (a poisoned capture) as losing material; i05l3-04 presented as the classic Horse behind Cannon although the Horse is only the screen. Attempt 2 (f19d973): new i05l4-09 position and stricter table rule, own prompt and explanation for i05l3-04, i05l4-10 tagged G0; approve."
+        }
+      ]
+    },
+    {
+      "id": "i05l3-07",
+      "version": 1,
+      "contentHash": "d8574a36ffb0a0c1496dd20918bfa1d763abcd324dfa05562de5a18ac02f9e4c",
+      "author": "implementer-S3.6.a",
+      "checks": [
+        {
+          "name": "content validator + pool validator + release test + pilot-i05 + pilot-i05-defence",
+          "tool": "npx vitest run src/content",
+          "result": "pass",
+          "at": "2026-12-22"
+        }
+      ],
+      "reviews": [
+        {
+          "role": "wording-reviewer",
+          "by": "codex-wording-reviewer-S3.6.a",
+          "at": "2026-12-22",
+          "verdict": "approve",
+          "scope": [
+            "en",
+            "vi"
+          ],
+          "notes": "Codex wording review, independent of the Codex copywriter. Attempt 1 (42c0fb7) changes requested: i05.fb.horse.purpose claimed the Horse always moves; coverage said G2 items have a hint. Attempt 2 (f19d973) changes requested: copy sound, one distance in coverage deviation 6. Attempt 3 (4763e60): approve, all 131 keys."
+        },
+        {
+          "role": "content-reviewer",
+          "by": "content-reviewer-S3.6.a",
+          "at": "2026-12-22",
+          "verdict": "approve",
+          "scope": [
+            "chess",
+            "en",
+            "vi",
+            "assessment"
+          ],
+          "notes": "Attempt 1 (42c0fb7) changes requested: i05l4-09 rejected a sound move (a poisoned capture) as losing material; i05l3-04 presented as the classic Horse behind Cannon although the Horse is only the screen. Attempt 2 (f19d973): new i05l4-09 position and stricter table rule, own prompt and explanation for i05l3-04, i05l4-10 tagged G0; approve."
+        }
+      ]
+    },
+    {
+      "id": "i05l3-08",
+      "version": 1,
+      "contentHash": "a24011df3dbf7e7e9a91f853b129cbb3b25d3cd34d3d8c591c14a21aff094052",
+      "author": "implementer-S3.6.a",
+      "checks": [
+        {
+          "name": "content validator + pool validator + release test + pilot-i05 + pilot-i05-defence",
+          "tool": "npx vitest run src/content",
+          "result": "pass",
+          "at": "2026-12-22"
+        }
+      ],
+      "reviews": [
+        {
+          "role": "wording-reviewer",
+          "by": "codex-wording-reviewer-S3.6.a",
+          "at": "2026-12-22",
+          "verdict": "approve",
+          "scope": [
+            "en",
+            "vi"
+          ],
+          "notes": "Codex wording review, independent of the Codex copywriter. Attempt 1 (42c0fb7) changes requested: i05.fb.horse.purpose claimed the Horse always moves; coverage said G2 items have a hint. Attempt 2 (f19d973) changes requested: copy sound, one distance in coverage deviation 6. Attempt 3 (4763e60): approve, all 131 keys."
+        },
+        {
+          "role": "content-reviewer",
+          "by": "content-reviewer-S3.6.a",
+          "at": "2026-12-22",
+          "verdict": "approve",
+          "scope": [
+            "chess",
+            "en",
+            "vi",
+            "assessment"
+          ],
+          "notes": "Attempt 1 (42c0fb7) changes requested: i05l4-09 rejected a sound move (a poisoned capture) as losing material; i05l3-04 presented as the classic Horse behind Cannon although the Horse is only the screen. Attempt 2 (f19d973): new i05l4-09 position and stricter table rule, own prompt and explanation for i05l3-04, i05l4-10 tagged G0; approve."
+        }
+      ]
+    },
+    {
+      "id": "i05l4-01",
+      "version": 1,
+      "contentHash": "20e80902cf9a0c58951f82eef01f1ea0b40e3e26a0fb60413ff36dd881c9bc5b",
+      "author": "implementer-S3.6.a",
+      "checks": [
+        {
+          "name": "content validator + pool validator + release test + pilot-i05 + pilot-i05-defence",
+          "tool": "npx vitest run src/content",
+          "result": "pass",
+          "at": "2026-12-22"
+        }
+      ],
+      "reviews": [
+        {
+          "role": "wording-reviewer",
+          "by": "codex-wording-reviewer-S3.6.a",
+          "at": "2026-12-22",
+          "verdict": "approve",
+          "scope": [
+            "en",
+            "vi"
+          ],
+          "notes": "Codex wording review, independent of the Codex copywriter. Attempt 1 (42c0fb7) changes requested: i05.fb.horse.purpose claimed the Horse always moves; coverage said G2 items have a hint. Attempt 2 (f19d973) changes requested: copy sound, one distance in coverage deviation 6. Attempt 3 (4763e60): approve, all 131 keys."
+        },
+        {
+          "role": "content-reviewer",
+          "by": "content-reviewer-S3.6.a",
+          "at": "2026-12-22",
+          "verdict": "approve",
+          "scope": [
+            "chess",
+            "en",
+            "vi",
+            "assessment"
+          ],
+          "notes": "Attempt 1 (42c0fb7) changes requested: i05l4-09 rejected a sound move (a poisoned capture) as losing material; i05l3-04 presented as the classic Horse behind Cannon although the Horse is only the screen. Attempt 2 (f19d973): new i05l4-09 position and stricter table rule, own prompt and explanation for i05l3-04, i05l4-10 tagged G0; approve."
+        }
+      ]
+    },
+    {
+      "id": "i05l4-02",
+      "version": 1,
+      "contentHash": "e52cfa326471793f79cc6dac0429fd3f2440c2e37cf80070cc855a2de7d2e0dd",
+      "author": "implementer-S3.6.a",
+      "checks": [
+        {
+          "name": "content validator + pool validator + release test + pilot-i05 + pilot-i05-defence",
+          "tool": "npx vitest run src/content",
+          "result": "pass",
+          "at": "2026-12-22"
+        }
+      ],
+      "reviews": [
+        {
+          "role": "wording-reviewer",
+          "by": "codex-wording-reviewer-S3.6.a",
+          "at": "2026-12-22",
+          "verdict": "approve",
+          "scope": [
+            "en",
+            "vi"
+          ],
+          "notes": "Codex wording review, independent of the Codex copywriter. Attempt 1 (42c0fb7) changes requested: i05.fb.horse.purpose claimed the Horse always moves; coverage said G2 items have a hint. Attempt 2 (f19d973) changes requested: copy sound, one distance in coverage deviation 6. Attempt 3 (4763e60): approve, all 131 keys."
+        },
+        {
+          "role": "content-reviewer",
+          "by": "content-reviewer-S3.6.a",
+          "at": "2026-12-22",
+          "verdict": "approve",
+          "scope": [
+            "chess",
+            "en",
+            "vi",
+            "assessment"
+          ],
+          "notes": "Attempt 1 (42c0fb7) changes requested: i05l4-09 rejected a sound move (a poisoned capture) as losing material; i05l3-04 presented as the classic Horse behind Cannon although the Horse is only the screen. Attempt 2 (f19d973): new i05l4-09 position and stricter table rule, own prompt and explanation for i05l3-04, i05l4-10 tagged G0; approve."
+        }
+      ]
+    },
+    {
+      "id": "i05l4-03",
+      "version": 1,
+      "contentHash": "131d0f31a4d7f961b3181c30f57b05e049464b00448277629170954da8daf93a",
+      "author": "implementer-S3.6.a",
+      "checks": [
+        {
+          "name": "content validator + pool validator + release test + pilot-i05 + pilot-i05-defence",
+          "tool": "npx vitest run src/content",
+          "result": "pass",
+          "at": "2026-12-22"
+        }
+      ],
+      "reviews": [
+        {
+          "role": "wording-reviewer",
+          "by": "codex-wording-reviewer-S3.6.a",
+          "at": "2026-12-22",
+          "verdict": "approve",
+          "scope": [
+            "en",
+            "vi"
+          ],
+          "notes": "Codex wording review, independent of the Codex copywriter. Attempt 1 (42c0fb7) changes requested: i05.fb.horse.purpose claimed the Horse always moves; coverage said G2 items have a hint. Attempt 2 (f19d973) changes requested: copy sound, one distance in coverage deviation 6. Attempt 3 (4763e60): approve, all 131 keys."
+        },
+        {
+          "role": "content-reviewer",
+          "by": "content-reviewer-S3.6.a",
+          "at": "2026-12-22",
+          "verdict": "approve",
+          "scope": [
+            "chess",
+            "en",
+            "vi",
+            "assessment"
+          ],
+          "notes": "Attempt 1 (42c0fb7) changes requested: i05l4-09 rejected a sound move (a poisoned capture) as losing material; i05l3-04 presented as the classic Horse behind Cannon although the Horse is only the screen. Attempt 2 (f19d973): new i05l4-09 position and stricter table rule, own prompt and explanation for i05l3-04, i05l4-10 tagged G0; approve."
+        }
+      ]
+    },
+    {
+      "id": "i05l4-04",
+      "version": 1,
+      "contentHash": "87a715870ddf714f4a5131815f5a727d54a4553836e5ea879fcd73d155854251",
+      "author": "implementer-S3.6.a",
+      "checks": [
+        {
+          "name": "content validator + pool validator + release test + pilot-i05 + pilot-i05-defence",
+          "tool": "npx vitest run src/content",
+          "result": "pass",
+          "at": "2026-12-22"
+        }
+      ],
+      "reviews": [
+        {
+          "role": "wording-reviewer",
+          "by": "codex-wording-reviewer-S3.6.a",
+          "at": "2026-12-22",
+          "verdict": "approve",
+          "scope": [
+            "en",
+            "vi"
+          ],
+          "notes": "Codex wording review, independent of the Codex copywriter. Attempt 1 (42c0fb7) changes requested: i05.fb.horse.purpose claimed the Horse always moves; coverage said G2 items have a hint. Attempt 2 (f19d973) changes requested: copy sound, one distance in coverage deviation 6. Attempt 3 (4763e60): approve, all 131 keys."
+        },
+        {
+          "role": "content-reviewer",
+          "by": "content-reviewer-S3.6.a",
+          "at": "2026-12-22",
+          "verdict": "approve",
+          "scope": [
+            "chess",
+            "en",
+            "vi",
+            "assessment"
+          ],
+          "notes": "Attempt 1 (42c0fb7) changes requested: i05l4-09 rejected a sound move (a poisoned capture) as losing material; i05l3-04 presented as the classic Horse behind Cannon although the Horse is only the screen. Attempt 2 (f19d973): new i05l4-09 position and stricter table rule, own prompt and explanation for i05l3-04, i05l4-10 tagged G0; approve."
+        }
+      ]
+    },
+    {
+      "id": "i05l4-05",
+      "version": 1,
+      "contentHash": "091584529b75febc3967d86dd7573ed5f5772926513bc16c5098d20034c0f331",
+      "author": "implementer-S3.6.a",
+      "checks": [
+        {
+          "name": "content validator + pool validator + release test + pilot-i05 + pilot-i05-defence",
+          "tool": "npx vitest run src/content",
+          "result": "pass",
+          "at": "2026-12-22"
+        }
+      ],
+      "reviews": [
+        {
+          "role": "wording-reviewer",
+          "by": "codex-wording-reviewer-S3.6.a",
+          "at": "2026-12-22",
+          "verdict": "approve",
+          "scope": [
+            "en",
+            "vi"
+          ],
+          "notes": "Codex wording review, independent of the Codex copywriter. Attempt 1 (42c0fb7) changes requested: i05.fb.horse.purpose claimed the Horse always moves; coverage said G2 items have a hint. Attempt 2 (f19d973) changes requested: copy sound, one distance in coverage deviation 6. Attempt 3 (4763e60): approve, all 131 keys."
+        },
+        {
+          "role": "content-reviewer",
+          "by": "content-reviewer-S3.6.a",
+          "at": "2026-12-22",
+          "verdict": "approve",
+          "scope": [
+            "chess",
+            "en",
+            "vi",
+            "assessment"
+          ],
+          "notes": "Attempt 1 (42c0fb7) changes requested: i05l4-09 rejected a sound move (a poisoned capture) as losing material; i05l3-04 presented as the classic Horse behind Cannon although the Horse is only the screen. Attempt 2 (f19d973): new i05l4-09 position and stricter table rule, own prompt and explanation for i05l3-04, i05l4-10 tagged G0; approve."
+        }
+      ]
+    },
+    {
+      "id": "i05l4-06",
+      "version": 1,
+      "contentHash": "ac759aba797611692e0a24444098665e1fdd4c2e5faeb82668120774ffff3be9",
+      "author": "implementer-S3.6.a",
+      "checks": [
+        {
+          "name": "content validator + pool validator + release test + pilot-i05 + pilot-i05-defence",
+          "tool": "npx vitest run src/content",
+          "result": "pass",
+          "at": "2026-12-22"
+        }
+      ],
+      "reviews": [
+        {
+          "role": "wording-reviewer",
+          "by": "codex-wording-reviewer-S3.6.a",
+          "at": "2026-12-22",
+          "verdict": "approve",
+          "scope": [
+            "en",
+            "vi"
+          ],
+          "notes": "Codex wording review, independent of the Codex copywriter. Attempt 1 (42c0fb7) changes requested: i05.fb.horse.purpose claimed the Horse always moves; coverage said G2 items have a hint. Attempt 2 (f19d973) changes requested: copy sound, one distance in coverage deviation 6. Attempt 3 (4763e60): approve, all 131 keys."
+        },
+        {
+          "role": "content-reviewer",
+          "by": "content-reviewer-S3.6.a",
+          "at": "2026-12-22",
+          "verdict": "approve",
+          "scope": [
+            "chess",
+            "en",
+            "vi",
+            "assessment"
+          ],
+          "notes": "Attempt 1 (42c0fb7) changes requested: i05l4-09 rejected a sound move (a poisoned capture) as losing material; i05l3-04 presented as the classic Horse behind Cannon although the Horse is only the screen. Attempt 2 (f19d973): new i05l4-09 position and stricter table rule, own prompt and explanation for i05l3-04, i05l4-10 tagged G0; approve."
+        }
+      ]
+    },
+    {
+      "id": "i05l4-07",
+      "version": 1,
+      "contentHash": "42c4c6b56f6e931a28a6f78abc95c8b69123a8abe7a3a9db1a818893e63990ca",
+      "author": "implementer-S3.6.a",
+      "checks": [
+        {
+          "name": "content validator + pool validator + release test + pilot-i05 + pilot-i05-defence",
+          "tool": "npx vitest run src/content",
+          "result": "pass",
+          "at": "2026-12-22"
+        }
+      ],
+      "reviews": [
+        {
+          "role": "wording-reviewer",
+          "by": "codex-wording-reviewer-S3.6.a",
+          "at": "2026-12-22",
+          "verdict": "approve",
+          "scope": [
+            "en",
+            "vi"
+          ],
+          "notes": "Codex wording review, independent of the Codex copywriter. Attempt 1 (42c0fb7) changes requested: i05.fb.horse.purpose claimed the Horse always moves; coverage said G2 items have a hint. Attempt 2 (f19d973) changes requested: copy sound, one distance in coverage deviation 6. Attempt 3 (4763e60): approve, all 131 keys."
+        },
+        {
+          "role": "content-reviewer",
+          "by": "content-reviewer-S3.6.a",
+          "at": "2026-12-22",
+          "verdict": "approve",
+          "scope": [
+            "chess",
+            "en",
+            "vi",
+            "assessment"
+          ],
+          "notes": "Attempt 1 (42c0fb7) changes requested: i05l4-09 rejected a sound move (a poisoned capture) as losing material; i05l3-04 presented as the classic Horse behind Cannon although the Horse is only the screen. Attempt 2 (f19d973): new i05l4-09 position and stricter table rule, own prompt and explanation for i05l3-04, i05l4-10 tagged G0; approve."
+        }
+      ]
+    },
+    {
+      "id": "i05l4-08",
+      "version": 1,
+      "contentHash": "31065c93e3a73cb93030cad269cf219253db4041be6644b2f033a04f64fa7c79",
+      "author": "implementer-S3.6.a",
+      "checks": [
+        {
+          "name": "content validator + pool validator + release test + pilot-i05 + pilot-i05-defence",
+          "tool": "npx vitest run src/content",
+          "result": "pass",
+          "at": "2026-12-22"
+        }
+      ],
+      "reviews": [
+        {
+          "role": "wording-reviewer",
+          "by": "codex-wording-reviewer-S3.6.a",
+          "at": "2026-12-22",
+          "verdict": "approve",
+          "scope": [
+            "en",
+            "vi"
+          ],
+          "notes": "Codex wording review, independent of the Codex copywriter. Attempt 1 (42c0fb7) changes requested: i05.fb.horse.purpose claimed the Horse always moves; coverage said G2 items have a hint. Attempt 2 (f19d973) changes requested: copy sound, one distance in coverage deviation 6. Attempt 3 (4763e60): approve, all 131 keys."
+        },
+        {
+          "role": "content-reviewer",
+          "by": "content-reviewer-S3.6.a",
+          "at": "2026-12-22",
+          "verdict": "approve",
+          "scope": [
+            "chess",
+            "en",
+            "vi",
+            "assessment"
+          ],
+          "notes": "Attempt 1 (42c0fb7) changes requested: i05l4-09 rejected a sound move (a poisoned capture) as losing material; i05l3-04 presented as the classic Horse behind Cannon although the Horse is only the screen. Attempt 2 (f19d973): new i05l4-09 position and stricter table rule, own prompt and explanation for i05l3-04, i05l4-10 tagged G0; approve."
+        }
+      ]
+    },
+    {
+      "id": "i05l4-09",
+      "version": 1,
+      "contentHash": "69ddeab22a0ce75442f7aa2cd01cc1a7f1bd2f701ec7215ab0bb51acbf57bb2b",
+      "author": "implementer-S3.6.a",
+      "checks": [
+        {
+          "name": "content validator + pool validator + release test + pilot-i05 + pilot-i05-defence",
+          "tool": "npx vitest run src/content",
+          "result": "pass",
+          "at": "2026-12-22"
+        }
+      ],
+      "reviews": [
+        {
+          "role": "wording-reviewer",
+          "by": "codex-wording-reviewer-S3.6.a",
+          "at": "2026-12-22",
+          "verdict": "approve",
+          "scope": [
+            "en",
+            "vi"
+          ],
+          "notes": "Codex wording review, independent of the Codex copywriter. Attempt 1 (42c0fb7) changes requested: i05.fb.horse.purpose claimed the Horse always moves; coverage said G2 items have a hint. Attempt 2 (f19d973) changes requested: copy sound, one distance in coverage deviation 6. Attempt 3 (4763e60): approve, all 131 keys."
+        },
+        {
+          "role": "content-reviewer",
+          "by": "content-reviewer-S3.6.a",
+          "at": "2026-12-22",
+          "verdict": "approve",
+          "scope": [
+            "chess",
+            "en",
+            "vi",
+            "assessment"
+          ],
+          "notes": "Attempt 1 (42c0fb7) changes requested: i05l4-09 rejected a sound move (a poisoned capture) as losing material; i05l3-04 presented as the classic Horse behind Cannon although the Horse is only the screen. Attempt 2 (f19d973): new i05l4-09 position and stricter table rule, own prompt and explanation for i05l3-04, i05l4-10 tagged G0; approve."
+        }
+      ]
+    },
+    {
+      "id": "i05l4-10",
+      "version": 1,
+      "contentHash": "1fbb12b1b9e74b248e5f1fff47dee238f39e7fefa896125479a0f6974ccfcf55",
+      "author": "implementer-S3.6.a",
+      "checks": [
+        {
+          "name": "content validator + pool validator + release test + pilot-i05 + pilot-i05-defence",
+          "tool": "npx vitest run src/content",
+          "result": "pass",
+          "at": "2026-12-22"
+        }
+      ],
+      "reviews": [
+        {
+          "role": "wording-reviewer",
+          "by": "codex-wording-reviewer-S3.6.a",
+          "at": "2026-12-22",
+          "verdict": "approve",
+          "scope": [
+            "en",
+            "vi"
+          ],
+          "notes": "Codex wording review, independent of the Codex copywriter. Attempt 1 (42c0fb7) changes requested: i05.fb.horse.purpose claimed the Horse always moves; coverage said G2 items have a hint. Attempt 2 (f19d973) changes requested: copy sound, one distance in coverage deviation 6. Attempt 3 (4763e60): approve, all 131 keys."
+        },
+        {
+          "role": "content-reviewer",
+          "by": "content-reviewer-S3.6.a",
+          "at": "2026-12-22",
+          "verdict": "approve",
+          "scope": [
+            "chess",
+            "en",
+            "vi",
+            "assessment"
+          ],
+          "notes": "Attempt 1 (42c0fb7) changes requested: i05l4-09 rejected a sound move (a poisoned capture) as losing material; i05l3-04 presented as the classic Horse behind Cannon although the Horse is only the screen. Attempt 2 (f19d973): new i05l4-09 position and stricter table rule, own prompt and explanation for i05l3-04, i05l4-10 tagged G0; approve."
+        }
+      ]
+    },
+    {
+      "id": "i05-c01",
+      "version": 1,
+      "contentHash": "e06b29ef4d3790900605bfe52e94e72970f0584d891666df479c05014acae88e",
+      "author": "implementer-S3.6.a",
+      "checks": [
+        {
+          "name": "content validator + pool validator + release test + pilot-i05 + pilot-i05-defence",
+          "tool": "npx vitest run src/content",
+          "result": "pass",
+          "at": "2026-12-22"
+        }
+      ],
+      "reviews": [
+        {
+          "role": "wording-reviewer",
+          "by": "codex-wording-reviewer-S3.6.a",
+          "at": "2026-12-22",
+          "verdict": "approve",
+          "scope": [
+            "en",
+            "vi"
+          ],
+          "notes": "Codex wording review, independent of the Codex copywriter. Attempt 1 (42c0fb7) changes requested: i05.fb.horse.purpose claimed the Horse always moves; coverage said G2 items have a hint. Attempt 2 (f19d973) changes requested: copy sound, one distance in coverage deviation 6. Attempt 3 (4763e60): approve, all 131 keys."
+        },
+        {
+          "role": "content-reviewer",
+          "by": "content-reviewer-S3.6.a",
+          "at": "2026-12-22",
+          "verdict": "approve",
+          "scope": [
+            "chess",
+            "en",
+            "vi",
+            "assessment"
+          ],
+          "notes": "Attempt 1 (42c0fb7) changes requested: i05l4-09 rejected a sound move (a poisoned capture) as losing material; i05l3-04 presented as the classic Horse behind Cannon although the Horse is only the screen. Attempt 2 (f19d973): new i05l4-09 position and stricter table rule, own prompt and explanation for i05l3-04, i05l4-10 tagged G0; approve."
+        }
+      ]
+    },
+    {
+      "id": "i05-c02",
+      "version": 1,
+      "contentHash": "22dc3a6b000902e9140257a48f3e8865e71e18daed4c543260db385698d07c5f",
+      "author": "implementer-S3.6.a",
+      "checks": [
+        {
+          "name": "content validator + pool validator + release test + pilot-i05 + pilot-i05-defence",
+          "tool": "npx vitest run src/content",
+          "result": "pass",
+          "at": "2026-12-22"
+        }
+      ],
+      "reviews": [
+        {
+          "role": "wording-reviewer",
+          "by": "codex-wording-reviewer-S3.6.a",
+          "at": "2026-12-22",
+          "verdict": "approve",
+          "scope": [
+            "en",
+            "vi"
+          ],
+          "notes": "Codex wording review, independent of the Codex copywriter. Attempt 1 (42c0fb7) changes requested: i05.fb.horse.purpose claimed the Horse always moves; coverage said G2 items have a hint. Attempt 2 (f19d973) changes requested: copy sound, one distance in coverage deviation 6. Attempt 3 (4763e60): approve, all 131 keys."
+        },
+        {
+          "role": "content-reviewer",
+          "by": "content-reviewer-S3.6.a",
+          "at": "2026-12-22",
+          "verdict": "approve",
+          "scope": [
+            "chess",
+            "en",
+            "vi",
+            "assessment"
+          ],
+          "notes": "Attempt 1 (42c0fb7) changes requested: i05l4-09 rejected a sound move (a poisoned capture) as losing material; i05l3-04 presented as the classic Horse behind Cannon although the Horse is only the screen. Attempt 2 (f19d973): new i05l4-09 position and stricter table rule, own prompt and explanation for i05l3-04, i05l4-10 tagged G0; approve."
+        }
+      ]
+    },
+    {
+      "id": "i05-c03",
+      "version": 1,
+      "contentHash": "7f101102746f5c74b580fb9e686637e82dd3c2aa0f8bef2c92f4dd282962d464",
+      "author": "implementer-S3.6.a",
+      "checks": [
+        {
+          "name": "content validator + pool validator + release test + pilot-i05 + pilot-i05-defence",
+          "tool": "npx vitest run src/content",
+          "result": "pass",
+          "at": "2026-12-22"
+        }
+      ],
+      "reviews": [
+        {
+          "role": "wording-reviewer",
+          "by": "codex-wording-reviewer-S3.6.a",
+          "at": "2026-12-22",
+          "verdict": "approve",
+          "scope": [
+            "en",
+            "vi"
+          ],
+          "notes": "Codex wording review, independent of the Codex copywriter. Attempt 1 (42c0fb7) changes requested: i05.fb.horse.purpose claimed the Horse always moves; coverage said G2 items have a hint. Attempt 2 (f19d973) changes requested: copy sound, one distance in coverage deviation 6. Attempt 3 (4763e60): approve, all 131 keys."
+        },
+        {
+          "role": "content-reviewer",
+          "by": "content-reviewer-S3.6.a",
+          "at": "2026-12-22",
+          "verdict": "approve",
+          "scope": [
+            "chess",
+            "en",
+            "vi",
+            "assessment"
+          ],
+          "notes": "Attempt 1 (42c0fb7) changes requested: i05l4-09 rejected a sound move (a poisoned capture) as losing material; i05l3-04 presented as the classic Horse behind Cannon although the Horse is only the screen. Attempt 2 (f19d973): new i05l4-09 position and stricter table rule, own prompt and explanation for i05l3-04, i05l4-10 tagged G0; approve."
+        }
+      ]
+    },
+    {
+      "id": "i05-c04",
+      "version": 1,
+      "contentHash": "36db10ae32ddbb7f34a6c2a2da2a4ebfd2cdac58f480443590859b8abd7038b7",
+      "author": "implementer-S3.6.a",
+      "checks": [
+        {
+          "name": "content validator + pool validator + release test + pilot-i05 + pilot-i05-defence",
+          "tool": "npx vitest run src/content",
+          "result": "pass",
+          "at": "2026-12-22"
+        }
+      ],
+      "reviews": [
+        {
+          "role": "wording-reviewer",
+          "by": "codex-wording-reviewer-S3.6.a",
+          "at": "2026-12-22",
+          "verdict": "approve",
+          "scope": [
+            "en",
+            "vi"
+          ],
+          "notes": "Codex wording review, independent of the Codex copywriter. Attempt 1 (42c0fb7) changes requested: i05.fb.horse.purpose claimed the Horse always moves; coverage said G2 items have a hint. Attempt 2 (f19d973) changes requested: copy sound, one distance in coverage deviation 6. Attempt 3 (4763e60): approve, all 131 keys."
+        },
+        {
+          "role": "content-reviewer",
+          "by": "content-reviewer-S3.6.a",
+          "at": "2026-12-22",
+          "verdict": "approve",
+          "scope": [
+            "chess",
+            "en",
+            "vi",
+            "assessment"
+          ],
+          "notes": "Attempt 1 (42c0fb7) changes requested: i05l4-09 rejected a sound move (a poisoned capture) as losing material; i05l3-04 presented as the classic Horse behind Cannon although the Horse is only the screen. Attempt 2 (f19d973): new i05l4-09 position and stricter table rule, own prompt and explanation for i05l3-04, i05l4-10 tagged G0; approve."
+        }
+      ]
+    },
+    {
+      "id": "i05-c05",
+      "version": 1,
+      "contentHash": "7b3a7772c07510efab0783a2b739a05137d2500e3711a46905b2a254fb5120ef",
+      "author": "implementer-S3.6.a",
+      "checks": [
+        {
+          "name": "content validator + pool validator + release test + pilot-i05 + pilot-i05-defence",
+          "tool": "npx vitest run src/content",
+          "result": "pass",
+          "at": "2026-12-22"
+        }
+      ],
+      "reviews": [
+        {
+          "role": "wording-reviewer",
+          "by": "codex-wording-reviewer-S3.6.a",
+          "at": "2026-12-22",
+          "verdict": "approve",
+          "scope": [
+            "en",
+            "vi"
+          ],
+          "notes": "Codex wording review, independent of the Codex copywriter. Attempt 1 (42c0fb7) changes requested: i05.fb.horse.purpose claimed the Horse always moves; coverage said G2 items have a hint. Attempt 2 (f19d973) changes requested: copy sound, one distance in coverage deviation 6. Attempt 3 (4763e60): approve, all 131 keys."
+        },
+        {
+          "role": "content-reviewer",
+          "by": "content-reviewer-S3.6.a",
+          "at": "2026-12-22",
+          "verdict": "approve",
+          "scope": [
+            "chess",
+            "en",
+            "vi",
+            "assessment"
+          ],
+          "notes": "Attempt 1 (42c0fb7) changes requested: i05l4-09 rejected a sound move (a poisoned capture) as losing material; i05l3-04 presented as the classic Horse behind Cannon although the Horse is only the screen. Attempt 2 (f19d973): new i05l4-09 position and stricter table rule, own prompt and explanation for i05l3-04, i05l4-10 tagged G0; approve."
+        }
+      ]
+    },
+    {
+      "id": "i05-c06",
+      "version": 1,
+      "contentHash": "c93847334a8af8a26deb40955613045e65e4381848cade2002286c8baf662b8d",
+      "author": "implementer-S3.6.a",
+      "checks": [
+        {
+          "name": "content validator + pool validator + release test + pilot-i05 + pilot-i05-defence",
+          "tool": "npx vitest run src/content",
+          "result": "pass",
+          "at": "2026-12-22"
+        }
+      ],
+      "reviews": [
+        {
+          "role": "wording-reviewer",
+          "by": "codex-wording-reviewer-S3.6.a",
+          "at": "2026-12-22",
+          "verdict": "approve",
+          "scope": [
+            "en",
+            "vi"
+          ],
+          "notes": "Codex wording review, independent of the Codex copywriter. Attempt 1 (42c0fb7) changes requested: i05.fb.horse.purpose claimed the Horse always moves; coverage said G2 items have a hint. Attempt 2 (f19d973) changes requested: copy sound, one distance in coverage deviation 6. Attempt 3 (4763e60): approve, all 131 keys."
+        },
+        {
+          "role": "content-reviewer",
+          "by": "content-reviewer-S3.6.a",
+          "at": "2026-12-22",
+          "verdict": "approve",
+          "scope": [
+            "chess",
+            "en",
+            "vi",
+            "assessment"
+          ],
+          "notes": "Attempt 1 (42c0fb7) changes requested: i05l4-09 rejected a sound move (a poisoned capture) as losing material; i05l3-04 presented as the classic Horse behind Cannon although the Horse is only the screen. Attempt 2 (f19d973): new i05l4-09 position and stricter table rule, own prompt and explanation for i05l3-04, i05l4-10 tagged G0; approve."
+        }
+      ]
+    },
+    {
+      "id": "i05-c07",
+      "version": 1,
+      "contentHash": "e1466a2de057c8e9bb9d9a030acb8b11c99dc296f198621c886ff6b7239dbd86",
+      "author": "implementer-S3.6.a",
+      "checks": [
+        {
+          "name": "content validator + pool validator + release test + pilot-i05 + pilot-i05-defence",
+          "tool": "npx vitest run src/content",
+          "result": "pass",
+          "at": "2026-12-22"
+        }
+      ],
+      "reviews": [
+        {
+          "role": "wording-reviewer",
+          "by": "codex-wording-reviewer-S3.6.a",
+          "at": "2026-12-22",
+          "verdict": "approve",
+          "scope": [
+            "en",
+            "vi"
+          ],
+          "notes": "Codex wording review, independent of the Codex copywriter. Attempt 1 (42c0fb7) changes requested: i05.fb.horse.purpose claimed the Horse always moves; coverage said G2 items have a hint. Attempt 2 (f19d973) changes requested: copy sound, one distance in coverage deviation 6. Attempt 3 (4763e60): approve, all 131 keys."
+        },
+        {
+          "role": "content-reviewer",
+          "by": "content-reviewer-S3.6.a",
+          "at": "2026-12-22",
+          "verdict": "approve",
+          "scope": [
+            "chess",
+            "en",
+            "vi",
+            "assessment"
+          ],
+          "notes": "Attempt 1 (42c0fb7) changes requested: i05l4-09 rejected a sound move (a poisoned capture) as losing material; i05l3-04 presented as the classic Horse behind Cannon although the Horse is only the screen. Attempt 2 (f19d973): new i05l4-09 position and stricter table rule, own prompt and explanation for i05l3-04, i05l4-10 tagged G0; approve."
+        }
+      ]
+    },
+    {
+      "id": "i05-c08",
+      "version": 1,
+      "contentHash": "e46810caf36ef64c2fa39e6dd05e7aa51940527c78a5012c5c4c7fceaae06cce",
+      "author": "implementer-S3.6.a",
+      "checks": [
+        {
+          "name": "content validator + pool validator + release test + pilot-i05 + pilot-i05-defence",
+          "tool": "npx vitest run src/content",
+          "result": "pass",
+          "at": "2026-12-22"
+        }
+      ],
+      "reviews": [
+        {
+          "role": "wording-reviewer",
+          "by": "codex-wording-reviewer-S3.6.a",
+          "at": "2026-12-22",
+          "verdict": "approve",
+          "scope": [
+            "en",
+            "vi"
+          ],
+          "notes": "Codex wording review, independent of the Codex copywriter. Attempt 1 (42c0fb7) changes requested: i05.fb.horse.purpose claimed the Horse always moves; coverage said G2 items have a hint. Attempt 2 (f19d973) changes requested: copy sound, one distance in coverage deviation 6. Attempt 3 (4763e60): approve, all 131 keys."
+        },
+        {
+          "role": "content-reviewer",
+          "by": "content-reviewer-S3.6.a",
+          "at": "2026-12-22",
+          "verdict": "approve",
+          "scope": [
+            "chess",
+            "en",
+            "vi",
+            "assessment"
+          ],
+          "notes": "Attempt 1 (42c0fb7) changes requested: i05l4-09 rejected a sound move (a poisoned capture) as losing material; i05l3-04 presented as the classic Horse behind Cannon although the Horse is only the screen. Attempt 2 (f19d973): new i05l4-09 position and stricter table rule, own prompt and explanation for i05l3-04, i05l4-10 tagged G0; approve."
+        }
+      ]
+    },
+    {
+      "id": "i05-c09",
+      "version": 1,
+      "contentHash": "d7f5dad3d498a1036a464944f7abdc46bb4d495cbc8bd8d41285933f0be416a3",
+      "author": "implementer-S3.6.a",
+      "checks": [
+        {
+          "name": "content validator + pool validator + release test + pilot-i05 + pilot-i05-defence",
+          "tool": "npx vitest run src/content",
+          "result": "pass",
+          "at": "2026-12-22"
+        }
+      ],
+      "reviews": [
+        {
+          "role": "wording-reviewer",
+          "by": "codex-wording-reviewer-S3.6.a",
+          "at": "2026-12-22",
+          "verdict": "approve",
+          "scope": [
+            "en",
+            "vi"
+          ],
+          "notes": "Codex wording review, independent of the Codex copywriter. Attempt 1 (42c0fb7) changes requested: i05.fb.horse.purpose claimed the Horse always moves; coverage said G2 items have a hint. Attempt 2 (f19d973) changes requested: copy sound, one distance in coverage deviation 6. Attempt 3 (4763e60): approve, all 131 keys."
+        },
+        {
+          "role": "content-reviewer",
+          "by": "content-reviewer-S3.6.a",
+          "at": "2026-12-22",
+          "verdict": "approve",
+          "scope": [
+            "chess",
+            "en",
+            "vi",
+            "assessment"
+          ],
+          "notes": "Attempt 1 (42c0fb7) changes requested: i05l4-09 rejected a sound move (a poisoned capture) as losing material; i05l3-04 presented as the classic Horse behind Cannon although the Horse is only the screen. Attempt 2 (f19d973): new i05l4-09 position and stricter table rule, own prompt and explanation for i05l3-04, i05l4-10 tagged G0; approve."
+        }
+      ]
+    },
+    {
+      "id": "i05-c10",
+      "version": 1,
+      "contentHash": "c6f97a4b81c22509128cd8a3fbf5678f6fb2856433882e64551089c2b70c479b",
+      "author": "implementer-S3.6.a",
+      "checks": [
+        {
+          "name": "content validator + pool validator + release test + pilot-i05 + pilot-i05-defence",
+          "tool": "npx vitest run src/content",
+          "result": "pass",
+          "at": "2026-12-22"
+        }
+      ],
+      "reviews": [
+        {
+          "role": "wording-reviewer",
+          "by": "codex-wording-reviewer-S3.6.a",
+          "at": "2026-12-22",
+          "verdict": "approve",
+          "scope": [
+            "en",
+            "vi"
+          ],
+          "notes": "Codex wording review, independent of the Codex copywriter. Attempt 1 (42c0fb7) changes requested: i05.fb.horse.purpose claimed the Horse always moves; coverage said G2 items have a hint. Attempt 2 (f19d973) changes requested: copy sound, one distance in coverage deviation 6. Attempt 3 (4763e60): approve, all 131 keys."
+        },
+        {
+          "role": "content-reviewer",
+          "by": "content-reviewer-S3.6.a",
+          "at": "2026-12-22",
+          "verdict": "approve",
+          "scope": [
+            "chess",
+            "en",
+            "vi",
+            "assessment"
+          ],
+          "notes": "Attempt 1 (42c0fb7) changes requested: i05l4-09 rejected a sound move (a poisoned capture) as losing material; i05l3-04 presented as the classic Horse behind Cannon although the Horse is only the screen. Attempt 2 (f19d973): new i05l4-09 position and stricter table rule, own prompt and explanation for i05l3-04, i05l4-10 tagged G0; approve."
+        }
+      ]
+    },
+    {
+      "id": "i05-c11",
+      "version": 1,
+      "contentHash": "26495639a8c0e766d888e4607818755276c25a3361085366beefb23b9282e948",
+      "author": "implementer-S3.6.a",
+      "checks": [
+        {
+          "name": "content validator + pool validator + release test + pilot-i05 + pilot-i05-defence",
+          "tool": "npx vitest run src/content",
+          "result": "pass",
+          "at": "2026-12-22"
+        }
+      ],
+      "reviews": [
+        {
+          "role": "wording-reviewer",
+          "by": "codex-wording-reviewer-S3.6.a",
+          "at": "2026-12-22",
+          "verdict": "approve",
+          "scope": [
+            "en",
+            "vi"
+          ],
+          "notes": "Codex wording review, independent of the Codex copywriter. Attempt 1 (42c0fb7) changes requested: i05.fb.horse.purpose claimed the Horse always moves; coverage said G2 items have a hint. Attempt 2 (f19d973) changes requested: copy sound, one distance in coverage deviation 6. Attempt 3 (4763e60): approve, all 131 keys."
+        },
+        {
+          "role": "content-reviewer",
+          "by": "content-reviewer-S3.6.a",
+          "at": "2026-12-22",
+          "verdict": "approve",
+          "scope": [
+            "chess",
+            "en",
+            "vi",
+            "assessment"
+          ],
+          "notes": "Attempt 1 (42c0fb7) changes requested: i05l4-09 rejected a sound move (a poisoned capture) as losing material; i05l3-04 presented as the classic Horse behind Cannon although the Horse is only the screen. Attempt 2 (f19d973): new i05l4-09 position and stricter table rule, own prompt and explanation for i05l3-04, i05l4-10 tagged G0; approve."
+        }
+      ]
+    },
+    {
+      "id": "i05-c12",
+      "version": 1,
+      "contentHash": "1c3465edc7bf687542352b7e33519caa03f7554ce162f878c2e9c59eb9bf8ef1",
+      "author": "implementer-S3.6.a",
+      "checks": [
+        {
+          "name": "content validator + pool validator + release test + pilot-i05 + pilot-i05-defence",
+          "tool": "npx vitest run src/content",
+          "result": "pass",
+          "at": "2026-12-22"
+        }
+      ],
+      "reviews": [
+        {
+          "role": "wording-reviewer",
+          "by": "codex-wording-reviewer-S3.6.a",
+          "at": "2026-12-22",
+          "verdict": "approve",
+          "scope": [
+            "en",
+            "vi"
+          ],
+          "notes": "Codex wording review, independent of the Codex copywriter. Attempt 1 (42c0fb7) changes requested: i05.fb.horse.purpose claimed the Horse always moves; coverage said G2 items have a hint. Attempt 2 (f19d973) changes requested: copy sound, one distance in coverage deviation 6. Attempt 3 (4763e60): approve, all 131 keys."
+        },
+        {
+          "role": "content-reviewer",
+          "by": "content-reviewer-S3.6.a",
+          "at": "2026-12-22",
+          "verdict": "approve",
+          "scope": [
+            "chess",
+            "en",
+            "vi",
+            "assessment"
+          ],
+          "notes": "Attempt 1 (42c0fb7) changes requested: i05l4-09 rejected a sound move (a poisoned capture) as losing material; i05l3-04 presented as the classic Horse behind Cannon although the Horse is only the screen. Attempt 2 (f19d973): new i05l4-09 position and stricter table rule, own prompt and explanation for i05l3-04, i05l4-10 tagged G0; approve."
+        }
+      ]
+    },
+    {
+      "id": "i05-c13",
+      "version": 1,
+      "contentHash": "0ef5264910bd42d1c543f30212c9327cc5fe8d97f801ff26a73c56d437c00017",
+      "author": "implementer-S3.6.a",
+      "checks": [
+        {
+          "name": "content validator + pool validator + release test + pilot-i05 + pilot-i05-defence",
+          "tool": "npx vitest run src/content",
+          "result": "pass",
+          "at": "2026-12-22"
+        }
+      ],
+      "reviews": [
+        {
+          "role": "wording-reviewer",
+          "by": "codex-wording-reviewer-S3.6.a",
+          "at": "2026-12-22",
+          "verdict": "approve",
+          "scope": [
+            "en",
+            "vi"
+          ],
+          "notes": "Codex wording review, independent of the Codex copywriter. Attempt 1 (42c0fb7) changes requested: i05.fb.horse.purpose claimed the Horse always moves; coverage said G2 items have a hint. Attempt 2 (f19d973) changes requested: copy sound, one distance in coverage deviation 6. Attempt 3 (4763e60): approve, all 131 keys."
+        },
+        {
+          "role": "content-reviewer",
+          "by": "content-reviewer-S3.6.a",
+          "at": "2026-12-22",
+          "verdict": "approve",
+          "scope": [
+            "chess",
+            "en",
+            "vi",
+            "assessment"
+          ],
+          "notes": "Attempt 1 (42c0fb7) changes requested: i05l4-09 rejected a sound move (a poisoned capture) as losing material; i05l3-04 presented as the classic Horse behind Cannon although the Horse is only the screen. Attempt 2 (f19d973): new i05l4-09 position and stricter table rule, own prompt and explanation for i05l3-04, i05l4-10 tagged G0; approve."
+        }
+      ]
+    },
+    {
+      "id": "i05-c14",
+      "version": 1,
+      "contentHash": "1b13f5635a1b51c30e840e23724e1b6fb3c71a320d249feac01e3d74761c5e7e",
+      "author": "implementer-S3.6.a",
+      "checks": [
+        {
+          "name": "content validator + pool validator + release test + pilot-i05 + pilot-i05-defence",
+          "tool": "npx vitest run src/content",
+          "result": "pass",
+          "at": "2026-12-22"
+        }
+      ],
+      "reviews": [
+        {
+          "role": "wording-reviewer",
+          "by": "codex-wording-reviewer-S3.6.a",
+          "at": "2026-12-22",
+          "verdict": "approve",
+          "scope": [
+            "en",
+            "vi"
+          ],
+          "notes": "Codex wording review, independent of the Codex copywriter. Attempt 1 (42c0fb7) changes requested: i05.fb.horse.purpose claimed the Horse always moves; coverage said G2 items have a hint. Attempt 2 (f19d973) changes requested: copy sound, one distance in coverage deviation 6. Attempt 3 (4763e60): approve, all 131 keys."
+        },
+        {
+          "role": "content-reviewer",
+          "by": "content-reviewer-S3.6.a",
+          "at": "2026-12-22",
+          "verdict": "approve",
+          "scope": [
+            "chess",
+            "en",
+            "vi",
+            "assessment"
+          ],
+          "notes": "Attempt 1 (42c0fb7) changes requested: i05l4-09 rejected a sound move (a poisoned capture) as losing material; i05l3-04 presented as the classic Horse behind Cannon although the Horse is only the screen. Attempt 2 (f19d973): new i05l4-09 position and stricter table rule, own prompt and explanation for i05l3-04, i05l4-10 tagged G0; approve."
+        }
+      ]
+    },
+    {
+      "id": "i05-c15",
+      "version": 1,
+      "contentHash": "57e58d2575967f5cc79adcef864bb9de63758a0221f2156dc2bf4a710458273b",
+      "author": "implementer-S3.6.a",
+      "checks": [
+        {
+          "name": "content validator + pool validator + release test + pilot-i05 + pilot-i05-defence",
+          "tool": "npx vitest run src/content",
+          "result": "pass",
+          "at": "2026-12-22"
+        }
+      ],
+      "reviews": [
+        {
+          "role": "wording-reviewer",
+          "by": "codex-wording-reviewer-S3.6.a",
+          "at": "2026-12-22",
+          "verdict": "approve",
+          "scope": [
+            "en",
+            "vi"
+          ],
+          "notes": "Codex wording review, independent of the Codex copywriter. Attempt 1 (42c0fb7) changes requested: i05.fb.horse.purpose claimed the Horse always moves; coverage said G2 items have a hint. Attempt 2 (f19d973) changes requested: copy sound, one distance in coverage deviation 6. Attempt 3 (4763e60): approve, all 131 keys."
+        },
+        {
+          "role": "content-reviewer",
+          "by": "content-reviewer-S3.6.a",
+          "at": "2026-12-22",
+          "verdict": "approve",
+          "scope": [
+            "chess",
+            "en",
+            "vi",
+            "assessment"
+          ],
+          "notes": "Attempt 1 (42c0fb7) changes requested: i05l4-09 rejected a sound move (a poisoned capture) as losing material; i05l3-04 presented as the classic Horse behind Cannon although the Horse is only the screen. Attempt 2 (f19d973): new i05l4-09 position and stricter table rule, own prompt and explanation for i05l3-04, i05l4-10 tagged G0; approve."
+        }
+      ]
+    },
+    {
+      "id": "i05-c16",
+      "version": 1,
+      "contentHash": "579ac346645ee70b33d5440d0b1ba427a5c2cc6d7f00d3ac486f3ba2b6623cd1",
+      "author": "implementer-S3.6.a",
+      "checks": [
+        {
+          "name": "content validator + pool validator + release test + pilot-i05 + pilot-i05-defence",
+          "tool": "npx vitest run src/content",
+          "result": "pass",
+          "at": "2026-12-22"
+        }
+      ],
+      "reviews": [
+        {
+          "role": "wording-reviewer",
+          "by": "codex-wording-reviewer-S3.6.a",
+          "at": "2026-12-22",
+          "verdict": "approve",
+          "scope": [
+            "en",
+            "vi"
+          ],
+          "notes": "Codex wording review, independent of the Codex copywriter. Attempt 1 (42c0fb7) changes requested: i05.fb.horse.purpose claimed the Horse always moves; coverage said G2 items have a hint. Attempt 2 (f19d973) changes requested: copy sound, one distance in coverage deviation 6. Attempt 3 (4763e60): approve, all 131 keys."
+        },
+        {
+          "role": "content-reviewer",
+          "by": "content-reviewer-S3.6.a",
+          "at": "2026-12-22",
+          "verdict": "approve",
+          "scope": [
+            "chess",
+            "en",
+            "vi",
+            "assessment"
+          ],
+          "notes": "Attempt 1 (42c0fb7) changes requested: i05l4-09 rejected a sound move (a poisoned capture) as losing material; i05l3-04 presented as the classic Horse behind Cannon although the Horse is only the screen. Attempt 2 (f19d973): new i05l4-09 position and stricter table rule, own prompt and explanation for i05l3-04, i05l4-10 tagged G0; approve."
+        }
+      ]
+    }
+  ]
+}
