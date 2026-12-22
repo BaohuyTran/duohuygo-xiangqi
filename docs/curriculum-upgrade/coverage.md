@@ -362,7 +362,7 @@ and `i04-check.json`.
 | i01 | reviewed (S3.5.a) | 3 | 3 | 16 | 2 | 4 | 0 | 0 | 0 | 9 | 0 | 1 | 10 (63 %) | 16 (100 %) | 6 | 6 | 3 | 1 (task `i01-g1`) | PA 11, OD 5 |
 | i02 | reviewed (S3.5.b) | 3 | 4 | 21 | 2 | 5 | 0 | 0 | 10 | 4 | 0 | 0 | 11 (52 %) | 0 (0 %) | 7 | 9 | 4 | 1 (`i02l3-07`) | TC 15, DE 6 |
 | i03 | reviewed (S3.5.c) | 3 | 6 | 22 | 1 | 4 | 0 | 0 | 11 | 6 | 0 | 0 | 11 (50 %) | 0 (0 %) | 7 | 9 | 5 | 1 (`i03l3-08`) | TC 12, DE 10 |
-| i04 | verified (S3.5.d) | 4 | 7 | 24 | 1 | 3 | 0 | 0 | 16 | 4 | 0 | 0 | 11 (46 %) | 5 (21 %) | 8 | 8 | 7 | 1 (`i04l4-07`) | TC 24 |
+| i04 | reviewed (S3.5.d) | 4 | 7 | 24 | 1 | 3 | 0 | 0 | 16 | 4 | 0 | 0 | 11 (46 %) | 5 (21 %) | 8 | 8 | 7 | 1 (`i04l4-07`) | TC 24 |
 
 ### Per lesson
 
@@ -586,7 +586,7 @@ The TR item is replayed from the start of its self-play game.
 | i01-check | `reviewed` (2 pilot + 14 new) | 16 | 6 own + 2 interleaved Basic items (two attempts, a third waits for new items) | i01l1 5 · i01l2 5 · i01l3 6 | 1 | 4 | 0 | 0 | 11 | 0 | 6 | 16 | 5 |
 | i02-check | `reviewed` (16 new) | 16 | 6 own + 2 interleaved items of earlier units (two attempts, a third waits for new items) | i02l1 5 · i02l2 5 · i02l3 6 | 4 | 6 | 0 | 4 | 2 | 0 | 9 | 0 | 6 |
 | i03-check | `reviewed` (16 new) | 16 | 6 own + 2 earlier items per form, two attempts | i03l1 5 · i03l2 5 · i03l3 6 | 2 | 6 | 0 | 4 | 4 | 0 | 9 | 0 | 6 |
-| i04-check | `verified` (16 new) | 16 | 6 own + 2 earlier items per form, two attempts | i04l1 4 · i04l2 4 · i04l3 4 · i04l4 4 | 0 | 3 | 0 | 10 | 3 | 0 | 8 | 4 | 4 |
+| i04-check | `reviewed` (16 new) | 16 | 6 own + 2 earlier items per form, two attempts | i04l1 4 · i04l2 4 · i04l3 4 · i04l4 4 | 0 | 3 | 0 | 10 | 3 | 0 | 8 | 4 | 4 |
 
 `i04-check`: i04l1 three remove-the-defender combinations (two material, one mate) and a choice; i04l2 two deflections (material), a decoy
 mate and a deflection mate; i04l3 three overload combinations and a choice; i04l4 three decisions and a choice where no sacrifice works, all

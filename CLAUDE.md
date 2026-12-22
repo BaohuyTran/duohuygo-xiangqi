@@ -546,7 +546,7 @@ Tests live next to the code as `*.test.ts(x)`. Component tests start with
   recapture (A7/D, `netWinFailure`); with several accepted moves the accepted ones are at most 1/3 of the LEGAL moves; every battery method on the card and hint is accepted in some lesson item;
   a Chariot battery is tagged `i03.m3`, a Cannon battery `i03.m2` (never crossed). `npx tsx scripts/generate-i03.ts bat:ch --from N --count M` searches batteries (`scripts/i03-defset.ts` computes the complete
   accepted set); `screen:def` and the other profiles search the combinations. See `docs/curriculum-upgrade/coverage.md` (Intermediate) for the tables and counts.
-- Unit `i04` (S3.5.d; `verified` until the independent review, then `reviewed`, record `reviews/i04.json`, in the preview until the level release S3.8) is
+- Unit `i04` (S3.5.d; `reviewed`, record `reviews/i04.json`, in the preview until the level release S3.8) is
   `src/content/lessons/i04-removing-defenders.json` + `assessment/i04-check.json` (16 items, 4 per objective, the four i04l4 items critical; two forms of
   6 own + 2 earlier items). Four lessons: remove the defender (6 practice), deflection and decoy (6; reuse of `u10l1#0`–`#2`, `u11l2#0`, `#1`; the card
   `i04l2-02` = `u11l2#0` shows the position of `i04l2-07` = `u11l2#1`, the one intended duplicate), overload (6), when the sacrifice fails (6; TR `i04l4-07`

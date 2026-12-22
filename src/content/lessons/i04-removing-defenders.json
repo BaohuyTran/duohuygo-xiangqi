@@ -12,7 +12,7 @@
           "type": "learn",
           "id": "i04l1-01",
           "version": 1,
-          "status": "verified",
+          "status": "reviewed",
           "source": {
             "kind": "generated",
             "generator": "i04-patterns",
@@ -32,7 +32,7 @@
           "type": "learn",
           "id": "i04l1-02",
           "version": 1,
-          "status": "verified",
+          "status": "reviewed",
           "source": {
             "kind": "generated",
             "generator": "i04-patterns",
@@ -55,7 +55,7 @@
           "type": "combination",
           "id": "i04l1-03",
           "version": 1,
-          "status": "verified",
+          "status": "reviewed",
           "source": {
             "kind": "generated",
             "generator": "i04-patterns",
@@ -95,7 +95,7 @@
           "type": "select-squares",
           "id": "i04l1-04",
           "version": 1,
-          "status": "verified",
+          "status": "reviewed",
           "source": {
             "kind": "generated",
             "generator": "i04-patterns",
@@ -122,7 +122,7 @@
           "type": "combination",
           "id": "i04l1-05",
           "version": 1,
-          "status": "verified",
+          "status": "reviewed",
           "source": {
             "kind": "generated",
             "generator": "i04-patterns",
@@ -171,7 +171,7 @@
           "type": "combination",
           "id": "i04l1-06",
           "version": 1,
-          "status": "verified",
+          "status": "reviewed",
           "source": {
             "kind": "generated",
             "generator": "i04-patterns",
@@ -220,7 +220,7 @@
           "type": "choice",
           "id": "i04l1-07",
           "version": 1,
-          "status": "verified",
+          "status": "reviewed",
           "source": {
             "kind": "generated",
             "generator": "i04-patterns",
@@ -265,7 +265,7 @@
           "type": "combination",
           "id": "i04l1-08",
           "version": 1,
-          "status": "verified",
+          "status": "reviewed",
           "source": {
             "kind": "generated",
             "generator": "i04-patterns",
@@ -317,7 +317,7 @@
           "type": "learn",
           "id": "i04l2-01",
           "version": 1,
-          "status": "verified",
+          "status": "reviewed",
           "source": {
             "kind": "legacy",
             "legacyRef": "u10l1#0"
@@ -331,7 +331,7 @@
           "type": "learn",
           "id": "i04l2-02",
           "version": 1,
-          "status": "verified",
+          "status": "reviewed",
           "source": {
             "kind": "legacy",
             "legacyRef": "u11l2#0"
@@ -345,7 +345,7 @@
           "type": "learn",
           "id": "i04l2-03",
           "version": 1,
-          "status": "verified",
+          "status": "reviewed",
           "source": {
             "kind": "generated",
             "generator": "i04-patterns",
@@ -366,7 +366,7 @@
           "type": "combination",
           "id": "i04l2-04",
           "version": 1,
-          "status": "verified",
+          "status": "reviewed",
           "source": {
             "kind": "legacy",
             "legacyRef": "u10l1#1"
@@ -404,7 +404,7 @@
           "type": "combination",
           "id": "i04l2-05",
           "version": 1,
-          "status": "verified",
+          "status": "reviewed",
           "source": {
             "kind": "legacy",
             "legacyRef": "u10l1#2"
@@ -442,7 +442,7 @@
           "type": "combination",
           "id": "i04l2-06",
           "version": 1,
-          "status": "verified",
+          "status": "reviewed",
           "source": {
             "kind": "generated",
             "generator": "i04-patterns",
@@ -491,7 +491,7 @@
           "type": "combination",
           "id": "i04l2-07",
           "version": 1,
-          "status": "verified",
+          "status": "reviewed",
           "source": {
             "kind": "legacy",
             "legacyRef": "u11l2#1"
@@ -543,7 +543,7 @@
           "type": "combination",
           "id": "i04l2-08",
           "version": 1,
-          "status": "verified",
+          "status": "reviewed",
           "source": {
             "kind": "generated",
             "generator": "i04-patterns",
@@ -589,7 +589,7 @@
           "type": "combination",
           "id": "i04l2-09",
           "version": 1,
-          "status": "verified",
+          "status": "reviewed",
           "source": {
             "kind": "generated",
             "generator": "i04-patterns",
@@ -641,7 +641,7 @@
           "type": "learn",
           "id": "i04l3-01",
           "version": 1,
-          "status": "verified",
+          "status": "reviewed",
           "source": {
             "kind": "generated",
             "generator": "i04-patterns",
@@ -662,7 +662,7 @@
           "type": "combination",
           "id": "i04l3-02",
           "version": 1,
-          "status": "verified",
+          "status": "reviewed",
           "source": {
             "kind": "generated",
             "generator": "i04-patterns",
@@ -702,7 +702,7 @@
           "type": "combination",
           "id": "i04l3-03",
           "version": 1,
-          "status": "verified",
+          "status": "reviewed",
           "source": {
             "kind": "generated",
             "generator": "i04-patterns",
@@ -742,7 +742,7 @@
           "type": "combination",
           "id": "i04l3-04",
           "version": 1,
-          "status": "verified",
+          "status": "reviewed",
           "source": {
             "kind": "generated",
             "generator": "i04-patterns",
@@ -791,7 +791,7 @@
           "type": "choice",
           "id": "i04l3-05",
           "version": 1,
-          "status": "verified",
+          "status": "reviewed",
           "source": {
             "kind": "generated",
             "generator": "i04-patterns",
@@ -836,7 +836,7 @@
           "type": "combination",
           "id": "i04l3-06",
           "version": 1,
-          "status": "verified",
+          "status": "reviewed",
           "source": {
             "kind": "generated",
             "generator": "i04-patterns",
@@ -882,7 +882,7 @@
           "type": "combination",
           "id": "i04l3-07",
           "version": 1,
-          "status": "verified",
+          "status": "reviewed",
           "source": {
             "kind": "generated",
             "generator": "i04-patterns",
@@ -934,7 +934,7 @@
           "type": "learn",
           "id": "i04l4-01",
           "version": 1,
-          "status": "verified",
+          "status": "reviewed",
           "source": {
             "kind": "generated",
             "generator": "i04-patterns",
@@ -952,7 +952,7 @@
           "type": "choice",
           "id": "i04l4-02",
           "version": 1,
-          "status": "verified",
+          "status": "reviewed",
           "source": {
             "kind": "generated",
             "generator": "i04-patterns",
@@ -997,7 +997,7 @@
           "type": "decision",
           "id": "i04l4-03",
           "version": 1,
-          "status": "verified",
+          "status": "reviewed",
           "source": {
             "kind": "generated",
             "generator": "i04-patterns",
@@ -1214,7 +1214,7 @@
           "type": "decision",
           "id": "i04l4-04",
           "version": 1,
-          "status": "verified",
+          "status": "reviewed",
           "source": {
             "kind": "generated",
             "generator": "i04-patterns",
@@ -1351,7 +1351,7 @@
           "type": "combination",
           "id": "i04l4-05",
           "version": 1,
-          "status": "verified",
+          "status": "reviewed",
           "source": {
             "kind": "generated",
             "generator": "i04-patterns",
@@ -1400,7 +1400,7 @@
           "type": "decision",
           "id": "i04l4-06",
           "version": 1,
-          "status": "verified",
+          "status": "reviewed",
           "source": {
             "kind": "generated",
             "generator": "i04-patterns",
@@ -1527,7 +1527,7 @@
           "type": "decision",
           "id": "i04l4-07",
           "version": 1,
-          "status": "verified",
+          "status": "reviewed",
           "source": {
             "kind": "generated",
             "generator": "i04-selfplay",
@@ -1851,7 +1851,7 @@
       "type": "combination",
       "id": "i04-p01",
       "version": 1,
-      "status": "verified",
+      "status": "reviewed",
       "source": {
         "kind": "legacy",
         "legacyRef": "u11l2#2"
@@ -1906,7 +1906,7 @@
       "type": "combination",
       "id": "i04-p02",
       "version": 1,
-      "status": "verified",
+      "status": "reviewed",
       "source": {
         "kind": "legacy",
         "legacyRef": "u11l2#3"

@@ -2,10 +2,12 @@
 
 Procedure: [DRIVER.md](./DRIVER.md) · Work items: [BACKLOG.md](./BACKLOG.md) · Decisions: [DECISIONS.md](./DECISIONS.md)
 
-## Resume here: S3.5.d unit i04 in progress (2026-12-22)
+## Resume here: S3.5.d unit i04 approved, in PR (2026-12-22)
 
-Branch `claude/s3-5-d-i04` (from `main` @ `1d836ea`, i03 merged). Built by Claude (positions, tables, tests); en/vi copy by a Codex worker;
-independent review (content-reviewer for chess, a separate Codex run for wording) before the PR. Items stay `verified` until approved.
+Unit i04 is `reviewed` (records `src/content/reviews/i04.json`, 49 records), in the course preview; branch `claude/s3-5-d-i04` (from `main` @
+`1d836ea`). Built by Claude (positions, tables, tests); en/vi copy by a Codex worker (4 rounds); independent reviews: content-reviewer
+APPROVE (attempt 3) and a separate Codex wording review APPROVE (attempt 3). The PR to `main` is the next step (checks, auto-merge, deploy,
+smoke). Delete this section when the PR is merged. S3.5 (i01–i04) is complete with this unit; the next batch is S3.6 (i05–i07).
 
 Open follow-ups from the i03 review (non-blocking, not changed here: any change alters approved hashes and needs an i03 re-review): the
 card / hint wording "take the front piece, attack the front piece" is repetitive; the accepted moves of `i03-c12` are deep wins from 5 plies;
@@ -16,7 +18,7 @@ runs them. Owner to decide on a small separate PR.
 ## Current position
 
 - **Step:** 3 — Curriculum production (step 2 gate passed 2026-11-12; merged into `main`)
-- **Active items:** S3.5 Intermediate A (i01–i04), one unit per PR. REL-1 is live. S3.5.a `i01`, S3.5.b `i02` and S3.5.c `i03` (PR #21, `1d836ea`) are merged. S3.5.d `i04` is in progress (see "Resume here").
+- **Active items:** S3.5 Intermediate A (i01–i04), one unit per PR. REL-1 is live. S3.5.a `i01`, S3.5.b `i02` and S3.5.c `i03` (PR #21, `1d836ea`) are merged. S3.5.d `i04` is approved and in PR (see "Resume here").
 - **Branch:** `claude/s3-5-d-i04` (base `main` @ `1d836ea`).
 
 ## Agent ownership
@@ -30,6 +32,16 @@ runs them. Owner to decide on a small separate PR.
 | state docs, git | driver | `STATUS.md`, `DECISIONS.md`, `BACKLOG.md`, `DRIVER.md` |
 
 ## Completed work and evidence
+
+- 2026-12-22 — **S3.5.d** `i04` (removing defenders, deflection, decoys and overload): `reviewed`, records `reviews/i04.json` (49). Four lessons
+  (7 learn cards, 24 practice items: remove the defender, deflection and decoy with the reuse of `u10l1#0`–`#2` and `u11l2#0`–`#1`, overload,
+  when the sacrifice fails), unit pool `u11l2#2`, `#3`, check pool `i04-check` (16 items, four critical "no sacrifice works" items). Positions
+  from seeded generators (`src/content/i04-patterns.ts`: constructed defended targets, sparse mates; `classify` names the motif from the
+  engine line) and one self-play game (TR). Proofs: `pilot-i04.test.ts`, `pilot-i04-sac.test.ts`. Reviews: wording (Codex, independent of the
+  copywriter) attempt 1 CHANGES_REQUESTED (check options that offered nothing, "the threat remains", a remove-mate hint, a coverage
+  sentence, a square name in a prompt), attempt 2 CHANGES_REQUESTED (i04-c07 needed its own feedback), attempt 3 APPROVE; content-reviewer
+  attempt 1 APPROVE with suggestions (taken: i04l1-05 even-trade removal, a new decoy for i04-c06, the i04-c07 reason, deviation note),
+  attempt 2 APPROVE, attempt 3 APPROVE (i04-c07 feedback).
 
 - 2026-12-21 — **S3.5.c** `i03` (discovered attacks and double check), content review attempt 3 APPROVE; `reviewed`, records `reviews/i03.json` (47). Three lessons with 6 learn cards and 22 practice items, 3 unit-pool mates and the check pool `i03-check` (16 items, 6 critical battery defences). Attempt 1 (2026-12-20): the 13 battery defences accepted one move each, wrong tags and horizons. Attempt 2: defences rebuilt with complete accepted sets and varied methods, net-win rule A7/D; changes requested (card and hint advised attacking the rear piece; `i03-c14` was a double discovery). Attempt 3: "attack the front piece" wording, single-discovery rule, new `i03-c14`. i03 joined the preview-path tests and the walkthrough.
 

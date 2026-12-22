@@ -555,14 +555,14 @@ describe('course preview', () => {
     expect(content.units).toEqual(content.allUnits.filter((u) => !isNewCourseUnitId(u.id) || trackOf(u) === 'basics'));
   });
 
-  it('VITE_COURSE_PREVIEW=1 shows the new-course path instead of the legacy path (Basic published, the reviewed pilots and units i01, i02, i03)', async () => {
+  it('VITE_COURSE_PREVIEW=1 shows the new-course path instead of the legacy path (Basic published, the reviewed pilots and units i01, i02, i03, i04)', async () => {
     vi.stubEnv('VITE_COURSE_PREVIEW', '1');
     vi.resetModules();
     const content = await import('./index');
     expect(content.COURSE_PREVIEW).toBe(true);
     // b01, b02 and the four pilots are fully reviewed: the preview shows exactly these units, in level order.
     // b10 (S3.3.c) joined the preview when reviewed.
-    expect(content.units.map((u) => u.id)).toEqual(['b01', 'b02', 'b03', 'b04', 'b05', 'b06', 'b07', 'b08', 'b09', 'b10', 'i01', 'i02', 'i03', 'i08', 'a03', 'a07']);
+    expect(content.units.map((u) => u.id)).toEqual(['b01', 'b02', 'b03', 'b04', 'b05', 'b06', 'b07', 'b08', 'b09', 'b10', 'i01', 'i02', 'i03', 'i04', 'i08', 'a03', 'a07']);
     expect(content.findLesson('u1l1')).toBeUndefined();
     expect(content.findLesson('u7l1')).toBeUndefined(); // legacy lessons are hidden in the preview
   });
