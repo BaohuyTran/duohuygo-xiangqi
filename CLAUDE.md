@@ -77,6 +77,10 @@ vite-plugin-pwa (manifest + Workbox service worker, `registerType: 'autoUpdate'`
 │   ├── generate-i02.ts     # Dev-time seed search of the i02 fork / pin / defence patterns (S3.5.b; uses src/content/i02-patterns.ts)
 │   ├── generate-i03.ts     # Dev-time search for discoveries, double checks and battery defences (S3.5.c); `defences` prints the stored battery defences
 │   ├── i03-defset.ts       # Dev-time helpers of the battery search: complete accepted set of a defence (used by generate-i03.ts)
+│   ├── generate-i04.ts     # Dev-time seed search of i04 (S3.5.d): `tactic <profile> <goal>` (remove / overload / deflect / decoy), `unsound` ("the sacrifice fails" decisions), `selfplay`, `table <fen>`
+│   ├── i04-table.ts        # Dev-time complete move table of an i04 "the sacrifice fails" decision (guard {h: 3}, 4 / 6-ply classes; used by generate-i04.ts)
+│   ├── i04-vet.ts          # Dev-time vetting of i04 combination candidates (6 / 8-ply gains, tempting moves; stdin = generate-i04 lines)
+│   ├── i04-nearest.ts      # Dev-time: candidates whose defender is not the nearest piece of its side (i04.m2)
 │   ├── review-hash.ts      # Prints id / version / contentHash of a unit's items for review records
 │   ├── ui-check.mjs        # Phone-size Playwright smoke check of the built app (used by the tester)
 │   ├── ui-fixtures/        # Test-only Black-orientation page for ui:check + the S2.19 preview fixture page (own vite configs; never in the app build)
@@ -138,6 +142,10 @@ vite-plugin-pwa (manifest + Workbox service worker, `registerType: 'autoUpdate'`
     │   ├── i03-test-lib.ts # TEST-ONLY helpers shared by the two i03 pilot tests (loaders, gains, guard, tempting-text check)
     │   ├── pilot-i03.test.ts # Proofs for lessons/i03-discovered-attacks.json and assessment/i03-check.json (combinations, mates, contrasts, answer decisions)
     │   ├── pilot-i03-defence.test.ts # The 13 battery defences of i03 (complete accepted sets, methods, variety targets); slow: run per item
+    │   ├── i04-patterns.ts # TEST-ONLY seeded i04 positions (`sample`, constructed defended targets `sampleCore`) and motif classifiers (`classify`, `unsound`, `defendersOfTarget`, `boardWin`)
+    │   ├── i04-test-lib.ts # TEST-ONLY helpers shared by the two i04 pilot tests (loaders, gains, guard, `tacticOf`, self-play replay)
+    │   ├── pilot-i04.test.ts # Proofs for lessons/i04-removing-defenders.json and assessment/i04-check.json (structure, sources, combinations, motifs, cards, choices)
+    │   ├── pilot-i04-sac.test.ts # The "sacrifice fails" decisions and choices of i04 (complete tables at guard {h: 3}); slow: run per item
     │   ├── retired-legacy/ # TEST-ONLY frozen copies of the retired legacy units u1–u4 (u1.json …); `retired-legacy.ts` loads them (+ `preRel1Units`, the pre-REL-1 course injected by App tests). Never imported by app code
     │   └── index.ts        # EAGER loader (tests/scripts only): `allUnits`, `units` (path Home shows), `COURSE_PREVIEW`, `allLessons`, `findLesson`
     ├── lessons/
@@ -538,6 +546,17 @@ Tests live next to the code as `*.test.ts(x)`. Component tests start with
   recapture (A7/D, `netWinFailure`); with several accepted moves the accepted ones are at most 1/3 of the LEGAL moves; every battery method on the card and hint is accepted in some lesson item;
   a Chariot battery is tagged `i03.m3`, a Cannon battery `i03.m2` (never crossed). `npx tsx scripts/generate-i03.ts bat:ch --from N --count M` searches batteries (`scripts/i03-defset.ts` computes the complete
   accepted set); `screen:def` and the other profiles search the combinations. See `docs/curriculum-upgrade/coverage.md` (Intermediate) for the tables and counts.
+- Unit `i04` (S3.5.d; `reviewed`, record `reviews/i04.json`, in the preview until the level release S3.8) is
+  `src/content/lessons/i04-removing-defenders.json` + `assessment/i04-check.json` (16 items, 4 per objective, the four i04l4 items critical; two forms of
+  6 own + 2 earlier items). Four lessons: remove the defender (6 practice), deflection and decoy (6; reuse of `u10l1#0`–`#2`, `u11l2#0`, `#1`; the card
+  `i04l2-02` = `u11l2#0` shows the position of `i04l2-07` = `u11l2#1`, the one intended duplicate), overload (6), when the sacrifice fails (6; TR `i04l4-07`
+  = ply 35 of the `i04-selfplay` game 4100081, i03's seeded game generator). Unit pool: `u11l2#2`, `#3`. No practical task. Positions: `src/content/i04-patterns.ts`
+  (seed `"<n>:<profile>[:black]"`, profiles `rd` / `ov` / `df` / `mate`); `classify` names the motif from the engine's main line, and a Black item is
+  classified through its Red original. Rules (`pilot-i04.test.ts`): unique first move, win-material ≥ 2 at 6 and 8 plies with A7/D after every best reply,
+  no other move wins ≥ 2 at 6 plies, the direct capture of the target fails, remove-mates answered by the captured piece, tempting texts as i03; choices:
+  b07.m1 = a capture of the defended target, i04.m1 = a check; i04.m2 = a nearer piece that does not defend. `pilot-i04-sac.test.ts`: no working sacrifice,
+  an opponent threat, the losing check that offers a piece (`i04.m1`, `i04.r.sac`), accepted = guard {h: 3} + ≥ 0 at 4 and 6 plies + no reply ≥ 2 within 4 plies,
+  ≤ 1/3 of the legal moves; quiet when every accepted move is quiet. Counts: `docs/curriculum-upgrade/coverage.md` ("Intermediate").
 - Pilot `i08` (S2.15: `i08l3` + `i08-g1`, Red) is `src/content/lessons/i08-central-cannon.json` (`verified` until review);
   `src/content/pilot-i08.test.ts` pins its ladder, deviations, contrasts and the material safety of accepted moves / replies.
 - Pilot `a03` (S2.16: `a03l1`–`a03l3` + `a03-g1`, both colours) is `src/content/lessons/a03-improving-pieces.json`, with the

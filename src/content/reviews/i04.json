@@ -1,0 +1,1965 @@
+{
+  "unit": "i04",
+  "records": [
+    {
+      "id": "i04l1-01",
+      "version": 1,
+      "contentHash": "e7707961059cdfa4fd37131ad65d1cefb9074d993b793fd9f18e89575ea62593",
+      "author": "implementer-S3.5.d",
+      "checks": [
+        {
+          "name": "content validator + pool validator + release test + pilot-i04 + pilot-i04-sac",
+          "tool": "npx vitest run src/content",
+          "result": "pass",
+          "at": "2026-12-22"
+        }
+      ],
+      "reviews": [
+        {
+          "role": "wording-reviewer",
+          "by": "codex-wording-reviewer-S3.5.d",
+          "at": "2026-12-22",
+          "verdict": "approve",
+          "scope": [
+            "en",
+            "vi"
+          ],
+          "notes": "Codex wording review, independent of the Codex copywriter. Attempt 1 changes requested: check options that offered nothing, i04.r.sac claimed the threat remained, remove-mate hint, coverage reuse sentence, square name in a prompt. Attempt 2 changes requested: i04-c07 needed its own feedback. Attempt 3 (aa8fa9d): approve."
+        },
+        {
+          "role": "content-reviewer",
+          "by": "content-reviewer-S3.5.d",
+          "at": "2026-12-22",
+          "verdict": "approve",
+          "scope": [
+            "chess",
+            "en",
+            "vi",
+            "assessment"
+          ],
+          "notes": "Attempt 1 (af72355) approve with non-blocking suggestions: i04l1-05 solved by taking the bigger piece, i04-c06 repeated the decoy pattern of i04l4-05, i04-c07 explanation gave the wrong reason, missing highlight-deviation note, generic table reasons, thin mixed-set transfer. Attempt 2 (68a7fba): new positions for i04l1-05 (even Horse exchange) and i04-c06 (Chariot decoy freeing a Horse leg), i04-c07 reason fixed, deviation note added; approve. Attempt 3 (aa8fa9d): i04-c07 own key reply and common error, i04l1-04.x clarified; approve."
+        }
+      ]
+    },
+    {
+      "id": "i04l1-02",
+      "version": 1,
+      "contentHash": "214676c1076c4f2a4fd64e1f9a7228c6773f6293efd75c134297a7aefb03af83",
+      "author": "implementer-S3.5.d",
+      "checks": [
+        {
+          "name": "content validator + pool validator + release test + pilot-i04 + pilot-i04-sac",
+          "tool": "npx vitest run src/content",
+          "result": "pass",
+          "at": "2026-12-22"
+        }
+      ],
+      "reviews": [
+        {
+          "role": "wording-reviewer",
+          "by": "codex-wording-reviewer-S3.5.d",
+          "at": "2026-12-22",
+          "verdict": "approve",
+          "scope": [
+            "en",
+            "vi"
+          ],
+          "notes": "Codex wording review, independent of the Codex copywriter. Attempt 1 changes requested: check options that offered nothing, i04.r.sac claimed the threat remained, remove-mate hint, coverage reuse sentence, square name in a prompt. Attempt 2 changes requested: i04-c07 needed its own feedback. Attempt 3 (aa8fa9d): approve."
+        },
+        {
+          "role": "content-reviewer",
+          "by": "content-reviewer-S3.5.d",
+          "at": "2026-12-22",
+          "verdict": "approve",
+          "scope": [
+            "chess",
+            "en",
+            "vi",
+            "assessment"
+          ],
+          "notes": "Attempt 1 (af72355) approve with non-blocking suggestions: i04l1-05 solved by taking the bigger piece, i04-c06 repeated the decoy pattern of i04l4-05, i04-c07 explanation gave the wrong reason, missing highlight-deviation note, generic table reasons, thin mixed-set transfer. Attempt 2 (68a7fba): new positions for i04l1-05 (even Horse exchange) and i04-c06 (Chariot decoy freeing a Horse leg), i04-c07 reason fixed, deviation note added; approve. Attempt 3 (aa8fa9d): i04-c07 own key reply and common error, i04l1-04.x clarified; approve."
+        }
+      ]
+    },
+    {
+      "id": "i04l1-03",
+      "version": 1,
+      "contentHash": "f8f07815ddccdafcf3ae45df8501bab97345f3c8d0e38b224f3daf032f99577b",
+      "author": "implementer-S3.5.d",
+      "checks": [
+        {
+          "name": "content validator + pool validator + release test + pilot-i04 + pilot-i04-sac",
+          "tool": "npx vitest run src/content",
+          "result": "pass",
+          "at": "2026-12-22"
+        }
+      ],
+      "reviews": [
+        {
+          "role": "wording-reviewer",
+          "by": "codex-wording-reviewer-S3.5.d",
+          "at": "2026-12-22",
+          "verdict": "approve",
+          "scope": [
+            "en",
+            "vi"
+          ],
+          "notes": "Codex wording review, independent of the Codex copywriter. Attempt 1 changes requested: check options that offered nothing, i04.r.sac claimed the threat remained, remove-mate hint, coverage reuse sentence, square name in a prompt. Attempt 2 changes requested: i04-c07 needed its own feedback. Attempt 3 (aa8fa9d): approve."
+        },
+        {
+          "role": "content-reviewer",
+          "by": "content-reviewer-S3.5.d",
+          "at": "2026-12-22",
+          "verdict": "approve",
+          "scope": [
+            "chess",
+            "en",
+            "vi",
+            "assessment"
+          ],
+          "notes": "Attempt 1 (af72355) approve with non-blocking suggestions: i04l1-05 solved by taking the bigger piece, i04-c06 repeated the decoy pattern of i04l4-05, i04-c07 explanation gave the wrong reason, missing highlight-deviation note, generic table reasons, thin mixed-set transfer. Attempt 2 (68a7fba): new positions for i04l1-05 (even Horse exchange) and i04-c06 (Chariot decoy freeing a Horse leg), i04-c07 reason fixed, deviation note added; approve. Attempt 3 (aa8fa9d): i04-c07 own key reply and common error, i04l1-04.x clarified; approve."
+        }
+      ]
+    },
+    {
+      "id": "i04l1-04",
+      "version": 1,
+      "contentHash": "2e0aff2071e288deb155806879b8dd7afb684a06b1b471082bef32f903dde2a3",
+      "author": "implementer-S3.5.d",
+      "checks": [
+        {
+          "name": "content validator + pool validator + release test + pilot-i04 + pilot-i04-sac",
+          "tool": "npx vitest run src/content",
+          "result": "pass",
+          "at": "2026-12-22"
+        }
+      ],
+      "reviews": [
+        {
+          "role": "wording-reviewer",
+          "by": "codex-wording-reviewer-S3.5.d",
+          "at": "2026-12-22",
+          "verdict": "approve",
+          "scope": [
+            "en",
+            "vi"
+          ],
+          "notes": "Codex wording review, independent of the Codex copywriter. Attempt 1 changes requested: check options that offered nothing, i04.r.sac claimed the threat remained, remove-mate hint, coverage reuse sentence, square name in a prompt. Attempt 2 changes requested: i04-c07 needed its own feedback. Attempt 3 (aa8fa9d): approve."
+        },
+        {
+          "role": "content-reviewer",
+          "by": "content-reviewer-S3.5.d",
+          "at": "2026-12-22",
+          "verdict": "approve",
+          "scope": [
+            "chess",
+            "en",
+            "vi",
+            "assessment"
+          ],
+          "notes": "Attempt 1 (af72355) approve with non-blocking suggestions: i04l1-05 solved by taking the bigger piece, i04-c06 repeated the decoy pattern of i04l4-05, i04-c07 explanation gave the wrong reason, missing highlight-deviation note, generic table reasons, thin mixed-set transfer. Attempt 2 (68a7fba): new positions for i04l1-05 (even Horse exchange) and i04-c06 (Chariot decoy freeing a Horse leg), i04-c07 reason fixed, deviation note added; approve. Attempt 3 (aa8fa9d): i04-c07 own key reply and common error, i04l1-04.x clarified; approve."
+        }
+      ]
+    },
+    {
+      "id": "i04l1-05",
+      "version": 1,
+      "contentHash": "03375797f2ccf9d81335bdfdb2c7573472061ab133984416461300898c6d3fd0",
+      "author": "implementer-S3.5.d",
+      "checks": [
+        {
+          "name": "content validator + pool validator + release test + pilot-i04 + pilot-i04-sac",
+          "tool": "npx vitest run src/content",
+          "result": "pass",
+          "at": "2026-12-22"
+        }
+      ],
+      "reviews": [
+        {
+          "role": "wording-reviewer",
+          "by": "codex-wording-reviewer-S3.5.d",
+          "at": "2026-12-22",
+          "verdict": "approve",
+          "scope": [
+            "en",
+            "vi"
+          ],
+          "notes": "Codex wording review, independent of the Codex copywriter. Attempt 1 changes requested: check options that offered nothing, i04.r.sac claimed the threat remained, remove-mate hint, coverage reuse sentence, square name in a prompt. Attempt 2 changes requested: i04-c07 needed its own feedback. Attempt 3 (aa8fa9d): approve."
+        },
+        {
+          "role": "content-reviewer",
+          "by": "content-reviewer-S3.5.d",
+          "at": "2026-12-22",
+          "verdict": "approve",
+          "scope": [
+            "chess",
+            "en",
+            "vi",
+            "assessment"
+          ],
+          "notes": "Attempt 1 (af72355) approve with non-blocking suggestions: i04l1-05 solved by taking the bigger piece, i04-c06 repeated the decoy pattern of i04l4-05, i04-c07 explanation gave the wrong reason, missing highlight-deviation note, generic table reasons, thin mixed-set transfer. Attempt 2 (68a7fba): new positions for i04l1-05 (even Horse exchange) and i04-c06 (Chariot decoy freeing a Horse leg), i04-c07 reason fixed, deviation note added; approve. Attempt 3 (aa8fa9d): i04-c07 own key reply and common error, i04l1-04.x clarified; approve."
+        }
+      ]
+    },
+    {
+      "id": "i04l1-06",
+      "version": 1,
+      "contentHash": "bfb696cd6f0f5df348d434519776de9d121be5705cc85ebecece50e26338997d",
+      "author": "implementer-S3.5.d",
+      "checks": [
+        {
+          "name": "content validator + pool validator + release test + pilot-i04 + pilot-i04-sac",
+          "tool": "npx vitest run src/content",
+          "result": "pass",
+          "at": "2026-12-22"
+        }
+      ],
+      "reviews": [
+        {
+          "role": "wording-reviewer",
+          "by": "codex-wording-reviewer-S3.5.d",
+          "at": "2026-12-22",
+          "verdict": "approve",
+          "scope": [
+            "en",
+            "vi"
+          ],
+          "notes": "Codex wording review, independent of the Codex copywriter. Attempt 1 changes requested: check options that offered nothing, i04.r.sac claimed the threat remained, remove-mate hint, coverage reuse sentence, square name in a prompt. Attempt 2 changes requested: i04-c07 needed its own feedback. Attempt 3 (aa8fa9d): approve."
+        },
+        {
+          "role": "content-reviewer",
+          "by": "content-reviewer-S3.5.d",
+          "at": "2026-12-22",
+          "verdict": "approve",
+          "scope": [
+            "chess",
+            "en",
+            "vi",
+            "assessment"
+          ],
+          "notes": "Attempt 1 (af72355) approve with non-blocking suggestions: i04l1-05 solved by taking the bigger piece, i04-c06 repeated the decoy pattern of i04l4-05, i04-c07 explanation gave the wrong reason, missing highlight-deviation note, generic table reasons, thin mixed-set transfer. Attempt 2 (68a7fba): new positions for i04l1-05 (even Horse exchange) and i04-c06 (Chariot decoy freeing a Horse leg), i04-c07 reason fixed, deviation note added; approve. Attempt 3 (aa8fa9d): i04-c07 own key reply and common error, i04l1-04.x clarified; approve."
+        }
+      ]
+    },
+    {
+      "id": "i04l1-07",
+      "version": 1,
+      "contentHash": "b4208a404f26c651063eafb82038659480af37a99bd407b2ef00ff6581f8e737",
+      "author": "implementer-S3.5.d",
+      "checks": [
+        {
+          "name": "content validator + pool validator + release test + pilot-i04 + pilot-i04-sac",
+          "tool": "npx vitest run src/content",
+          "result": "pass",
+          "at": "2026-12-22"
+        }
+      ],
+      "reviews": [
+        {
+          "role": "wording-reviewer",
+          "by": "codex-wording-reviewer-S3.5.d",
+          "at": "2026-12-22",
+          "verdict": "approve",
+          "scope": [
+            "en",
+            "vi"
+          ],
+          "notes": "Codex wording review, independent of the Codex copywriter. Attempt 1 changes requested: check options that offered nothing, i04.r.sac claimed the threat remained, remove-mate hint, coverage reuse sentence, square name in a prompt. Attempt 2 changes requested: i04-c07 needed its own feedback. Attempt 3 (aa8fa9d): approve."
+        },
+        {
+          "role": "content-reviewer",
+          "by": "content-reviewer-S3.5.d",
+          "at": "2026-12-22",
+          "verdict": "approve",
+          "scope": [
+            "chess",
+            "en",
+            "vi",
+            "assessment"
+          ],
+          "notes": "Attempt 1 (af72355) approve with non-blocking suggestions: i04l1-05 solved by taking the bigger piece, i04-c06 repeated the decoy pattern of i04l4-05, i04-c07 explanation gave the wrong reason, missing highlight-deviation note, generic table reasons, thin mixed-set transfer. Attempt 2 (68a7fba): new positions for i04l1-05 (even Horse exchange) and i04-c06 (Chariot decoy freeing a Horse leg), i04-c07 reason fixed, deviation note added; approve. Attempt 3 (aa8fa9d): i04-c07 own key reply and common error, i04l1-04.x clarified; approve."
+        }
+      ]
+    },
+    {
+      "id": "i04l1-08",
+      "version": 1,
+      "contentHash": "f089a6a6915cee4c06ac1dc82b617ad48692679e457c8a422b777a59aeedadc9",
+      "author": "implementer-S3.5.d",
+      "checks": [
+        {
+          "name": "content validator + pool validator + release test + pilot-i04 + pilot-i04-sac",
+          "tool": "npx vitest run src/content",
+          "result": "pass",
+          "at": "2026-12-22"
+        }
+      ],
+      "reviews": [
+        {
+          "role": "wording-reviewer",
+          "by": "codex-wording-reviewer-S3.5.d",
+          "at": "2026-12-22",
+          "verdict": "approve",
+          "scope": [
+            "en",
+            "vi"
+          ],
+          "notes": "Codex wording review, independent of the Codex copywriter. Attempt 1 changes requested: check options that offered nothing, i04.r.sac claimed the threat remained, remove-mate hint, coverage reuse sentence, square name in a prompt. Attempt 2 changes requested: i04-c07 needed its own feedback. Attempt 3 (aa8fa9d): approve."
+        },
+        {
+          "role": "content-reviewer",
+          "by": "content-reviewer-S3.5.d",
+          "at": "2026-12-22",
+          "verdict": "approve",
+          "scope": [
+            "chess",
+            "en",
+            "vi",
+            "assessment"
+          ],
+          "notes": "Attempt 1 (af72355) approve with non-blocking suggestions: i04l1-05 solved by taking the bigger piece, i04-c06 repeated the decoy pattern of i04l4-05, i04-c07 explanation gave the wrong reason, missing highlight-deviation note, generic table reasons, thin mixed-set transfer. Attempt 2 (68a7fba): new positions for i04l1-05 (even Horse exchange) and i04-c06 (Chariot decoy freeing a Horse leg), i04-c07 reason fixed, deviation note added; approve. Attempt 3 (aa8fa9d): i04-c07 own key reply and common error, i04l1-04.x clarified; approve."
+        }
+      ]
+    },
+    {
+      "id": "i04l2-01",
+      "version": 1,
+      "contentHash": "e0bfa3a4c6557c6757abab6f712979c42f9647020ec35b18bb50eaffe5cef257",
+      "author": "implementer-S3.5.d",
+      "checks": [
+        {
+          "name": "content validator + pool validator + release test + pilot-i04 + pilot-i04-sac",
+          "tool": "npx vitest run src/content",
+          "result": "pass",
+          "at": "2026-12-22"
+        }
+      ],
+      "reviews": [
+        {
+          "role": "wording-reviewer",
+          "by": "codex-wording-reviewer-S3.5.d",
+          "at": "2026-12-22",
+          "verdict": "approve",
+          "scope": [
+            "en",
+            "vi"
+          ],
+          "notes": "Codex wording review, independent of the Codex copywriter. Attempt 1 changes requested: check options that offered nothing, i04.r.sac claimed the threat remained, remove-mate hint, coverage reuse sentence, square name in a prompt. Attempt 2 changes requested: i04-c07 needed its own feedback. Attempt 3 (aa8fa9d): approve."
+        },
+        {
+          "role": "content-reviewer",
+          "by": "content-reviewer-S3.5.d",
+          "at": "2026-12-22",
+          "verdict": "approve",
+          "scope": [
+            "chess",
+            "en",
+            "vi",
+            "assessment"
+          ],
+          "notes": "Attempt 1 (af72355) approve with non-blocking suggestions: i04l1-05 solved by taking the bigger piece, i04-c06 repeated the decoy pattern of i04l4-05, i04-c07 explanation gave the wrong reason, missing highlight-deviation note, generic table reasons, thin mixed-set transfer. Attempt 2 (68a7fba): new positions for i04l1-05 (even Horse exchange) and i04-c06 (Chariot decoy freeing a Horse leg), i04-c07 reason fixed, deviation note added; approve. Attempt 3 (aa8fa9d): i04-c07 own key reply and common error, i04l1-04.x clarified; approve."
+        }
+      ]
+    },
+    {
+      "id": "i04l2-02",
+      "version": 1,
+      "contentHash": "becc7b6e8a07e7c89875467b2be94c5c37f82672dc4edf0d330d6f7ddb52ef87",
+      "author": "implementer-S3.5.d",
+      "checks": [
+        {
+          "name": "content validator + pool validator + release test + pilot-i04 + pilot-i04-sac",
+          "tool": "npx vitest run src/content",
+          "result": "pass",
+          "at": "2026-12-22"
+        }
+      ],
+      "reviews": [
+        {
+          "role": "wording-reviewer",
+          "by": "codex-wording-reviewer-S3.5.d",
+          "at": "2026-12-22",
+          "verdict": "approve",
+          "scope": [
+            "en",
+            "vi"
+          ],
+          "notes": "Codex wording review, independent of the Codex copywriter. Attempt 1 changes requested: check options that offered nothing, i04.r.sac claimed the threat remained, remove-mate hint, coverage reuse sentence, square name in a prompt. Attempt 2 changes requested: i04-c07 needed its own feedback. Attempt 3 (aa8fa9d): approve."
+        },
+        {
+          "role": "content-reviewer",
+          "by": "content-reviewer-S3.5.d",
+          "at": "2026-12-22",
+          "verdict": "approve",
+          "scope": [
+            "chess",
+            "en",
+            "vi",
+            "assessment"
+          ],
+          "notes": "Attempt 1 (af72355) approve with non-blocking suggestions: i04l1-05 solved by taking the bigger piece, i04-c06 repeated the decoy pattern of i04l4-05, i04-c07 explanation gave the wrong reason, missing highlight-deviation note, generic table reasons, thin mixed-set transfer. Attempt 2 (68a7fba): new positions for i04l1-05 (even Horse exchange) and i04-c06 (Chariot decoy freeing a Horse leg), i04-c07 reason fixed, deviation note added; approve. Attempt 3 (aa8fa9d): i04-c07 own key reply and common error, i04l1-04.x clarified; approve."
+        }
+      ]
+    },
+    {
+      "id": "i04l2-03",
+      "version": 1,
+      "contentHash": "7e8f5f0557e41a3d06894560285fd9dc8786d87caf1f396416c5dddf0bcafd33",
+      "author": "implementer-S3.5.d",
+      "checks": [
+        {
+          "name": "content validator + pool validator + release test + pilot-i04 + pilot-i04-sac",
+          "tool": "npx vitest run src/content",
+          "result": "pass",
+          "at": "2026-12-22"
+        }
+      ],
+      "reviews": [
+        {
+          "role": "wording-reviewer",
+          "by": "codex-wording-reviewer-S3.5.d",
+          "at": "2026-12-22",
+          "verdict": "approve",
+          "scope": [
+            "en",
+            "vi"
+          ],
+          "notes": "Codex wording review, independent of the Codex copywriter. Attempt 1 changes requested: check options that offered nothing, i04.r.sac claimed the threat remained, remove-mate hint, coverage reuse sentence, square name in a prompt. Attempt 2 changes requested: i04-c07 needed its own feedback. Attempt 3 (aa8fa9d): approve."
+        },
+        {
+          "role": "content-reviewer",
+          "by": "content-reviewer-S3.5.d",
+          "at": "2026-12-22",
+          "verdict": "approve",
+          "scope": [
+            "chess",
+            "en",
+            "vi",
+            "assessment"
+          ],
+          "notes": "Attempt 1 (af72355) approve with non-blocking suggestions: i04l1-05 solved by taking the bigger piece, i04-c06 repeated the decoy pattern of i04l4-05, i04-c07 explanation gave the wrong reason, missing highlight-deviation note, generic table reasons, thin mixed-set transfer. Attempt 2 (68a7fba): new positions for i04l1-05 (even Horse exchange) and i04-c06 (Chariot decoy freeing a Horse leg), i04-c07 reason fixed, deviation note added; approve. Attempt 3 (aa8fa9d): i04-c07 own key reply and common error, i04l1-04.x clarified; approve."
+        }
+      ]
+    },
+    {
+      "id": "i04l2-04",
+      "version": 1,
+      "contentHash": "72f58245fa1d356dc5402b68ee7dd46e15c5edd754cbbd4f07dc83fc0b21a996",
+      "author": "implementer-S3.5.d",
+      "checks": [
+        {
+          "name": "content validator + pool validator + release test + pilot-i04 + pilot-i04-sac",
+          "tool": "npx vitest run src/content",
+          "result": "pass",
+          "at": "2026-12-22"
+        }
+      ],
+      "reviews": [
+        {
+          "role": "wording-reviewer",
+          "by": "codex-wording-reviewer-S3.5.d",
+          "at": "2026-12-22",
+          "verdict": "approve",
+          "scope": [
+            "en",
+            "vi"
+          ],
+          "notes": "Codex wording review, independent of the Codex copywriter. Attempt 1 changes requested: check options that offered nothing, i04.r.sac claimed the threat remained, remove-mate hint, coverage reuse sentence, square name in a prompt. Attempt 2 changes requested: i04-c07 needed its own feedback. Attempt 3 (aa8fa9d): approve."
+        },
+        {
+          "role": "content-reviewer",
+          "by": "content-reviewer-S3.5.d",
+          "at": "2026-12-22",
+          "verdict": "approve",
+          "scope": [
+            "chess",
+            "en",
+            "vi",
+            "assessment"
+          ],
+          "notes": "Attempt 1 (af72355) approve with non-blocking suggestions: i04l1-05 solved by taking the bigger piece, i04-c06 repeated the decoy pattern of i04l4-05, i04-c07 explanation gave the wrong reason, missing highlight-deviation note, generic table reasons, thin mixed-set transfer. Attempt 2 (68a7fba): new positions for i04l1-05 (even Horse exchange) and i04-c06 (Chariot decoy freeing a Horse leg), i04-c07 reason fixed, deviation note added; approve. Attempt 3 (aa8fa9d): i04-c07 own key reply and common error, i04l1-04.x clarified; approve."
+        }
+      ]
+    },
+    {
+      "id": "i04l2-05",
+      "version": 1,
+      "contentHash": "7b89f9e3b9e964bc031a4e31a8e7773e383248f2d97745c9eab8501edd55273e",
+      "author": "implementer-S3.5.d",
+      "checks": [
+        {
+          "name": "content validator + pool validator + release test + pilot-i04 + pilot-i04-sac",
+          "tool": "npx vitest run src/content",
+          "result": "pass",
+          "at": "2026-12-22"
+        }
+      ],
+      "reviews": [
+        {
+          "role": "wording-reviewer",
+          "by": "codex-wording-reviewer-S3.5.d",
+          "at": "2026-12-22",
+          "verdict": "approve",
+          "scope": [
+            "en",
+            "vi"
+          ],
+          "notes": "Codex wording review, independent of the Codex copywriter. Attempt 1 changes requested: check options that offered nothing, i04.r.sac claimed the threat remained, remove-mate hint, coverage reuse sentence, square name in a prompt. Attempt 2 changes requested: i04-c07 needed its own feedback. Attempt 3 (aa8fa9d): approve."
+        },
+        {
+          "role": "content-reviewer",
+          "by": "content-reviewer-S3.5.d",
+          "at": "2026-12-22",
+          "verdict": "approve",
+          "scope": [
+            "chess",
+            "en",
+            "vi",
+            "assessment"
+          ],
+          "notes": "Attempt 1 (af72355) approve with non-blocking suggestions: i04l1-05 solved by taking the bigger piece, i04-c06 repeated the decoy pattern of i04l4-05, i04-c07 explanation gave the wrong reason, missing highlight-deviation note, generic table reasons, thin mixed-set transfer. Attempt 2 (68a7fba): new positions for i04l1-05 (even Horse exchange) and i04-c06 (Chariot decoy freeing a Horse leg), i04-c07 reason fixed, deviation note added; approve. Attempt 3 (aa8fa9d): i04-c07 own key reply and common error, i04l1-04.x clarified; approve."
+        }
+      ]
+    },
+    {
+      "id": "i04l2-06",
+      "version": 1,
+      "contentHash": "4b75774b5b3020d7589c9f88c9e708ebe7c2221ecffd030e249b6802c73e68fe",
+      "author": "implementer-S3.5.d",
+      "checks": [
+        {
+          "name": "content validator + pool validator + release test + pilot-i04 + pilot-i04-sac",
+          "tool": "npx vitest run src/content",
+          "result": "pass",
+          "at": "2026-12-22"
+        }
+      ],
+      "reviews": [
+        {
+          "role": "wording-reviewer",
+          "by": "codex-wording-reviewer-S3.5.d",
+          "at": "2026-12-22",
+          "verdict": "approve",
+          "scope": [
+            "en",
+            "vi"
+          ],
+          "notes": "Codex wording review, independent of the Codex copywriter. Attempt 1 changes requested: check options that offered nothing, i04.r.sac claimed the threat remained, remove-mate hint, coverage reuse sentence, square name in a prompt. Attempt 2 changes requested: i04-c07 needed its own feedback. Attempt 3 (aa8fa9d): approve."
+        },
+        {
+          "role": "content-reviewer",
+          "by": "content-reviewer-S3.5.d",
+          "at": "2026-12-22",
+          "verdict": "approve",
+          "scope": [
+            "chess",
+            "en",
+            "vi",
+            "assessment"
+          ],
+          "notes": "Attempt 1 (af72355) approve with non-blocking suggestions: i04l1-05 solved by taking the bigger piece, i04-c06 repeated the decoy pattern of i04l4-05, i04-c07 explanation gave the wrong reason, missing highlight-deviation note, generic table reasons, thin mixed-set transfer. Attempt 2 (68a7fba): new positions for i04l1-05 (even Horse exchange) and i04-c06 (Chariot decoy freeing a Horse leg), i04-c07 reason fixed, deviation note added; approve. Attempt 3 (aa8fa9d): i04-c07 own key reply and common error, i04l1-04.x clarified; approve."
+        }
+      ]
+    },
+    {
+      "id": "i04l2-07",
+      "version": 1,
+      "contentHash": "735ba5d4ef005e2e7e6db82553aad12e02e9a57dd401c0cfef81fa5e8e4e5db0",
+      "author": "implementer-S3.5.d",
+      "checks": [
+        {
+          "name": "content validator + pool validator + release test + pilot-i04 + pilot-i04-sac",
+          "tool": "npx vitest run src/content",
+          "result": "pass",
+          "at": "2026-12-22"
+        }
+      ],
+      "reviews": [
+        {
+          "role": "wording-reviewer",
+          "by": "codex-wording-reviewer-S3.5.d",
+          "at": "2026-12-22",
+          "verdict": "approve",
+          "scope": [
+            "en",
+            "vi"
+          ],
+          "notes": "Codex wording review, independent of the Codex copywriter. Attempt 1 changes requested: check options that offered nothing, i04.r.sac claimed the threat remained, remove-mate hint, coverage reuse sentence, square name in a prompt. Attempt 2 changes requested: i04-c07 needed its own feedback. Attempt 3 (aa8fa9d): approve."
+        },
+        {
+          "role": "content-reviewer",
+          "by": "content-reviewer-S3.5.d",
+          "at": "2026-12-22",
+          "verdict": "approve",
+          "scope": [
+            "chess",
+            "en",
+            "vi",
+            "assessment"
+          ],
+          "notes": "Attempt 1 (af72355) approve with non-blocking suggestions: i04l1-05 solved by taking the bigger piece, i04-c06 repeated the decoy pattern of i04l4-05, i04-c07 explanation gave the wrong reason, missing highlight-deviation note, generic table reasons, thin mixed-set transfer. Attempt 2 (68a7fba): new positions for i04l1-05 (even Horse exchange) and i04-c06 (Chariot decoy freeing a Horse leg), i04-c07 reason fixed, deviation note added; approve. Attempt 3 (aa8fa9d): i04-c07 own key reply and common error, i04l1-04.x clarified; approve."
+        }
+      ]
+    },
+    {
+      "id": "i04l2-08",
+      "version": 1,
+      "contentHash": "0cc4a5ca0629f3efdc934663859bb82a47cac545ae3e5562c746dea1f8cf5b55",
+      "author": "implementer-S3.5.d",
+      "checks": [
+        {
+          "name": "content validator + pool validator + release test + pilot-i04 + pilot-i04-sac",
+          "tool": "npx vitest run src/content",
+          "result": "pass",
+          "at": "2026-12-22"
+        }
+      ],
+      "reviews": [
+        {
+          "role": "wording-reviewer",
+          "by": "codex-wording-reviewer-S3.5.d",
+          "at": "2026-12-22",
+          "verdict": "approve",
+          "scope": [
+            "en",
+            "vi"
+          ],
+          "notes": "Codex wording review, independent of the Codex copywriter. Attempt 1 changes requested: check options that offered nothing, i04.r.sac claimed the threat remained, remove-mate hint, coverage reuse sentence, square name in a prompt. Attempt 2 changes requested: i04-c07 needed its own feedback. Attempt 3 (aa8fa9d): approve."
+        },
+        {
+          "role": "content-reviewer",
+          "by": "content-reviewer-S3.5.d",
+          "at": "2026-12-22",
+          "verdict": "approve",
+          "scope": [
+            "chess",
+            "en",
+            "vi",
+            "assessment"
+          ],
+          "notes": "Attempt 1 (af72355) approve with non-blocking suggestions: i04l1-05 solved by taking the bigger piece, i04-c06 repeated the decoy pattern of i04l4-05, i04-c07 explanation gave the wrong reason, missing highlight-deviation note, generic table reasons, thin mixed-set transfer. Attempt 2 (68a7fba): new positions for i04l1-05 (even Horse exchange) and i04-c06 (Chariot decoy freeing a Horse leg), i04-c07 reason fixed, deviation note added; approve. Attempt 3 (aa8fa9d): i04-c07 own key reply and common error, i04l1-04.x clarified; approve."
+        }
+      ]
+    },
+    {
+      "id": "i04l2-09",
+      "version": 1,
+      "contentHash": "2e16acf76282c69469c0c7ede3781f10c4984bb970ce8c7cd295569d6447c81b",
+      "author": "implementer-S3.5.d",
+      "checks": [
+        {
+          "name": "content validator + pool validator + release test + pilot-i04 + pilot-i04-sac",
+          "tool": "npx vitest run src/content",
+          "result": "pass",
+          "at": "2026-12-22"
+        }
+      ],
+      "reviews": [
+        {
+          "role": "wording-reviewer",
+          "by": "codex-wording-reviewer-S3.5.d",
+          "at": "2026-12-22",
+          "verdict": "approve",
+          "scope": [
+            "en",
+            "vi"
+          ],
+          "notes": "Codex wording review, independent of the Codex copywriter. Attempt 1 changes requested: check options that offered nothing, i04.r.sac claimed the threat remained, remove-mate hint, coverage reuse sentence, square name in a prompt. Attempt 2 changes requested: i04-c07 needed its own feedback. Attempt 3 (aa8fa9d): approve."
+        },
+        {
+          "role": "content-reviewer",
+          "by": "content-reviewer-S3.5.d",
+          "at": "2026-12-22",
+          "verdict": "approve",
+          "scope": [
+            "chess",
+            "en",
+            "vi",
+            "assessment"
+          ],
+          "notes": "Attempt 1 (af72355) approve with non-blocking suggestions: i04l1-05 solved by taking the bigger piece, i04-c06 repeated the decoy pattern of i04l4-05, i04-c07 explanation gave the wrong reason, missing highlight-deviation note, generic table reasons, thin mixed-set transfer. Attempt 2 (68a7fba): new positions for i04l1-05 (even Horse exchange) and i04-c06 (Chariot decoy freeing a Horse leg), i04-c07 reason fixed, deviation note added; approve. Attempt 3 (aa8fa9d): i04-c07 own key reply and common error, i04l1-04.x clarified; approve."
+        }
+      ]
+    },
+    {
+      "id": "i04l3-01",
+      "version": 1,
+      "contentHash": "40e9e1d1bec1dbe3adf5c75b4bf7a3d4a14475904476399880f633762dbb25ad",
+      "author": "implementer-S3.5.d",
+      "checks": [
+        {
+          "name": "content validator + pool validator + release test + pilot-i04 + pilot-i04-sac",
+          "tool": "npx vitest run src/content",
+          "result": "pass",
+          "at": "2026-12-22"
+        }
+      ],
+      "reviews": [
+        {
+          "role": "wording-reviewer",
+          "by": "codex-wording-reviewer-S3.5.d",
+          "at": "2026-12-22",
+          "verdict": "approve",
+          "scope": [
+            "en",
+            "vi"
+          ],
+          "notes": "Codex wording review, independent of the Codex copywriter. Attempt 1 changes requested: check options that offered nothing, i04.r.sac claimed the threat remained, remove-mate hint, coverage reuse sentence, square name in a prompt. Attempt 2 changes requested: i04-c07 needed its own feedback. Attempt 3 (aa8fa9d): approve."
+        },
+        {
+          "role": "content-reviewer",
+          "by": "content-reviewer-S3.5.d",
+          "at": "2026-12-22",
+          "verdict": "approve",
+          "scope": [
+            "chess",
+            "en",
+            "vi",
+            "assessment"
+          ],
+          "notes": "Attempt 1 (af72355) approve with non-blocking suggestions: i04l1-05 solved by taking the bigger piece, i04-c06 repeated the decoy pattern of i04l4-05, i04-c07 explanation gave the wrong reason, missing highlight-deviation note, generic table reasons, thin mixed-set transfer. Attempt 2 (68a7fba): new positions for i04l1-05 (even Horse exchange) and i04-c06 (Chariot decoy freeing a Horse leg), i04-c07 reason fixed, deviation note added; approve. Attempt 3 (aa8fa9d): i04-c07 own key reply and common error, i04l1-04.x clarified; approve."
+        }
+      ]
+    },
+    {
+      "id": "i04l3-02",
+      "version": 1,
+      "contentHash": "672728cfeb9c223ebc27efcf8a6657bdca169fbd030d423f9e039e1fbb524f26",
+      "author": "implementer-S3.5.d",
+      "checks": [
+        {
+          "name": "content validator + pool validator + release test + pilot-i04 + pilot-i04-sac",
+          "tool": "npx vitest run src/content",
+          "result": "pass",
+          "at": "2026-12-22"
+        }
+      ],
+      "reviews": [
+        {
+          "role": "wording-reviewer",
+          "by": "codex-wording-reviewer-S3.5.d",
+          "at": "2026-12-22",
+          "verdict": "approve",
+          "scope": [
+            "en",
+            "vi"
+          ],
+          "notes": "Codex wording review, independent of the Codex copywriter. Attempt 1 changes requested: check options that offered nothing, i04.r.sac claimed the threat remained, remove-mate hint, coverage reuse sentence, square name in a prompt. Attempt 2 changes requested: i04-c07 needed its own feedback. Attempt 3 (aa8fa9d): approve."
+        },
+        {
+          "role": "content-reviewer",
+          "by": "content-reviewer-S3.5.d",
+          "at": "2026-12-22",
+          "verdict": "approve",
+          "scope": [
+            "chess",
+            "en",
+            "vi",
+            "assessment"
+          ],
+          "notes": "Attempt 1 (af72355) approve with non-blocking suggestions: i04l1-05 solved by taking the bigger piece, i04-c06 repeated the decoy pattern of i04l4-05, i04-c07 explanation gave the wrong reason, missing highlight-deviation note, generic table reasons, thin mixed-set transfer. Attempt 2 (68a7fba): new positions for i04l1-05 (even Horse exchange) and i04-c06 (Chariot decoy freeing a Horse leg), i04-c07 reason fixed, deviation note added; approve. Attempt 3 (aa8fa9d): i04-c07 own key reply and common error, i04l1-04.x clarified; approve."
+        }
+      ]
+    },
+    {
+      "id": "i04l3-03",
+      "version": 1,
+      "contentHash": "87b0c7eede477720200a35dd0e3268ebe06b876b1f99fee7cd6a0996ea02e580",
+      "author": "implementer-S3.5.d",
+      "checks": [
+        {
+          "name": "content validator + pool validator + release test + pilot-i04 + pilot-i04-sac",
+          "tool": "npx vitest run src/content",
+          "result": "pass",
+          "at": "2026-12-22"
+        }
+      ],
+      "reviews": [
+        {
+          "role": "wording-reviewer",
+          "by": "codex-wording-reviewer-S3.5.d",
+          "at": "2026-12-22",
+          "verdict": "approve",
+          "scope": [
+            "en",
+            "vi"
+          ],
+          "notes": "Codex wording review, independent of the Codex copywriter. Attempt 1 changes requested: check options that offered nothing, i04.r.sac claimed the threat remained, remove-mate hint, coverage reuse sentence, square name in a prompt. Attempt 2 changes requested: i04-c07 needed its own feedback. Attempt 3 (aa8fa9d): approve."
+        },
+        {
+          "role": "content-reviewer",
+          "by": "content-reviewer-S3.5.d",
+          "at": "2026-12-22",
+          "verdict": "approve",
+          "scope": [
+            "chess",
+            "en",
+            "vi",
+            "assessment"
+          ],
+          "notes": "Attempt 1 (af72355) approve with non-blocking suggestions: i04l1-05 solved by taking the bigger piece, i04-c06 repeated the decoy pattern of i04l4-05, i04-c07 explanation gave the wrong reason, missing highlight-deviation note, generic table reasons, thin mixed-set transfer. Attempt 2 (68a7fba): new positions for i04l1-05 (even Horse exchange) and i04-c06 (Chariot decoy freeing a Horse leg), i04-c07 reason fixed, deviation note added; approve. Attempt 3 (aa8fa9d): i04-c07 own key reply and common error, i04l1-04.x clarified; approve."
+        }
+      ]
+    },
+    {
+      "id": "i04l3-04",
+      "version": 1,
+      "contentHash": "88195b296c4a1e0e5076a16d613bfb3a01698d8049645fd160078bd4f5dc47d2",
+      "author": "implementer-S3.5.d",
+      "checks": [
+        {
+          "name": "content validator + pool validator + release test + pilot-i04 + pilot-i04-sac",
+          "tool": "npx vitest run src/content",
+          "result": "pass",
+          "at": "2026-12-22"
+        }
+      ],
+      "reviews": [
+        {
+          "role": "wording-reviewer",
+          "by": "codex-wording-reviewer-S3.5.d",
+          "at": "2026-12-22",
+          "verdict": "approve",
+          "scope": [
+            "en",
+            "vi"
+          ],
+          "notes": "Codex wording review, independent of the Codex copywriter. Attempt 1 changes requested: check options that offered nothing, i04.r.sac claimed the threat remained, remove-mate hint, coverage reuse sentence, square name in a prompt. Attempt 2 changes requested: i04-c07 needed its own feedback. Attempt 3 (aa8fa9d): approve."
+        },
+        {
+          "role": "content-reviewer",
+          "by": "content-reviewer-S3.5.d",
+          "at": "2026-12-22",
+          "verdict": "approve",
+          "scope": [
+            "chess",
+            "en",
+            "vi",
+            "assessment"
+          ],
+          "notes": "Attempt 1 (af72355) approve with non-blocking suggestions: i04l1-05 solved by taking the bigger piece, i04-c06 repeated the decoy pattern of i04l4-05, i04-c07 explanation gave the wrong reason, missing highlight-deviation note, generic table reasons, thin mixed-set transfer. Attempt 2 (68a7fba): new positions for i04l1-05 (even Horse exchange) and i04-c06 (Chariot decoy freeing a Horse leg), i04-c07 reason fixed, deviation note added; approve. Attempt 3 (aa8fa9d): i04-c07 own key reply and common error, i04l1-04.x clarified; approve."
+        }
+      ]
+    },
+    {
+      "id": "i04l3-05",
+      "version": 1,
+      "contentHash": "f7bdb01367ebde1df9e7540512c9aa40761cf0e34265e70bcbc603eca95d1ba2",
+      "author": "implementer-S3.5.d",
+      "checks": [
+        {
+          "name": "content validator + pool validator + release test + pilot-i04 + pilot-i04-sac",
+          "tool": "npx vitest run src/content",
+          "result": "pass",
+          "at": "2026-12-22"
+        }
+      ],
+      "reviews": [
+        {
+          "role": "wording-reviewer",
+          "by": "codex-wording-reviewer-S3.5.d",
+          "at": "2026-12-22",
+          "verdict": "approve",
+          "scope": [
+            "en",
+            "vi"
+          ],
+          "notes": "Codex wording review, independent of the Codex copywriter. Attempt 1 changes requested: check options that offered nothing, i04.r.sac claimed the threat remained, remove-mate hint, coverage reuse sentence, square name in a prompt. Attempt 2 changes requested: i04-c07 needed its own feedback. Attempt 3 (aa8fa9d): approve."
+        },
+        {
+          "role": "content-reviewer",
+          "by": "content-reviewer-S3.5.d",
+          "at": "2026-12-22",
+          "verdict": "approve",
+          "scope": [
+            "chess",
+            "en",
+            "vi",
+            "assessment"
+          ],
+          "notes": "Attempt 1 (af72355) approve with non-blocking suggestions: i04l1-05 solved by taking the bigger piece, i04-c06 repeated the decoy pattern of i04l4-05, i04-c07 explanation gave the wrong reason, missing highlight-deviation note, generic table reasons, thin mixed-set transfer. Attempt 2 (68a7fba): new positions for i04l1-05 (even Horse exchange) and i04-c06 (Chariot decoy freeing a Horse leg), i04-c07 reason fixed, deviation note added; approve. Attempt 3 (aa8fa9d): i04-c07 own key reply and common error, i04l1-04.x clarified; approve."
+        }
+      ]
+    },
+    {
+      "id": "i04l3-06",
+      "version": 1,
+      "contentHash": "f259eba1805184e36a29791fe357cb0987f62c361db8c545ea17b579e950e404",
+      "author": "implementer-S3.5.d",
+      "checks": [
+        {
+          "name": "content validator + pool validator + release test + pilot-i04 + pilot-i04-sac",
+          "tool": "npx vitest run src/content",
+          "result": "pass",
+          "at": "2026-12-22"
+        }
+      ],
+      "reviews": [
+        {
+          "role": "wording-reviewer",
+          "by": "codex-wording-reviewer-S3.5.d",
+          "at": "2026-12-22",
+          "verdict": "approve",
+          "scope": [
+            "en",
+            "vi"
+          ],
+          "notes": "Codex wording review, independent of the Codex copywriter. Attempt 1 changes requested: check options that offered nothing, i04.r.sac claimed the threat remained, remove-mate hint, coverage reuse sentence, square name in a prompt. Attempt 2 changes requested: i04-c07 needed its own feedback. Attempt 3 (aa8fa9d): approve."
+        },
+        {
+          "role": "content-reviewer",
+          "by": "content-reviewer-S3.5.d",
+          "at": "2026-12-22",
+          "verdict": "approve",
+          "scope": [
+            "chess",
+            "en",
+            "vi",
+            "assessment"
+          ],
+          "notes": "Attempt 1 (af72355) approve with non-blocking suggestions: i04l1-05 solved by taking the bigger piece, i04-c06 repeated the decoy pattern of i04l4-05, i04-c07 explanation gave the wrong reason, missing highlight-deviation note, generic table reasons, thin mixed-set transfer. Attempt 2 (68a7fba): new positions for i04l1-05 (even Horse exchange) and i04-c06 (Chariot decoy freeing a Horse leg), i04-c07 reason fixed, deviation note added; approve. Attempt 3 (aa8fa9d): i04-c07 own key reply and common error, i04l1-04.x clarified; approve."
+        }
+      ]
+    },
+    {
+      "id": "i04l3-07",
+      "version": 1,
+      "contentHash": "f6fb368da288ab86d86802540e24c9e5ece28a2f6fc5e2257dbfe0ccf6531c5a",
+      "author": "implementer-S3.5.d",
+      "checks": [
+        {
+          "name": "content validator + pool validator + release test + pilot-i04 + pilot-i04-sac",
+          "tool": "npx vitest run src/content",
+          "result": "pass",
+          "at": "2026-12-22"
+        }
+      ],
+      "reviews": [
+        {
+          "role": "wording-reviewer",
+          "by": "codex-wording-reviewer-S3.5.d",
+          "at": "2026-12-22",
+          "verdict": "approve",
+          "scope": [
+            "en",
+            "vi"
+          ],
+          "notes": "Codex wording review, independent of the Codex copywriter. Attempt 1 changes requested: check options that offered nothing, i04.r.sac claimed the threat remained, remove-mate hint, coverage reuse sentence, square name in a prompt. Attempt 2 changes requested: i04-c07 needed its own feedback. Attempt 3 (aa8fa9d): approve."
+        },
+        {
+          "role": "content-reviewer",
+          "by": "content-reviewer-S3.5.d",
+          "at": "2026-12-22",
+          "verdict": "approve",
+          "scope": [
+            "chess",
+            "en",
+            "vi",
+            "assessment"
+          ],
+          "notes": "Attempt 1 (af72355) approve with non-blocking suggestions: i04l1-05 solved by taking the bigger piece, i04-c06 repeated the decoy pattern of i04l4-05, i04-c07 explanation gave the wrong reason, missing highlight-deviation note, generic table reasons, thin mixed-set transfer. Attempt 2 (68a7fba): new positions for i04l1-05 (even Horse exchange) and i04-c06 (Chariot decoy freeing a Horse leg), i04-c07 reason fixed, deviation note added; approve. Attempt 3 (aa8fa9d): i04-c07 own key reply and common error, i04l1-04.x clarified; approve."
+        }
+      ]
+    },
+    {
+      "id": "i04l4-01",
+      "version": 1,
+      "contentHash": "b1b79593a23bcb42c336f789f4d859a0fc21ebed8d9afa434a993d28951d7544",
+      "author": "implementer-S3.5.d",
+      "checks": [
+        {
+          "name": "content validator + pool validator + release test + pilot-i04 + pilot-i04-sac",
+          "tool": "npx vitest run src/content",
+          "result": "pass",
+          "at": "2026-12-22"
+        }
+      ],
+      "reviews": [
+        {
+          "role": "wording-reviewer",
+          "by": "codex-wording-reviewer-S3.5.d",
+          "at": "2026-12-22",
+          "verdict": "approve",
+          "scope": [
+            "en",
+            "vi"
+          ],
+          "notes": "Codex wording review, independent of the Codex copywriter. Attempt 1 changes requested: check options that offered nothing, i04.r.sac claimed the threat remained, remove-mate hint, coverage reuse sentence, square name in a prompt. Attempt 2 changes requested: i04-c07 needed its own feedback. Attempt 3 (aa8fa9d): approve."
+        },
+        {
+          "role": "content-reviewer",
+          "by": "content-reviewer-S3.5.d",
+          "at": "2026-12-22",
+          "verdict": "approve",
+          "scope": [
+            "chess",
+            "en",
+            "vi",
+            "assessment"
+          ],
+          "notes": "Attempt 1 (af72355) approve with non-blocking suggestions: i04l1-05 solved by taking the bigger piece, i04-c06 repeated the decoy pattern of i04l4-05, i04-c07 explanation gave the wrong reason, missing highlight-deviation note, generic table reasons, thin mixed-set transfer. Attempt 2 (68a7fba): new positions for i04l1-05 (even Horse exchange) and i04-c06 (Chariot decoy freeing a Horse leg), i04-c07 reason fixed, deviation note added; approve. Attempt 3 (aa8fa9d): i04-c07 own key reply and common error, i04l1-04.x clarified; approve."
+        }
+      ]
+    },
+    {
+      "id": "i04l4-02",
+      "version": 1,
+      "contentHash": "1701698d503ec4d9b5437b11b7d29ebeecf4058e1ceacd3f2527bc3ec58484d8",
+      "author": "implementer-S3.5.d",
+      "checks": [
+        {
+          "name": "content validator + pool validator + release test + pilot-i04 + pilot-i04-sac",
+          "tool": "npx vitest run src/content",
+          "result": "pass",
+          "at": "2026-12-22"
+        }
+      ],
+      "reviews": [
+        {
+          "role": "wording-reviewer",
+          "by": "codex-wording-reviewer-S3.5.d",
+          "at": "2026-12-22",
+          "verdict": "approve",
+          "scope": [
+            "en",
+            "vi"
+          ],
+          "notes": "Codex wording review, independent of the Codex copywriter. Attempt 1 changes requested: check options that offered nothing, i04.r.sac claimed the threat remained, remove-mate hint, coverage reuse sentence, square name in a prompt. Attempt 2 changes requested: i04-c07 needed its own feedback. Attempt 3 (aa8fa9d): approve."
+        },
+        {
+          "role": "content-reviewer",
+          "by": "content-reviewer-S3.5.d",
+          "at": "2026-12-22",
+          "verdict": "approve",
+          "scope": [
+            "chess",
+            "en",
+            "vi",
+            "assessment"
+          ],
+          "notes": "Attempt 1 (af72355) approve with non-blocking suggestions: i04l1-05 solved by taking the bigger piece, i04-c06 repeated the decoy pattern of i04l4-05, i04-c07 explanation gave the wrong reason, missing highlight-deviation note, generic table reasons, thin mixed-set transfer. Attempt 2 (68a7fba): new positions for i04l1-05 (even Horse exchange) and i04-c06 (Chariot decoy freeing a Horse leg), i04-c07 reason fixed, deviation note added; approve. Attempt 3 (aa8fa9d): i04-c07 own key reply and common error, i04l1-04.x clarified; approve."
+        }
+      ]
+    },
+    {
+      "id": "i04l4-03",
+      "version": 1,
+      "contentHash": "eb0a99f75506e45c0a04ac3ce82d28591ef71408a028338f1745e8d832e7cdb7",
+      "author": "implementer-S3.5.d",
+      "checks": [
+        {
+          "name": "content validator + pool validator + release test + pilot-i04 + pilot-i04-sac",
+          "tool": "npx vitest run src/content",
+          "result": "pass",
+          "at": "2026-12-22"
+        }
+      ],
+      "reviews": [
+        {
+          "role": "wording-reviewer",
+          "by": "codex-wording-reviewer-S3.5.d",
+          "at": "2026-12-22",
+          "verdict": "approve",
+          "scope": [
+            "en",
+            "vi"
+          ],
+          "notes": "Codex wording review, independent of the Codex copywriter. Attempt 1 changes requested: check options that offered nothing, i04.r.sac claimed the threat remained, remove-mate hint, coverage reuse sentence, square name in a prompt. Attempt 2 changes requested: i04-c07 needed its own feedback. Attempt 3 (aa8fa9d): approve."
+        },
+        {
+          "role": "content-reviewer",
+          "by": "content-reviewer-S3.5.d",
+          "at": "2026-12-22",
+          "verdict": "approve",
+          "scope": [
+            "chess",
+            "en",
+            "vi",
+            "assessment"
+          ],
+          "notes": "Attempt 1 (af72355) approve with non-blocking suggestions: i04l1-05 solved by taking the bigger piece, i04-c06 repeated the decoy pattern of i04l4-05, i04-c07 explanation gave the wrong reason, missing highlight-deviation note, generic table reasons, thin mixed-set transfer. Attempt 2 (68a7fba): new positions for i04l1-05 (even Horse exchange) and i04-c06 (Chariot decoy freeing a Horse leg), i04-c07 reason fixed, deviation note added; approve. Attempt 3 (aa8fa9d): i04-c07 own key reply and common error, i04l1-04.x clarified; approve."
+        }
+      ]
+    },
+    {
+      "id": "i04l4-04",
+      "version": 1,
+      "contentHash": "55d10016f9ce291c07ccff5fb053ca90ffa7be765b732354ca7b654a21b3871f",
+      "author": "implementer-S3.5.d",
+      "checks": [
+        {
+          "name": "content validator + pool validator + release test + pilot-i04 + pilot-i04-sac",
+          "tool": "npx vitest run src/content",
+          "result": "pass",
+          "at": "2026-12-22"
+        }
+      ],
+      "reviews": [
+        {
+          "role": "wording-reviewer",
+          "by": "codex-wording-reviewer-S3.5.d",
+          "at": "2026-12-22",
+          "verdict": "approve",
+          "scope": [
+            "en",
+            "vi"
+          ],
+          "notes": "Codex wording review, independent of the Codex copywriter. Attempt 1 changes requested: check options that offered nothing, i04.r.sac claimed the threat remained, remove-mate hint, coverage reuse sentence, square name in a prompt. Attempt 2 changes requested: i04-c07 needed its own feedback. Attempt 3 (aa8fa9d): approve."
+        },
+        {
+          "role": "content-reviewer",
+          "by": "content-reviewer-S3.5.d",
+          "at": "2026-12-22",
+          "verdict": "approve",
+          "scope": [
+            "chess",
+            "en",
+            "vi",
+            "assessment"
+          ],
+          "notes": "Attempt 1 (af72355) approve with non-blocking suggestions: i04l1-05 solved by taking the bigger piece, i04-c06 repeated the decoy pattern of i04l4-05, i04-c07 explanation gave the wrong reason, missing highlight-deviation note, generic table reasons, thin mixed-set transfer. Attempt 2 (68a7fba): new positions for i04l1-05 (even Horse exchange) and i04-c06 (Chariot decoy freeing a Horse leg), i04-c07 reason fixed, deviation note added; approve. Attempt 3 (aa8fa9d): i04-c07 own key reply and common error, i04l1-04.x clarified; approve."
+        }
+      ]
+    },
+    {
+      "id": "i04l4-05",
+      "version": 1,
+      "contentHash": "6a49c1d776604d6f01ac06acfe27d2ef10d7af283736870e291c678b53acef48",
+      "author": "implementer-S3.5.d",
+      "checks": [
+        {
+          "name": "content validator + pool validator + release test + pilot-i04 + pilot-i04-sac",
+          "tool": "npx vitest run src/content",
+          "result": "pass",
+          "at": "2026-12-22"
+        }
+      ],
+      "reviews": [
+        {
+          "role": "wording-reviewer",
+          "by": "codex-wording-reviewer-S3.5.d",
+          "at": "2026-12-22",
+          "verdict": "approve",
+          "scope": [
+            "en",
+            "vi"
+          ],
+          "notes": "Codex wording review, independent of the Codex copywriter. Attempt 1 changes requested: check options that offered nothing, i04.r.sac claimed the threat remained, remove-mate hint, coverage reuse sentence, square name in a prompt. Attempt 2 changes requested: i04-c07 needed its own feedback. Attempt 3 (aa8fa9d): approve."
+        },
+        {
+          "role": "content-reviewer",
+          "by": "content-reviewer-S3.5.d",
+          "at": "2026-12-22",
+          "verdict": "approve",
+          "scope": [
+            "chess",
+            "en",
+            "vi",
+            "assessment"
+          ],
+          "notes": "Attempt 1 (af72355) approve with non-blocking suggestions: i04l1-05 solved by taking the bigger piece, i04-c06 repeated the decoy pattern of i04l4-05, i04-c07 explanation gave the wrong reason, missing highlight-deviation note, generic table reasons, thin mixed-set transfer. Attempt 2 (68a7fba): new positions for i04l1-05 (even Horse exchange) and i04-c06 (Chariot decoy freeing a Horse leg), i04-c07 reason fixed, deviation note added; approve. Attempt 3 (aa8fa9d): i04-c07 own key reply and common error, i04l1-04.x clarified; approve."
+        }
+      ]
+    },
+    {
+      "id": "i04l4-06",
+      "version": 1,
+      "contentHash": "295494db46ba8871ae2a1bc007245ce29e6a7d1b0802df7d7833ccc0a10b1a6e",
+      "author": "implementer-S3.5.d",
+      "checks": [
+        {
+          "name": "content validator + pool validator + release test + pilot-i04 + pilot-i04-sac",
+          "tool": "npx vitest run src/content",
+          "result": "pass",
+          "at": "2026-12-22"
+        }
+      ],
+      "reviews": [
+        {
+          "role": "wording-reviewer",
+          "by": "codex-wording-reviewer-S3.5.d",
+          "at": "2026-12-22",
+          "verdict": "approve",
+          "scope": [
+            "en",
+            "vi"
+          ],
+          "notes": "Codex wording review, independent of the Codex copywriter. Attempt 1 changes requested: check options that offered nothing, i04.r.sac claimed the threat remained, remove-mate hint, coverage reuse sentence, square name in a prompt. Attempt 2 changes requested: i04-c07 needed its own feedback. Attempt 3 (aa8fa9d): approve."
+        },
+        {
+          "role": "content-reviewer",
+          "by": "content-reviewer-S3.5.d",
+          "at": "2026-12-22",
+          "verdict": "approve",
+          "scope": [
+            "chess",
+            "en",
+            "vi",
+            "assessment"
+          ],
+          "notes": "Attempt 1 (af72355) approve with non-blocking suggestions: i04l1-05 solved by taking the bigger piece, i04-c06 repeated the decoy pattern of i04l4-05, i04-c07 explanation gave the wrong reason, missing highlight-deviation note, generic table reasons, thin mixed-set transfer. Attempt 2 (68a7fba): new positions for i04l1-05 (even Horse exchange) and i04-c06 (Chariot decoy freeing a Horse leg), i04-c07 reason fixed, deviation note added; approve. Attempt 3 (aa8fa9d): i04-c07 own key reply and common error, i04l1-04.x clarified; approve."
+        }
+      ]
+    },
+    {
+      "id": "i04l4-07",
+      "version": 1,
+      "contentHash": "b0e804944bea10a9ac7305c704edae6749dfa711ffd3a1a34ee6cc5310151199",
+      "author": "implementer-S3.5.d",
+      "checks": [
+        {
+          "name": "content validator + pool validator + release test + pilot-i04 + pilot-i04-sac",
+          "tool": "npx vitest run src/content",
+          "result": "pass",
+          "at": "2026-12-22"
+        }
+      ],
+      "reviews": [
+        {
+          "role": "wording-reviewer",
+          "by": "codex-wording-reviewer-S3.5.d",
+          "at": "2026-12-22",
+          "verdict": "approve",
+          "scope": [
+            "en",
+            "vi"
+          ],
+          "notes": "Codex wording review, independent of the Codex copywriter. Attempt 1 changes requested: check options that offered nothing, i04.r.sac claimed the threat remained, remove-mate hint, coverage reuse sentence, square name in a prompt. Attempt 2 changes requested: i04-c07 needed its own feedback. Attempt 3 (aa8fa9d): approve."
+        },
+        {
+          "role": "content-reviewer",
+          "by": "content-reviewer-S3.5.d",
+          "at": "2026-12-22",
+          "verdict": "approve",
+          "scope": [
+            "chess",
+            "en",
+            "vi",
+            "assessment"
+          ],
+          "notes": "Attempt 1 (af72355) approve with non-blocking suggestions: i04l1-05 solved by taking the bigger piece, i04-c06 repeated the decoy pattern of i04l4-05, i04-c07 explanation gave the wrong reason, missing highlight-deviation note, generic table reasons, thin mixed-set transfer. Attempt 2 (68a7fba): new positions for i04l1-05 (even Horse exchange) and i04-c06 (Chariot decoy freeing a Horse leg), i04-c07 reason fixed, deviation note added; approve. Attempt 3 (aa8fa9d): i04-c07 own key reply and common error, i04l1-04.x clarified; approve."
+        }
+      ]
+    },
+    {
+      "id": "i04-p01",
+      "version": 1,
+      "contentHash": "bd04145a5922250bdda6dc1a0441c48c326726dff957f55c85788365b5b59f53",
+      "author": "implementer-S3.5.d",
+      "checks": [
+        {
+          "name": "content validator + pool validator + release test + pilot-i04 + pilot-i04-sac",
+          "tool": "npx vitest run src/content",
+          "result": "pass",
+          "at": "2026-12-22"
+        }
+      ],
+      "reviews": [
+        {
+          "role": "wording-reviewer",
+          "by": "codex-wording-reviewer-S3.5.d",
+          "at": "2026-12-22",
+          "verdict": "approve",
+          "scope": [
+            "en",
+            "vi"
+          ],
+          "notes": "Codex wording review, independent of the Codex copywriter. Attempt 1 changes requested: check options that offered nothing, i04.r.sac claimed the threat remained, remove-mate hint, coverage reuse sentence, square name in a prompt. Attempt 2 changes requested: i04-c07 needed its own feedback. Attempt 3 (aa8fa9d): approve."
+        },
+        {
+          "role": "content-reviewer",
+          "by": "content-reviewer-S3.5.d",
+          "at": "2026-12-22",
+          "verdict": "approve",
+          "scope": [
+            "chess",
+            "en",
+            "vi",
+            "assessment"
+          ],
+          "notes": "Attempt 1 (af72355) approve with non-blocking suggestions: i04l1-05 solved by taking the bigger piece, i04-c06 repeated the decoy pattern of i04l4-05, i04-c07 explanation gave the wrong reason, missing highlight-deviation note, generic table reasons, thin mixed-set transfer. Attempt 2 (68a7fba): new positions for i04l1-05 (even Horse exchange) and i04-c06 (Chariot decoy freeing a Horse leg), i04-c07 reason fixed, deviation note added; approve. Attempt 3 (aa8fa9d): i04-c07 own key reply and common error, i04l1-04.x clarified; approve."
+        }
+      ]
+    },
+    {
+      "id": "i04-p02",
+      "version": 1,
+      "contentHash": "2debf296a2427d9e46f091f5b1fa5fdd4acf91d6af93fa9050f9954fb029731b",
+      "author": "implementer-S3.5.d",
+      "checks": [
+        {
+          "name": "content validator + pool validator + release test + pilot-i04 + pilot-i04-sac",
+          "tool": "npx vitest run src/content",
+          "result": "pass",
+          "at": "2026-12-22"
+        }
+      ],
+      "reviews": [
+        {
+          "role": "wording-reviewer",
+          "by": "codex-wording-reviewer-S3.5.d",
+          "at": "2026-12-22",
+          "verdict": "approve",
+          "scope": [
+            "en",
+            "vi"
+          ],
+          "notes": "Codex wording review, independent of the Codex copywriter. Attempt 1 changes requested: check options that offered nothing, i04.r.sac claimed the threat remained, remove-mate hint, coverage reuse sentence, square name in a prompt. Attempt 2 changes requested: i04-c07 needed its own feedback. Attempt 3 (aa8fa9d): approve."
+        },
+        {
+          "role": "content-reviewer",
+          "by": "content-reviewer-S3.5.d",
+          "at": "2026-12-22",
+          "verdict": "approve",
+          "scope": [
+            "chess",
+            "en",
+            "vi",
+            "assessment"
+          ],
+          "notes": "Attempt 1 (af72355) approve with non-blocking suggestions: i04l1-05 solved by taking the bigger piece, i04-c06 repeated the decoy pattern of i04l4-05, i04-c07 explanation gave the wrong reason, missing highlight-deviation note, generic table reasons, thin mixed-set transfer. Attempt 2 (68a7fba): new positions for i04l1-05 (even Horse exchange) and i04-c06 (Chariot decoy freeing a Horse leg), i04-c07 reason fixed, deviation note added; approve. Attempt 3 (aa8fa9d): i04-c07 own key reply and common error, i04l1-04.x clarified; approve."
+        }
+      ]
+    },
+    {
+      "id": "i04-c01",
+      "version": 1,
+      "contentHash": "941521a28f94667a4e7df095b89be96e1982d5193dde1dbf8739fad236780545",
+      "author": "implementer-S3.5.d",
+      "checks": [
+        {
+          "name": "content validator + pool validator + release test + pilot-i04 + pilot-i04-sac",
+          "tool": "npx vitest run src/content",
+          "result": "pass",
+          "at": "2026-12-22"
+        }
+      ],
+      "reviews": [
+        {
+          "role": "wording-reviewer",
+          "by": "codex-wording-reviewer-S3.5.d",
+          "at": "2026-12-22",
+          "verdict": "approve",
+          "scope": [
+            "en",
+            "vi"
+          ],
+          "notes": "Codex wording review, independent of the Codex copywriter. Attempt 1 changes requested: check options that offered nothing, i04.r.sac claimed the threat remained, remove-mate hint, coverage reuse sentence, square name in a prompt. Attempt 2 changes requested: i04-c07 needed its own feedback. Attempt 3 (aa8fa9d): approve."
+        },
+        {
+          "role": "content-reviewer",
+          "by": "content-reviewer-S3.5.d",
+          "at": "2026-12-22",
+          "verdict": "approve",
+          "scope": [
+            "chess",
+            "en",
+            "vi",
+            "assessment"
+          ],
+          "notes": "Attempt 1 (af72355) approve with non-blocking suggestions: i04l1-05 solved by taking the bigger piece, i04-c06 repeated the decoy pattern of i04l4-05, i04-c07 explanation gave the wrong reason, missing highlight-deviation note, generic table reasons, thin mixed-set transfer. Attempt 2 (68a7fba): new positions for i04l1-05 (even Horse exchange) and i04-c06 (Chariot decoy freeing a Horse leg), i04-c07 reason fixed, deviation note added; approve. Attempt 3 (aa8fa9d): i04-c07 own key reply and common error, i04l1-04.x clarified; approve."
+        }
+      ]
+    },
+    {
+      "id": "i04-c02",
+      "version": 1,
+      "contentHash": "7fcca0cbb8abe5cef0babaf1c8749c53a5566f677177a2e5a5a92e300ba501a6",
+      "author": "implementer-S3.5.d",
+      "checks": [
+        {
+          "name": "content validator + pool validator + release test + pilot-i04 + pilot-i04-sac",
+          "tool": "npx vitest run src/content",
+          "result": "pass",
+          "at": "2026-12-22"
+        }
+      ],
+      "reviews": [
+        {
+          "role": "wording-reviewer",
+          "by": "codex-wording-reviewer-S3.5.d",
+          "at": "2026-12-22",
+          "verdict": "approve",
+          "scope": [
+            "en",
+            "vi"
+          ],
+          "notes": "Codex wording review, independent of the Codex copywriter. Attempt 1 changes requested: check options that offered nothing, i04.r.sac claimed the threat remained, remove-mate hint, coverage reuse sentence, square name in a prompt. Attempt 2 changes requested: i04-c07 needed its own feedback. Attempt 3 (aa8fa9d): approve."
+        },
+        {
+          "role": "content-reviewer",
+          "by": "content-reviewer-S3.5.d",
+          "at": "2026-12-22",
+          "verdict": "approve",
+          "scope": [
+            "chess",
+            "en",
+            "vi",
+            "assessment"
+          ],
+          "notes": "Attempt 1 (af72355) approve with non-blocking suggestions: i04l1-05 solved by taking the bigger piece, i04-c06 repeated the decoy pattern of i04l4-05, i04-c07 explanation gave the wrong reason, missing highlight-deviation note, generic table reasons, thin mixed-set transfer. Attempt 2 (68a7fba): new positions for i04l1-05 (even Horse exchange) and i04-c06 (Chariot decoy freeing a Horse leg), i04-c07 reason fixed, deviation note added; approve. Attempt 3 (aa8fa9d): i04-c07 own key reply and common error, i04l1-04.x clarified; approve."
+        }
+      ]
+    },
+    {
+      "id": "i04-c03",
+      "version": 1,
+      "contentHash": "5daee5373da0c944c975011f9e04b18fb8042940c6ab7ffb2eafccfd7ec618a6",
+      "author": "implementer-S3.5.d",
+      "checks": [
+        {
+          "name": "content validator + pool validator + release test + pilot-i04 + pilot-i04-sac",
+          "tool": "npx vitest run src/content",
+          "result": "pass",
+          "at": "2026-12-22"
+        }
+      ],
+      "reviews": [
+        {
+          "role": "wording-reviewer",
+          "by": "codex-wording-reviewer-S3.5.d",
+          "at": "2026-12-22",
+          "verdict": "approve",
+          "scope": [
+            "en",
+            "vi"
+          ],
+          "notes": "Codex wording review, independent of the Codex copywriter. Attempt 1 changes requested: check options that offered nothing, i04.r.sac claimed the threat remained, remove-mate hint, coverage reuse sentence, square name in a prompt. Attempt 2 changes requested: i04-c07 needed its own feedback. Attempt 3 (aa8fa9d): approve."
+        },
+        {
+          "role": "content-reviewer",
+          "by": "content-reviewer-S3.5.d",
+          "at": "2026-12-22",
+          "verdict": "approve",
+          "scope": [
+            "chess",
+            "en",
+            "vi",
+            "assessment"
+          ],
+          "notes": "Attempt 1 (af72355) approve with non-blocking suggestions: i04l1-05 solved by taking the bigger piece, i04-c06 repeated the decoy pattern of i04l4-05, i04-c07 explanation gave the wrong reason, missing highlight-deviation note, generic table reasons, thin mixed-set transfer. Attempt 2 (68a7fba): new positions for i04l1-05 (even Horse exchange) and i04-c06 (Chariot decoy freeing a Horse leg), i04-c07 reason fixed, deviation note added; approve. Attempt 3 (aa8fa9d): i04-c07 own key reply and common error, i04l1-04.x clarified; approve."
+        }
+      ]
+    },
+    {
+      "id": "i04-c04",
+      "version": 1,
+      "contentHash": "38dac87ccc687ea20c3e4b8ea8590a0f5873231eb13808d86e6d9ecc3bde42b0",
+      "author": "implementer-S3.5.d",
+      "checks": [
+        {
+          "name": "content validator + pool validator + release test + pilot-i04 + pilot-i04-sac",
+          "tool": "npx vitest run src/content",
+          "result": "pass",
+          "at": "2026-12-22"
+        }
+      ],
+      "reviews": [
+        {
+          "role": "wording-reviewer",
+          "by": "codex-wording-reviewer-S3.5.d",
+          "at": "2026-12-22",
+          "verdict": "approve",
+          "scope": [
+            "en",
+            "vi"
+          ],
+          "notes": "Codex wording review, independent of the Codex copywriter. Attempt 1 changes requested: check options that offered nothing, i04.r.sac claimed the threat remained, remove-mate hint, coverage reuse sentence, square name in a prompt. Attempt 2 changes requested: i04-c07 needed its own feedback. Attempt 3 (aa8fa9d): approve."
+        },
+        {
+          "role": "content-reviewer",
+          "by": "content-reviewer-S3.5.d",
+          "at": "2026-12-22",
+          "verdict": "approve",
+          "scope": [
+            "chess",
+            "en",
+            "vi",
+            "assessment"
+          ],
+          "notes": "Attempt 1 (af72355) approve with non-blocking suggestions: i04l1-05 solved by taking the bigger piece, i04-c06 repeated the decoy pattern of i04l4-05, i04-c07 explanation gave the wrong reason, missing highlight-deviation note, generic table reasons, thin mixed-set transfer. Attempt 2 (68a7fba): new positions for i04l1-05 (even Horse exchange) and i04-c06 (Chariot decoy freeing a Horse leg), i04-c07 reason fixed, deviation note added; approve. Attempt 3 (aa8fa9d): i04-c07 own key reply and common error, i04l1-04.x clarified; approve."
+        }
+      ]
+    },
+    {
+      "id": "i04-c05",
+      "version": 1,
+      "contentHash": "b8daa30c80ec288cd96e9a3a7ecf852a9454e08a43337e387f883c616687312b",
+      "author": "implementer-S3.5.d",
+      "checks": [
+        {
+          "name": "content validator + pool validator + release test + pilot-i04 + pilot-i04-sac",
+          "tool": "npx vitest run src/content",
+          "result": "pass",
+          "at": "2026-12-22"
+        }
+      ],
+      "reviews": [
+        {
+          "role": "wording-reviewer",
+          "by": "codex-wording-reviewer-S3.5.d",
+          "at": "2026-12-22",
+          "verdict": "approve",
+          "scope": [
+            "en",
+            "vi"
+          ],
+          "notes": "Codex wording review, independent of the Codex copywriter. Attempt 1 changes requested: check options that offered nothing, i04.r.sac claimed the threat remained, remove-mate hint, coverage reuse sentence, square name in a prompt. Attempt 2 changes requested: i04-c07 needed its own feedback. Attempt 3 (aa8fa9d): approve."
+        },
+        {
+          "role": "content-reviewer",
+          "by": "content-reviewer-S3.5.d",
+          "at": "2026-12-22",
+          "verdict": "approve",
+          "scope": [
+            "chess",
+            "en",
+            "vi",
+            "assessment"
+          ],
+          "notes": "Attempt 1 (af72355) approve with non-blocking suggestions: i04l1-05 solved by taking the bigger piece, i04-c06 repeated the decoy pattern of i04l4-05, i04-c07 explanation gave the wrong reason, missing highlight-deviation note, generic table reasons, thin mixed-set transfer. Attempt 2 (68a7fba): new positions for i04l1-05 (even Horse exchange) and i04-c06 (Chariot decoy freeing a Horse leg), i04-c07 reason fixed, deviation note added; approve. Attempt 3 (aa8fa9d): i04-c07 own key reply and common error, i04l1-04.x clarified; approve."
+        }
+      ]
+    },
+    {
+      "id": "i04-c06",
+      "version": 1,
+      "contentHash": "847ff5a24d14c6b8718d637d2f09874937f1b38543ca40e977c25c36a4af35e1",
+      "author": "implementer-S3.5.d",
+      "checks": [
+        {
+          "name": "content validator + pool validator + release test + pilot-i04 + pilot-i04-sac",
+          "tool": "npx vitest run src/content",
+          "result": "pass",
+          "at": "2026-12-22"
+        }
+      ],
+      "reviews": [
+        {
+          "role": "wording-reviewer",
+          "by": "codex-wording-reviewer-S3.5.d",
+          "at": "2026-12-22",
+          "verdict": "approve",
+          "scope": [
+            "en",
+            "vi"
+          ],
+          "notes": "Codex wording review, independent of the Codex copywriter. Attempt 1 changes requested: check options that offered nothing, i04.r.sac claimed the threat remained, remove-mate hint, coverage reuse sentence, square name in a prompt. Attempt 2 changes requested: i04-c07 needed its own feedback. Attempt 3 (aa8fa9d): approve."
+        },
+        {
+          "role": "content-reviewer",
+          "by": "content-reviewer-S3.5.d",
+          "at": "2026-12-22",
+          "verdict": "approve",
+          "scope": [
+            "chess",
+            "en",
+            "vi",
+            "assessment"
+          ],
+          "notes": "Attempt 1 (af72355) approve with non-blocking suggestions: i04l1-05 solved by taking the bigger piece, i04-c06 repeated the decoy pattern of i04l4-05, i04-c07 explanation gave the wrong reason, missing highlight-deviation note, generic table reasons, thin mixed-set transfer. Attempt 2 (68a7fba): new positions for i04l1-05 (even Horse exchange) and i04-c06 (Chariot decoy freeing a Horse leg), i04-c07 reason fixed, deviation note added; approve. Attempt 3 (aa8fa9d): i04-c07 own key reply and common error, i04l1-04.x clarified; approve."
+        }
+      ]
+    },
+    {
+      "id": "i04-c07",
+      "version": 1,
+      "contentHash": "33e77c24efc34df64ac8c7b8ec0855108a13e5308255c1b2a60bf99f8f67f900",
+      "author": "implementer-S3.5.d",
+      "checks": [
+        {
+          "name": "content validator + pool validator + release test + pilot-i04 + pilot-i04-sac",
+          "tool": "npx vitest run src/content",
+          "result": "pass",
+          "at": "2026-12-22"
+        }
+      ],
+      "reviews": [
+        {
+          "role": "wording-reviewer",
+          "by": "codex-wording-reviewer-S3.5.d",
+          "at": "2026-12-22",
+          "verdict": "approve",
+          "scope": [
+            "en",
+            "vi"
+          ],
+          "notes": "Codex wording review, independent of the Codex copywriter. Attempt 1 changes requested: check options that offered nothing, i04.r.sac claimed the threat remained, remove-mate hint, coverage reuse sentence, square name in a prompt. Attempt 2 changes requested: i04-c07 needed its own feedback. Attempt 3 (aa8fa9d): approve."
+        },
+        {
+          "role": "content-reviewer",
+          "by": "content-reviewer-S3.5.d",
+          "at": "2026-12-22",
+          "verdict": "approve",
+          "scope": [
+            "chess",
+            "en",
+            "vi",
+            "assessment"
+          ],
+          "notes": "Attempt 1 (af72355) approve with non-blocking suggestions: i04l1-05 solved by taking the bigger piece, i04-c06 repeated the decoy pattern of i04l4-05, i04-c07 explanation gave the wrong reason, missing highlight-deviation note, generic table reasons, thin mixed-set transfer. Attempt 2 (68a7fba): new positions for i04l1-05 (even Horse exchange) and i04-c06 (Chariot decoy freeing a Horse leg), i04-c07 reason fixed, deviation note added; approve. Attempt 3 (aa8fa9d): i04-c07 own key reply and common error, i04l1-04.x clarified; approve."
+        }
+      ]
+    },
+    {
+      "id": "i04-c08",
+      "version": 1,
+      "contentHash": "1e5aa0aebe88c8499b3d523be119d4647b977e778af7fb0c2e9ccc093f731da7",
+      "author": "implementer-S3.5.d",
+      "checks": [
+        {
+          "name": "content validator + pool validator + release test + pilot-i04 + pilot-i04-sac",
+          "tool": "npx vitest run src/content",
+          "result": "pass",
+          "at": "2026-12-22"
+        }
+      ],
+      "reviews": [
+        {
+          "role": "wording-reviewer",
+          "by": "codex-wording-reviewer-S3.5.d",
+          "at": "2026-12-22",
+          "verdict": "approve",
+          "scope": [
+            "en",
+            "vi"
+          ],
+          "notes": "Codex wording review, independent of the Codex copywriter. Attempt 1 changes requested: check options that offered nothing, i04.r.sac claimed the threat remained, remove-mate hint, coverage reuse sentence, square name in a prompt. Attempt 2 changes requested: i04-c07 needed its own feedback. Attempt 3 (aa8fa9d): approve."
+        },
+        {
+          "role": "content-reviewer",
+          "by": "content-reviewer-S3.5.d",
+          "at": "2026-12-22",
+          "verdict": "approve",
+          "scope": [
+            "chess",
+            "en",
+            "vi",
+            "assessment"
+          ],
+          "notes": "Attempt 1 (af72355) approve with non-blocking suggestions: i04l1-05 solved by taking the bigger piece, i04-c06 repeated the decoy pattern of i04l4-05, i04-c07 explanation gave the wrong reason, missing highlight-deviation note, generic table reasons, thin mixed-set transfer. Attempt 2 (68a7fba): new positions for i04l1-05 (even Horse exchange) and i04-c06 (Chariot decoy freeing a Horse leg), i04-c07 reason fixed, deviation note added; approve. Attempt 3 (aa8fa9d): i04-c07 own key reply and common error, i04l1-04.x clarified; approve."
+        }
+      ]
+    },
+    {
+      "id": "i04-c09",
+      "version": 1,
+      "contentHash": "f555d079c38e818cfd1f5e7916c3446aea501f6d5c7d2da6cfcf2acee2ac390d",
+      "author": "implementer-S3.5.d",
+      "checks": [
+        {
+          "name": "content validator + pool validator + release test + pilot-i04 + pilot-i04-sac",
+          "tool": "npx vitest run src/content",
+          "result": "pass",
+          "at": "2026-12-22"
+        }
+      ],
+      "reviews": [
+        {
+          "role": "wording-reviewer",
+          "by": "codex-wording-reviewer-S3.5.d",
+          "at": "2026-12-22",
+          "verdict": "approve",
+          "scope": [
+            "en",
+            "vi"
+          ],
+          "notes": "Codex wording review, independent of the Codex copywriter. Attempt 1 changes requested: check options that offered nothing, i04.r.sac claimed the threat remained, remove-mate hint, coverage reuse sentence, square name in a prompt. Attempt 2 changes requested: i04-c07 needed its own feedback. Attempt 3 (aa8fa9d): approve."
+        },
+        {
+          "role": "content-reviewer",
+          "by": "content-reviewer-S3.5.d",
+          "at": "2026-12-22",
+          "verdict": "approve",
+          "scope": [
+            "chess",
+            "en",
+            "vi",
+            "assessment"
+          ],
+          "notes": "Attempt 1 (af72355) approve with non-blocking suggestions: i04l1-05 solved by taking the bigger piece, i04-c06 repeated the decoy pattern of i04l4-05, i04-c07 explanation gave the wrong reason, missing highlight-deviation note, generic table reasons, thin mixed-set transfer. Attempt 2 (68a7fba): new positions for i04l1-05 (even Horse exchange) and i04-c06 (Chariot decoy freeing a Horse leg), i04-c07 reason fixed, deviation note added; approve. Attempt 3 (aa8fa9d): i04-c07 own key reply and common error, i04l1-04.x clarified; approve."
+        }
+      ]
+    },
+    {
+      "id": "i04-c10",
+      "version": 1,
+      "contentHash": "add3ffe1e2a7dc6b74adc2772ebad407a7631a518edd3d27b2329d164d99064e",
+      "author": "implementer-S3.5.d",
+      "checks": [
+        {
+          "name": "content validator + pool validator + release test + pilot-i04 + pilot-i04-sac",
+          "tool": "npx vitest run src/content",
+          "result": "pass",
+          "at": "2026-12-22"
+        }
+      ],
+      "reviews": [
+        {
+          "role": "wording-reviewer",
+          "by": "codex-wording-reviewer-S3.5.d",
+          "at": "2026-12-22",
+          "verdict": "approve",
+          "scope": [
+            "en",
+            "vi"
+          ],
+          "notes": "Codex wording review, independent of the Codex copywriter. Attempt 1 changes requested: check options that offered nothing, i04.r.sac claimed the threat remained, remove-mate hint, coverage reuse sentence, square name in a prompt. Attempt 2 changes requested: i04-c07 needed its own feedback. Attempt 3 (aa8fa9d): approve."
+        },
+        {
+          "role": "content-reviewer",
+          "by": "content-reviewer-S3.5.d",
+          "at": "2026-12-22",
+          "verdict": "approve",
+          "scope": [
+            "chess",
+            "en",
+            "vi",
+            "assessment"
+          ],
+          "notes": "Attempt 1 (af72355) approve with non-blocking suggestions: i04l1-05 solved by taking the bigger piece, i04-c06 repeated the decoy pattern of i04l4-05, i04-c07 explanation gave the wrong reason, missing highlight-deviation note, generic table reasons, thin mixed-set transfer. Attempt 2 (68a7fba): new positions for i04l1-05 (even Horse exchange) and i04-c06 (Chariot decoy freeing a Horse leg), i04-c07 reason fixed, deviation note added; approve. Attempt 3 (aa8fa9d): i04-c07 own key reply and common error, i04l1-04.x clarified; approve."
+        }
+      ]
+    },
+    {
+      "id": "i04-c11",
+      "version": 1,
+      "contentHash": "8d5df7f07fae5020202a9ed7122580417bd94748dff0b2e380db9ab24b46956c",
+      "author": "implementer-S3.5.d",
+      "checks": [
+        {
+          "name": "content validator + pool validator + release test + pilot-i04 + pilot-i04-sac",
+          "tool": "npx vitest run src/content",
+          "result": "pass",
+          "at": "2026-12-22"
+        }
+      ],
+      "reviews": [
+        {
+          "role": "wording-reviewer",
+          "by": "codex-wording-reviewer-S3.5.d",
+          "at": "2026-12-22",
+          "verdict": "approve",
+          "scope": [
+            "en",
+            "vi"
+          ],
+          "notes": "Codex wording review, independent of the Codex copywriter. Attempt 1 changes requested: check options that offered nothing, i04.r.sac claimed the threat remained, remove-mate hint, coverage reuse sentence, square name in a prompt. Attempt 2 changes requested: i04-c07 needed its own feedback. Attempt 3 (aa8fa9d): approve."
+        },
+        {
+          "role": "content-reviewer",
+          "by": "content-reviewer-S3.5.d",
+          "at": "2026-12-22",
+          "verdict": "approve",
+          "scope": [
+            "chess",
+            "en",
+            "vi",
+            "assessment"
+          ],
+          "notes": "Attempt 1 (af72355) approve with non-blocking suggestions: i04l1-05 solved by taking the bigger piece, i04-c06 repeated the decoy pattern of i04l4-05, i04-c07 explanation gave the wrong reason, missing highlight-deviation note, generic table reasons, thin mixed-set transfer. Attempt 2 (68a7fba): new positions for i04l1-05 (even Horse exchange) and i04-c06 (Chariot decoy freeing a Horse leg), i04-c07 reason fixed, deviation note added; approve. Attempt 3 (aa8fa9d): i04-c07 own key reply and common error, i04l1-04.x clarified; approve."
+        }
+      ]
+    },
+    {
+      "id": "i04-c12",
+      "version": 1,
+      "contentHash": "fbd3b3b9ef0f8d4b9a26b6df8a0d6492a51389e4768c79214219732e0d1afb70",
+      "author": "implementer-S3.5.d",
+      "checks": [
+        {
+          "name": "content validator + pool validator + release test + pilot-i04 + pilot-i04-sac",
+          "tool": "npx vitest run src/content",
+          "result": "pass",
+          "at": "2026-12-22"
+        }
+      ],
+      "reviews": [
+        {
+          "role": "wording-reviewer",
+          "by": "codex-wording-reviewer-S3.5.d",
+          "at": "2026-12-22",
+          "verdict": "approve",
+          "scope": [
+            "en",
+            "vi"
+          ],
+          "notes": "Codex wording review, independent of the Codex copywriter. Attempt 1 changes requested: check options that offered nothing, i04.r.sac claimed the threat remained, remove-mate hint, coverage reuse sentence, square name in a prompt. Attempt 2 changes requested: i04-c07 needed its own feedback. Attempt 3 (aa8fa9d): approve."
+        },
+        {
+          "role": "content-reviewer",
+          "by": "content-reviewer-S3.5.d",
+          "at": "2026-12-22",
+          "verdict": "approve",
+          "scope": [
+            "chess",
+            "en",
+            "vi",
+            "assessment"
+          ],
+          "notes": "Attempt 1 (af72355) approve with non-blocking suggestions: i04l1-05 solved by taking the bigger piece, i04-c06 repeated the decoy pattern of i04l4-05, i04-c07 explanation gave the wrong reason, missing highlight-deviation note, generic table reasons, thin mixed-set transfer. Attempt 2 (68a7fba): new positions for i04l1-05 (even Horse exchange) and i04-c06 (Chariot decoy freeing a Horse leg), i04-c07 reason fixed, deviation note added; approve. Attempt 3 (aa8fa9d): i04-c07 own key reply and common error, i04l1-04.x clarified; approve."
+        }
+      ]
+    },
+    {
+      "id": "i04-c13",
+      "version": 1,
+      "contentHash": "26d6a90db279cf96f78d5cdfbe83c48bf09b391b15bbf3fb90d8cbedc2dd5c3a",
+      "author": "implementer-S3.5.d",
+      "checks": [
+        {
+          "name": "content validator + pool validator + release test + pilot-i04 + pilot-i04-sac",
+          "tool": "npx vitest run src/content",
+          "result": "pass",
+          "at": "2026-12-22"
+        }
+      ],
+      "reviews": [
+        {
+          "role": "wording-reviewer",
+          "by": "codex-wording-reviewer-S3.5.d",
+          "at": "2026-12-22",
+          "verdict": "approve",
+          "scope": [
+            "en",
+            "vi"
+          ],
+          "notes": "Codex wording review, independent of the Codex copywriter. Attempt 1 changes requested: check options that offered nothing, i04.r.sac claimed the threat remained, remove-mate hint, coverage reuse sentence, square name in a prompt. Attempt 2 changes requested: i04-c07 needed its own feedback. Attempt 3 (aa8fa9d): approve."
+        },
+        {
+          "role": "content-reviewer",
+          "by": "content-reviewer-S3.5.d",
+          "at": "2026-12-22",
+          "verdict": "approve",
+          "scope": [
+            "chess",
+            "en",
+            "vi",
+            "assessment"
+          ],
+          "notes": "Attempt 1 (af72355) approve with non-blocking suggestions: i04l1-05 solved by taking the bigger piece, i04-c06 repeated the decoy pattern of i04l4-05, i04-c07 explanation gave the wrong reason, missing highlight-deviation note, generic table reasons, thin mixed-set transfer. Attempt 2 (68a7fba): new positions for i04l1-05 (even Horse exchange) and i04-c06 (Chariot decoy freeing a Horse leg), i04-c07 reason fixed, deviation note added; approve. Attempt 3 (aa8fa9d): i04-c07 own key reply and common error, i04l1-04.x clarified; approve."
+        }
+      ]
+    },
+    {
+      "id": "i04-c14",
+      "version": 1,
+      "contentHash": "00bcd594c612aa11cae6a568d0567a8ff19261349ac4a1629be194bf837f66c7",
+      "author": "implementer-S3.5.d",
+      "checks": [
+        {
+          "name": "content validator + pool validator + release test + pilot-i04 + pilot-i04-sac",
+          "tool": "npx vitest run src/content",
+          "result": "pass",
+          "at": "2026-12-22"
+        }
+      ],
+      "reviews": [
+        {
+          "role": "wording-reviewer",
+          "by": "codex-wording-reviewer-S3.5.d",
+          "at": "2026-12-22",
+          "verdict": "approve",
+          "scope": [
+            "en",
+            "vi"
+          ],
+          "notes": "Codex wording review, independent of the Codex copywriter. Attempt 1 changes requested: check options that offered nothing, i04.r.sac claimed the threat remained, remove-mate hint, coverage reuse sentence, square name in a prompt. Attempt 2 changes requested: i04-c07 needed its own feedback. Attempt 3 (aa8fa9d): approve."
+        },
+        {
+          "role": "content-reviewer",
+          "by": "content-reviewer-S3.5.d",
+          "at": "2026-12-22",
+          "verdict": "approve",
+          "scope": [
+            "chess",
+            "en",
+            "vi",
+            "assessment"
+          ],
+          "notes": "Attempt 1 (af72355) approve with non-blocking suggestions: i04l1-05 solved by taking the bigger piece, i04-c06 repeated the decoy pattern of i04l4-05, i04-c07 explanation gave the wrong reason, missing highlight-deviation note, generic table reasons, thin mixed-set transfer. Attempt 2 (68a7fba): new positions for i04l1-05 (even Horse exchange) and i04-c06 (Chariot decoy freeing a Horse leg), i04-c07 reason fixed, deviation note added; approve. Attempt 3 (aa8fa9d): i04-c07 own key reply and common error, i04l1-04.x clarified; approve."
+        }
+      ]
+    },
+    {
+      "id": "i04-c15",
+      "version": 1,
+      "contentHash": "ff4941282369daf220cea818bd1a6ba53e6e01d4b47f6f337440a6820a7eb238",
+      "author": "implementer-S3.5.d",
+      "checks": [
+        {
+          "name": "content validator + pool validator + release test + pilot-i04 + pilot-i04-sac",
+          "tool": "npx vitest run src/content",
+          "result": "pass",
+          "at": "2026-12-22"
+        }
+      ],
+      "reviews": [
+        {
+          "role": "wording-reviewer",
+          "by": "codex-wording-reviewer-S3.5.d",
+          "at": "2026-12-22",
+          "verdict": "approve",
+          "scope": [
+            "en",
+            "vi"
+          ],
+          "notes": "Codex wording review, independent of the Codex copywriter. Attempt 1 changes requested: check options that offered nothing, i04.r.sac claimed the threat remained, remove-mate hint, coverage reuse sentence, square name in a prompt. Attempt 2 changes requested: i04-c07 needed its own feedback. Attempt 3 (aa8fa9d): approve."
+        },
+        {
+          "role": "content-reviewer",
+          "by": "content-reviewer-S3.5.d",
+          "at": "2026-12-22",
+          "verdict": "approve",
+          "scope": [
+            "chess",
+            "en",
+            "vi",
+            "assessment"
+          ],
+          "notes": "Attempt 1 (af72355) approve with non-blocking suggestions: i04l1-05 solved by taking the bigger piece, i04-c06 repeated the decoy pattern of i04l4-05, i04-c07 explanation gave the wrong reason, missing highlight-deviation note, generic table reasons, thin mixed-set transfer. Attempt 2 (68a7fba): new positions for i04l1-05 (even Horse exchange) and i04-c06 (Chariot decoy freeing a Horse leg), i04-c07 reason fixed, deviation note added; approve. Attempt 3 (aa8fa9d): i04-c07 own key reply and common error, i04l1-04.x clarified; approve."
+        }
+      ]
+    },
+    {
+      "id": "i04-c16",
+      "version": 1,
+      "contentHash": "dacb378dd8e6d00bd4e2c9ecb7ed782e51b2ecfc467d40780e3ee22a341b7d14",
+      "author": "implementer-S3.5.d",
+      "checks": [
+        {
+          "name": "content validator + pool validator + release test + pilot-i04 + pilot-i04-sac",
+          "tool": "npx vitest run src/content",
+          "result": "pass",
+          "at": "2026-12-22"
+        }
+      ],
+      "reviews": [
+        {
+          "role": "wording-reviewer",
+          "by": "codex-wording-reviewer-S3.5.d",
+          "at": "2026-12-22",
+          "verdict": "approve",
+          "scope": [
+            "en",
+            "vi"
+          ],
+          "notes": "Codex wording review, independent of the Codex copywriter. Attempt 1 changes requested: check options that offered nothing, i04.r.sac claimed the threat remained, remove-mate hint, coverage reuse sentence, square name in a prompt. Attempt 2 changes requested: i04-c07 needed its own feedback. Attempt 3 (aa8fa9d): approve."
+        },
+        {
+          "role": "content-reviewer",
+          "by": "content-reviewer-S3.5.d",
+          "at": "2026-12-22",
+          "verdict": "approve",
+          "scope": [
+            "chess",
+            "en",
+            "vi",
+            "assessment"
+          ],
+          "notes": "Attempt 1 (af72355) approve with non-blocking suggestions: i04l1-05 solved by taking the bigger piece, i04-c06 repeated the decoy pattern of i04l4-05, i04-c07 explanation gave the wrong reason, missing highlight-deviation note, generic table reasons, thin mixed-set transfer. Attempt 2 (68a7fba): new positions for i04l1-05 (even Horse exchange) and i04-c06 (Chariot decoy freeing a Horse leg), i04-c07 reason fixed, deviation note added; approve. Attempt 3 (aa8fa9d): i04-c07 own key reply and common error, i04l1-04.x clarified; approve."
+        }
+      ]
+    }
+  ]
+}

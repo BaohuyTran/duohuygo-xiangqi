@@ -7989,6 +7989,504 @@ export const messages = {
     vi: 'Hóa giải thế đòn mở',
   },
   // ---------- end i03 ----------
+  // ---------- i04 (S3.5.d) ----------
+  'i04.c.overload': {
+    en: 'One enemy piece guards two others. Which move wins material in two moves?',
+    vi: 'Một quân đối phương bảo vệ hai quân khác. Nước nào giúp bạn thắng quân sau hai nước?',
+  },
+  'i04.c.sac': {
+    en: 'What does your opponent threaten? Which move keeps your material safe?',
+    vi: 'Đối phương đang dọa gì? Nước nào giúp bạn giữ được quân?',
+  },
+  'i04.desc': {
+    en: 'Find the defender, then decide whether to capture it, draw it away or lure the General into a trap.',
+    vi: 'Tìm quân bảo vệ rồi quyết định nên ăn quân đó, đánh lạc hướng nó hay dụ Tướng vào bẫy.',
+  },
+  'i04.fb.decoy.error': {
+    en: 'Where would the General be trapped? Work back from that point.',
+    vi: 'Tướng sẽ hết đường thoát ở điểm nào? Hãy tính ngược từ điểm đó.',
+  },
+  'i04.fb.decoy.key': {
+    en: 'When your opponent takes the bait, look again at the General’s escape routes.',
+    vi: 'Khi đối phương ăn mồi, hãy xem lại các đường thoát của Tướng.',
+  },
+  'i04.fb.decoy.purpose': {
+    en: 'You offer a piece to draw an enemy piece onto the point you need for mate.',
+    vi: 'Bạn thí quân để dụ một quân đối phương đến đúng điểm cần thiết cho đòn chiếu bí.',
+  },
+  'i04.fb.deflect.error': {
+    en: 'If you take the target now, which piece can take back?',
+    vi: 'Nếu bạn ăn ngay quân mục tiêu, quân nào có thể ăn lại?',
+  },
+  'i04.fb.deflect.key': {
+    en: 'Watch how your opponent answers the threat. Which piece loses its defender?',
+    vi: 'Hãy xem đối phương đỡ đòn ra sao. Quân nào vừa mất quân bảo vệ?',
+  },
+  'i04.fb.deflect.mate.error': {
+    en: 'Which defender could capture your checking piece? Find a way to draw it away first.',
+    vi: 'Quân nào có thể ăn quân chiếu của bạn? Hãy tìm cách kéo quân đó đi trước.',
+  },
+  'i04.fb.deflect.mate.key': {
+    en: 'The defender takes back and leaves the mating point unguarded.',
+    vi: 'Quân bảo vệ ăn lại nên không còn giữ được điểm chiếu bí.',
+  },
+  'i04.fb.deflect.mate.purpose': {
+    en: 'You draw the defender away so your next check is mate.',
+    vi: 'Bạn kéo quân bảo vệ đi để nước chiếu tiếp theo thành chiếu bí.',
+  },
+  'i04.fb.deflect.purpose': {
+    en: 'You force the defender away and win the piece it guarded.',
+    vi: 'Bạn buộc quân bảo vệ rời đi rồi ăn quân mà nó bảo vệ.',
+  },
+  'i04.fb.overload.error': {
+    en: 'Try the captures in both orders. How much do you give up each time?',
+    vi: 'Hãy thử cả hai thứ tự ăn quân. Mỗi lần bạn phải đổi những quân nào?',
+  },
+  'i04.fb.overload.key': {
+    en: 'Once the defender takes back, it can no longer protect the second target.',
+    vi: 'Khi quân bảo vệ ăn lại, nó không còn giữ được mục tiêu thứ hai.',
+  },
+  'i04.fb.overload.purpose': {
+    en: 'You win material by making one piece choose between two targets.',
+    vi: 'Bạn thắng quân bằng cách buộc một quân đối phương phải chọn bảo vệ một trong hai mục tiêu.',
+  },
+  'i04.fb.remove.error': {
+    en: 'Look beyond the nearest piece. Which enemy piece can actually take back?',
+    vi: 'Hãy nhìn cả những quân ở xa. Quân nào của đối phương thực sự có thể ăn lại?',
+  },
+  'i04.fb.remove.key': {
+    en: 'Your opponent takes back, but the piece that guarded your target is gone.',
+    vi: 'Đối phương ăn lại, nhưng quân bảo vệ mục tiêu của bạn đã bị loại.',
+  },
+  'i04.fb.remove.mate.error': {
+    en: 'Imagine giving the last check right away. What could take your checking piece?',
+    vi: 'Thử chiếu ngay nước cuối. Quân nào có thể ăn quân đang chiếu?',
+  },
+  'i04.fb.remove.mate.key': {
+    en: 'The piece that takes back cannot cover the point where you give mate.',
+    vi: 'Quân ăn lại không giữ được điểm bạn dùng để chiếu bí.',
+  },
+  'i04.fb.remove.mate.purpose': {
+    en: 'You capture the defender that could stop the mating check.',
+    vi: 'Bạn ăn quân có thể ngăn đòn chiếu bí.',
+  },
+  'i04.fb.remove.purpose': {
+    en: 'You remove the defender first, then take the piece it guarded.',
+    vi: 'Bạn loại quân bảo vệ trước rồi ăn quân mà nó bảo vệ.',
+  },
+  'i04.fb.sac.error': {
+    en: 'After your opponent takes the piece you offer, what have you gained?',
+    vi: 'Sau khi đối phương ăn quân bạn thí, bạn được gì?',
+  },
+  'i04.fb.sac.key': {
+    en: 'Check the reply your opponent was threatening. It no longer works.',
+    vi: 'Hãy tính lại nước đối phương vừa dọa đi. Giờ nước đó không còn hiệu quả.',
+  },
+  'i04.fb.sac.purpose': {
+    en: 'You meet the threat without giving up material.',
+    vi: 'Bạn hóa giải mối đe dọa mà vẫn giữ được quân.',
+  },
+  'i04.fb.works.error': {
+    en: 'A check alone proves little. Can you force mate after every reply?',
+    vi: 'Chiếu thôi chưa đủ. Bạn có thể ép chiếu bí sau mọi cách đỡ không?',
+  },
+  'i04.fb.works.key': {
+    en: 'The General takes the offered piece and steps into the mating attack.',
+    vi: 'Tướng ăn quân thí và bước vào lưới chiếu bí.',
+  },
+  'i04.fb.works.purpose': {
+    en: 'The sacrifice works because you can force mate on the next move.',
+    vi: 'Thí quân ở đây có lợi vì bạn chắc chắn chiếu bí được ngay nước sau.',
+  },
+  'i04.h.decoy': {
+    en: 'On which point would an enemy piece help you give mate?',
+    vi: 'Ở điểm nào thì một quân đối phương lại giúp bạn chiếu bí?',
+  },
+  'i04.h.deflect': {
+    en: 'Can you force the defender to leave its post?',
+    vi: 'Bạn có thể buộc quân bảo vệ rời vị trí không?',
+  },
+  'i04.h.overload': {
+    en: 'Look for one piece guarding two others. Which target should you take first?',
+    vi: 'Tìm một quân đang bảo vệ hai quân khác. Bạn nên ăn quân nào trước?',
+  },
+  'i04.h.remove': {
+    en: 'Imagine taking your target. Can you capture the piece that would take back first?',
+    vi: 'Thử hình dung bạn ăn quân mục tiêu. Bạn có thể loại quân sẽ ăn lại trước không?',
+  },
+  'i04.h.remove.mate': {
+    en: 'Imagine giving the final check now. Which enemy piece guards the point where your checking piece would land? Remove that defender first.',
+    vi: 'Thử hình dung bạn chiếu ngay nước cuối. Quân nào của đối phương đang giữ điểm mà quân chiếu của bạn sẽ đến? Hãy loại quân bảo vệ đó trước.',
+  },
+  'i04.h.sac': {
+    en: 'Find the threat first. Does giving up a piece with check really stop it?',
+    vi: 'Hãy tìm mối đe dọa trước. Thí quân chiếu Tướng có thực sự hóa giải được không?',
+  },
+  'i04.o.check': {
+    en: 'Your opponent can take the piece giving check. You lose at least two points of material.',
+    vi: 'Đối phương có thể ăn quân đang chiếu. Bạn thiệt ít nhất hai điểm về quân.',
+  },
+  'i04.o.ignores': {
+    en: 'This leaves the threat unanswered and you lose material.',
+    vi: 'Bạn bỏ qua mối đe dọa của đối phương nên mất quân.',
+  },
+  'i04.o.recapture': {
+    en: 'That piece is defended. Your opponent takes back and you lose material.',
+    vi: 'Quân đó có quân bảo vệ. Đối phương ăn lại và bạn mất quân.',
+  },
+  'i04.o.recapture.half': {
+    en: 'The defender takes back. After the exchanges, you are slightly behind.',
+    vi: 'Quân bảo vệ ăn lại. Sau khi đổi quân, bạn bị thiệt một chút.',
+  },
+  'i04.o.right': {
+    en: 'Right! You win material in two moves because the defender can no longer protect the second target.',
+    vi: 'Đúng rồi! Bạn thắng quân sau hai nước vì quân bảo vệ không còn giữ được mục tiêu thứ hai.',
+  },
+  'i04.o.right.sac': {
+    en: 'Right! You stop the threat and keep your material.',
+    vi: 'Đúng rồi! Bạn hóa giải mối đe dọa và giữ được quân.',
+  },
+  'i04.p.decoy.mate3': {
+    en: 'Mate in three moves. Offer a piece as bait on the first move.',
+    vi: 'Chiếu bí sau ba nước. Nước đầu tiên hãy dùng một quân làm mồi nhử.',
+  },
+  'i04.p.deflect': {
+    en: 'Win material in two moves. Draw the defender away from the piece it guards.',
+    vi: 'Thắng quân sau hai nước. Hãy kéo quân bảo vệ ra xa quân mà nó bảo vệ.',
+  },
+  'i04.p.overload': {
+    en: 'Win material in two moves. One enemy piece guards two others.',
+    vi: 'Thắng quân sau hai nước. Một quân đối phương đang bảo vệ hai quân khác.',
+  },
+  'i04.p.remove': {
+    en: 'Win material in two moves. Capture the defender of your target first.',
+    vi: 'Thắng quân sau hai nước. Hãy ăn quân bảo vệ mục tiêu trước.',
+  },
+  'i04.p.remove.mate': {
+    en: 'Mate in two moves. First capture the piece that could prevent mate.',
+    vi: 'Chiếu bí sau hai nước. Trước tiên hãy ăn quân có thể ngăn đòn chiếu bí.',
+  },
+  'i04.p.sac': {
+    en: 'Your opponent threatens to win material or give mate. A sacrifice with check looks tempting. Find a move that keeps your material safe.',
+    vi: 'Đối phương dọa ăn quân hoặc chiếu bí. Thí quân chiếu Tướng có vẻ hấp dẫn. Hãy tìm nước giúp bạn giữ được quân.',
+  },
+  'i04.p.sac.mate': {
+    en: 'Mate in two moves. Give up a piece on the first move.',
+    vi: 'Chiếu bí sau hai nước. Hãy thí quân ở nước đầu tiên.',
+  },
+  'i04.p.works': {
+    en: 'Mate in two moves. This time a sacrifice works. Check every reply before you play.',
+    vi: 'Chiếu bí sau hai nước. Lần này thí quân có lợi. Hãy tính hết các cách đỡ trước khi đi.',
+  },
+  'i04.r.ok': {
+    en: 'Good! Your opponent has no reply that wins material.',
+    vi: 'Tốt lắm! Đối phương không có nước đáp nào thắng được quân.',
+  },
+  'i04.r.sac': {
+    en: 'Your opponent takes the piece giving check and you lose material.',
+    vi: 'Đối phương ăn quân đang chiếu và bạn mất quân.',
+  },
+  'i04.r.trade': {
+    en: 'You lose a little in the exchange. Another move keeps all your material.',
+    vi: 'Bạn hơi thiệt sau khi đổi quân. Có nước khác giúp bạn giữ được toàn bộ lực lượng.',
+  },
+  'i04.title': {
+    en: 'Removing defenders, deflection, decoys and overload',
+    vi: 'Loại quân bảo vệ, đánh lạc hướng, dụ quân và quá tải',
+  },
+  'i04-c01.tempt': {
+    en: 'If you play H3+2 first, R2+6 answers it and you win nothing.',
+    vi: 'Nếu bạn đi M3.2 trước, đối phương đáp X2.6 và bạn không thắng được gì.',
+  },
+  'i04-c01.x': {
+    en: 'H1+3 takes the Chariot guarding the black Horse. After the other Chariot takes back, H3+2 wins the Horse.',
+    vi: 'M1.3 ăn Xe bảo vệ Mã đen. Khi Xe kia ăn lại, M3.2 ăn được Mã.',
+  },
+  'i04-c02.tempt': {
+    en: 'If you play R3+3 first, R8+7 answers it and you lose material.',
+    vi: 'Nếu bạn đi X3.3 trước, đối phương đáp X8.7 và bạn mất quân.',
+  },
+  'i04-c02.x': {
+    en: 'H4+5 removes the red Horse guarding the Cannon. The Chariot takes back but cannot protect the Cannon against R3+3.',
+    vi: 'M4.5 loại Mã đỏ bảo vệ Pháo. Xe ăn lại nhưng không giữ được Pháo trước nước X3.3.',
+  },
+  'i04-c03.tempt': {
+    en: 'If you play R8+4 first, C6=2 answers it and you lose material.',
+    vi: 'Nếu bạn đi X8.4 trước, đối phương đáp P6-2 và bạn mất quân.',
+  },
+  'i04-c03.x': {
+    en: 'R4+4 takes the Cannon that could use its own General as a screen. After the Advisor takes back, R8+4 gives mate.',
+    vi: 'X4.4 ăn Pháo có thể dùng chính Tướng đen làm ngòi. Sau khi Sĩ ăn lại, X8.4 chiếu bí.',
+  },
+  'i04-c05.tempt': {
+    en: 'If you play R6+4 first, H5+4 answers it and you lose material.',
+    vi: 'Nếu bạn đi X6.4 trước, đối phương đáp M5.4 và bạn mất quân.',
+  },
+  'i04-c05.x': {
+    en: 'C1=5 gives check using the black Horse as a screen. When that Horse moves away, R6+4 takes the Horse it guarded.',
+    vi: 'P1-5 dùng Mã đen làm ngòi chiếu Tướng. Khi Mã đó rời đi, X6.4 ăn Mã mà nó vừa bảo vệ.',
+  },
+  'i04-c06.tempt': {
+    en: 'If you play R3=5 first, the Advisor takes your Chariot with A6+5 and you lose material.',
+    vi: 'Nếu bạn đi X3-5 trước, Sĩ ăn Xe bằng S6.5 và bạn mất quân.',
+  },
+  'i04-c06.x': {
+    en: 'R4+4 takes the Advisor with check and forces the Red General to take the Chariot with K5=6. R3=5 moves the other Chariot out of the Horse’s way. The Horse now gives check and the Chariot covers both escape points. Checkmate!',
+    vi: 'X4.4 ăn Sĩ chiếu Tướng, buộc Tướng Đỏ ăn Xe bằng Tg5-6. X3-5 bình Xe kia sang để mở chân Mã. Mã chiếu Tướng, còn Xe khống chế cả hai đường thoát. Chiếu bí!',
+  },
+  'i04-c07.error': {
+    en: 'What stops the Horse from reaching the point it needs for mate? The Advisor in the centre of the palace blocks its leg. How can you make the Advisor move?',
+    vi: 'Vì sao Mã chưa thể đến điểm cần thiết cho đòn chiếu bí? Sĩ ở tâm cung đang cản chân Mã. Làm sao buộc Sĩ rời đi?',
+  },
+  'i04-c07.key': {
+    en: 'The Advisor must take the Chariot you sacrifice, freeing the Horse’s leg. The Horse can now move aside to uncover a check from the Chariot on the back rank.',
+    vi: 'Sĩ buộc phải ăn Xe bạn thí nên không còn cản chân Mã. Giờ Mã có thể nhảy ra, mở đường cho Xe ở hàng cuối chiếu Tướng.',
+  },
+  'i04-c07.tempt': {
+    en: 'If you play C1=6 first, R3=4 answers it and you win nothing.',
+    vi: 'Nếu bạn đi P1-6 trước, đối phương đáp X3-4 và bạn không thắng được gì.',
+  },
+  'i04-c07.x': {
+    en: 'The Advisor in the centre of the palace blocks your Horse’s leg. The sacrifice -R=6 forces the Advisor to take with A5+4, freeing the Horse. H5-4 uncovers a check from the Chariot on the back rank. The Horse covers the General’s escape point, so it is mate.',
+    vi: 'Sĩ ở tâm cung đang cản chân Mã của bạn. Nước thí Xe Xs-6 buộc Sĩ ăn Xe bằng S5.4, mở chân Mã. M5/4 mở đường cho Xe ở hàng cuối chiếu Tướng. Mã khống chế đường thoát của Tướng nên đây là đòn chiếu bí.',
+  },
+  'i04-c08.tempt': {
+    en: 'If you play R4+6 first, R4=6 answers it and you lose material.',
+    vi: 'Nếu bạn đi X4.6 trước, đối phương đáp X4-6 và bạn mất quân.',
+  },
+  'i04-c08.x': {
+    en: 'C2+2 attacks the red Chariot using the Horse as a screen. When the Chariot retreats, R4+6 wins the Horse it left behind.',
+    vi: 'P2.2 dùng Mã làm ngòi để tấn công Xe đỏ. Khi Xe lùi về, X4.6 ăn được Mã mà Xe vừa bỏ lại.',
+  },
+  'i04-c09.tempt': {
+    en: 'If you play C3=6 first, C4+8 answers it and you end up slightly behind after the exchange.',
+    vi: 'Nếu bạn đi P3-6 trước, đối phương đáp P4.8 và bạn bị thiệt một chút sau khi đổi quân.',
+  },
+  'i04-c09.x': {
+    en: 'C6+8 takes the Cannon and draws the Advisor away from the Horse. C3=6 then uses the black General as a screen to take that Horse.',
+    vi: 'P6.8 ăn Pháo và kéo Sĩ ra xa Mã. Sau đó P3-6 dùng Tướng đen làm ngòi để ăn Mã.',
+  },
+  'i04-c10.tempt': {
+    en: 'If you play R1=4 first, the Red Horse takes back with H4+6. You end up slightly behind after the exchanges.',
+    vi: 'Nếu bạn đi X1-4 trước, Mã Đỏ ăn lại bằng M4.6. Sau khi đổi quân, bạn bị thiệt một chút.',
+  },
+  'i04-c10.x': {
+    en: 'H9+7 takes the Cannon. When the Red Horse takes back with H4-3, it stops guarding the other Horse. R1=4 wins that Horse.',
+    vi: 'M9.7 ăn Pháo. Khi Mã Đỏ ăn lại bằng M4/3, nó không còn bảo vệ Mã kia. X1-4 ăn được Mã đó.',
+  },
+  'i04-c11.tempt': {
+    en: 'If you play R1+3 first, H7+6 answers it and you end up slightly behind after the exchange.',
+    vi: 'Nếu bạn đi X1.3 trước, đối phương đáp M7.6 và bạn bị thiệt một chút sau khi đổi quân.',
+  },
+  'i04-c11.x': {
+    en: 'C4+4 jumps over your Advisor to take the Cannon. The black Horse takes back and stops guarding the other Horse, so R1+3 wins it.',
+    vi: 'P4.4 nhảy qua Sĩ của bạn để ăn Pháo. Mã đen ăn lại nên không còn bảo vệ Mã kia. X1.3 ăn được Mã đó.',
+  },
+  'i04-c13.tempt': {
+    en: 'After R6+1, your opponent plays K5=4 and you lose material.',
+    vi: 'Sau X6.1, đối phương đi Tg5-4 và bạn mất quân.',
+  },
+  'i04-c14.tempt': {
+    en: 'After R4=5, your opponent plays K5+1 and you lose material.',
+    vi: 'Sau X4-5, đối phương đi Tg5.1 và bạn mất quân.',
+  },
+  'i04-c15.tempt': {
+    en: 'After R4=5, your opponent plays A6+5 and you lose material.',
+    vi: 'Sau X4-5, đối phương đi S6.5 và bạn mất quân.',
+  },
+  'i04-p01.tempt': {
+    en: 'If you play R7=6 first, H2+3 answers it and you get checkmated.',
+    vi: 'Nếu bạn đi X7-6 trước, đối phương đáp M2.3 và bạn bị chiếu bí.',
+  },
+  'i04-p01.x': {
+    en: 'H7+6 takes the Cannon with check and draws the black Chariot onto its point. R7+1 gives check again. After R4-1 blocks, R7=6 takes the Chariot for mate.',
+    vi: 'M7.6 ăn Pháo chiếu Tướng và dụ Xe đen đến chỗ Pháo vừa đứng. X7.1 chiếu tiếp. Sau khi Xe đen đỡ bằng X4/1, X7-6 ăn Xe chiếu bí.',
+  },
+  'i04-p02.tempt': {
+    en: 'If you play R4=5 first, A6-5 answers it and you lose material.',
+    vi: 'Nếu bạn đi X4-5 trước, đối phương đáp S6/5 và bạn mất quân.',
+  },
+  'i04-p02.x': {
+    en: 'R4+1 lures the General onto the Chariot’s point. P3+1 takes the Elephant with check and drives the General back to the centre file. H1-3 gives mate.',
+    vi: 'X4.1 dụ Tướng đến chỗ Xe vừa tới. B3.1 ăn Tượng chiếu Tướng, buộc Tướng trở lại cột giữa. M1/3 chiếu bí.',
+  },
+  'i04l1-01.text': {
+    en: 'The black Chariot guards the Horse beside it. Take the Chariot first with R2+4. When the Cannon takes back, it cannot guard the Horse next to it. Now R3+4 wins the Horse.',
+    vi: 'Xe đen bảo vệ Mã bên cạnh. Đỏ đi X2.4 ăn Xe trước. Pháo ăn lại nhưng không thể bảo vệ Mã ngay bên cạnh. Giờ X3.4 ăn được Mã.',
+  },
+  'i04l1-02.text': {
+    en: 'The Elephant stands closest to the black Horse, but it moves diagonally. The Chariot farther down the file guards the Horse. C8-3 jumps over the Horse to take that Chariot. After R2-2, H9-8 takes the Horse.',
+    vi: 'Tượng đứng gần Mã đen nhất nhưng chỉ đi chéo. Chính Xe ở xa hơn trên cùng cột mới bảo vệ Mã. P8/3 nhảy qua Mã để ăn Xe đó. Sau X2/2, M9/8 ăn Mã.',
+  },
+  'i04l1-03.x': {
+    en: 'R8+2 takes the Chariot guarding the black Cannon. When the Horse takes back, R9+2 wins the Cannon.',
+    vi: 'X8.2 ăn Xe bảo vệ Pháo đen. Sau khi Mã ăn lại, X9.2 ăn được Pháo.',
+  },
+  'i04l1-04.prompt': {
+    en: 'Your Chariot attacks the Red Cannon. Tap the Red piece that defends it.',
+    vi: 'Xe của bạn đang tấn công Pháo Đỏ. Hãy chạm vào quân Đỏ đang bảo vệ Pháo đó.',
+  },
+  'i04l1-04.x': {
+    en: 'If your Chariot takes the Cannon, the Red Horse can take back because its leg is clear. The Soldier is closer, but it cannot move diagonally.',
+    vi: 'Nếu Xe của bạn ăn Pháo, Mã Đỏ có thể ăn lại vì không bị cản chân. Tốt ở gần hơn nhưng không đi chéo được.',
+  },
+  'i04l1-05.tempt': {
+    en: 'If you play R5+1 first, the other Red Horse takes your Chariot with H6-5 and you lose material.',
+    vi: 'Nếu bạn đi X5.1 trước, Mã Đỏ còn lại ăn Xe bằng M6/5 và bạn mất quân.',
+  },
+  'i04l1-05.x': {
+    en: 'H5+4 takes the only defender of the other Red Horse. After the Red Chariot takes back with R7=6, the Horse exchange is even. Now R5+1 wins the unguarded Horse.',
+    vi: 'M5.4 ăn Mã Đỏ duy nhất bảo vệ Mã kia. Xe Đỏ ăn lại bằng X7-6, hai bên đổi Mã ngang quân. Giờ X5.1 ăn được Mã không còn ai bảo vệ.',
+  },
+  'i04l1-06.tempt': {
+    en: 'If you play C4=5 first, R5=1 answers it and you lose material.',
+    vi: 'Nếu bạn đi P4-5 trước, đối phương đáp X5-1 và bạn mất quân.',
+  },
+  'i04l1-06.x': {
+    en: '-R=5 removes the black Chariot that could take your Horse. The Elephant takes back, but cannot stop H2-4 from giving mate.',
+    vi: 'Xs-5 loại Xe đen có thể ăn Mã của bạn. Tượng ăn lại nhưng không ngăn được M2/4 chiếu bí.',
+  },
+  'i04l1-08.tempt': {
+    en: 'If you play R2-2 first, R8-4 answers it and you lose material.',
+    vi: 'Nếu bạn đi X2/2 trước, đối phương đáp X8/4 và bạn mất quân.',
+  },
+  'i04l1-08.x': {
+    en: 'The red Chariot guards a Cannon across the board. R2-6 takes that Chariot. After the other Cannon takes back, H6-8 wins the first Cannon.',
+    vi: 'Xe đỏ bảo vệ một Pháo ở xa trên cùng hàng. X2/6 ăn Xe đó. Khi Pháo kia ăn lại, M6/8 ăn được Pháo thứ nhất.',
+  },
+  'i04l1.title': {
+    en: 'Remove the defender',
+    vi: 'Loại quân bảo vệ',
+  },
+  'i04l2-01.text': {
+    en: 'Red gave up a Chariot to lure the black General forward. Look between the red Cannon and the General. Black’s own Advisor now serves as the screen for the check.',
+    vi: 'Đỏ đã thí Xe để dụ Tướng đen tiến lên. Hãy nhìn giữa Pháo đỏ và Tướng đen. Chính Sĩ đen giờ làm ngòi cho Pháo chiếu.',
+  },
+  'i04l2-02.text': {
+    en: 'A decoy draws a piece onto a bad point. Look at the black palace. Where would you like the General to stand when your next check comes? Think about what you could offer to lure it there.',
+    vi: 'Đòn dụ quân kéo một quân đến vị trí bất lợi. Hãy nhìn cung Đen. Bạn muốn Tướng đứng ở đâu khi bạn chiếu tiếp? Hãy nghĩ xem có thể thí quân gì để dụ Tướng đến đó.',
+  },
+  'i04l2-03.text': {
+    en: 'The black Chariot guards the Horse along the file. With R5=4 Red gives check. When the Chariot slides across to block with R1=6, it leaves the Horse behind. R4=9 takes the Horse. Drawing a defender away like this is called deflection.',
+    vi: 'Xe đen bảo vệ Mã trên cùng cột. Đỏ đi X5-4 chiếu Tướng. Xe đen bình sang đỡ bằng X1-6 nên không còn bảo vệ Mã. X4-9 ăn Mã. Kéo quân bảo vệ đi như vậy gọi là đánh lạc hướng.',
+  },
+  'i04l2-04.x': {
+    en: '+R+2 gives up the front Chariot to draw the second Advisor onto the same file. The rear Chariot takes that Advisor with R6+5 for mate.',
+    vi: 'Xt.2 thí Xe trước để kéo Sĩ thứ hai vào cùng cột. Xe sau đi X6.5 ăn Sĩ đó và chiếu bí.',
+  },
+  'i04l2-05.x': {
+    en: '+R+1 offers the front Chariot with check. The Advisor takes it, leaving the rear Chariot free to swing across with R4=6 and give mate.',
+    vi: 'Xt.1 thí Xe trước để chiếu Tướng. Sĩ ăn Xe đó, và Xe sau bình sang bằng X4-6 để chiếu bí.',
+  },
+  'i04l2-06.tempt': {
+    en: 'If you play R7-1 first, R4=3 answers it and you lose material.',
+    vi: 'Nếu bạn đi X7/1 trước, đối phương đáp X4-3 và bạn mất quân.',
+  },
+  'i04l2-06.x': {
+    en: 'R7+4 gives check. The red Chariot drops back to block, leaving the Cannon unguarded. R7-5 takes it.',
+    vi: 'X7.4 chiếu Tướng. Xe đỏ lùi về đỡ chiếu nên bỏ mặc Pháo. X7/5 ăn Pháo.',
+  },
+  'i04l2-07.tempt': {
+    en: 'If you play R2=6 first, K4+1 answers it and you lose material.',
+    vi: 'Nếu bạn đi X2-6 trước, đối phương đáp Tg4.1 và bạn mất quân.',
+  },
+  'i04l2-07.x': {
+    en: 'R5+6 lures the General to the centre file. R2+1 checks along the back rank. When the Elephant blocks with E9-7, R2=3 takes it for mate.',
+    vi: 'X5.6 dụ Tướng vào cột giữa. X2.1 chiếu ngang ở hàng cuối. Khi Tượng đỡ bằng T9/7, X2-3 ăn Tượng chiếu bí.',
+  },
+  'i04l2-08.tempt': {
+    en: 'If you play C6=5 first, K5=4 answers it and you lose material.',
+    vi: 'Nếu bạn đi P6-5 trước, đối phương đáp Tg5-4 và bạn mất quân.',
+  },
+  'i04l2-08.x': {
+    en: 'R2=4 takes the Advisor and lures the General onto its point. The other Chariot comes up beside the General with R3+4 for mate.',
+    vi: 'X2-4 ăn Sĩ và dụ Tướng đến chỗ Sĩ vừa đứng. Xe kia tiến lên sát Tướng bằng X3.4 để chiếu bí.',
+  },
+  'i04l2-09.tempt': {
+    en: 'If you play H3-4 first, H8-6 answers it and you lose material.',
+    vi: 'Nếu bạn đi M3/4 trước, đối phương đáp M8/6 và bạn mất quân.',
+  },
+  'i04l2-09.x': {
+    en: 'R6+2 draws the red Advisor out of the centre. It can no longer take the Horse when H8-6 gives mate.',
+    vi: 'X6.2 kéo Sĩ đỏ ra khỏi tâm cung. Sĩ không còn ăn được Mã khi M8/6 chiếu bí.',
+  },
+  'i04l2.title': {
+    en: 'Deflection and decoy',
+    vi: 'Đánh lạc hướng và dụ quân',
+  },
+  'i04l3-01.text': {
+    en: 'The black Horse guards both the Cannon and the other Horse. That is an overload. H4+2 takes the Cannon. If the defender takes back with H7+8, it leaves the other Horse unguarded and R5-3 wins it.',
+    vi: 'Mã đen phải bảo vệ cả Pháo lẫn Mã kia nên bị quá tải. M4.2 ăn Pháo. Nếu Mã bảo vệ ăn lại bằng M7.8 thì Mã kia mất chỗ dựa và X5/3 ăn được Mã đó.',
+  },
+  'i04l3-02.x': {
+    en: 'H5+4 trades Horses first. The black Horse that takes back was also guarding the Cannon. Now R9=2 wins it.',
+    vi: 'M5.4 đổi Mã trước. Mã đen vừa ăn lại còn có nhiệm vụ bảo vệ Pháo. Giờ X9-2 ăn được Pháo.',
+  },
+  'i04l3-03.x': {
+    en: 'H9+8 takes the Cannon. The red Horse that takes back leaves the other Horse exposed to R6+2.',
+    vi: 'M9.8 ăn Pháo. Mã đỏ ăn lại nên không còn bảo vệ Mã kia. X6.2 ăn Mã đó.',
+  },
+  'i04l3-04.tempt': {
+    en: 'If you play R9=7 first, H4-3 answers it and you end up slightly behind after the exchange.',
+    vi: 'Nếu bạn đi X9-7 trước, đối phương đáp M4/3 và bạn bị thiệt một chút sau khi đổi quân.',
+  },
+  'i04l3-04.x': {
+    en: 'H9+8 takes the Cannon before you commit your Chariot. Once the defending Horse takes back, R9=7 safely takes the other Horse.',
+    vi: 'M9.8 ăn Pháo trước khi dùng Xe. Khi Mã bảo vệ ăn lại, X9-7 ăn Mã kia mà không mất Xe.',
+  },
+  'i04l3-06.tempt': {
+    en: 'If you play R6+2 first, H2+4 answers it and you end up slightly behind after the exchange.',
+    vi: 'Nếu bạn đi X6.2 trước, đối phương đáp M2.4 và bạn bị thiệt một chút sau khi đổi quân.',
+  },
+  'i04l3-06.x': {
+    en: 'H9+7 takes the Cannon. The black Horse leaves the back rank to take back, so R6+2 wins the Horse it was guarding.',
+    vi: 'M9.7 ăn Pháo. Mã đen rời hàng cuối để ăn lại nên X6.2 ăn được Mã mà nó vừa bảo vệ.',
+  },
+  'i04l3-07.tempt': {
+    en: 'If you play R9-1 first, C4=6 answers it and you lose material.',
+    vi: 'Nếu bạn đi X9/1 trước, đối phương đáp P4-6 và bạn mất quân.',
+  },
+  'i04l3-07.x': {
+    en: 'H4+6 takes the Cannon and draws its defender away from the edge. R9-1 then takes the red Horse on the edge file.',
+    vi: 'M4.6 ăn Pháo và kéo Mã bảo vệ ra xa biên. Sau đó X9/1 ăn Mã đỏ ở cột biên.',
+  },
+  'i04l3.title': {
+    en: 'Overload',
+    vi: 'Quân bảo vệ quá tải',
+  },
+  'i04l4-01.text': {
+    en: 'Black threatens to take your Chariot with H3+5. R5=4 looks tempting because it gives check, but A5+6 takes the Chariot. Before you sacrifice, ask what you can force after the capture.',
+    vi: 'Đen dọa đi M3.5 ăn Xe của bạn. X5-4 có vẻ hấp dẫn vì chiếu Tướng, nhưng S5.6 ăn ngay Xe. Trước khi thí quân, hãy tính xem sau khi đối phương ăn, bạn có thể ép đối phương đi đâu.',
+  },
+  'i04l4-03.tempt': {
+    en: 'After C8-1, your opponent plays R3=2 and you lose material.',
+    vi: 'Sau P8/1, đối phương đi X3-2 và bạn mất quân.',
+  },
+  'i04l4-04.tempt': {
+    en: 'After H7-5, your opponent plays E7+5 and you lose material.',
+    vi: 'Sau M7/5, đối phương đi T7.5 và bạn mất quân.',
+  },
+  'i04l4-05.tempt': {
+    en: 'If you play R9=5 first, A6+5 answers it and you lose material.',
+    vi: 'Nếu bạn đi X9-5 trước, đối phương đáp S6.5 và bạn mất quân.',
+  },
+  'i04l4-05.x': {
+    en: 'P7=6 offers the Soldier to lure the red General one point sideways. R7+2 brings the Chariot beside it for mate.',
+    vi: 'B7-6 thí Tốt để dụ Tướng đỏ sang ngang một điểm. X7.2 đưa Xe đến sát Tướng để chiếu bí.',
+  },
+  'i04l4-06.tempt': {
+    en: 'After R8=5, your opponent plays A4-5 and you get checkmated.',
+    vi: 'Sau X8-5, đối phương đi S4/5 và bạn bị chiếu bí.',
+  },
+  'i04l4-07.tempt': {
+    en: 'After R6=5, your opponent plays A6+5 and you lose material.',
+    vi: 'Sau X6-5, đối phương đi S6.5 và bạn mất quân.',
+  },
+  'i04l4.title': {
+    en: 'When the sacrifice fails',
+    vi: 'Khi thí quân thất bại',
+  },
+  // ---------- end i04 ----------
 } satisfies Record<string, Entry>;
 
 export type MessageKey = keyof typeof messages;
