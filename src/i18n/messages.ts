@@ -8487,6 +8487,528 @@ export const messages = {
     vi: 'Khi thí quân thất bại',
   },
   // ---------- end i04 ----------
+  // ---------- i05 (S3.6.a) ----------
+  'i05-c01.tempt': {
+    en: 'C3=6 checks, but the General escapes with K4=5.',
+    vi: 'P3-6 chiếu nhưng Tướng thoát bằng Tg4-5.',
+  },
+  'i05-c01.x': {
+    en: 'After K6=5 and the reply H9+8, C3=6 gives mate with the rear Cannon checking over the front one. The Cannon covers the file and a sideways step would face your General.',
+    vi: 'Sau Tg6-5 và nước đáp M9.8, P3-6 chiếu bí bằng Pháo sau, dùng Pháo trước làm ngòi. Pháo khống chế đường dọc và nếu đi ngang thì Tướng sẽ đối mặt với Tướng bạn.',
+  },
+  'i05-c02.tempt': {
+    en: 'C5=6 checks, but the General escapes with K4+1.',
+    vi: 'P5-6 chiếu nhưng Tướng thoát bằng Tg4.1.',
+  },
+  'i05-c02.x': {
+    en: 'After C6-3 and the reply A5+6, C5=6 gives mate with the rear Cannon checking over the front one. The Cannon covers the file, an Advisor blocks one exit, and a sideways step would face your General.',
+    vi: 'Sau P6/3 và nước đáp S5.6, P5-6 chiếu bí bằng Pháo sau, dùng Pháo trước làm ngòi. Pháo khống chế đường dọc, Sĩ chắn một lối và nếu đi ngang thì Tướng sẽ đối mặt với Tướng bạn.',
+  },
+  'i05-c03.check': {
+    en: 'C2+4 checks, but the General escapes with K4-1.',
+    vi: 'P2.4 chiếu nhưng Tướng thoát bằng Tg4/1.',
+  },
+  'i05-c03.ok': {
+    en: 'C2=6 gives mate with the rear Cannon checking over the front one. The Cannon covers the file and an Advisor blocks the side exit.',
+    vi: 'P2-6 chiếu bí bằng Pháo sau, dùng Pháo trước làm ngòi. Pháo giữ đường dọc, còn Sĩ chắn lối thoát sang ngang.',
+  },
+  'i05-c04.tempt': {
+    en: 'C3+5 checks, but E5-7 takes your Cannon and you lose material.',
+    vi: 'P3.5 chiếu nhưng T5/7 bắt Pháo khiến bạn thiệt quân.',
+  },
+  'i05-c04.x': {
+    en: 'After C7=5 and the reply C1=2, C3+5 gives mate with the Cannon checking over the enemy Advisor. The General is boxed in by two Advisors and a Chariot.',
+    vi: 'Sau P7-5 và nước đáp P1-2, P3.5 dùng Sĩ đối phương làm ngòi cho Pháo chiếu bí. Tướng bị hai Sĩ và một Xe của mình vây kín.',
+  },
+  'i05-c05.tempt': {
+    en: 'P6+1 checks, but the General escapes with K5=4.',
+    vi: 'B6.1 chiếu nhưng Tướng thoát bằng Tg5-4.',
+  },
+  'i05-c05.x': {
+    en: 'C9+6 gives mate with the Cannon checking over the enemy Cannon. The General is boxed in by a Horse, an Advisor and a Cannon.',
+    vi: 'P9.6 dùng Pháo đối phương làm ngòi cho Pháo chiếu bí. Tướng bị Mã, Sĩ và Pháo của mình vây kín.',
+  },
+  'i05-c06.check': {
+    en: 'C2=5 checks, but A5+4 moves the Advisor away and removes the screen.',
+    vi: 'P2-5 chiếu nhưng S5.4 đưa Sĩ đi, rút ngòi Pháo.',
+  },
+  'i05-c06.ok': {
+    en: 'C2+6 gives mate with the Cannon checking over the enemy Advisor. The General is boxed in by two Advisors and a Cannon.',
+    vi: 'P2.6 dùng Sĩ đối phương làm ngòi cho Pháo chiếu bí. Tướng bị hai Sĩ và một Pháo của mình vây kín.',
+  },
+  'i05-c07.tempt': {
+    en: 'R2+1 checks, but the General escapes with K5+1.',
+    vi: 'X2.1 chiếu nhưng Tướng thoát bằng Tg5.1.',
+  },
+  'i05-c07.x': {
+    en: 'After H4-6 and the reply K5=4, C7=6 gives mate with the Cannon checking over your Horse. The Cannon and Horse cover every exit.',
+    vi: 'Sau M4/6 và nước đáp Tg5-4, P7-6 dùng Mã của bạn làm ngòi cho Pháo chiếu bí. Pháo và Mã khống chế mọi lối thoát.',
+  },
+  'i05-c08.tempt': {
+    en: 'H6+8 checks, but the General escapes with K4=5.',
+    vi: 'M6.8 chiếu nhưng Tướng thoát bằng Tg4-5.',
+  },
+  'i05-c08.x': {
+    en: 'C8=6 gives mate with the Cannon checking over your Horse. The Cannon and Horse cover every exit.',
+    vi: 'P8-6 dùng Mã của bạn làm ngòi cho Pháo chiếu bí. Pháo và Mã khống chế mọi lối thoát.',
+  },
+  'i05-c09.tempt': {
+    en: 'C8=6 checks, but A4-5 moves the Advisor away and removes the screen.',
+    vi: 'P8-6 chiếu nhưng S4/5 đưa Sĩ đi, rút ngòi Pháo.',
+  },
+  'i05-c09.x': {
+    en: 'After C8=9 and the reply H1-2, C9+2 gives mate with the Cannon checking over your Horse. The Cannon and Horse cover every exit except the one blocked by an Advisor.',
+    vi: 'Sau P8-9 và nước đáp M1/2, P9.2 dùng Mã của bạn làm ngòi cho Pháo chiếu bí. Pháo và Mã khống chế mọi lối thoát trừ điểm có Sĩ chắn.',
+  },
+  'i05-c10.tempt': {
+    en: 'A5-4 prevents immediate mate, but after C3=6 you lose material.',
+    vi: 'S5/4 tránh được nước chiếu bí trước mắt nhưng sau P3-6 bạn bị thiệt quân.',
+  },
+  'i05-c11.tempt': {
+    en: 'P3+1 allows immediate mate with C9+6.',
+    vi: 'B3.1 để đối phương chiếu bí ngay bằng P9.6.',
+  },
+  'i05-c12.tempt': {
+    en: 'R8+2 allows immediate mate with C3=5.',
+    vi: 'X8.2 để đối phương chiếu bí ngay bằng P3-5.',
+  },
+  'i05-c13.tempt': {
+    en: 'A5-4 prevents immediate mate, but after C7=6 you lose material.',
+    vi: 'S5/4 tránh được nước chiếu bí trước mắt nhưng sau P7-6 bạn bị thiệt quân.',
+  },
+  'i05-c14.tempt': {
+    en: 'A6-5 allows immediate mate with C9=6.',
+    vi: 'S6/5 để đối phương chiếu bí ngay bằng P9-6.',
+  },
+  'i05-c15.ok': {
+    en: 'A5+4 removes the screen and keeps your Advisor away from the back rank, where the other Cannon could use it.',
+    vi: 'S5.4 rút ngòi và tránh đưa Sĩ về hàng cuối, nơi Pháo kia có thể dùng Sĩ làm ngòi.',
+  },
+  'i05-c15.other': {
+    en: 'A5+6 removes the screen but loses material. H6+4 takes your Advisor.',
+    vi: 'S5.6 rút ngòi nhưng khiến bạn thiệt quân. M6.4 bắt Sĩ của bạn.',
+  },
+  'i05-c15.screen': {
+    en: 'A5-4 stops this check but gives the other Cannon a screen. C8+2 checks over your Advisor for mate.',
+    vi: 'S5/4 đỡ được nước chiếu này nhưng lại tạo ngòi cho Pháo kia. P8.2 dùng chính Sĩ của bạn làm ngòi để chiếu bí.',
+  },
+  'i05-c16.tempt': {
+    en: 'R1=5 takes a Cannon but loses material. H4-5 takes your Chariot in return.',
+    vi: 'X1-5 bắt Pháo nhưng khiến bạn thiệt quân. M4/5 bắt lại Xe của bạn.',
+  },
+  'i05.desc': {
+    en: 'Learn three ways to mate with a Cannon and spot each threat one move early.',
+    vi: 'Học ba cách chiếu bí bằng Pháo và nhận ra từng mối đe dọa trước một nước.',
+  },
+  'i05.fb.double.error': {
+    en: 'Check the points off the line too. Two Cannons in line can still leave an escape.',
+    vi: 'Hãy xét cả các điểm ngoài đường chiếu. Hai Pháo thẳng hàng vẫn có thể để hở lối thoát.',
+  },
+  'i05.fb.double.key': {
+    en: 'The General cannot escape along the line of the two Cannons or step off it.',
+    vi: 'Tướng không thể thoát dọc theo đường của hai Pháo hay bước ra khỏi đường đó.',
+  },
+  'i05.fb.double.purpose': {
+    en: 'You line up two Cannons so the rear one checks over the front one.',
+    vi: 'Bạn xếp hai Pháo thẳng hàng để Pháo sau chiếu qua Pháo trước.',
+  },
+  'i05.fb.horse.error': {
+    en: 'Before you check, see where the Horse must stand to serve as the screen.',
+    vi: 'Trước khi chiếu, hãy xem Mã cần đứng ở đâu để làm ngòi.',
+  },
+  'i05.fb.horse.key': {
+    en: 'The General cannot escape the Cannon along the line, and every exit off the line is closed.',
+    vi: 'Tướng không thể thoát dọc đường chiếu của Pháo, còn các lối ra ngoài đường đó đều bị khóa.',
+  },
+  'i05.fb.horse.purpose': {
+    en: 'You bring the Horse between your Cannon and the enemy General to give check.',
+    vi: 'Bạn tạo thế Mã đứng giữa Pháo của bạn và Tướng đối phương để Pháo chiếu.',
+  },
+  'i05.fb.smothered.error': {
+    en: 'Look beyond the first check. Can a piece move away or block the Cannon?',
+    vi: 'Hãy xét cả nước đỡ chiếu. Có quân nào rời đi hoặc chặn được Pháo không?',
+  },
+  'i05.fb.smothered.key': {
+    en: 'The General cannot step away. Its own pieces fill every exit.',
+    vi: 'Tướng không thể tránh chiếu vì quân nhà đã chặn hết lối thoát.',
+  },
+  'i05.fb.smothered.purpose': {
+    en: 'Your Cannon uses one of the General’s own pieces as a screen.',
+    vi: 'Pháo của bạn dùng một quân của đối phương làm ngòi để chiếu Tướng.',
+  },
+  'i05.fb.stop.error': {
+    en: 'Check what your opponent can do next, even if you stop the first threat.',
+    vi: 'Dù đã ngăn được đòn đầu tiên, hãy xem tiếp đối phương có thể đi gì.',
+  },
+  'i05.fb.stop.key': {
+    en: 'Your opponent can no longer force a quick mate, and you keep your material.',
+    vi: 'Đối phương không còn cách ép chiếu bí nhanh, còn bạn không bị thiệt quân.',
+  },
+  'i05.fb.stop.purpose': {
+    en: 'You break up the attack before your opponent can give mate.',
+    vi: 'Bạn phá thế tấn công trước khi đối phương kịp chiếu bí.',
+  },
+  'i05.h.double': {
+    en: 'Look for a line where one Cannon can screen the other.',
+    vi: 'Tìm đường để Pháo này làm ngòi cho Pháo kia.',
+  },
+  'i05.h.horse': {
+    en: 'Look for a Horse that can screen a Cannon on the General’s line.',
+    vi: 'Tìm cách dùng Mã làm ngòi cho Pháo trên cùng đường với Tướng.',
+  },
+  'i05.h.smothered': {
+    en: 'Which piece blocking the General’s escape can you use as a screen?',
+    vi: 'Quân nào đang chắn lối thoát của Tướng mà bạn có thể dùng làm ngòi?',
+  },
+  'i05.h.stop': {
+    en: 'Imagine your opponent’s next check and look for a way to answer it in time.',
+    vi: 'Hãy hình dung nước chiếu tiếp theo của đối phương và tìm cách đỡ kịp thời.',
+  },
+  'i05.n.answer.black': {
+    en: 'Black to move. You are in check. Choose the best reply.',
+    vi: 'Đen đi. Bạn đang bị chiếu. Hãy chọn cách đỡ tốt nhất.',
+  },
+  'i05.n.def.black': {
+    en: 'Black to move. Find a safe move that keeps your material.',
+    vi: 'Đen đi. Tìm nước đi an toàn mà không bị thiệt quân.',
+  },
+  'i05.n.def.red': {
+    en: 'Red to move. Find a safe move that keeps your material.',
+    vi: 'Đỏ đi. Tìm nước đi an toàn mà không bị thiệt quân.',
+  },
+  'i05.n.mate1.black': {
+    en: 'Black to move. Checkmate in one move.',
+    vi: 'Đen đi. Chiếu bí trong một nước.',
+  },
+  'i05.n.mate1.red': {
+    en: 'Red to move. Checkmate in one move.',
+    vi: 'Đỏ đi. Chiếu bí trong một nước.',
+  },
+  'i05.n.which.black': {
+    en: 'Black to move. Which move is checkmate?',
+    vi: 'Đen đi. Nước nào chiếu bí?',
+  },
+  'i05.n.which.red': {
+    en: 'Red to move. Which move is checkmate?',
+    vi: 'Đỏ đi. Nước nào chiếu bí?',
+  },
+  'i05.o.open': {
+    en: 'Count the pieces between this Cannon and the General. There are none, so there is no check. A Cannon needs exactly one.',
+    vi: 'Đếm số quân giữa Pháo này và Tướng. Không có quân nào nên Pháo không chiếu. Pháo cần đúng một quân làm ngòi.',
+  },
+  'i05.p.answer': {
+    en: 'A Cannon is checking your General. How do you answer?',
+    vi: 'Pháo đang chiếu Tướng bạn. Bạn đỡ thế nào?',
+  },
+  'i05.p.double.mate1': {
+    en: 'Use the Double Cannon pattern to mate in one move.',
+    vi: 'Dùng thế Trùng pháo để chiếu bí trong một nước.',
+  },
+  'i05.p.double.mate2': {
+    en: 'Use the Double Cannon pattern to mate in two moves.',
+    vi: 'Dùng thế Trùng pháo để chiếu bí trong hai nước.',
+  },
+  'i05.p.horse.mate1': {
+    en: 'Use the Horse behind Cannon pattern to mate in one move.',
+    vi: 'Dùng thế Mã hậu pháo để chiếu bí trong một nước.',
+  },
+  'i05.p.horse.mate2': {
+    en: 'Use the Horse behind Cannon pattern to mate in two moves.',
+    vi: 'Dùng thế Mã hậu pháo để chiếu bí trong hai nước.',
+  },
+  'i05.p.smothered.mate1': {
+    en: 'Use the Smothered General pattern to mate in one move.',
+    vi: 'Dùng thế Muộn cung để chiếu bí trong một nước.',
+  },
+  'i05.p.smothered.mate2': {
+    en: 'Use the Smothered General pattern to mate in two moves.',
+    vi: 'Dùng thế Muộn cung để chiếu bí trong hai nước.',
+  },
+  'i05.p.stop': {
+    en: 'Your opponent threatens mate. Stop it one move early.',
+    vi: 'Đối phương dọa chiếu bí. Hãy ngăn trước một nước.',
+  },
+  'i05.p.stop.double': {
+    en: 'Your opponent threatens mate with the Double Cannon pattern. Stop it one move early.',
+    vi: 'Đối phương dọa chiếu bí bằng thế Trùng pháo. Hãy ngăn trước một nước.',
+  },
+  'i05.p.stop.horse': {
+    en: 'Your opponent threatens mate with the Horse behind Cannon pattern. Stop it one move early.',
+    vi: 'Đối phương dọa chiếu bí bằng thế Mã hậu pháo. Hãy ngăn trước một nước.',
+  },
+  'i05.p.stop.smothered': {
+    en: 'Your opponent threatens mate with the Smothered General pattern. Stop it one move early.',
+    vi: 'Đối phương dọa chiếu bí bằng thế Muộn cung. Hãy ngăn trước một nước.',
+  },
+  'i05.r.block': {
+    en: 'You can now use another piece to answer the check.',
+    vi: 'Giờ bạn có thể dùng quân khác để đỡ nước chiếu.',
+  },
+  'i05.r.check': {
+    en: 'You check first. Your opponent must reply and cannot force mate in the next two moves.',
+    vi: 'Bạn chiếu trước. Đối phương phải đỡ và không thể ép chiếu bí trong hai nước tới.',
+  },
+  'i05.r.exit': {
+    en: 'Your General now has a point to escape to.',
+    vi: 'Giờ Tướng bạn có một điểm để thoát.',
+  },
+  'i05.r.guard': {
+    en: 'You can take the attacking piece when it arrives to give check.',
+    vi: 'Bạn có thể bắt quân tấn công khi nó đến chiếu.',
+  },
+  'i05.r.loses': {
+    en: 'You stop the immediate mate but lose material.',
+    vi: 'Bạn tránh được nước chiếu bí trước mắt nhưng bị thiệt quân.',
+  },
+  'i05.r.mate': {
+    en: 'Your opponent can mate in one move.',
+    vi: 'Đối phương có thể chiếu bí trong một nước.',
+  },
+  'i05.r.mate2': {
+    en: 'Your opponent can force mate in two moves.',
+    vi: 'Đối phương có thể ép chiếu bí trong hai nước.',
+  },
+  'i05.r.stop': {
+    en: 'Your opponent can no longer play the mating move.',
+    vi: 'Đối phương không còn đi được nước chiếu bí đó.',
+  },
+  'i05.title': {
+    en: 'Cannon mates and how to stop them',
+    vi: 'Các thế chiếu bí bằng Pháo và cách hóa giải',
+  },
+  'i05l1-01.text': {
+    en: 'In a Double Cannon, the rear Cannon checks over the front one. It also covers the point in front of the black General. An Advisor blocks one side, and on the other side the two Generals would face each other.',
+    vi: 'Trong thế Trùng pháo, Pháo sau chiếu qua Pháo trước và khống chế cả điểm ngay trước Tướng đen. Một bên có Sĩ chắn, còn sang bên kia thì hai Tướng sẽ đối mặt.',
+  },
+  'i05l1-02.text': {
+    en: 'Count the pieces between the Cannon on the central file and the General. There are none, so it needs one screen. C3=5 supplies it for a Double Cannon mate because both Advisors block the sides. Always check both sides for an escape.',
+    vi: 'Hãy đếm số quân giữa Pháo ở lộ giữa và Tướng. Không có quân nào nên còn thiếu một ngòi. P3-5 đưa Pháo vào làm ngòi, tạo thế Trùng pháo chiếu bí vì hai Sĩ chắn hai bên. Luôn xét xem Tướng có thể thoát sang bên nào không.',
+  },
+  'i05l1-03.x': {
+    en: 'C9=5 gives mate with the rear Cannon checking over the front one. The Cannon covers the file, an Advisor blocks one exit, and a sideways step would face your General.',
+    vi: 'P9-5 chiếu bí bằng Pháo sau, dùng Pháo trước làm ngòi. Pháo khống chế đường dọc, Sĩ chắn một lối và nếu đi ngang thì Tướng sẽ đối mặt với Tướng bạn.',
+  },
+  'i05l1-04.x': {
+    en: 'C2=6 gives mate with the rear Cannon checking over the front one. The Cannon covers the file and a sideways step would face your General.',
+    vi: 'P2-6 chiếu bí bằng Pháo sau, dùng Pháo trước làm ngòi. Pháo khống chế đường dọc và nếu đi ngang thì Tướng sẽ đối mặt với Tướng bạn.',
+  },
+  'i05l1-05.tempt': {
+    en: 'C3+4 gives no check. Your opponent has time for P1+1 because the Cannons are still on different files.',
+    vi: 'P3.4 không chiếu. Hai Pháo vẫn khác lộ nên đối phương có thời gian đi B1.1.',
+  },
+  'i05l1-05.x': {
+    en: 'C3=4 gives mate with the rear Cannon checking over the front one. The Cannon covers the file and a sideways step would face your General.',
+    vi: 'P3-4 chiếu bí bằng Pháo sau, dùng Pháo trước làm ngòi. Pháo khống chế đường dọc và nếu đi ngang thì Tướng sẽ đối mặt với Tướng bạn.',
+  },
+  'i05l1-06.tempt': {
+    en: 'R3+6 checks, but the General escapes with K6+1.',
+    vi: 'X3.6 chiếu nhưng Tướng thoát bằng Tg6.1.',
+  },
+  'i05l1-06.x': {
+    en: 'After R3=4 and the reply K6=5, C9=5 gives mate with the rear Cannon checking over the front one. The Cannon covers the file, the Chariot guards one side and an Advisor blocks the other.',
+    vi: 'Sau X3-4 và nước đáp Tg6-5, P9-5 chiếu bí bằng Pháo sau, dùng Pháo trước làm ngòi. Pháo giữ đường dọc, Xe khóa một bên và Sĩ chắn bên kia.',
+  },
+  'i05l1-07.tempt': {
+    en: 'C9=5 checks, but the General escapes with K5=4.',
+    vi: 'P9-5 chiếu nhưng Tướng thoát bằng Tg5-4.',
+  },
+  'i05l1-07.x': {
+    en: 'After R3+6 and the reply K5+1, C9+5 gives mate with the rear Cannon checking over the front one. The Cannon covers both sides, the Chariot guards the back rank and an Elephant blocks the way forward.',
+    vi: 'Sau X3.6 và nước đáp Tg5.1, P9.5 chiếu bí bằng Pháo sau, dùng Pháo trước làm ngòi. Pháo khóa hai bên, Xe giữ hàng cuối và Tượng chắn đường tiến.',
+  },
+  'i05l1-08.check': {
+    en: 'C2+6 checks, but the General escapes with K4-1.',
+    vi: 'P2.6 chiếu nhưng Tướng thoát bằng Tg4/1.',
+  },
+  'i05l1-08.ok': {
+    en: 'C2=6 gives mate with the rear Cannon checking over the front one. The Cannon covers the file and an Advisor blocks the side exit.',
+    vi: 'P2-6 chiếu bí bằng Pháo sau, dùng Pháo trước làm ngòi. Pháo giữ đường dọc, còn Sĩ chắn lối thoát sang ngang.',
+  },
+  'i05l1-09.tempt': {
+    en: 'C8=6 checks, but the General escapes with K4=5.',
+    vi: 'P8-6 chiếu nhưng Tướng thoát bằng Tg4-5.',
+  },
+  'i05l1-09.x': {
+    en: 'After K6=5 and the reply K4+1, C8=6 gives mate with the rear Cannon checking over the front one. The Cannon covers the file and a sideways step would face your General.',
+    vi: 'Sau Tg6-5 và nước đáp Tg4.1, P8-6 chiếu bí bằng Pháo sau, dùng Pháo trước làm ngòi. Pháo khống chế đường dọc và nếu đi ngang thì Tướng sẽ đối mặt với Tướng bạn.',
+  },
+  'i05l1.title': {
+    en: 'Double Cannon',
+    vi: 'Trùng pháo',
+  },
+  'i05l2-01.text': {
+    en: 'In a Smothered General mate, the General’s own pieces trap it. Here two Advisors and a Chariot fill every exit. The red Cannon checks over one of those Advisors.',
+    vi: 'Trong thế Muộn cung, chính quân nhà vây kín Tướng. Ở đây hai Sĩ và một Xe chặn hết lối thoát. Pháo đỏ dùng một trong hai Sĩ làm ngòi để chiếu bí.',
+  },
+  'i05l2-02.x': {
+    en: 'C2+6 gives mate with the Cannon checking over the enemy Advisor. The General is boxed in by two Advisors and a Horse.',
+    vi: 'P2.6 dùng Sĩ đối phương làm ngòi cho Pháo chiếu bí. Tướng bị hai Sĩ và một Mã của mình vây kín.',
+  },
+  'i05l2-03.x': {
+    en: 'C8+6 gives mate with the Cannon checking over the enemy Advisor. The General is boxed in by two Advisors and a Chariot.',
+    vi: 'P8.6 dùng Sĩ đối phương làm ngòi cho Pháo chiếu bí. Tướng bị hai Sĩ và một Xe của mình vây kín.',
+  },
+  'i05l2-04.tempt': {
+    en: 'R8=6 checks, but A5-4 takes your Chariot and you lose material.',
+    vi: 'X8-6 chiếu nhưng S5/4 bắt Xe khiến bạn thiệt quân.',
+  },
+  'i05l2-04.x': {
+    en: 'C1+5 gives mate with the Cannon checking over the enemy Advisor. The General is boxed in by two Advisors and a Horse.',
+    vi: 'P1.5 dùng Sĩ đối phương làm ngòi cho Pháo chiếu bí. Tướng bị hai Sĩ và một Mã của mình vây kín.',
+  },
+  'i05l2-05.tempt': {
+    en: 'After C8=5, H5+6 moves the Horse away and removes the screen.',
+    vi: 'Sau P8-5, M5.6 đưa Mã đi, rút ngòi Pháo.',
+  },
+  'i05l2-05.x': {
+    en: 'After K4=5 and the reply P3+1, C8+5 gives mate with the Cannon checking over the enemy Advisor. The General is boxed in by two Advisors and a Horse.',
+    vi: 'Sau Tg4-5 và nước đáp B3.1, P8.5 dùng Sĩ đối phương làm ngòi cho Pháo chiếu bí. Tướng bị hai Sĩ và một Mã của mình vây kín.',
+  },
+  'i05l2-06.tempt': {
+    en: 'After C2+3, E5-7 blocks the check with a second piece on the line.',
+    vi: 'Sau P2.3, T5/7 thêm quân thứ hai vào đường chiếu để đỡ.',
+  },
+  'i05l2-06.x': {
+    en: 'After C9=5 and the reply P1=2, C2+3 gives mate with the Cannon checking over the enemy Advisor. The General is boxed in by two Advisors and a Chariot.',
+    vi: 'Sau P9-5 và nước đáp B1-2, P2.3 dùng Sĩ đối phương làm ngòi cho Pháo chiếu bí. Tướng bị hai Sĩ và một Xe của mình vây kín.',
+  },
+  'i05l2-07.tempt': {
+    en: 'C8=5 checks, but E3-5 takes your Cannon.',
+    vi: 'P8-5 chiếu nhưng T3/5 bắt Pháo của bạn.',
+  },
+  'i05l2-07.x': {
+    en: 'C8+2 gives mate with the Cannon checking over the enemy Advisor. The General is boxed in by two Advisors and a Chariot.',
+    vi: 'P8.2 dùng Sĩ đối phương làm ngòi cho Pháo chiếu bí. Tướng bị hai Sĩ và một Xe của mình vây kín.',
+  },
+  'i05l2-08.tempt': {
+    en: 'Play C1+5 too soon and H5-7 blocks the check with a second piece on the line.',
+    vi: 'Nếu đi P1.5 quá sớm, đối phương có thể đỡ bằng M5/7, thêm một quân vào đường chiếu.',
+  },
+  'i05l2-08.x': {
+    en: 'After R7=5 and the reply R4=3, C1+5 gives mate with the Cannon checking over the enemy Advisor. The General is boxed in by two Advisors and a Horse.',
+    vi: 'Sau X7-5 và nước đáp X4-3, P1.5 dùng Sĩ đối phương làm ngòi cho Pháo chiếu bí. Tướng bị hai Sĩ và một Mã của mình vây kín.',
+  },
+  'i05l2.title': {
+    en: 'Smothered General',
+    vi: 'Muộn cung',
+  },
+  'i05l3-01.text': {
+    en: 'In Horse behind Cannon, the Horse stands between the Cannon and the General. Here the Cannon checks over the Horse and covers both points along the file. The Horse guards the side exit.',
+    vi: 'Trong thế Mã hậu pháo, Mã đứng giữa Pháo và Tướng. Ở đây Pháo chiếu qua Mã và khống chế cả hai điểm trên đường dọc. Mã khóa lối thoát sang ngang.',
+  },
+  'i05l3-02.x': {
+    en: 'C2+3 gives mate with the Cannon checking over your Horse. The Cannon and Horse cover every exit except the one blocked by an Elephant.',
+    vi: 'P2.3 dùng Mã của bạn làm ngòi cho Pháo chiếu bí. Pháo và Mã khống chế mọi lối thoát trừ điểm có Tượng chắn.',
+  },
+  'i05l3-03.x': {
+    en: 'C2+2 gives mate with the Cannon checking over your Horse. The Cannon and Horse cover every exit.',
+    vi: 'P2.2 dùng Mã của bạn làm ngòi cho Pháo chiếu bí. Pháo và Mã khống chế mọi lối thoát.',
+  },
+  'i05l3-04.tempt': {
+    en: 'C4+2 gives no check, so the General can escape with K6=5.',
+    vi: 'P4.2 không chiếu nên Tướng có thể thoát bằng Tg6-5.',
+  },
+  'i05l3-04.x': {
+    en: 'H5+4 gives mate with the Cannon checking over your Horse. The Cannon covers the file and a sideways step would face your General.',
+    vi: 'M5.4 dùng Mã của bạn làm ngòi cho Pháo chiếu bí. Pháo khống chế đường dọc và nếu đi ngang thì Tướng sẽ đối mặt với Tướng bạn.',
+  },
+  'i05l3-05.tempt': {
+    en: 'C2=5 checks, but P5+1 takes your Cannon with the Soldier.',
+    vi: 'P2-5 chiếu nhưng B5.1 dùng Tốt bắt Pháo của bạn.',
+  },
+  'i05l3-05.x': {
+    en: 'After H1-3 and the reply K5+1, C2+4 gives mate with the Cannon checking over your Horse. The Cannon and Horse cover every exit.',
+    vi: 'Sau M1/3 và nước đáp Tg5.1, P2.4 dùng Mã của bạn làm ngòi cho Pháo chiếu bí. Pháo và Mã khống chế mọi lối thoát.',
+  },
+  'i05l3-06.tempt': {
+    en: 'C5=6 gives no check. E1-3 takes your Horse before it can become the screen.',
+    vi: 'P5-6 không chiếu. T1/3 bắt Mã của bạn trước khi Mã kịp làm ngòi.',
+  },
+  'i05l3-06.x': {
+    en: 'After H7-6 and the reply K5=4, C5=6 gives mate with the Cannon checking over your Horse. The Cannon and Horse cover every exit.',
+    vi: 'Sau M7/6 và nước đáp Tg5-4, P5-6 dùng Mã của bạn làm ngòi cho Pháo chiếu bí. Pháo và Mã khống chế mọi lối thoát.',
+  },
+  'i05l3-07.tempt': {
+    en: 'H5+3 checks, but the General escapes with K5=6.',
+    vi: 'M5.3 chiếu nhưng Tướng thoát bằng Tg5-6.',
+  },
+  'i05l3-07.x': {
+    en: 'C7=5 gives mate with the Cannon checking over your Horse. The Cannon and Horse cover every exit.',
+    vi: 'P7-5 dùng Mã của bạn làm ngòi cho Pháo chiếu bí. Pháo và Mã khống chế mọi lối thoát.',
+  },
+  'i05l3-08.tempt': {
+    en: 'H8-7 checks, but the General escapes with K4+1.',
+    vi: 'M8/7 chiếu nhưng Tướng thoát bằng Tg4.1.',
+  },
+  'i05l3-08.x': {
+    en: 'After C4=9 and the reply H5+7, C9+2 gives mate with the Cannon checking over your Horse. The Cannon and Horse cover every exit except the one blocked by an Advisor.',
+    vi: 'Sau P4-9 và nước đáp M5.7, P9.2 dùng Mã của bạn làm ngòi cho Pháo chiếu bí. Pháo và Mã khống chế mọi lối thoát trừ điểm có Sĩ chắn.',
+  },
+  'i05l3.title': {
+    en: 'Horse behind Cannon',
+    vi: 'Mã hậu pháo',
+  },
+  'i05l4-01.text': {
+    en: 'You play Black. Red threatens C9+6, bringing the rear Cannon to the back rank behind the other Cannon for a Double Cannon mate. Play C2=1 now to move your Cannon one point sideways and block that file, or step your General to the side.',
+    vi: 'Bạn cầm Đen. Đỏ dọa đi P9.6, đưa Pháo sau lên hàng cuối, đứng sau Pháo kia để chiếu bí bằng Trùng pháo. Hãy đi P2-1 ngay để dịch Pháo sang ngang một điểm chặn đường dọc đó, hoặc đưa Tướng sang bên.',
+  },
+  'i05l4-02.text': {
+    en: 'Red’s Cannon checks over your Advisor. A5-6 moves it back beside your General but makes it a screen for the other Cannon, so C3+8 is mate. Before you reply, ask which piece could become a screen next. Blocking with R4=5 is safe here.',
+    vi: 'Pháo đỏ dùng Sĩ của bạn làm ngòi để chiếu. S5/6 lui Sĩ về cạnh Tướng để đỡ chiếu nhưng lại làm ngòi cho Pháo kia, nên P3.8 chiếu bí. Trước khi đỡ, hãy xem quân nào có thể thành ngòi tiếp theo. Ở đây dùng Xe chặn bằng X4-5 là an toàn.',
+  },
+  'i05l4-03.x': {
+    en: 'Red threatens mate with C8+7. K6=5 moves your General to the central file so it can retreat when the check comes.',
+    vi: 'Đỏ dọa chiếu bí bằng P8.7. Tg6-5 đưa Tướng bạn vào lộ giữa để có thể lui khi bị chiếu.',
+  },
+  'i05l4-04.x': {
+    en: 'Red threatens C7+2 for mate. A5+6 moves your Advisor out of the way so your General can step forward.',
+    vi: 'Đỏ dọa đi P7.2 chiếu bí. S5.6 đưa Sĩ ra khỏi đường đi để Tướng bạn có thể tiến lên.',
+  },
+  'i05l4-05.tempt': {
+    en: 'A6-5 allows immediate mate with C1+3.',
+    vi: 'S6/5 để đối phương chiếu bí ngay bằng P1.3.',
+  },
+  'i05l4-05.x': {
+    en: 'Red threatens mate with C1+3. H6-7 puts your Horse in position to take the Cannon when it arrives.',
+    vi: 'Đỏ dọa chiếu bí bằng P1.3. M6/7 đưa Mã đến vị trí có thể bắt Pháo khi Pháo đến chiếu.',
+  },
+  'i05l4-06.ok': {
+    en: '+R=5 takes the checking Cannon with your front Chariot.',
+    vi: 'Xt-5 dùng Xe trước bắt Pháo đang chiếu.',
+  },
+  'i05l4-06.other': {
+    en: '-R=5 leaves your rear Chariot on the Cannon’s line. C5+4 takes it over the Horse, so you lose material.',
+    vi: 'Xs-5 đặt Xe sau trên đường Pháo. P5.4 dùng Mã làm ngòi bắt Xe khiến bạn thiệt quân.',
+  },
+  'i05l4-06.screen': {
+    en: 'E3+5 blocks the check for now. H5+4 moves the Horse away, leaving your Elephant as the Cannon’s screen for mate.',
+    vi: 'T3.5 chỉ tạm đỡ được nước chiếu. M5.4 đưa Mã đi, để lại Tượng của bạn làm ngòi cho Pháo chiếu bí.',
+  },
+  'i05l4-07.tempt': {
+    en: 'A5-6 prevents immediate mate, but after C8+7 you lose material.',
+    vi: 'S5/6 tránh được nước chiếu bí trước mắt nhưng sau P8.7 bạn bị thiệt quân.',
+  },
+  'i05l4-08.tempt': {
+    en: 'After H2+1, your opponent can force mate starting with C4=7.',
+    vi: 'Sau M2.1, đối phương có thể ép chiếu bí bắt đầu bằng P4-7.',
+  },
+  'i05l4-09.tempt': {
+    en: 'C6=7 moves your Cannon sideways and opens the file. R4-3 takes the Horse behind it, so you lose material.',
+    vi: 'P6-7 dịch Pháo sang ngang, mở đường dọc. X4/3 bắt Mã phía sau khiến bạn thiệt quân.',
+  },
+  'i05l4-10.tempt': {
+    en: 'After -P=5, A4+5 adds a second piece between the Cannon and the General, stopping the check.',
+    vi: 'Sau Bs-5, S4.5 thêm quân thứ hai vào giữa Pháo và Tướng để đỡ chiếu.',
+  },
+  'i05l4-10.x': {
+    en: 'After C1-1 and the reply P8+1, C1=5 gives mate with the rear Cannon checking over the front one. The Soldier guards the point in front and one side, while an Advisor blocks the other side.',
+    vi: 'Sau P1/1 và nước đáp B8.1, P1-5 chiếu bí bằng Pháo sau, dùng Pháo trước làm ngòi. Tốt giữ điểm phía trước và một bên, còn Sĩ chắn bên kia.',
+  },
+  'i05l4.title': {
+    en: 'Defending against Cannon mates',
+    vi: 'Phòng thủ trước các thế chiếu bí bằng Pháo',
+  },
+  // ---------- end i05 ----------
 } satisfies Record<string, Entry>;
 
 export type MessageKey = keyof typeof messages;

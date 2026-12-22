@@ -105,6 +105,10 @@ describe('form assembly (03 §4.1, §4.3)', () => {
     expect(labels('a03', 'PA').needs.find((n) => n.label === 'quiet')?.min).toBe(2);
     expect(labels('b07').needs.map((n) => n.label)).not.toContain('critical');
     expect(labels('b08').needs.map((n) => n.label)).toContain('critical');
+    // 02 i05, i06: at least a third of the check as the defender
+    expect(labels('i05', 'TC').needs.find((n) => n.label === 'defender')?.min).toBe(3);
+    expect(labels('i06', 'TC').needs.find((n) => n.label === 'defender')?.min).toBe(3);
+    expect(labels('i04', 'TC').needs.map((n) => n.label)).not.toContain('defender');
   });
 
   it('avoids exposed items whenever an exposure-free form exists', () => {

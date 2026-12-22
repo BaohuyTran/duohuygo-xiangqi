@@ -4,7 +4,7 @@
 // - Form (§4.1): 8 items (short form 6 for b01, b10, e09, m07; m09 has no check, its mastery is `xm`); every lesson
 //   objective at least once; from b03 on exactly 2 items from earlier units (preferably sharing a strand), the rest
 //   from this unit; from b02 on ≥ 1/3 as Black (i08 Red only, i09 Black only); units with primary PA, OD or DE ≥ 1/4
-//   quiet; from b08 on ≥ 1 `critical` item.
+//   quiet; from b08 on ≥ 1 `critical` item; i05 and i06 (mating patterns and their defence) ≥ 1/3 own DE items (02).
 // - Exposure (§4.3): items seen in a check are avoided; if no unexposed form exists, at most half the form may be
 //   exposed; otherwise the check is unavailable until new items exist (reason `cannot-build`).
 // - Mastery (§4.1): score ≥ 80/100 (exact) AND every critical item correct. Voided answers are removed from the score;
@@ -27,6 +27,8 @@ export const SHORT_CHECK_LENGTH = 6;
 export const SHORT_FORM_UNITS: readonly string[] = ['b01', 'b10', 'e09', 'm07'];
 /** Units whose mastery comes from the level exam instead (03 §2: m09 via `xm`). */
 export const EXAM_MASTERED_UNITS: readonly string[] = ['m09'];
+/** Units whose check has ≥ 1/3 items of its own as the defender (02 i05, i06 "Assessment"). */
+export const DEFENDER_UNITS: readonly string[] = ['i05', 'i06'];
 /** Mastery: score ≥ 80/100 and every critical item correct (03 §4.1). */
 export const MASTERY_SCORE = 80;
 /** Items from earlier units from b03 on (03 §4.1). */
@@ -95,6 +97,7 @@ export function checkConstraints(input: Pick<CheckFormInput, 'unit' | 'objective
   else if (unit === 'i09') caps.push({ label: 'black-only', max: 0, test: isRed });
   else if (isFromUnit(unit, 'b02')) needs.push({ label: 'black', min: Math.ceil(length / 3), test: isBlack });
   if (input.primaryStrand && QUIET_STRANDS.includes(input.primaryStrand)) needs.push({ label: 'quiet', min: Math.ceil(length / 4), test: (i) => i.nature === 'quiet' });
+  if (DEFENDER_UNITS.includes(unit)) needs.push({ label: 'defender', min: Math.ceil(length / 3), test: (i) => own(i) && i.strand === 'DE' });
   if (isFromUnit(unit, 'b08')) needs.push({ label: 'critical', min: 1, test: (i) => i.critical === true });
   return { needs, caps };
 }

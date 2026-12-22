@@ -351,9 +351,9 @@ or without the Black game the exam is not reachable (pilot-xb.test.ts). `xb-r1`'
 
 ## Intermediate (`intermediate`)
 
-Updated through S3.5.d (`i04`). Counts come from `i01-piece-activity.json`, `i02-forks-and-pins.json`, `i03-discovered-attacks.json` and
-`i04-removing-defenders.json` in `src/content/lessons` and the matching `src/content/assessment/i01-check.json`, `i02-check.json`, `i03-check.json`
-and `i04-check.json`.
+Updated through S3.6.a (`i05`). Counts come from `i01-piece-activity.json`, `i02-forks-and-pins.json`, `i03-discovered-attacks.json`,
+`i04-removing-defenders.json` and `i05-cannon-mates.json` in `src/content/lessons` and the matching check pools `i01-check.json` to `i05-check.json` in
+`src/content/assessment`.
 
 ### Practice items per unit
 
@@ -363,6 +363,7 @@ and `i04-check.json`.
 | i02 | reviewed (S3.5.b) | 3 | 4 | 21 | 2 | 5 | 0 | 0 | 10 | 4 | 0 | 0 | 11 (52 %) | 0 (0 %) | 7 | 9 | 4 | 1 (`i02l3-07`) | TC 15, DE 6 |
 | i03 | reviewed (S3.5.c) | 3 | 6 | 22 | 1 | 4 | 0 | 0 | 11 | 6 | 0 | 0 | 11 (50 %) | 0 (0 %) | 7 | 9 | 5 | 1 (`i03l3-08`) | TC 12, DE 10 |
 | i04 | reviewed (S3.5.d) | 4 | 7 | 24 | 1 | 3 | 0 | 0 | 16 | 4 | 0 | 0 | 11 (46 %) | 5 (21 %) | 8 | 8 | 7 | 1 (`i04l4-07`) | TC 24 |
+| i05 | reviewed (S3.6.a) | 4 | 6 | 29 | 0 | 2 | 14 | 0 | 10 | 3 | 0 | 0 | 13 (45 %) | 2 (7 %) | 8 | 12 | 7 | 2 (`i05l4-09` Black, `i05l4-10` Red) | TC 22, DE 7 |
 
 ### Per lesson
 
@@ -564,6 +565,47 @@ The TR item is replayed from the start of its self-play game.
 | i04-c14 | Black | `12043:mate:black` | 20 | 2 | a Chariot check |
 | i04-c15 | Black | `17503:mate:black` | 29 | 1 | a Chariot check |
 
+### Per lesson (i05)
+
+| Lesson | Learn | Practice | Types | Ladder (non-learn, in order) | Black | Quiet | Reuse (05 §4) |
+| --- | ---: | ---: | --- | --- | ---: | ---: | --- |
+| i05l1 | 2 | 7 | move 3, combination 3, choice 1 | G2 G2 G1 G1 G1 G0 G0 | 2 | 0 | `u7l1#0` (card), `u7l1#1`–`#5` |
+| i05l2 | 1 | 7 | move 4, combination 3 | G2 G2 G1 G1 G1 G0 G0 | 2 | 0 | `u7l2#0` (card), `u7l2#1`–`#5` |
+| i05l3 | 1 | 7 | move 4, combination 3 | G2 G2 G1 G1 G1 G0 G0 | 2 | 0 | `u7l3#0` (card), `u7l3#1`–`#5` |
+| i05l4 | 2 | 8 | move 3 (`defend`), choice 1, decision 3, combination 1 | G2 G2 G1 G1 G1 G0 TR TR | 7 | 2 | — (new) |
+
+i05 follows 02 i05 (Double Cannon / Trùng pháo, Smothered General / Muộn cung, Horse behind Cannon / Mã hậu pháo, and their defence;
+strands TC and DE, both colours). It has no practical task and no unit pool. Transfer is the pair of unannounced TR items in fuller
+positions: `i05l4-09` (Black, 16 pieces, defend) and `i05l4-10` (Red, 21 pieces, attack).
+**Deviations from 02 i05.** (1) `move` and `combination` items have no highlight field (as in i03 / i04): the pattern pieces are drawn on the
+cards and the G2 items name the pattern in the prompt and the hint. (2) Lessons have 7–8 practice items instead of 5–6, because 05 §4
+makes all five practice items of each `u7` lesson core and G0 items in the other colour are added. (3) The BLK tag of 05 §4 is met by new
+Black pattern items (two per attack lesson), not by colour twins of the Red ones, so nobody meets a position twice. (4) `i05.m3` is added to
+the two misconceptions of 02: the "when it fails" items need a name for the check that leaves an escape. (5) "≥ 1/3 as defender"
+is a rule of the form builder: `DEFENDER_UNITS` (i05, i06) in `src/assessment/checks.ts` asks for at least a third of a form's own items in
+strand DE (03 §4.1).
+
+**Reuse (05 §4, T2).** All 18 rows of `u7l1`–`u7l3` keep their positions and stored lines. FB: each has its own explanation, and the G1 items
+the four feedback parts. LEAK: only G2 / G1 prompts name the pattern; G0 and TR prompts are neutral. No legacy text key remains (tested).
+
+**Sources.** Generated positions are pure functions of a seed (`src/content/i05-patterns.ts`, generator `i05-patterns`, seed
+`"<n>:<profile>[:def|:after=<move>][:black]"`; profiles `dc` / `sm` / `hc` build one pattern, `mix` any of them, `…full` adds pieces; `def`
+gives the move to the defender, `after=` plays the attacker's check first, `black` swaps the colours). `patternOf` names the pattern of a
+mated position from the board: which piece is the screen, and whether the General's own pieces close its exits. `scripts/generate-i05.ts`
+searches seeds, `scripts/i05-table.ts` computes complete tables and `scripts/build-i05.ts` writes both content files.
+
+**Rules checked by `pilot-i05.test.ts`.** Every attacking item ends in the pattern its lesson teaches after every defence, with the least number of
+moves; a tempting move is rejected and its text is true. "When it fails" choices: exactly one option mates; one option
+checks and leaves an escape (`i05.m3`), one names a Cannon with no screen (`i05.m1`). The notation in every text is computed from the
+position. Structure, sources, reuse, tags, near duplicates and two unexposed check forms are pinned as in i04.
+
+**Rules checked by `pilot-i05-defence.test.ts`.** The opponent, given the move, mates with one of the three patterns. `defend` items accept
+exactly the moves that remove the mate. Decision tables are complete, with guard `{h: 3}`: accepted = the opponent has no forced mate
+within 2, the guard passes, ≥ 0 at 4 and 6 plies and no reply wins ≥ 2 within 4 plies; `error` = a forced mate within 2, a failed guard or
+a loss of ≥ 1 at 6 plies; the rest is `dubious`. Reasons name the method (check first, step away, open an exit, guard the mating
+point, stop the move, make a later block possible). In-check choices: one answer is safe, the `i05.m2` option blocks and is mated because the blocker
+becomes a screen, and the third loses material (`b08.m1`).
+
 ### Misconceptions
 
 | Id | Misconception | Learn card | Tagged wrong answers |
@@ -578,6 +620,9 @@ The TR item is replayed from the start of its self-play game.
 | i03.m3 | The battery is harmless until the front piece moves | i03l3-01 | missed Chariot batteries in i03l3-02, i03l3-05 to i03l3-08, i03-c11 and i03-c16 |
 | i04.m1 | A sacrifice with check must be good | i04l4-01 | the losing check rows of the decisions i04l4-03, -04, -06, -07, i04-c13 to -c15; the check options of the choices i04l1-07, i04l3-05, i04l4-02, i04-c04, i04-c12, i04-c16 |
 | i04.m2 | The defender is the nearest piece | i04l1-02 | the select-squares item i04l1-04 (the nearest piece of the defending side does not defend) |
+| i05.m1 | A Cannon checks with no screen | i05l1-02 | the options of the choices i05l1-08, i05-c03 and i05-c06 where a Cannon stands on the General's open line |
+| i05.m2 | Any block stops a Cannon check | i05l4-02 | the options of i05l4-06 and i05-c15 where the blocking piece becomes a screen for mate |
+| i05.m3 | A check from the pattern is already mate | i05l1-02 | the options of i05l1-08, i05-c03 and i05-c06 that check but leave an escape |
 
 ### Check pool
 
@@ -587,6 +632,11 @@ The TR item is replayed from the start of its self-play game.
 | i02-check | `reviewed` (16 new) | 16 | 6 own + 2 interleaved items of earlier units (two attempts, a third waits for new items) | i02l1 5 · i02l2 5 · i02l3 6 | 4 | 6 | 0 | 4 | 2 | 0 | 9 | 0 | 6 |
 | i03-check | `reviewed` (16 new) | 16 | 6 own + 2 earlier items per form, two attempts | i03l1 5 · i03l2 5 · i03l3 6 | 2 | 6 | 0 | 4 | 4 | 0 | 9 | 0 | 6 |
 | i04-check | `reviewed` (16 new) | 16 | 6 own + 2 earlier items per form, two attempts | i04l1 4 · i04l2 4 · i04l3 4 · i04l4 4 | 0 | 3 | 0 | 10 | 3 | 0 | 8 | 4 | 4 |
+| i05-check | `reviewed` (16 new) | 16 | 6 own + 2 earlier items per form, two attempts; at least 2 own defending items per form | i05l1 3 · i05l2 3 · i05l3 3 · i05l4 7 | 0 | 3 | 0 | 5 | 6 | 2 | 9 | 2 | 7 |
+
+`i05-check`: three attacking items for each pattern (mate in one or two, two "which move is checkmate?" choices) and seven defending items for i05l4,
+all critical: six decisions one move before the mate and one choice in check. Neutral G0 prompts, no hints or highlights, 9 Black items (two of
+the defending items are Red). Every form holds at least two own defending items.
 
 `i04-check`: i04l1 three remove-the-defender combinations (two material, one mate) and a choice; i04l2 two deflections (material), a decoy
 mate and a deflection mate; i04l3 three overload combinations and a choice; i04l4 three decisions and a choice where no sacrifice works, all
@@ -623,3 +673,5 @@ that differ at the third move. §5.7 at 20 seeds (`npx tsx scripts/verify-practi
 second plan passes 20/20): all checks passed.
 
 `i03` has no practical task. Its transfer item is the full-board defence `i03l3-08`.
+
+`i04` and `i05` have no practical task either; their transfer items are `i04l4-07`, `i05l4-09` and `i05l4-10`.
