@@ -8234,6 +8234,14 @@ export const messages = {
     en: 'R4+4 takes the Advisor with check and forces the Red General to take the Chariot with K5=6. R3=5 moves the other Chariot out of the Horse’s way. The Horse now gives check and the Chariot covers both escape points. Checkmate!',
     vi: 'X4.4 ăn Sĩ chiếu Tướng, buộc Tướng Đỏ ăn Xe bằng Tg5-6. X3-5 bình Xe kia sang để mở chân Mã. Mã chiếu Tướng, còn Xe khống chế cả hai đường thoát. Chiếu bí!',
   },
+  'i04-c07.error': {
+    en: 'What stops the Horse from reaching the point it needs for mate? The Advisor in the centre of the palace blocks its leg. How can you make the Advisor move?',
+    vi: 'Vì sao Mã chưa thể đến điểm cần thiết cho đòn chiếu bí? Sĩ ở tâm cung đang cản chân Mã. Làm sao buộc Sĩ rời đi?',
+  },
+  'i04-c07.key': {
+    en: 'The Advisor must take the Chariot you sacrifice, freeing the Horse’s leg. The Horse can now move aside to uncover a check from the Chariot on the back rank.',
+    vi: 'Sĩ buộc phải ăn Xe bạn thí nên không còn cản chân Mã. Giờ Mã có thể nhảy ra, mở đường cho Xe ở hàng cuối chiếu Tướng.',
+  },
   'i04-c07.tempt': {
     en: 'If you play C1=6 first, R3=4 answers it and you win nothing.',
     vi: 'Nếu bạn đi P1-6 trước, đối phương đáp X3-4 và bạn không thắng được gì.',
@@ -8319,7 +8327,7 @@ export const messages = {
     vi: 'Xe của bạn đang tấn công Pháo Đỏ. Hãy chạm vào quân Đỏ đang bảo vệ Pháo đó.',
   },
   'i04l1-04.x': {
-    en: 'If your Chariot takes the Cannon, the Red Horse can take back. The Soldier is closer, but it cannot move diagonally.',
+    en: 'If your Chariot takes the Cannon, the Red Horse can take back because its leg is clear. The Soldier is closer, but it cannot move diagonally.',
     vi: 'Nếu Xe của bạn ăn Pháo, Mã Đỏ có thể ăn lại vì không bị cản chân. Tốt ở gần hơn nhưng không đi chéo được.',
   },
   'i04l1-05.tempt': {

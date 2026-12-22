@@ -332,8 +332,8 @@
       "explanation": "i04-c07.x",
       "feedback": {
         "purpose": "i04.fb.deflect.mate.purpose",
-        "keyReply": "i04.fb.deflect.mate.key",
-        "commonError": "i04.fb.deflect.mate.error",
+        "keyReply": "i04-c07.key",
+        "commonError": "i04-c07.error",
         "temptingAlternative": {
           "move": "i5-d5",
           "text": "i04-c07.tempt"
