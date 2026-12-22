@@ -25,7 +25,13 @@ Procedure: [DRIVER.md](./DRIVER.md) · Work items: [BACKLOG.md](./BACKLOG.md) ·
 
 ## Completed work and evidence
 
-@@I05@@
+- 2026-12-22 — **S3.6.a** `i05` (Cannon mating patterns and their defence): `reviewed`, records `reviews/i05.json` (51). Four lessons (6 learn
+  cards, 29 practice items: Double Cannon, Smothered General, Horse behind Cannon with all 18 rows of `u7l1`–`u7l3`, and defending one move
+  early) and the check pool `i05-check` (16 items, seven critical defending items; every form holds at least 3 own `DE` items, `DEFENDER_UNITS`).
+  Positions from seeds of `src/content/i05-patterns.ts`. Proofs: `pilot-i05.test.ts`, `pilot-i05-defence.test.ts`. Reviews: wording (Codex,
+  independent of the copywriter) attempts 1 and 2 CHANGES_REQUESTED (one Horse text, two coverage sentences), attempt 3 APPROVE;
+  content-reviewer attempt 1 CHANGES_REQUESTED (`i05l4-09` rejected a sound move, `i05l3-04` is not the classic pattern), attempt 2 APPROVE;
+  code reviewer attempt 1 CHANGES_REQUESTED (docs gave the wrong number of defending items), attempt 2 APPROVE.
 
 - 2026-12-22 — **S3.5.d** `i04` (removing defenders, deflection, decoys and overload): `reviewed`, records `reviews/i04.json` (49). Four lessons
   (7 learn cards, 24 practice items: remove the defender, deflection and decoy with the reuse of `u10l1#0`–`#2` and `u11l2#0`–`#1`, overload,
