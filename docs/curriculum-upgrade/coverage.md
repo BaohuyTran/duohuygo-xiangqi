@@ -363,7 +363,7 @@ Updated through S3.6.a (`i05`). Counts come from `i01-piece-activity.json`, `i02
 | i02 | reviewed (S3.5.b) | 3 | 4 | 21 | 2 | 5 | 0 | 0 | 10 | 4 | 0 | 0 | 11 (52 %) | 0 (0 %) | 7 | 9 | 4 | 1 (`i02l3-07`) | TC 15, DE 6 |
 | i03 | reviewed (S3.5.c) | 3 | 6 | 22 | 1 | 4 | 0 | 0 | 11 | 6 | 0 | 0 | 11 (50 %) | 0 (0 %) | 7 | 9 | 5 | 1 (`i03l3-08`) | TC 12, DE 10 |
 | i04 | reviewed (S3.5.d) | 4 | 7 | 24 | 1 | 3 | 0 | 0 | 16 | 4 | 0 | 0 | 11 (46 %) | 5 (21 %) | 8 | 8 | 7 | 1 (`i04l4-07`) | TC 24 |
-| i05 | reviewed (S3.6.a) | 4 | 6 | 29 | 0 | 2 | 14 | 0 | 10 | 3 | 0 | 0 | 13 (45 %) | 2 (7 %) | 8 | 12 | 7 | 2 (`i05l4-09` Black, `i05l4-10` Red) | TC 22, DE 7 |
+| i05 | reviewed (S3.6.a) | 4 | 6 | 29 | 0 | 2 | 14 | 0 | 10 | 3 | 0 | 0 | 13 (45 %) | 2 (7 %) | 8 | 12 | 8 | 1 (`i05l4-09`) | TC 22, DE 7 |
 
 ### Per lesson
 
@@ -572,18 +572,19 @@ The TR item is replayed from the start of its self-play game.
 | i05l1 | 2 | 7 | move 3, combination 3, choice 1 | G2 G2 G1 G1 G1 G0 G0 | 2 | 0 | `u7l1#0` (card), `u7l1#1`–`#5` |
 | i05l2 | 1 | 7 | move 4, combination 3 | G2 G2 G1 G1 G1 G0 G0 | 2 | 0 | `u7l2#0` (card), `u7l2#1`–`#5` |
 | i05l3 | 1 | 7 | move 4, combination 3 | G2 G2 G1 G1 G1 G0 G0 | 2 | 0 | `u7l3#0` (card), `u7l3#1`–`#5` |
-| i05l4 | 2 | 8 | move 3 (`defend`), choice 1, decision 3, combination 1 | G2 G2 G1 G1 G1 G0 TR TR | 7 | 2 | — (new) |
+| i05l4 | 2 | 8 | move 3 (`defend`), choice 1, decision 3, combination 1 | G2 G2 G1 G1 G1 G0 TR G0 | 7 | 2 | — (new) |
 
 i05 follows 02 i05 (Double Cannon / Trùng pháo, Smothered General / Muộn cung, Horse behind Cannon / Mã hậu pháo, and their defence;
-strands TC and DE, both colours). It has no practical task and no unit pool. Transfer is the pair of unannounced TR items in fuller
-positions: `i05l4-09` (Black, 16 pieces, defend) and `i05l4-10` (Red, 21 pieces, attack).
+strands TC and DE, both colours). It has no practical task and no unit pool. Transfer is two unannounced items in fuller
+positions: `i05l4-09` (TR, Black, 16 pieces, defend) and `i05l4-10` (Red, 21 pieces, attack; tagged G0, since the ladder allows one TR item per lesson).
 **Deviations from 02 i05.** (1) `move` and `combination` items have no highlight field (as in i03 / i04): the pattern pieces are drawn on the
 cards and the G2 items name the pattern in the prompt; the G1 combinations have a text hint. (2) Lessons have 7–8 practice items instead of 5–6, because 05 §4
 makes all five practice items of each `u7` lesson core and G0 items in the other colour are added. (3) The BLK tag of 05 §4 is met by new
 Black pattern items (two per attack lesson), not by colour twins of the Red ones, so nobody meets a position twice. (4) `i05.m3` is added to
 the two misconceptions of 02: the "when it fails" items need a name for the check that leaves an escape. (5) "≥ 1/3 as defender"
 is a rule of the form builder: `DEFENDER_UNITS` (i05, i06) in `src/assessment/checks.ts` asks for own items worth at least a third of the whole form (3 of 8) in
-strand DE (03 §4.1).
+strand DE (03 §4.1). (6) `i05l3-04` (`u7l3#3`, kept by T2) is not the classic Horse behind Cannon: the Horse is only the screen, two points
+away from the General, and the facing Generals close the side exit. Its prompt and explanation say so instead of naming the pattern.
 
 **Reuse (05 §4, T2).** All 18 rows of `u7l1`–`u7l3` keep their positions and stored lines. FB: each has its own explanation, and the G1 items
 the four feedback parts. LEAK: only G2 / G1 prompts name the pattern; G0 and TR prompts are neutral. No legacy text key remains (tested).
@@ -601,8 +602,8 @@ position. Structure, sources, reuse, tags, near duplicates and two unexposed che
 
 **Rules checked by `pilot-i05-defence.test.ts`.** The opponent, given the move, mates with one of the three patterns. `defend` items accept
 exactly the moves that remove the mate. Decision tables are complete, with guard `{h: 3}`: accepted = the opponent has no forced mate
-within 2, the guard passes, ≥ 0 at 4 and 6 plies and no reply wins ≥ 2 within 4 plies; `error` = a forced mate within 2, a failed guard or
-a loss of ≥ 1 at 6 plies; the rest is `dubious`. Reasons name the method (check first, step away, open an exit, guard the mating
+within 2, the guard passes, ≥ 0 at 4 and 6 plies and no reply wins ≥ 2 within 4 plies; `error` = a forced mate within 2 or
+a loss of ≥ 1 at 6 plies; the rest is `dubious`. A position where a move fails the guard but loses nothing at 6 plies (a poisoned capture) is not used. Reasons name the method (check first, step away, open an exit, guard the mating
 point, stop the move, make a later block possible). In-check choices: one answer is safe, the `i05.m2` option blocks and is mated because the blocker
 becomes a screen, and the third loses material (`b08.m1`).
 
@@ -674,4 +675,4 @@ second plan passes 20/20): all checks passed.
 
 `i03` has no practical task. Its transfer item is the full-board defence `i03l3-08`.
 
-`i04` and `i05` have no practical task either; their transfer items are `i04l4-07`, `i05l4-09` and `i05l4-10`.
+`i04` and `i05` have no practical task either; their transfer items are `i04l4-07` and `i05l4-09`.

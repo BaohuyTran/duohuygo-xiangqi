@@ -8665,8 +8665,8 @@ export const messages = {
     vi: 'Hãy hình dung nước chiếu tiếp theo của đối phương và tìm cách đỡ kịp thời.',
   },
   'i05.n.answer.black': {
-    en: 'Black to move. You are in check. Choose the best reply.',
-    vi: 'Đen đi. Bạn đang bị chiếu. Hãy chọn cách đỡ tốt nhất.',
+    en: 'Black to move. You are in check. Choose a safe reply.',
+    vi: 'Đen đi. Bạn đang bị chiếu. Hãy chọn một cách đỡ an toàn.',
   },
   'i05.n.def.black': {
     en: 'Black to move. Find a safe move that keeps your material.',
@@ -8707,6 +8707,10 @@ export const messages = {
   'i05.p.double.mate2': {
     en: 'Use the Double Cannon pattern to mate in two moves.',
     vi: 'Dùng thế Trùng pháo để chiếu bí trong hai nước.',
+  },
+  'i05.p.horse.screen': {
+    en: 'Use your Horse as the Cannon’s screen to mate in one move.',
+    vi: 'Dùng Mã làm ngòi cho Pháo chiếu bí trong một nước.',
   },
   'i05.p.horse.mate1': {
     en: 'Use the Horse behind Cannon pattern to mate in one move.',
@@ -8909,8 +8913,8 @@ export const messages = {
     vi: 'P4.2 không chiếu nên Tướng có thể thoát bằng Tg6-5.',
   },
   'i05l3-04.x': {
-    en: 'H5+4 gives mate with the Cannon checking over your Horse. The Cannon covers the file and a sideways step would face your General.',
-    vi: 'M5.4 dùng Mã của bạn làm ngòi cho Pháo chiếu bí. Pháo khống chế đường dọc và nếu đi ngang thì Tướng sẽ đối mặt với Tướng bạn.',
+    en: 'H5+4 moves your Horse between the Cannon and the enemy General for mate. Here the Horse only serves as a screen and guards no exit. The Cannon covers the points in front of and behind the General on the file, and a sideways step would leave the two Generals facing each other.',
+    vi: 'M5.4 đưa Mã vào giữa Pháo và Tướng đối phương để chiếu bí. Ở đây Mã chỉ làm ngòi, không khóa lối thoát nào. Pháo khống chế hai điểm trước và sau Tướng trên đường dọc, còn nếu Tướng đi ngang thì hai Tướng sẽ đối mặt.',
   },
   'i05l3-05.tempt': {
     en: 'C2=5 checks, but P5+1 takes your Cannon with the Soldier.',
@@ -8993,8 +8997,8 @@ export const messages = {
     vi: 'Sau M2.1, đối phương có thể ép chiếu bí bắt đầu bằng P4-7.',
   },
   'i05l4-09.tempt': {
-    en: 'C6=7 moves your Cannon sideways and opens the file. R4-3 takes the Horse behind it, so you lose material.',
-    vi: 'P6-7 dịch Pháo sang ngang, mở đường dọc. X4/3 bắt Mã phía sau khiến bạn thiệt quân.',
+    en: 'C1=6 gives check, but Red’s Soldier takes your Cannon with P4+1. You lose material.',
+    vi: 'P1-6 chiếu nhưng Tốt đỏ bắt Pháo của bạn bằng B4.1. Bạn bị thiệt quân.',
   },
   'i05l4-10.tempt': {
     en: 'After -P=5, A4+5 adds a second piece between the Cannon and the General, stopping the check.',

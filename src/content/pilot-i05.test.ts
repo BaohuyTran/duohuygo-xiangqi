@@ -33,7 +33,7 @@ describe('unit i05 (S3.6.a)', () => {
       ['G2', 'G2', 'G1', 'G1', 'G1', 'G0', 'G0'],
       ['G2', 'G2', 'G1', 'G1', 'G1', 'G0', 'G0'],
       ['G2', 'G2', 'G1', 'G1', 'G1', 'G0', 'G0'],
-      ['G2', 'G2', 'G1', 'G1', 'G1', 'G0', 'TR', 'TR'],
+      ['G2', 'G2', 'G1', 'G1', 'G1', 'G0', 'TR', 'G0'],
     ]);
     expect(practice.every((e) => e.critical === false)).toBe(true);
     for (const e of own) if (e.type !== 'learn') expect(e.strand, e.id).toBe(lessonOf(e) === 'i05l4' && e.id !== 'i05l4-10' ? 'DE' : 'TC');
@@ -160,7 +160,9 @@ for (const e of own)
         wins = matesIn1(p).map((m) => m.move);
         expect(wins).toEqual([k]);
         expect(patternOf(z)).toBe(pattern);
-        if (generated && pattern === 'horse') expect(classicHorse(z)).toBe(true);
+        // The classic Horse also takes exits; in u7l3#3 it is only the screen, and the prompt says so (content review).
+        if (pattern === 'horse') expect(classicHorse(z)).toBe(id !== 'i05l3-04');
+        if (e.assist !== 'G0') expect(e.prompt).toBe(id === 'i05l3-04' ? 'i05.p.horse.screen' : `i05.p.${pattern}.mate1`);
         notation(p, mv(p, k), e.explanation!);
       } else {
         expect(e.moves).toBe(2);
@@ -178,7 +180,7 @@ for (const e of own)
         const b = after(a, step(e, 1)),
           z = after(b, step(e, 2));
         expect(patternOf(z)).toBe(pattern);
-        if (generated && pattern === 'horse') expect(classicHorse(z)).toBe(true);
+        if (pattern === 'horse') expect(classicHorse(z)).toBe(true);
         notation(p, mv(p, step(e, 0)), e.explanation!);
         notation(b, mv(b, step(e, 2)), e.explanation!);
         if (e.hints) expect(e.hints).toEqual([`i05.h.${pattern}`]);

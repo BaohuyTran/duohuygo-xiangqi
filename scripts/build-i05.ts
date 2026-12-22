@@ -7,7 +7,7 @@ import { forcedWinMoves, isGeneralAttacked, legalMoves, makeMove, opposite, sear
 import { positionOf } from '../src/lessons/answers';
 import { formatMove } from '../src/notation/format';
 import { gain, gives, key, mv, flip } from '../src/content/i04-patterns';
-import { blockBecomesScreen, cannonChecks, generalOf, matesIn1, methodOf, openLineNoCheck, palaceSteps, patternOf, sample, type Pattern } from '../src/content/i05-patterns';
+import { blockBecomesScreen, cannonChecks, classicHorse, generalOf, matesIn1, methodOf, openLineNoCheck, palaceSteps, patternOf, sample, type Pattern } from '../src/content/i05-patterns';
 import { rowsOf } from './i05-table';
 
 /* eslint-disable @typescript-eslint/no-explicit-any */
@@ -89,7 +89,7 @@ function attackItem(id: string, ref: string, pattern: Pattern, assist: string, t
     const z = makeMove(p, mv(p, k));
     if (patternOf(z) !== pattern) throw new Error(`${id}: ${patternOf(z)}`);
     Object.assign(f, { mateInOne: say(p, k), otherMates: ones.length - 1, final: mateFacts(z) });
-    item = { type: 'move', ...meta, ...place, prompt: neutral(assist) ? `i05.n.mate1.${p.turn}` : `i05.p.${P[pattern]}.mate1`, goal: { kind: 'checkmate' }, solution: sol(k), explanation: `${id}.x` };
+    item = { type: 'move', ...meta, ...place, prompt: neutral(assist) ? `i05.n.mate1.${p.turn}` : pattern === 'horse' && !classicHorse(z) ? 'i05.p.horse.screen' : `i05.p.${P[pattern]}.mate1`, goal: { kind: 'checkmate' }, solution: sol(k), explanation: `${id}.x` };
   } else {
     let line: string[];
     if (legacy) line = old.solution.map((m: any) => `${m.from}-${m.to}`);
@@ -152,6 +152,7 @@ function decisionItem(id: string, seed: string, assist: string, tempt: string, c
   const p = pos(seed);
   const rows = rowsOf(p);
   const ok = rows.filter((r) => r.cls === 'target');
+  if (rows.some((r) => r.unclear)) throw new Error(`unclear: ${rows.filter((r) => r.unclear).map((r) => r.move)}`);
   const table = rows.map((r) => {
     const tag = r.mate === 1 && r.screen;
     const reason = r.cls === 'target' ? `i05.r.${r.method}` : r.cls === 'dubious' ? 'i05.r.trade' : tag ? 'i05.r.screen' : r.mate === 1 ? 'i05.r.mate' : r.mate === 2 ? 'i05.r.mate2' : 'i05.r.loses';
@@ -236,8 +237,8 @@ const lessons = [
     screenChoice('i05l4-06', '242231:dc:after=c4-e5', 'g3-e3', 'c9-e7', 'g7-e7', 'G1'),
     decision('i05l4-07', '259:dc:def', 'G1', 'e8-f9'),
     decision('i05l4-08', '981:sm:def', 'G0', 'b6-a4'),
-    decision('i05l4-09', '60170:smfull:def', 'TR', 'f3-g3'),
-    attack('i05l4-10', '7753:dcfull', 'double', 'TR', 'f7-e7'),
+    decision('i05l4-09', '400961:smfull:def', 'TR', 'a6-f6'),
+    attack('i05l4-10', '7753:dcfull', 'double', 'G0', 'f7-e7'),
   ] },
 ];
 const checks: any[] = [

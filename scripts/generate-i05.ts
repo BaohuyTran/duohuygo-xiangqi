@@ -32,6 +32,7 @@ function defence(seed: string, p: Position) {
   if (hasForcedWin(p, 1) || hasForcedWin(p, 2) || ms.some((m) => gain(p, m, 2) >= 2)) return;
   const rows = rowsOf(p);
   const ok = rows.filter((r) => r.cls === 'target');
+  if (rows.some((r) => r.unclear)) return;
   if (!ok.length || ok.length * 3 > rows.length || rows.some((r) => r.cls === 'dubious' && r.g6 >= 0)) return;
   out({ seed, fen: toFen(p), pieces: p.board.filter(Boolean).length, legal: ms.length, threats, ok: ok.map((r) => `${r.move}:${r.method}`), dubious: rows.filter((r) => r.cls === 'dubious').map((r) => r.move), stopsMate: free.map(key), screens: rows.filter((r) => r.screen).map((r) => r.move) });
 }

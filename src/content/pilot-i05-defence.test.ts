@@ -19,7 +19,8 @@ const THREAT: Record<string, string> = {
 };
 
 /**
- * Table rule (as the i04 decisions, guard {h: 3}): error = the opponent mates within 2, the guard fails, or ≥ 1 is lost at 6 plies;
+ * Table rule (as the i04 decisions, guard {h: 3}): error = the opponent mates within 2, or ≥ 1 is lost at 6 plies. A move that fails
+ * the guard must also lose at 6 plies, else "you lose material" would be false (content review: a poisoned capture, attempt 1);
  * target = ≥ 0 at 4 and 6 plies and no reply wins ≥ 2 within 4 plies; anything else is dubious.
  */
 function classOf(id: string, p: Position, k: string): { cls: 'target' | 'error' | 'dubious'; mate: number } {
@@ -28,9 +29,9 @@ function classOf(id: string, p: Position, k: string): { cls: 'target' | 'error' 
   if (mate) return { cls: 'error', mate };
   const g4 = gain4(p, k),
     guard = guardOk(id, p, k);
-  if (!guard && g4 <= -2) return { cls: 'error', mate };
   const g6 = gainAt(p, k, 6);
-  if (!guard || g6 <= -1) return { cls: 'error', mate };
+  if (!guard) expect(g6, `${id} ${k}: fails the guard but keeps the material`).toBeLessThanOrEqual(-1);
+  if (g6 <= -1) return { cls: 'error', mate };
   const quiet = !legalMoves(q).some((r) => moveScore(q, r, 4) - materialBalance(q.board, q.turn) >= 2);
   return { cls: g4 >= 0 && g6 >= 0 && quiet ? 'target' : 'dubious', mate };
 }
