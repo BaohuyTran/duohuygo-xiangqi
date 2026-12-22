@@ -8227,20 +8227,20 @@ export const messages = {
     vi: 'P1-5 dùng Mã đen làm ngòi chiếu Tướng. Khi Mã đó rời đi, X6.4 ăn Mã mà nó vừa bảo vệ.',
   },
   'i04-c06.tempt': {
-    en: 'If you play R4=5 first, A6-5 answers it and you lose material.',
-    vi: 'Nếu bạn đi X4-5 trước, đối phương đáp S6/5 và bạn mất quân.',
+    en: 'If you play R3=5 first, the Advisor takes your Chariot with A6+5 and you lose material.',
+    vi: 'Nếu bạn đi X3-5 trước, Sĩ ăn Xe bằng S6.5 và bạn mất quân.',
   },
   'i04-c06.x': {
-    en: 'P7=6 draws the red General away from the centre to take the Soldier. R4+1 gives mate along the back rank.',
-    vi: 'B7-6 dụ Tướng đỏ rời cột giữa để ăn Tốt. X4.1 chiếu bí theo hàng ngang ở hàng cuối.',
+    en: 'R4+4 takes the Advisor with check and forces the Red General to take the Chariot with K5=6. R3=5 moves the other Chariot out of the Horse’s way. The Horse now gives check and the Chariot covers both escape points. Checkmate!',
+    vi: 'X4.4 ăn Sĩ chiếu Tướng, buộc Tướng Đỏ ăn Xe bằng Tg5-6. X3-5 bình Xe kia sang để mở chân Mã. Mã chiếu Tướng, còn Xe khống chế cả hai đường thoát. Chiếu bí!',
   },
   'i04-c07.tempt': {
     en: 'If you play C1=6 first, R3=4 answers it and you win nothing.',
     vi: 'Nếu bạn đi P1-6 trước, đối phương đáp X3-4 và bạn không thắng được gì.',
   },
   'i04-c07.x': {
-    en: '-R=6 draws the Advisor away from the centre of the palace. The Horse can now land safely on the opposite corner with H5-4 for mate.',
-    vi: 'Xs-6 kéo Sĩ khỏi tâm cung. Mã giờ có thể nhảy vào góc bên kia bằng M5/4 để chiếu bí.',
+    en: 'The Advisor in the centre of the palace blocks your Horse’s leg. The sacrifice -R=6 forces the Advisor to take with A5+4, freeing the Horse. H5-4 uncovers a check from the Chariot on the back rank. The Horse covers the General’s escape point, so it is mate.',
+    vi: 'Sĩ ở tâm cung đang cản chân Mã của bạn. Nước thí Xe Xs-6 buộc Sĩ ăn Xe bằng S5.4, mở chân Mã. M5/4 mở đường cho Xe ở hàng cuối chiếu Tướng. Mã khống chế đường thoát của Tướng nên đây là đòn chiếu bí.',
   },
   'i04-c08.tempt': {
     en: 'If you play R4+6 first, R4=6 answers it and you lose material.',
@@ -8323,12 +8323,12 @@ export const messages = {
     vi: 'Nếu Xe của bạn ăn Pháo, Mã Đỏ có thể ăn lại vì không bị cản chân. Tốt ở gần hơn nhưng không đi chéo được.',
   },
   'i04l1-05.tempt': {
-    en: 'If you play H6+5 first, R7=5 answers it and you lose material.',
-    vi: 'Nếu bạn đi M6.5 trước, đối phương đáp X7-5 và bạn mất quân.',
+    en: 'If you play R5+1 first, the other Red Horse takes your Chariot with H6-5 and you lose material.',
+    vi: 'Nếu bạn đi X5.1 trước, Mã Đỏ còn lại ăn Xe bằng M6/5 và bạn mất quân.',
   },
   'i04l1-05.x': {
-    en: '-C=3 uses the red Cannon as a screen to take its defender, the Chariot. After the Horse takes back, H6+5 wins the Cannon.',
-    vi: 'Ps-3 dùng chính Pháo đỏ làm ngòi để ăn Xe bảo vệ nó. Sau khi Mã ăn lại, M6.5 ăn được Pháo.',
+    en: 'H5+4 takes the only defender of the other Red Horse. After the Red Chariot takes back with R7=6, the Horse exchange is even. Now R5+1 wins the unguarded Horse.',
+    vi: 'M5.4 ăn Mã Đỏ duy nhất bảo vệ Mã kia. Xe Đỏ ăn lại bằng X7-6, hai bên đổi Mã ngang quân. Giờ X5.1 ăn được Mã không còn ai bảo vệ.',
   },
   'i04l1-06.tempt': {
     en: 'If you play C4=5 first, R5=1 answers it and you lose material.',

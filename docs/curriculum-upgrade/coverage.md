@@ -504,6 +504,11 @@ the TR item `i04l4-07` (Black, 32 pieces: a check that offers a Chariot fails wh
 check pool, where some positions hold a working sacrifice and others do not (02 i04: "mixed set ... where only some positions contain a working
 sacrifice"). Lesson sizes 6 / 6 / 6 / 6 (the ladder minimums of 02 §5.2 with one G0 more per lesson; i04l2 needs three cards for decoy and
 deflection). The two unit-pool items (MU1) are `u11l2#2` and `#3`, decoy mates in three.
+**Deviations from 02 i04.** Combinations have no highlight field (as in i03), so the defender is drawn on the cards (`highlight`) and the G2
+combinations name the idea in the prompt and the hint instead of marking the defender. The "mixed set" transfer is met by the check pool
+mixing working sacrifices (the mates `i04-c03`, `-c06`, `-c07` start with a sacrifice that gives check) with the four i04l4 items where no
+sacrifice works; inside the choices of i04l1–i04l3 the check option is always a losing offer (content review attempt 1, non-blocking), so a
+choice whose right answer is a check sacrifice is a candidate for a later pool extension.
 
 **Reuse (05 §4, T2).** `u10l1#0` and `u11l2#0` are kept as the cards `i04l2-01` / `i04l2-02` (new text keys; both are decoys of the General:
 a sacrifice pulls the General onto a worse point). `u11l2#0` shows the same position as `u11l2#1` (`i04l2-07`, later in the lesson): the card

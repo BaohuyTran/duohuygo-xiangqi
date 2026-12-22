@@ -253,7 +253,7 @@
         "kind": "generated",
         "generator": "i04-patterns",
         "generatorVersion": "1",
-        "seed": "22830:mate:black"
+        "seed": "161691:mate:black"
       },
       "side": "black",
       "strand": "TC",
@@ -261,7 +261,7 @@
       "critical": false,
       "assist": "G0",
       "misconceptions": [],
-      "fen": "9/9/3kb4/9/8p/2B6/1C7/3AB4/3r1C3/4K1p2 b - - 0 1",
+      "fen": "5kb2/9/b8/9/9/3r5/9/4R4/1nr6/2BAK4 b - - 0 1",
       "unit": "i04",
       "objective": "i04l2",
       "prompt": "i03.n.mate.black",
@@ -269,16 +269,16 @@
       "moves": 2,
       "solution": [
         {
-          "from": "g0",
-          "to": "f0"
+          "from": "d4",
+          "to": "d0"
         },
         {
           "from": "e0",
-          "to": "f0"
+          "to": "d0"
         },
         {
-          "from": "d1",
-          "to": "d0"
+          "from": "c1",
+          "to": "e1"
         }
       ],
       "explanation": "i04-c06.x",
@@ -287,7 +287,7 @@
         "keyReply": "i04.fb.decoy.key",
         "commonError": "i04.fb.decoy.error",
         "temptingAlternative": {
-          "move": "d1-e1",
+          "move": "c1-e1",
           "text": "i04-c06.tempt"
         }
       }
