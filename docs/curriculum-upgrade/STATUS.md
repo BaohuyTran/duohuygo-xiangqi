@@ -2,24 +2,16 @@
 
 Procedure: [DRIVER.md](./DRIVER.md) · Work items: [BACKLOG.md](./BACKLOG.md) · Decisions: [DECISIONS.md](./DECISIONS.md)
 
-## Resume here: S3.5.d unit i04 approved, in PR (2026-12-22)
-
-Unit i04 is `reviewed` (records `src/content/reviews/i04.json`, 49 records), in the course preview; branch `claude/s3-5-d-i04` (from `main` @
-`1d836ea`). Built by Claude (positions, tables, tests); en/vi copy by a Codex worker (4 rounds); independent reviews: content-reviewer
-APPROVE (attempt 3) and a separate Codex wording review APPROVE (attempt 3). The PR to `main` is the next step (checks, auto-merge, deploy,
-smoke). Delete this section when the PR is merged. S3.5 (i01–i04) is complete with this unit; the next batch is S3.6 (i05–i07).
-
-Open follow-ups from the i03 review (non-blocking, not changed here: any change alters approved hashes and needs an i03 re-review): the
-card / hint wording "take the front piece, attack the front piece" is repetitive; the accepted moves of `i03-c12` are deep wins from 5 plies;
-the contrast items `i03l1-09`, `i03-c04` and `i03-c05` share one idea. The local UI checks (`ui:check`, the preview walkthrough,
-`offline:check`) do not run on the owner's Windows machine (they spawn `npx` without a shell and use `process.kill(-pid)`); CI `build-e2e`
-runs them. Owner to decide on a small separate PR.
-
 ## Current position
 
 - **Step:** 3 — Curriculum production (step 2 gate passed 2026-11-12; merged into `main`)
-- **Active items:** S3.5 Intermediate A (i01–i04), one unit per PR. REL-1 is live. S3.5.a `i01`, S3.5.b `i02` and S3.5.c `i03` (PR #21, `1d836ea`) are merged. S3.5.d `i04` is approved and in PR (see "Resume here").
-- **Branch:** `claude/s3-5-d-i04` (base `main` @ `1d836ea`).
+- **Active items:** S3.6 Intermediate B (i05–i07), one unit per PR. REL-1 is live. S3.5 is complete: `i01` (#19), `i02` (#20), `i03` (#21) and
+  `i04` (#22, `7f3b93c`, deployed 2026-12-22) are merged. S3.6.a `i05` is `reviewed`; the next units are `i06`, then `i07`.
+- **Open follow-ups:** (1) i03, non-blocking (any change alters approved hashes and needs an i03 re-review): the card / hint wording "take the
+  front piece, attack the front piece" is repetitive; the accepted moves of `i03-c12` are deep wins from 5 plies; the contrast items `i03l1-09`,
+  `i03-c04` and `i03-c05` share one idea. (2) The local UI checks (`ui:check`, the preview walkthrough, `offline:check`) do not run on the owner's
+  Windows machine (they spawn `npx` without a shell and use `process.kill(-pid)`); CI `build-e2e` runs them. Owner to decide on a small
+  separate PR.
 
 ## Agent ownership
 
@@ -32,6 +24,14 @@ runs them. Owner to decide on a small separate PR.
 | state docs, git | driver | `STATUS.md`, `DECISIONS.md`, `BACKLOG.md`, `DRIVER.md` |
 
 ## Completed work and evidence
+
+- 2026-12-22 — **S3.6.a** `i05` (Cannon mating patterns and their defence): `reviewed`, records `reviews/i05.json` (51). Four lessons (6 learn
+  cards, 29 practice items: Double Cannon, Smothered General, Horse behind Cannon with all 18 rows of `u7l1`–`u7l3`, and defending one move
+  early) and the check pool `i05-check` (16 items, seven critical defending items; every form holds at least 3 own `DE` items, `DEFENDER_UNITS`).
+  Positions from seeds of `src/content/i05-patterns.ts`. Proofs: `pilot-i05.test.ts`, `pilot-i05-defence.test.ts`. Reviews: wording (Codex,
+  independent of the copywriter) attempts 1 and 2 CHANGES_REQUESTED (one Horse text, two coverage sentences), attempt 3 APPROVE;
+  content-reviewer attempt 1 CHANGES_REQUESTED (`i05l4-09` rejected a sound move, `i05l3-04` is not the classic pattern), attempt 2 APPROVE;
+  code reviewer attempt 1 CHANGES_REQUESTED (docs gave the wrong number of defending items), attempt 2 APPROVE.
 
 - 2026-12-22 — **S3.5.d** `i04` (removing defenders, deflection, decoys and overload): `reviewed`, records `reviews/i04.json` (49). Four lessons
   (7 learn cards, 24 practice items: remove the defender, deflection and decoy with the reuse of `u10l1#0`–`#2` and `u11l2#0`–`#1`, overload,

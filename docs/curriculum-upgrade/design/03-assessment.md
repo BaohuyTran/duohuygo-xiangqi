@@ -105,6 +105,7 @@ unexposed for that learner (§4.3).
 | Interleaving | From b03 on, 2 items from earlier units (preferably sharing a strand) |
 | Colour | From b02 on, ≥ 1/3 as Black (i08: Red only; i09: Black only) |
 | Quiet items | Units with primary PA, OD or DE: ≥ 1/4 with no immediate tactical win |
+| Defending items | i05 and i06 (02 "Assessment"): ≥ 1/3 of the form are the unit's own `DE` items |
 | Safety-critical items | Flagged `critical` (blunder check, escaping mate in one, not hanging a Chariot). From b08 on each check has ≥ 1, possibly interleaved |
 | Mastery | Score **≥ 80/100** (8 items: at most one miss; short form: at most one miss = 83.3) **and** every `critical` item correct |
 | Feedback | After each answer: right/wrong + position-specific explanation. **As implemented (S2.19 W3, confirmed S2.20):** the played row's reason and, for a guard failure, the refutation; the item's authored purpose, key reply, common error, tempting-alternative text and each `choice` option's feedback are **not** shown in checks, placement or exams (they name the accepted moves of pool items), and a checked selection marks only the learner's picks |

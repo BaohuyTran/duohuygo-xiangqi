@@ -81,6 +81,9 @@ vite-plugin-pwa (manifest + Workbox service worker, `registerType: 'autoUpdate'`
 │   ├── i04-table.ts        # Dev-time complete move table of an i04 "the sacrifice fails" decision (guard {h: 3}, 4 / 6-ply classes; used by generate-i04.ts)
 │   ├── i04-vet.ts          # Dev-time vetting of i04 combination candidates (6 / 8-ply gains, tempting moves; stdin = generate-i04 lines)
 │   ├── i04-nearest.ts      # Dev-time: candidates whose defender is not the nearest piece of its side (i04.m2)
+│   ├── generate-i05.ts     # Dev-time seed search of i05 (S3.6.a): `mate`, `defend`, `incheck`, `selfplay`
+│   ├── i05-table.ts        # Dev-time complete move table of an i05 defence decision
+│   ├── build-i05.ts        # Dev-time writer of the i05 lesson and check-pool JSON (status `verified`; stops on any broken rule)
 │   ├── review-hash.ts      # Prints id / version / contentHash of a unit's items for review records
 │   ├── ui-check.mjs        # Phone-size Playwright smoke check of the built app (used by the tester)
 │   ├── ui-fixtures/        # Test-only Black-orientation page for ui:check + the S2.19 preview fixture page (own vite configs; never in the app build)
@@ -146,6 +149,10 @@ vite-plugin-pwa (manifest + Workbox service worker, `registerType: 'autoUpdate'`
     │   ├── i04-test-lib.ts # TEST-ONLY helpers shared by the two i04 pilot tests (loaders, gains, guard, `tacticOf`, self-play replay)
     │   ├── pilot-i04.test.ts # Proofs for lessons/i04-removing-defenders.json and assessment/i04-check.json (structure, sources, combinations, motifs, cards, choices)
     │   ├── pilot-i04-sac.test.ts # The "sacrifice fails" decisions and choices of i04 (complete tables at guard {h: 3}); slow: run per item
+    │   ├── i05-patterns.ts # TEST-ONLY seeded i05 positions (`sample`), mate patterns (`patternOf`) and defence methods (`methodOf`)
+    │   ├── i05-test-lib.ts # TEST-ONLY helpers shared by the two i05 pilot tests
+    │   ├── pilot-i05.test.ts # Proofs for lessons/i05-cannon-mates.json and assessment/i05-check.json (structure, sources, patterns, choices, texts)
+    │   ├── pilot-i05-defence.test.ts # The i05 defences (`defend` items, complete decision tables, in-check choices); slow: run per item
     │   ├── retired-legacy/ # TEST-ONLY frozen copies of the retired legacy units u1–u4 (u1.json …); `retired-legacy.ts` loads them (+ `preRel1Units`, the pre-REL-1 course injected by App tests). Never imported by app code
     │   └── index.ts        # EAGER loader (tests/scripts only): `allUnits`, `units` (path Home shows), `COURSE_PREVIEW`, `allLessons`, `findLesson`
     ├── lessons/
@@ -557,6 +564,15 @@ Tests live next to the code as `*.test.ts(x)`. Component tests start with
   b07.m1 = a capture of the defended target, i04.m1 = a check; i04.m2 = a nearer piece that does not defend. `pilot-i04-sac.test.ts`: no working sacrifice,
   an opponent threat, the losing check that offers a piece (`i04.m1`, `i04.r.sac`), accepted = guard {h: 3} + ≥ 0 at 4 and 6 plies + no reply ≥ 2 within 4 plies,
   ≤ 1/3 of the legal moves; quiet when every accepted move is quiet. Counts: `docs/curriculum-upgrade/coverage.md` ("Intermediate").
+- Unit `i05` (S3.6.a; `reviewed`, record `reviews/i05.json`, in the preview until the level release S3.8) is
+  `src/content/lessons/i05-cannon-mates.json` + `assessment/i05-check.json` (16 items: 3 · 3 · 3 · 7, the seven i05l4 items critical; two forms of 6 own +
+  2 earlier items, at least 3 own `DE` items per form: `DEFENDER_UNITS` in `src/assessment/checks.ts`). Four lessons: Double Cannon (7 practice), Smothered
+  General (7), Horse behind Cannon (7), defence (8); all 18 rows of `u7l1`–`u7l3` reused (T2), two new Black items per attack lesson; TR `i05l4-09` (Black,
+  defend), and the fuller G0 attack `i05l4-10` (Red). No unit pool, no practical task. Positions: `src/content/i05-patterns.ts` (seed
+  `"<n>:<profile>[:def|:after=<move>][:black]"`); `patternOf` names the pattern of a mate, `methodOf` the way a defence works. Both JSON files are written by
+  `npx tsx scripts/build-i05.ts` with status `verified` (it resets approved statuses: edit JSON through it only before review). Decision rule
+  (`pilot-i05-defence.test.ts`, slow): accepted = no opponent mate within 2 + guard `{h: 3}` + ≥ 0 at 4 and 6 plies + no reply ≥ 2 within 4 plies.
+  `i05.m3` (a check from the pattern is already mate) is an addition to 02 i05. Counts: `docs/curriculum-upgrade/coverage.md` ("Intermediate").
 - Pilot `i08` (S2.15: `i08l3` + `i08-g1`, Red) is `src/content/lessons/i08-central-cannon.json` (`verified` until review);
   `src/content/pilot-i08.test.ts` pins its ladder, deviations, contrasts and the material safety of accepted moves / replies.
 - Pilot `a03` (S2.16: `a03l1`–`a03l3` + `a03-g1`, both colours) is `src/content/lessons/a03-improving-pieces.json`, with the
