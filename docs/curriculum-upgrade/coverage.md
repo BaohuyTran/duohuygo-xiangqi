@@ -582,9 +582,9 @@ cards and the G2 items name the pattern in the prompt; the G1 combinations have 
 makes all five practice items of each `u7` lesson core and G0 items in the other colour are added. (3) The BLK tag of 05 §4 is met by new
 Black pattern items (two per attack lesson), not by colour twins of the Red ones, so nobody meets a position twice. (4) `i05.m3` is added to
 the two misconceptions of 02: the "when it fails" items need a name for the check that leaves an escape. (5) "≥ 1/3 as defender"
-is a rule of the form builder: `DEFENDER_UNITS` (i05, i06) in `src/assessment/checks.ts` asks for own items worth at least a third of the whole form (3 of 8) in
-strand DE (03 §4.1). (6) `i05l3-04` (`u7l3#3`, kept by T2) is not the classic Horse behind Cannon: the Horse is only the screen, two points
-away from the General, and the facing Generals close the side exit. Its prompt and explanation say so instead of naming the pattern.
+is a rule of the form builder: `DEFENDER_UNITS` (i05, i06) in `src/assessment/checks.ts` asks for own items worth at least a third of the whole form, rounded up (3 of 8) in
+strand DE (03 §4.1). (6) `i05l3-04` (`u7l3#3`, kept by T2) is not the classic Horse behind Cannon: the Horse is only the screen, with two empty
+points between it and the General, and the facing Generals close the side exit. Its prompt and explanation say so instead of naming the pattern.
 
 **Reuse (05 §4, T2).** All 18 rows of `u7l1`–`u7l3` keep their positions and stored lines. FB: each has its own explanation, and the G1 items
 the four feedback parts. LEAK: only G2 / G1 prompts name the pattern; G0 and TR prompts are neutral. No legacy text key remains (tested).
