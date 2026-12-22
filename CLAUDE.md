@@ -566,7 +566,7 @@ Tests live next to the code as `*.test.ts(x)`. Component tests start with
   ≤ 1/3 of the legal moves; quiet when every accepted move is quiet. Counts: `docs/curriculum-upgrade/coverage.md` ("Intermediate").
 - Unit `i05` (S3.6.a; `reviewed`, record `reviews/i05.json`, in the preview until the level release S3.8) is
   `src/content/lessons/i05-cannon-mates.json` + `assessment/i05-check.json` (16 items: 3 · 3 · 3 · 7, the seven i05l4 items critical; two forms of 6 own +
-  2 earlier items, at least 2 own `DE` items per form: `DEFENDER_UNITS` in `src/assessment/checks.ts`). Four lessons: Double Cannon (7 practice), Smothered
+  2 earlier items, at least 3 own `DE` items per form: `DEFENDER_UNITS` in `src/assessment/checks.ts`). Four lessons: Double Cannon (7 practice), Smothered
   General (7), Horse behind Cannon (7), defence (8); all 18 rows of `u7l1`–`u7l3` reused (T2), two new Black items per attack lesson; TR `i05l4-09` (Black,
   defend) and `i05l4-10` (Red, attack). No unit pool, no practical task. Positions: `src/content/i05-patterns.ts` (seed
   `"<n>:<profile>[:def|:after=<move>][:black]"`); `patternOf` names the pattern of a mate, `methodOf` the way a defence works. Both JSON files are written by

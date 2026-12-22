@@ -111,6 +111,24 @@ describe('form assembly (03 §4.1, §4.3)', () => {
     expect(labels('i04', 'TC').needs.map((n) => n.label)).not.toContain('defender');
   });
 
+  it('i05: every form holds ≥ 3 own defending items; exposed ones fill in, too few make no form', () => {
+    const own = Array.from({ length: 16 }, (_, i) =>
+      choiceItem({ id: `i05-c${String(i + 1).padStart(2, '0')}`, unit: 'i05', objective: `i05l${(i % 4) + 1}`, strand: i % 4 === 3 ? 'DE' : 'TC', side: i % 2 ? 'black' : 'red', critical: i % 4 === 3, point: i }),
+    );
+    // earlier DE items never count for the unit's own share
+    const earlier = [0, 1, 2, 3].map((i) => choiceItem({ id: `i04-c0${i + 1}`, unit: 'i04', strand: 'DE', point: 16 + i }));
+    const build = (over: Partial<CheckFormInput>) => assembleCheckForm(input({ unit: 'i05', objectives: ['i05l1', 'i05l2', 'i05l3', 'i05l4'], primaryStrand: 'TC', poolId: 'i05-check', own, earlier, ...over }));
+    const defending = (items: AssessmentItem[]) => items.filter((i) => i.unit === 'i05' && i.strand === 'DE');
+    for (const seed of [1, 2, 3, 4, 5]) {
+      const r = build({ seed });
+      expect(r.ok && defending(r.form.items).length).toBeGreaterThanOrEqual(3);
+    }
+    const de = defending(own);
+    const retake = build({ exposed: new Set(de.slice(0, 3).map((i) => i.id!)) });
+    expect(retake.ok && [defending(retake.form.items).length, retake.form.exposedCount]).toEqual([3, 2]);
+    expect(build({ own: own.filter((i) => i !== de[0] && i !== de[1]) })).toEqual({ ok: false, reason: 'cannot-build' });
+  });
+
   it('avoids exposed items whenever an exposure-free form exists', () => {
     const first = formOf({ seed: 1 });
     const exposed = new Set(first.items.map((i) => i.id!));

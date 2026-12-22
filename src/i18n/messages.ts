@@ -8621,8 +8621,8 @@ export const messages = {
     vi: 'Tướng không thể thoát dọc đường chiếu của Pháo, còn các lối ra ngoài đường đó đều bị khóa.',
   },
   'i05.fb.horse.purpose': {
-    en: 'You bring the Horse between your Cannon and the enemy General to give check.',
-    vi: 'Bạn tạo thế Mã đứng giữa Pháo của bạn và Tướng đối phương để Pháo chiếu.',
+    en: 'Your Cannon checks over your Horse, which stands between it and the enemy General.',
+    vi: 'Mã của bạn đứng giữa Pháo và Tướng đối phương, làm ngòi cho Pháo chiếu.',
   },
   'i05.fb.smothered.error': {
     en: 'Look beyond the first check. Can a piece move away or block the Cannon?',

@@ -578,11 +578,11 @@ i05 follows 02 i05 (Double Cannon / Trùng pháo, Smothered General / Muộn cun
 strands TC and DE, both colours). It has no practical task and no unit pool. Transfer is the pair of unannounced TR items in fuller
 positions: `i05l4-09` (Black, 16 pieces, defend) and `i05l4-10` (Red, 21 pieces, attack).
 **Deviations from 02 i05.** (1) `move` and `combination` items have no highlight field (as in i03 / i04): the pattern pieces are drawn on the
-cards and the G2 items name the pattern in the prompt and the hint. (2) Lessons have 7–8 practice items instead of 5–6, because 05 §4
+cards and the G2 items name the pattern in the prompt; the G1 combinations have a text hint. (2) Lessons have 7–8 practice items instead of 5–6, because 05 §4
 makes all five practice items of each `u7` lesson core and G0 items in the other colour are added. (3) The BLK tag of 05 §4 is met by new
 Black pattern items (two per attack lesson), not by colour twins of the Red ones, so nobody meets a position twice. (4) `i05.m3` is added to
 the two misconceptions of 02: the "when it fails" items need a name for the check that leaves an escape. (5) "≥ 1/3 as defender"
-is a rule of the form builder: `DEFENDER_UNITS` (i05, i06) in `src/assessment/checks.ts` asks for at least a third of a form's own items in
+is a rule of the form builder: `DEFENDER_UNITS` (i05, i06) in `src/assessment/checks.ts` asks for own items worth at least a third of the whole form (3 of 8) in
 strand DE (03 §4.1).
 
 **Reuse (05 §4, T2).** All 18 rows of `u7l1`–`u7l3` keep their positions and stored lines. FB: each has its own explanation, and the G1 items
@@ -594,8 +594,8 @@ gives the move to the defender, `after=` plays the attacker's check first, `blac
 mated position from the board: which piece is the screen, and whether the General's own pieces close its exits. `scripts/generate-i05.ts`
 searches seeds, `scripts/i05-table.ts` computes complete tables and `scripts/build-i05.ts` writes both content files.
 
-**Rules checked by `pilot-i05.test.ts`.** Every attacking item ends in the pattern its lesson teaches after every defence, with the least number of
-moves; a tempting move is rejected and its text is true. "When it fails" choices: exactly one option mates; one option
+**Rules checked by `pilot-i05.test.ts`.** Every attacking item mates after every reply with the least number of moves, and in the pattern its
+lesson teaches after every best defence; a tempting move is rejected and its text is true. "When it fails" choices: exactly one option mates; one option
 checks and leaves an escape (`i05.m3`), one names a Cannon with no screen (`i05.m1`). The notation in every text is computed from the
 position. Structure, sources, reuse, tags, near duplicates and two unexposed check forms are pinned as in i04.
 
@@ -632,11 +632,11 @@ becomes a screen, and the third loses material (`b08.m1`).
 | i02-check | `reviewed` (16 new) | 16 | 6 own + 2 interleaved items of earlier units (two attempts, a third waits for new items) | i02l1 5 · i02l2 5 · i02l3 6 | 4 | 6 | 0 | 4 | 2 | 0 | 9 | 0 | 6 |
 | i03-check | `reviewed` (16 new) | 16 | 6 own + 2 earlier items per form, two attempts | i03l1 5 · i03l2 5 · i03l3 6 | 2 | 6 | 0 | 4 | 4 | 0 | 9 | 0 | 6 |
 | i04-check | `reviewed` (16 new) | 16 | 6 own + 2 earlier items per form, two attempts | i04l1 4 · i04l2 4 · i04l3 4 · i04l4 4 | 0 | 3 | 0 | 10 | 3 | 0 | 8 | 4 | 4 |
-| i05-check | `reviewed` (16 new) | 16 | 6 own + 2 earlier items per form, two attempts; at least 2 own defending items per form | i05l1 3 · i05l2 3 · i05l3 3 · i05l4 7 | 0 | 3 | 0 | 5 | 6 | 2 | 9 | 2 | 7 |
+| i05-check | `reviewed` (16 new) | 16 | 6 own + 2 earlier items per form, two attempts; at least 3 own defending items per form | i05l1 3 · i05l2 3 · i05l3 3 · i05l4 7 | 0 | 3 | 0 | 5 | 6 | 2 | 9 | 2 | 7 |
 
 `i05-check`: three attacking items for each pattern (mate in one or two, two "which move is checkmate?" choices) and seven defending items for i05l4,
 all critical: six decisions one move before the mate and one choice in check. Neutral G0 prompts, no hints or highlights, 9 Black items (two of
-the defending items are Red). Every form holds at least two own defending items.
+the defending items are Red). Every form holds at least three own defending items (a third of the 8-item form).
 
 `i04-check`: i04l1 three remove-the-defender combinations (two material, one mate) and a choice; i04l2 two deflections (material), a decoy
 mate and a deflection mate; i04l3 three overload combinations and a choice; i04l4 three decisions and a choice where no sacrifice works, all

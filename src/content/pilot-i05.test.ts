@@ -94,7 +94,7 @@ describe('unit i05 (S3.6.a)', () => {
       for (const other of everything) if (c.id !== other.id && nearDuplicate(positionOf(c), positionOf(other))) throw Error(`${c.id} ~ ${other.id}`);
   });
 
-  it('reuses all of u7l1–u7l3 in order with their positions and lines (T2, 05 §4), no legacy text key; seeds re-create every other position', () => {
+  it('reuses all of u7l1–u7l3 with their positions and lines (T2, 05 §4), no legacy text key; seeds re-create every other position', () => {
     const refs: string[] = [];
     for (const e of own) {
       const src = e.source!,
