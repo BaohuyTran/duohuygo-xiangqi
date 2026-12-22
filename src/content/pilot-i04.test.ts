@@ -218,6 +218,11 @@ for (const e of own)
         // removing, overloading and decoying start by offering or exchanging a piece: the best reply captures on the first move's
         // point (a deflection may instead drive the defender away with a check or an attack)
         if (!generated || MOTIF[id] !== 'deflect') expect(step(e, 1).slice(3)).toBe(f.slice(3));
+        // the hint names the item's idea (a mate hint for a mate: the defender guards a point, not a piece)
+        if (e.hints) {
+          const idea = generated ? (MOTIF[id] === 'remove' && e.goal === 'checkmate' ? 'remove.mate' : MOTIF[id]) : 'decoy';
+          expect(e.hints).toEqual([`i04.h.${idea}`]);
+        }
         if (generated) {
           const t = tacticOf(String(e.source!.seed), e.goal)!;
           expect(t, id).not.toBeNull();
@@ -292,13 +297,15 @@ for (const e of own)
   }
 
 describe('i04l1-04: the defender is not the nearest piece (i04.m2)', () => {
-  it('the answer is the only piece that defends the target the prompt names (the Cannon on d6), and nearer pieces of that side do not', () => {
+  it('the answer is the only piece that defends the target the prompt names (the only Red Cannon), and nearer pieces of that side do not', () => {
     const e = byId('i04l1-04') as SelectSquaresExercise,
       p = positionOf(e);
     expect(e.misconceptions).toEqual(['i04.m2']);
-    const target = sq('d6');
-    expect(p.board[target]?.type).toBe('cannon');
-    for (const l of languages) expect(texts[e.prompt][l]).toContain('d6');
+    const cannons = p.board.flatMap((x, s) => (x && x.color === opposite(p.turn) && x.type === 'cannon' ? [s] : []));
+    expect(cannons.map(squareName)).toEqual(['d6']);
+    const target = cannons[0];
+    expect(texts[e.prompt].en).toContain('Cannon');
+    expect(texts[e.prompt].vi).toContain('Pháo');
     expect(p.board[target]?.color).toBe(opposite(p.turn));
     expect(legalMoves(p).some((m) => m.to === target)).toBe(true);
     const d = defendersOfTarget(p, target);
@@ -327,14 +334,22 @@ describe('i04 choices: one right answer, distractors that lose or win nothing, t
             expect(gain4(p, o.move!), o.move).toBeLessThan(2);
             expect(gainAt(p, o.move!, 6), o.move).toBeLessThanOrEqual(0);
             const m = mv(p, o.move!);
+            const g6 = gainAt(p, o.move!, 6);
             if (o.misconception === 'b07.m1') {
-              // a capture of the defended target: the defender takes back
+              // a capture of the defended target: the defender takes back; the feedback says how much is lost
               expect(p.board[m.to]?.color).toBe(opposite(p.turn));
               expect(defendersOfTarget(p, m.to).length).toBeGreaterThan(0);
               expect(o.move!.slice(3)).toBe(t.second.slice(3));
+              expect(g6).toBeLessThan(0);
+              expect(o.feedback).toBe(g6 <= -1 ? 'i04.o.recapture' : 'i04.o.recapture.half');
             } else {
+              // i04.m1: a check that offers the checking piece, which the opponent takes, and loses at least 2
               expect(o.misconception).toBe('i04.m1');
+              expect(o.feedback).toBe('i04.o.check');
               expect(gives(p, m)).toBe(true);
+              expect(legalMoves(makeMove(p, m)).some((r) => r.to === m.to)).toBe(true);
+              expect(gain4(p, o.move!)).toBeLessThanOrEqual(-2);
+              expect(g6).toBeLessThanOrEqual(-2);
             }
           }
           // no legal move gains a point more than the right answer at 6 plies (it is the best move, not one of several)
@@ -342,6 +357,12 @@ describe('i04 choices: one right answer, distractors that lose or win nothing, t
         },
         240000,
       );
+});
+
+it('i04 texts use traditional notation only: no ICCS square name reaches the learner (CLAUDE.md "Playing Black and notation")', () => {
+  const keys = Object.keys(texts).filter((k) => /^i04[.l-]/.test(k));
+  expect(keys.length).toBeGreaterThan(100);
+  for (const k of keys) for (const l of languages) expect(texts[k][l], `${k} ${l}`).not.toMatch(/\b[a-i][0-9]\b/);
 });
 
 it('i04 independent prompts never name the motif (03 §4.2)', () => {

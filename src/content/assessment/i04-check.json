@@ -158,7 +158,7 @@
         "kind": "generated",
         "generator": "i04-patterns",
         "generatorVersion": "1",
-        "seed": "67661:ov:black"
+        "seed": "155687:rd:black"
       },
       "side": "black",
       "strand": "TC",
@@ -169,27 +169,27 @@
         "b07.m1",
         "i04.m1"
       ],
-      "fen": "9/5k3/3a5/9/9/9/1r2R4/1r2BC3/3NA4/5K3 b - - 0 1",
+      "fen": "9/9/b2k5/9/2n6/9/1N7/2rC5/1R2K4/9 b - - 0 1",
       "unit": "i04",
       "objective": "i04l1",
       "prompt": "i03.n.contrast.black",
       "options": [
         {
           "id": "a",
-          "move": "b3-e3",
+          "move": "c5-b3",
           "correct": true,
           "feedback": "i04.o.right"
         },
         {
           "id": "b",
-          "move": "b2-e2",
+          "move": "c2-d2",
           "correct": false,
           "feedback": "i04.o.recapture",
           "misconception": "b07.m1"
         },
         {
           "id": "c",
-          "move": "b2-b0",
+          "move": "c2-c1",
           "correct": false,
           "feedback": "i04.o.check",
           "misconception": "i04.m1"
@@ -445,7 +445,7 @@
         "kind": "generated",
         "generator": "i04-patterns",
         "generatorVersion": "1",
-        "seed": "11585:ov:black"
+        "seed": "47853:ov:black"
       },
       "side": "black",
       "strand": "TC",
@@ -453,7 +453,7 @@
       "critical": false,
       "assist": "G0",
       "misconceptions": [],
-      "fen": "3k5/9/4b4/9/1N2r4/2B6/1R4C2/9/1p3K1n1/9 b - - 0 1",
+      "fen": "3a2b2/9/3k5/9/2b6/r2N5/5N3/3A4n/4A1C2/3K5 b - - 0 1",
       "unit": "i04",
       "objective": "i04l3",
       "prompt": "i02.n.mat.black",
@@ -461,16 +461,16 @@
       "moves": 2,
       "solution": [
         {
-          "from": "h1",
-          "to": "g3"
+          "from": "i2",
+          "to": "g1"
         },
         {
-          "from": "b3",
-          "to": "g3"
+          "from": "f3",
+          "to": "g1"
         },
         {
-          "from": "e5",
-          "to": "b5"
+          "from": "a4",
+          "to": "d4"
         }
       ],
       "explanation": "i04-c10.x",
@@ -479,7 +479,7 @@
         "keyReply": "i04.fb.overload.key",
         "commonError": "i04.fb.overload.error",
         "temptingAlternative": {
-          "move": "e5-b5",
+          "move": "a4-d4",
           "text": "i04-c10.tempt"
         }
       }
@@ -541,7 +541,7 @@
         "kind": "generated",
         "generator": "i04-patterns",
         "generatorVersion": "1",
-        "seed": "27035:ov:black"
+        "seed": "11585:ov:black"
       },
       "side": "black",
       "strand": "TC",
@@ -552,27 +552,27 @@
         "b07.m1",
         "i04.m1"
       ],
-      "fen": "5c3/5k3/9/3N5/5C3/4N2r1/9/3AB4/3K5/9 b - - 0 1",
+      "fen": "3k5/9/4b4/9/1N2r4/2B6/1R4C2/9/1p3K1n1/9 b - - 0 1",
       "unit": "i04",
       "objective": "i04l3",
       "prompt": "i03.n.contrast.black",
       "options": [
         {
           "id": "a",
-          "move": "f9-f5",
+          "move": "h1-g3",
           "correct": true,
           "feedback": "i04.o.right"
         },
         {
           "id": "b",
-          "move": "h4-e4",
+          "move": "e5-b5",
           "correct": false,
-          "feedback": "i04.o.recapture",
+          "feedback": "i04.o.recapture.half",
           "misconception": "b07.m1"
         },
         {
           "id": "c",
-          "move": "h4-h1",
+          "move": "e5-e1",
           "correct": false,
           "feedback": "i04.o.check",
           "misconception": "i04.m1"

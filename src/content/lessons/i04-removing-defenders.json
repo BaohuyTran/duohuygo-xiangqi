@@ -203,7 +203,7 @@
             }
           ],
           "hints": [
-            "i04.h.remove"
+            "i04.h.remove.mate"
           ],
           "explanation": "i04l1-06.x",
           "feedback": {
@@ -796,7 +796,7 @@
             "kind": "generated",
             "generator": "i04-patterns",
             "generatorVersion": "1",
-            "seed": "59074:ov:black"
+            "seed": "52466:ov:black"
           },
           "side": "black",
           "strand": "TC",
@@ -807,25 +807,25 @@
             "b07.m1",
             "i04.m1"
           ],
-          "fen": "4k2r1/9/9/9/3C5/1n3N3/7N1/9/4A4/2BK1A3 b - - 0 1",
+          "fen": "2bk5/9/2n6/1N7/3C5/N8/9/3A1K3/4A4/r8 b - - 0 1",
           "prompt": "i04.c.overload",
           "options": [
             {
               "id": "a",
-              "move": "b4-d5",
+              "move": "c7-d5",
               "correct": true,
               "feedback": "i04.o.right"
             },
             {
               "id": "b",
-              "move": "h9-h3",
+              "move": "a0-a4",
               "correct": false,
-              "feedback": "i04.o.recapture",
+              "feedback": "i04.o.recapture.half",
               "misconception": "b07.m1"
             },
             {
               "id": "c",
-              "move": "b4-c2",
+              "move": "a0-f0",
               "correct": false,
               "feedback": "i04.o.check",
               "misconception": "i04.m1"

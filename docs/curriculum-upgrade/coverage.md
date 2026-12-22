@@ -505,9 +505,9 @@ check pool, where some positions hold a working sacrifice and others do not (02 
 sacrifice"). Lesson sizes 6 / 6 / 6 / 6 (the ladder minimums of 02 §5.2 with one G0 more per lesson; i04l2 needs three cards for decoy and
 deflection). The two unit-pool items (MU1) are `u11l2#2` and `#3`, decoy mates in three.
 
-**Reuse (05 §4, T2).** `u10l1#0` and `u11l2#0` are kept as the cards `i04l2-01` / `i04l2-02` (new text keys: the decoy of the General, and a
-decoy that blocks the General). `u11l2#0` shows the same position as `u11l2#1` (`i04l2-07`, later in the lesson): the card explains the idea
-without the moves, and the pair is the one intended duplicate (normalize.test.ts, pilot-i04.test.ts). `u10l1#1` / `#2` are the G2 mates
+**Reuse (05 §4, T2).** `u10l1#0` and `u11l2#0` are kept as the cards `i04l2-01` / `i04l2-02` (new text keys; both are decoys of the General:
+a sacrifice pulls the General onto a worse point). `u11l2#0` shows the same position as `u11l2#1` (`i04l2-07`, later in the lesson): the card
+explains the idea without the moves, and the pair is the one intended duplicate (normalize.test.ts, pilot-i04.test.ts). `u10l1#1` / `#2` are the G2 mates
 `i04l2-04` / `-05` and `u11l2#1` the G1 mate in three `i04l2-07`: FB (own explanation, four feedback parts at G1), LEAK (G2 / G1 prompts
 name the idea, G0 prompts are the neutral `i02.n.*` / `i03.n.*` keys), HINT (`i04.h.decoy` instead of the legacy `hint.sacrifice`). No
 legacy text key remains (tested). Positions and stored lines are unchanged (T2). `u10l1#3` / `#4` stay for e02l1 (05 DV7).
@@ -534,7 +534,10 @@ rejected, gain ≤ 0 at 4 and 6 plies, and their text names the move, a best rep
 "lose material" for −1 or worse, "slightly behind" for a half-point trade, "win nothing"). The cards `i04l1-01`, `-02`, `i04l2-03`, `i04l3-01` re-create their motif and name both moves;
 `i04l1-02` (i04.m2) and the select-squares item `i04l1-04` show a nearer piece of the defending side that does not defend the target.
 Choices: one right answer (the only accepted first move, ≥ 2 at 6 plies, no move gains a point more), distractors gain < 2 at 4 plies and
-≤ 0 at 6: a capture of the defended target (b07.m1, "every capture is good") or a check (i04.m1).
+≤ 0 at 6: a capture of the defended target (b07.m1, "every capture is good"; feedback `i04.o.recapture` for a loss of 1 or more,
+`i04.o.recapture.half` for a half-point trade) or a check that offers the checking piece and loses ≥ 2 at 4 and 6 plies (i04.m1,
+`i04.o.check`). Hints name the item's idea (`i04.h.remove.mate` for a remove-the-defender mate, whose defender guards a point). No i04
+text contains an ICCS square name (learners read traditional notation only).
 
 **"When the sacrifice fails" (`pilot-i04-sac.test.ts`, slow).** The decisions and choices of i04l4 and `i04-c13` to `-c16`: the mover is not
 in check, has no mate in 2 and no move winning ≥ 2 at 4 plies (no working sacrifice); the opponent, given the move, could mate or win ≥ 2;

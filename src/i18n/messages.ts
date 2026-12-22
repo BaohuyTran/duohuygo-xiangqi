@@ -8114,13 +8114,17 @@ export const messages = {
     en: 'Imagine taking your target. Can you capture the piece that would take back first?',
     vi: 'Thử hình dung bạn ăn quân mục tiêu. Bạn có thể loại quân sẽ ăn lại trước không?',
   },
+  'i04.h.remove.mate': {
+    en: 'Imagine giving the final check now. Which enemy piece guards the point where your checking piece would land? Remove that defender first.',
+    vi: 'Thử hình dung bạn chiếu ngay nước cuối. Quân nào của đối phương đang giữ điểm mà quân chiếu của bạn sẽ đến? Hãy loại quân bảo vệ đó trước.',
+  },
   'i04.h.sac': {
     en: 'Find the threat first. Does giving up a piece with check really stop it?',
     vi: 'Hãy tìm mối đe dọa trước. Thí quân chiếu Tướng có thực sự hóa giải được không?',
   },
   'i04.o.check': {
-    en: 'Your opponent can take the piece giving check. You lose material.',
-    vi: 'Đối phương ăn được quân đang chiếu. Bạn mất quân.',
+    en: 'Your opponent can take the piece giving check. You lose at least two points of material.',
+    vi: 'Đối phương có thể ăn quân đang chiếu. Bạn thiệt ít nhất hai điểm về quân.',
   },
   'i04.o.ignores': {
     en: 'This leaves the threat unanswered and you lose material.',
@@ -8129,6 +8133,10 @@ export const messages = {
   'i04.o.recapture': {
     en: 'That piece is defended. Your opponent takes back and you lose material.',
     vi: 'Quân đó có quân bảo vệ. Đối phương ăn lại và bạn mất quân.',
+  },
+  'i04.o.recapture.half': {
+    en: 'The defender takes back. After the exchanges, you are slightly behind.',
+    vi: 'Quân bảo vệ ăn lại. Sau khi đổi quân, bạn bị thiệt một chút.',
   },
   'i04.o.right': {
     en: 'Right! You win material in two moves because the defender can no longer protect the second target.',
@@ -8175,8 +8183,8 @@ export const messages = {
     vi: 'Tốt lắm! Đối phương không có nước đáp nào thắng được quân.',
   },
   'i04.r.sac': {
-    en: 'Your opponent takes the piece giving check. You lose material and the threat remains.',
-    vi: 'Đối phương ăn quân đang chiếu. Bạn mất quân mà vẫn chưa hóa giải được mối đe dọa.',
+    en: 'Your opponent takes the piece giving check and you lose material.',
+    vi: 'Đối phương ăn quân đang chiếu và bạn mất quân.',
   },
   'i04.r.trade': {
     en: 'You lose a little in the exchange. Another move keeps all your material.',
@@ -8251,12 +8259,12 @@ export const messages = {
     vi: 'P6.8 ăn Pháo và kéo Sĩ ra xa Mã. Sau đó P3-6 dùng Tướng đen làm ngòi để ăn Mã.',
   },
   'i04-c10.tempt': {
-    en: 'If you play R5=2 first, R8+2 answers it and you end up slightly behind after the exchange.',
-    vi: 'Nếu bạn đi X5-2 trước, đối phương đáp X8.2 và bạn bị thiệt một chút sau khi đổi quân.',
+    en: 'If you play R1=4 first, the Red Horse takes back with H4+6. You end up slightly behind after the exchanges.',
+    vi: 'Nếu bạn đi X1-4 trước, Mã Đỏ ăn lại bằng M4.6. Sau khi đổi quân, bạn bị thiệt một chút.',
   },
   'i04-c10.x': {
-    en: 'H8-7 takes the Cannon. The red Chariot crosses the board to take back, leaving the Horse on its old file for R5=2.',
-    vi: 'M8/7 ăn Pháo. Xe đỏ bình sang ăn lại nên bỏ mặc Mã trên cột cũ. X5-2 ăn Mã.',
+    en: 'H9+7 takes the Cannon. When the Red Horse takes back with H4-3, it stops guarding the other Horse. R1=4 wins that Horse.',
+    vi: 'M9.7 ăn Pháo. Khi Mã Đỏ ăn lại bằng M4/3, nó không còn bảo vệ Mã kia. X1-4 ăn được Mã đó.',
   },
   'i04-c11.tempt': {
     en: 'If you play R1+3 first, H7+6 answers it and you end up slightly behind after the exchange.',
@@ -8307,12 +8315,12 @@ export const messages = {
     vi: 'X8.2 ăn Xe bảo vệ Pháo đen. Sau khi Mã ăn lại, X9.2 ăn được Pháo.',
   },
   'i04l1-04.prompt': {
-    en: 'Your Chariot on d3 attacks the Red Cannon on d6. Tap the Red piece that defends it.',
-    vi: 'Xe của bạn ở d3 đang tấn công Pháo Đỏ ở d6. Hãy chạm vào quân Đỏ đang bảo vệ Pháo đó.',
+    en: 'Your Chariot attacks the Red Cannon. Tap the Red piece that defends it.',
+    vi: 'Xe của bạn đang tấn công Pháo Đỏ. Hãy chạm vào quân Đỏ đang bảo vệ Pháo đó.',
   },
   'i04l1-04.x': {
-    en: 'The red Horse has a clear path to the Cannon’s point and can take back there. The Soldier is closer, but it cannot move diagonally.',
-    vi: 'Mã đỏ không bị cản chân nên có thể ăn lại ở điểm Pháo đang đứng. Tốt ở gần hơn nhưng không đi chéo được.',
+    en: 'If your Chariot takes the Cannon, the Red Horse can take back. The Soldier is closer, but it cannot move diagonally.',
+    vi: 'Nếu Xe của bạn ăn Pháo, Mã Đỏ có thể ăn lại vì không bị cản chân. Tốt ở gần hơn nhưng không đi chéo được.',
   },
   'i04l1-05.tempt': {
     en: 'If you play H6+5 first, R7=5 answers it and you lose material.',
@@ -8455,8 +8463,8 @@ export const messages = {
     vi: 'Nếu bạn đi X9-5 trước, đối phương đáp S6.5 và bạn mất quân.',
   },
   'i04l4-05.x': {
-    en: 'P7=6 offers the Soldier to lure the red General one point sideways. R7+2 brings the Chariot down beside it for mate.',
-    vi: 'B7-6 thí Tốt để dụ Tướng đỏ sang ngang một điểm. X7.2 đưa Xe xuống sát Tướng để chiếu bí.',
+    en: 'P7=6 offers the Soldier to lure the red General one point sideways. R7+2 brings the Chariot beside it for mate.',
+    vi: 'B7-6 thí Tốt để dụ Tướng đỏ sang ngang một điểm. X7.2 đưa Xe đến sát Tướng để chiếu bí.',
   },
   'i04l4-06.tempt': {
     en: 'After R8=5, your opponent plays A4-5 and you get checkmated.',
