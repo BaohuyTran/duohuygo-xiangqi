@@ -9623,15 +9623,15 @@ export const messages = {
     vi: 'X2-3 bảo vệ Xe, nhưng sau X7.1, bạn bắt lại bằng X3/5 rồi mất Tốt vì B5.1.',
   },
   'i07-c05.c8b8': {
-    en: 'After R3=2, R8+1 checks. If you exchange Chariots with R2-5, R7+2 takes your Elephant.',
-    vi: 'Sau X3-2, đối phương chiếu X8.1. Nếu bạn đổi Xe bằng X2/5, đối phương bắt Tượng bằng X7.2.',
+    en: 'After R3=2, R8+1 takes your Chariot with check. You take back with R2-5, then R7+2 takes your Elephant.',
+    vi: 'Sau X3-2, đối phương vừa bắt Xe vừa chiếu bằng X8.1. Bạn bắt lại bằng X2/5 rồi mất Tượng vì X7.2.',
   },
   'i07-c05.ok': {
     en: 'R3+1 takes the Chariot that threatens mate with R7+1. After R8=7 takes back, the exchange is even.',
     vi: 'X3.1 bắt Xe đang dọa chiếu bí bằng X7.1. Đối phương bắt lại bằng X8-7, hai bên đổi ngang.',
   },
   'i07-c06.tempt': {
-    en: 'R4=5 puts your Chariot in the path of the front Chariot, which takes it with +R+3.',
+    en: 'R4=5 puts your Chariot in the path of your opponent’s front Chariot, which takes it with +R+3.',
     vi: 'X4-5 đưa Xe vào đường đi của Xe trước bên đối phương. Xe trước bắt luôn Xe của bạn bằng Xt.3.',
   },
   'i07-c07.tempt': {
@@ -9663,8 +9663,8 @@ export const messages = {
     vi: 'P8.1 giữ điểm chiếu bí, nhưng Mã chiếu M7.5, chiếu tiếp rồi bắt Xe của bạn.',
   },
   'i07-c10.ok': {
-    en: 'K4-1 takes your General back in time to escape mate by C7=6.',
-    vi: 'Tg4/1 đưa Tướng lùi kịp lúc để tránh đòn chiếu bí P7-6.',
+    en: 'K4-1 brings your General back so it can step to the middle when C7=6 checks.',
+    vi: 'Tg4/1 đưa Tướng lùi một bước để khi Pháo chiếu P7-6, Tướng có thể bước sang lộ giữa.',
   },
   'i07-c11.tempt': {
     en: 'R2-2 puts your Chariot in the path of the enemy Chariot. R1=8 takes yours.',
@@ -9767,16 +9767,16 @@ export const messages = {
     vi: 'Đổi bớt một Xe đang tấn công rồi đưa Tướng sang bên. Chặn nước chiếu tiếp theo rồi dọa lại.',
   },
   'i07-p01.tempt': {
-    en: 'H6-7 attacks the Chariot, but it mates with R2+1.',
-    vi: 'M6/7 đuổi Xe, nhưng Xe chiếu bí ngay bằng X2.1.',
+    en: 'H6-7 steps between the enemy Chariots, leaving one unprotected. The other mates with R2+1.',
+    vi: 'M6/7 đưa Mã vào giữa hai Xe đối phương khiến một Xe mất quân bảo vệ. Xe kia chiếu bí bằng X2.1.',
   },
   'i07-p01.x': {
-    en: 'R2+1 threatens mate. R4+1 takes the other Chariot, which controls the middle rank of your palace. R2=6 takes back.',
+    en: 'Your opponent threatens mate with R2+1. R4+1 takes the other Chariot, which controls the middle rank of your palace. R2=6 takes back.',
     vi: 'Đối phương dọa chiếu bí bằng X2.1. X4.1 bắt Xe kia đang khống chế hàng ngang giữa cung bạn. Đối phương bắt lại bằng X2-6.',
   },
   'i07-p02.tempt': {
-    en: 'H4-5 attacks the Horse, but H4-2 takes your Chariot.',
-    vi: 'M4/5 đuổi Mã, nhưng Mã bắt Xe của bạn bằng M4/2.',
+    en: 'H4-5 saves your Horse and attacks an Advisor, but H4-2 takes your Chariot.',
+    vi: 'M4/5 vừa cứu Mã vừa đuổi Sĩ, nhưng đối phương bắt Xe bằng M4/2.',
   },
   'i07-p02.x': {
     en: 'The Horse threatens H4-6 against your Horse and H4-2 against your Chariot. R8+2 moves your Chariot away with check, leaving time to save your Horse.',
@@ -9787,7 +9787,7 @@ export const messages = {
     vi: 'Xt-2 đuổi Xe, nhưng đối phương bắt Xe sau của bạn bằng Xt-1.',
   },
   'i07-p03.x': {
-    en: 'Your opponent threatens mate with -R+3. Your rear Chariot crosses the back rank with -R=2 to take the front Chariot. R8+4 takes back.',
+    en: 'Your opponent threatens mate with -R+3. Your rear Chariot crosses the back rank with -R=2 to take your opponent’s front Chariot. R8+4 takes back.',
     vi: 'Đối phương dọa chiếu bí bằng Xs.3. Xe sau của bạn đi ngang trên hàng cuối bằng Xs-2 để bắt Xe trước của đối phương. Đối phương bắt lại bằng X8.4.',
   },
   'i07.desc': {
@@ -9819,8 +9819,8 @@ export const messages = {
     vi: 'Bạn đỡ được đòn dọa mà không để lộ điểm yếu mới.',
   },
   'i07.fb.race.error': {
-    en: 'Which reply to your check gives your opponent time to escape?',
-    vi: 'Đối phương có thể đáp nước chiếu của bạn thế nào để kịp thoát?',
+    en: 'Your opponent threatens mate next move. What can they play after your move?',
+    vi: 'Đối phương dọa chiếu bí ngay nước tới. Sau nước bạn vừa đi, đối phương có thể đi gì?',
   },
   'i07.fb.race.key': {
     en: 'The only legal reply to your first check still allows mate.',
@@ -9859,8 +9859,8 @@ export const messages = {
     vi: 'Quân nào có thể vừa thoát vừa chiếu để bạn kịp đỡ đòn dọa kia?',
   },
   'i07.h.trade': {
-    en: 'Which piece does the attack depend on? Can you exchange that piece?',
-    vi: 'Đòn tấn công dựa vào quân nào? Bạn có thể đổi quân đó không?',
+    en: 'Which enemy piece does the attack depend on? Can you exchange that piece?',
+    vi: 'Đòn tấn công dựa vào quân nào của đối phương? Bạn có thể đổi quân đó không?',
   },
   'i07.h.two': {
     en: 'Picture the first check. After your move, how will you answer it?',
@@ -9995,16 +9995,16 @@ export const messages = {
     vi: 'X3-2 mời đổi Xe, nhưng Xe của bạn không có quân bảo vệ nên bị bắt bằng X8.2.',
   },
   'i07l1-09.x': {
-    en: 'After R8+3, blocking with your Chariot would lose it to a mating capture. Only K5=4 works. Your General steps aside so the Elephant can block instead.',
-    vi: 'Nếu Xe ra chặn nước chiếu X8.3, đối phương sẽ bắt Xe và chiếu bí. Chỉ Tg5-4 mới đỡ được. Tướng bước sang bên để Tượng có thể ra chặn.',
+    en: 'Your Elephant must stay between the Generals. If your Chariot blocks R8+3, your opponent takes it with mate. K5=4 moves your General off the central file, freeing the Elephant to block instead.',
+    vi: 'Tượng phải đứng giữa hai Tướng. Nếu Xe chặn nước chiếu X8.3, đối phương sẽ bắt Xe và chiếu bí. Tg5-4 đưa Tướng ra khỏi lộ giữa nên Tượng có thể ra chặn thay Xe.',
   },
   'i07l1.title': {
     en: 'Stop the threat',
     vi: 'Đỡ đòn dọa',
   },
   'i07l2-01.text': {
-    en: 'One Chariot threatens mate with R6+1. What does the other one do? Take it with R7+1. Your opponent takes back for an even exchange. The remaining Chariot can no longer give mate on its own here.',
-    vi: 'Một Xe dọa chiếu bí bằng X6.1. Xe kia có vai trò gì? Hãy bắt Xe đó bằng X7.1. Đối phương bắt lại, hai bên đổi ngang. Ở thế này, Xe còn lại không đủ sức chiếu bí.',
+    en: 'One Chariot threatens mate with R6+1. The other controls the rank in front of your General, cutting off the escape. R7+1 takes that second Chariot. Your opponent takes back for an even exchange. The remaining Chariot cannot give mate on its own here.',
+    vi: 'Một Xe dọa chiếu bí bằng X6.1. Xe kia khống chế hàng ngang ngay trước mặt Tướng bạn, khóa lối thoát. X7.1 bắt Xe thứ hai đó. Đối phương bắt lại, hai bên đổi ngang. Ở thế này, Xe còn lại không đủ sức chiếu bí.',
   },
   'i07l2-02.x': {
     en: 'R4+1 takes the Chariot that threatens mate with R6+1. The other Chariot takes back with R3=6.',
@@ -10015,7 +10015,7 @@ export const messages = {
     vi: 'Một Xe dọa chiếu bí bằng X7/1. X2/4 bắt Xe kia, mở đường cho Tướng lùi về hàng cuối. Xe thứ nhất bắt lại bằng X7-8.',
   },
   'i07l2-04.text': {
-    en: 'Which Chariot should you exchange? R9+1 threatens to take yours with mate. R1+1 takes the attacker and the other Chariot takes back for an even exchange. R2-3 takes the wrong Chariot. R9+1 still takes yours with check, and you lose an Advisor next.',
+    en: 'Which Chariot should you exchange? Your opponent threatens to take yours with mate by playing R9+1. R1+1 takes the attacker and the other Chariot takes back for an even exchange. R2-3 takes the wrong Chariot. R9+1 still takes yours with check, and you lose an Advisor next.',
     vi: 'Nên đổi Xe nào? Đối phương dọa bắt Xe và chiếu bí bằng X9.1. X1.1 bắt Xe đang tấn công. Xe kia bắt lại, hai bên đổi ngang. Nếu bạn bắt nhầm Xe bằng X2/3, đối phương vẫn đi X9.1 bắt Xe và chiếu, rồi bắt thêm Sĩ.',
   },
   'i07l2-05.tempt': {
@@ -10055,7 +10055,7 @@ export const messages = {
     vi: 'X8-9 tránh đổi Xe, nhưng đối phương vừa bắt Tốt vừa chiếu bằng X2-5.',
   },
   'i07l2-08.x': {
-    en: 'R2+4 threatens to take your Chariot with mate. R8+4 takes the attacker first. The Horse takes back with H3-2.',
+    en: 'Your opponent threatens to take your Chariot with mate by playing R2+4. R8+4 takes the attacker first. The Horse takes back with H3-2.',
     vi: 'Đối phương dọa bắt Xe và chiếu bí bằng X2.4. X8.4 bắt Xe đối phương trước. Mã bắt lại bằng M3/2.',
   },
   'i07l2.title': {
@@ -10091,7 +10091,7 @@ export const messages = {
     vi: 'X9-8 đuổi Mã, nhưng đối phương chiếu bí trước bằng X8-4.',
   },
   'i07l3-06.x': {
-    en: 'R8=4 threatens mate and H2+1 threatens your Chariot. R9+7 saves your Chariot with check. Once the General moves, A6+5 stops the mate.',
+    en: 'Your opponent threatens mate with R8=4 and can take your Chariot with H2+1. R9+7 saves your Chariot with check. Once the General moves, A6+5 stops the mate.',
     vi: 'Đối phương dọa chiếu bí bằng X8-4 và dọa bắt Xe bằng M2.1. X9.7 vừa cứu Xe vừa chiếu. Khi Tướng đối phương đã đi, bạn đỡ đòn chiếu bí bằng S6.5.',
   },
   'i07l3-07.d5d0': {
@@ -10115,20 +10115,20 @@ export const messages = {
     vi: 'X3-2 đuổi Xe, nhưng đối phương chiếu bí trước bằng X1-4.',
   },
   'i07l3-08.x': {
-    en: 'Your opponent threatens mate with R1=4. You can retreat with K6-1 or check first with R3+8.',
-    vi: 'Đối phương dọa chiếu bí bằng X1-4. Bạn có thể lùi Tướng bằng Tg6/1 hoặc chiếu trước bằng X3.8.',
+    en: 'Your opponent threatens mate with R1=4. After K6-1, your General can step to the middle when R1=4 checks. You can also check first with R3+8.',
+    vi: 'Đối phương dọa chiếu bí bằng X1-4. Nếu lùi Tướng bằng Tg6/1, bạn có thể đưa Tướng vào lộ giữa khi Xe chiếu X1-4. Bạn cũng có thể chiếu trước bằng X3.8.',
   },
   'i07l3.title': {
     en: 'Counter-threats',
     vi: 'Dọa lại',
   },
   'i07l4-01.text': {
-    en: 'The Horse threatens mate with H6+4. Several Chariot moves open an exit. Which one keeps your Chariot safe too? R4+3 takes the Horse, but R4=6 takes your Chariot. Only R4+2 works. After H6+4 and your reply K5=4, your Chariot still stands in front of your General.',
-    vi: 'Mã dọa chiếu bí bằng M6.4. Xe có nhiều cách mở lối cho Tướng. Đi thế nào để giữ được cả Xe? X4.3 bắt Mã, nhưng đối phương bắt Xe bằng X4-6. Chỉ X4.2 mới đỡ được mà không thiệt quân. Sau M6.4, bạn đi Tg5-4 và Xe vẫn đứng trước mặt Tướng.',
+    en: 'The Horse threatens mate with H6+4. Several Chariot moves open an exit. Which one also holds up after the next check? R4+3 takes the Horse, but R4=6 takes your Chariot. Only R4+2 works. After H6+4 and your reply K5=4, your Chariot still stands in front of your General.',
+    vi: 'Mã dọa chiếu bí bằng M6.4. Xe có nhiều cách mở lối cho Tướng. Cách nào giúp bạn đỡ được cả nước chiếu tiếp theo? X4.3 bắt Mã, nhưng đối phương bắt Xe bằng X4-6. Chỉ X4.2 mới đỡ được mà không thiệt quân. Sau M6.4, bạn đi Tg5-4 và Xe vẫn đứng trước mặt Tướng.',
   },
   'i07l4-02.x': {
-    en: 'Your Chariot must make room for your General to retreat after R2+4. Eight moves clear the way, but only R6=7 keeps your Chariot beside your General and avoids losing material.',
-    vi: 'Xe phải nhường chỗ cho Tướng lùi khi đối phương chiếu X2.4. Có tám nước nhường chỗ, nhưng chỉ X6-7 vừa giữ Xe bên cạnh Tướng vừa tránh thiệt quân.',
+    en: 'Eight Chariot moves let your General retreat after R2+4. Only R6=7 avoids losing material. From there your Chariot also shields your General from the next check along the back rank.',
+    vi: 'Có tám nước đi Xe nhường chỗ cho Tướng lùi khi đối phương chiếu X2.4. Chỉ X6-7 mới tránh được thiệt quân vì từ đó Xe còn chắn được đường chiếu tiếp theo trên hàng cuối.',
   },
   'i07l4-03.x': {
     en: 'K5=4 protects the Advisor under attack from the Chariot. When R3-1 checks, that same Advisor can block with A4+5.',
@@ -10147,7 +10147,7 @@ export const messages = {
     vi: 'X6-8 mở lối cho Tướng, nhưng đối phương vẫn bắt Tượng và chiếu bằng X3.3.',
   },
   'i07l4-04.x': {
-    en: 'R3+3 threatens to take an Elephant with mate. After E7+9, that Elephant can return to take the Chariot. E3+5 prepares the same answer to R7+3 on the other side.',
+    en: 'Your opponent threatens to take an Elephant with mate by playing R3+3. After E7+9, that Elephant can return to take the Chariot. E3+5 prepares the same answer to R7+3 on the other side.',
     vi: 'Đối phương dọa bắt Tượng và chiếu bí bằng X3.3. Sau T7.9, Tượng có thể quay về bắt Xe. Bên cánh kia, T3.5 cũng chuẩn bị đỡ X7.3 theo cách đó.',
   },
   'i07l4-05.tempt': {
@@ -10155,12 +10155,12 @@ export const messages = {
     vi: 'T3.5 đi nhầm Tượng. Đối phương bắt Tượng kia và chiếu bằng X3.2.',
   },
   'i07l4-05.x': {
-    en: 'R3+2 threatens to take your Elephant with mate. E7+5 lets the Elephant return to take the Chariot. With R8-7, your Chariot can take it instead.',
+    en: 'Your opponent threatens to take your Elephant with mate by playing R3+2. E7+5 lets the Elephant return to take the Chariot. With R8-7, your Chariot can take it instead.',
     vi: 'Đối phương dọa bắt Tượng và chiếu bí bằng X3.2. Sau T7.5, Tượng có thể quay về bắt Xe. Nếu đi X8/7, bạn có thể dùng Xe bắt Xe đối phương.',
   },
   'i07l4-06.b3b7': {
-    en: 'C2-4 attacks the Horse, but R3+1 mates.',
-    vi: 'P2/4 đuổi Mã, nhưng đối phương chiếu bí bằng X3.1.',
+    en: 'C2-4 uses an Advisor as a screen to attack the Chariot across the rank, but R3+1 still mates.',
+    vi: 'P2/4 dùng Sĩ làm ngòi để đuổi Xe theo hàng ngang, nhưng đối phương vẫn chiếu bí bằng X3.1.',
   },
   'i07l4-06.b3g3': {
     en: 'C2=7 moves the wrong Cannon. R3=2 renews the threat and you lose the Cannon under attack from the Horse.',
@@ -10179,8 +10179,8 @@ export const messages = {
     vi: 'X9/3 giữ điểm chiếu bí, nhưng Mã bắt Xe bằng M2.1.',
   },
   'i07l4-07.x': {
-    en: 'Only R9-4 brings your Chariot back to the right rank. When the Cannon checks with C2=4, your Chariot can block with R9=6.',
-    vi: 'Chỉ X9/4 mới đưa Xe về đúng hàng. Khi Pháo chiếu P2-4, Xe có thể ra chặn bằng X9-6.',
+    en: 'Only R9-4 holds. When the Cannon checks with C2=4, your Chariot can then move between the Cannon and your General with R9=6.',
+    vi: 'Chỉ X9/4 mới đỡ được mà không thiệt quân. Khi Pháo chiếu P2-4, Xe có thể đi X9-6 chắn giữa Pháo và Tướng bạn.',
   },
   'i07l4.title': {
     en: 'Choose the defence',

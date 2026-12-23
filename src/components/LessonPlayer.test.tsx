@@ -5,6 +5,7 @@ import { afterEach, describe, expect, it, vi } from 'vitest';
 import { allLessons, findLesson as findCurrentLesson } from '../content';
 import { findRetiredLesson } from '../content/retired-legacy';
 import { I18nProvider } from '../i18n/I18nProvider';
+import { translate } from '../i18n/messages';
 import { COMBINATION_REPLY_MS, LessonPlayer } from './LessonPlayer';
 
 // u1–u4 were retired in REL-1 (their frozen copies are test fixtures); other lessons come from the served path.
@@ -281,6 +282,66 @@ describe('LessonPlayer', () => {
       expect(screen.getByText('You skipped ahead!')).toBeTruthy();
       press('Continue');
       expect(onComplete).toHaveBeenCalledOnce();
+    });
+  });
+
+  describe('the opponent’s threat (field `threat`, S3.6.c)', () => {
+    const play = (...ids: string[]) => {
+      const items = allLessons.flatMap((l) => l.exercises);
+      const exercises = ids.map((id) => items.find((e) => e.id === id)!);
+      render(
+        <I18nProvider initial="en">
+          <LessonPlayer lesson={{ id: 'i07l1', title: 'u1l1.title', exercises }} onComplete={vi.fn()} onExit={vi.fn()} />
+        </I18nProvider>,
+      );
+    };
+    const arrow = () => screen.queryByTestId('threat-arrow') !== null;
+    const line = () => screen.queryByTestId('threat-line')?.textContent;
+    const named = (move: string) => translate('en', 'lesson.threat', { move });
+
+    it('a card shows the arrow and names the move, in the notation of the opponent’s side', () => {
+      play('i07l1-01');
+      expect([arrow(), line()]).toEqual([true, named('R2=6')]); // Black threatens b3-f3
+    });
+
+    it('a guided move item shows the arrow until the learner moves, and again for a retry', () => {
+      play('i07l1-03', 'i07l1-04');
+      expect([arrow(), line()]).toEqual([true, named('R8+6')]); // Red threatens b3-b9
+      tap('g7');
+      tap('h7');
+      expect(screen.getByRole('alert').textContent).toMatch(/Not quite/);
+      expect(arrow()).toBe(false);
+      press('Try again');
+      expect(arrow()).toBe(true);
+      tap('e9');
+      tap('f9');
+      expect(screen.getByRole('alert').textContent).toMatch(/Correct!/);
+      expect([arrow(), line()]).toEqual([false, named('R8+6')]);
+      // the next item (G1) gives no such help
+      press('Continue');
+      expect([arrow(), line()]).toEqual([false, undefined]);
+    });
+
+    it('a guided decision and a guided combination do the same', () => {
+      vi.useFakeTimers();
+      try {
+        play('i07l4-02');
+        expect([arrow(), line()]).toEqual([true, named('R2+4')]);
+        tap('f9');
+        tap('g9');
+        expect([screen.getByTestId('feedback-panel').dataset.tone, arrow()]).toEqual(['correct', false]);
+        cleanup();
+        play('i07l3-02');
+        expect([arrow(), line()]).toEqual([true, named('R2+4')]);
+        tap('g8');
+        tap('d8');
+        expect(arrow()).toBe(false);
+        act(() => vi.advanceTimersByTime(COMBINATION_REPLY_MS));
+        expect(screen.getByTestId('combination-status').textContent).toMatch(/moves left: 1/);
+        expect(arrow()).toBe(false);
+      } finally {
+        vi.useRealTimers();
+      }
     });
   });
 

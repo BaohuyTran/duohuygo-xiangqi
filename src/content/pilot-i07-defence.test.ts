@@ -182,7 +182,7 @@ describe('what the lessons teach', () => {
     for (const tag of ['i07.m1', 'i07.m2', 'i07.m3'])
       for (const where of [own.filter((e) => !isPool(e.id!)), pool]) expect(where.filter((e) => e.type !== 'learn' && e.misconceptions!.includes(tag)).length, tag).toBeGreaterThanOrEqual(2);
   });
-  it('the learner is never in check in a defence: he looks for the threat himself', () => {
+  it('the learner is never in check in a defence: the threat has to be found on the board', () => {
     for (const id of [...items, ...Object.keys(DEFEND)]) expect(isGeneralAttacked(positionOf(byId(id)).board, positionOf(byId(id)).turn), id).toBe(false);
   });
   it('a third of the check defences accept no General move, so moving the General is no general answer', () => {
