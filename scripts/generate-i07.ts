@@ -1,6 +1,7 @@
 // Dev-time (S3.6.c): seed search of unit i07, one JSON line per match, and the re-proof of its plan. Run at most 6 processes at once on a shared computer.
 //   npx tsx scripts/generate-i07.ts plan [--print] [--keys] [--part K/N]                   re-proves the planned items (i07-items.ts): their rows must stand in
-//        docs/curriculum-upgrade/i07-plan.md and the drafts must pass the validators; keys = the text keys still to write; part = every Nth item, from K (0…N−1)
+//        docs/curriculum-upgrade/i07-plan.md, the move lines in its notes are replayed on the board, and the drafts must pass the validators;
+//        keys = the text keys still to write; part = every Nth item, from K (0…N−1; part 0 also replays the move lines of the whole document)
 //   npx tsx scripts/generate-i07.ts defend <family> <profile> [--from N] [--seconds S] [--kind mate1|mate2|capture|fork] [--ways a,b] [--late N] [--slow N] [--clean] [--trade] [--black]
 //        the learner stops a threat; ways = every accepted move works in one of these ways; late / slow = at least N wrong moves of i07.m1 / i07.m2;
 //        clean = every move that is not mated within two is accepted (a `move` item with goal `defend`, depth 2);
@@ -13,10 +14,10 @@ import type { Unit } from '../src/content/types';
 import { validateItem, validateUnits } from '../src/content/validate';
 import { validatePools } from '../src/content/validate-pools';
 import { hasForcedWin, isGeneralAttacked, legalMoves, makeMove, toFen, type Position } from '../src/engine';
-import { bal, flip, gives, mv } from '../src/content/i04-patterns';
+import { bal, flip, gives, key, mv } from '../src/content/i04-patterns';
 import { matesIn1, type Row } from '../src/content/i06-patterns';
 import { factsOf, fasterOf, isLate, isSlow, isWrongTrade, sample, wayOf, type Defence } from '../src/content/i07-patterns';
-import { build, draft, ITEMS, rowText, type Draft } from './i07-items';
+import { build, draft, ITEMS, positionFrom, rowText, type Draft } from './i07-items';
 
 const args = process.argv.slice(2);
 const opt = (name: string, d: number) => (args.includes(`--${name}`) ? Number(args[args.indexOf(`--${name}`) + 1]) : d);
@@ -90,7 +91,31 @@ function show() {
   }
 }
 
-/** Re-proves the planned items: facts, plan rows, and the content validators on the drafts (only the texts may be missing). */
+/**
+ * The move lines in backticks of a table row start from the position of its item (or old row): every move is legal, and `+` / `#` stand exactly
+ * where it checks / mates. A line may start with the move the opponent threatens. Returns the number of lines.
+ */
+function replay(row: string, problem: (text: string) => void): number {
+  const id = /^\| `?([\w#-]+)`? \|/.exec(row)?.[1] ?? '';
+  const it = ITEMS.find((x) => x.id === id);
+  if (!it && !/^u\d+l\d+#\d+$/.test(id)) return 0;
+  const start = it ? positionFrom(it.from, it.edit) : positionFrom(id);
+  const lines = [...row.matchAll(/`([a-i]\d-[a-i]\d[+#]?(?: [a-i]\d-[a-i]\d[+#]?)*)`/g)].map((m) => m[1]);
+  for (const line of lines) {
+    let p = legalMoves(start).some((m) => key(m) === line.slice(0, 5)) ? start : flip(start);
+    for (const step of line.split(' ')) {
+      const m = legalMoves(p).find((x) => key(x) === step.slice(0, 5));
+      if (m) p = makeMove(p, m);
+      const mark = !m ? 'not legal' : !isGeneralAttacked(p.board, p.turn) ? '' : legalMoves(p).length ? '+' : '#';
+      if (step.slice(5) === mark) continue;
+      problem(`${id}: "${line}": ${step} is ${mark || 'no check'}`);
+      break;
+    }
+  }
+  return lines.length;
+}
+
+/** Re-proves the planned items: facts, plan rows, the move lines of the plan, and the content validators on the drafts (only the texts may be missing). */
 function plan() {
   const t0 = Date.now();
   const doc = readFileSync('docs/curriculum-upgrade/i07-plan.md', 'utf8');
@@ -99,8 +124,8 @@ function plan() {
     keys = new Set<string>();
   let bad = 0;
   const problem = (what: string) => {
-    const key = /key "([^"]+)" is missing from/.exec(what)?.[1];
-    if (key) return void keys.add(key);
+    const missing = /key "([^"]+)" is missing from/.exec(what)?.[1];
+    if (missing) return void keys.add(missing);
     bad++;
     console.log(`!! ${what}`);
   };
@@ -124,8 +149,9 @@ function plan() {
     for (const p of validateUnits([unit])) problem(p);
     for (const p of validatePools({ 'i07-check': pool }, [...units, unit as unknown as Unit])) problem(p);
   }
+  const lines = k === 0 ? doc.split(/\r?\n/).reduce((sum, row) => sum + replay(row, problem), 0) : 0;
   if (args.includes('--keys')) console.log([...keys].sort().join('\n'));
-  console.log(`${drafts.size} items, ${keys.size} text keys to write, ${bad} problems, ${((Date.now() - t0) / 1000).toFixed(1)} s`);
+  console.log(`${drafts.size} items, ${lines} move lines replayed, ${keys.size} text keys to write, ${bad} problems, ${((Date.now() - t0) / 1000).toFixed(1)} s`);
   if (bad) process.exitCode = 1;
 }
 
