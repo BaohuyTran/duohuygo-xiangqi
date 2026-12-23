@@ -98,6 +98,10 @@ The Vietnamese names already in `src/i18n/messages.ts` are Verified there for Tr
 | Đánh lạc hướng | — | Deflection | Drive a defender away from its post with a check, an attack on it or an offered piece (i04l2). |
 | Dụ quân (đòn dụ) | — | Decoy | Lure a piece, often the General, onto a bad point with a sacrifice (i04l2; legacy `u11l2.title` "Đòn dụ"). |
 | Quá tải | — | Overload | One piece guards two things; capture one and the defender cannot keep both (i04l3). |
+| Đổi quân | 兑子 | Exchange | A piece takes a piece and is taken back (i07l2). "Trade" is not used in learner texts of i07. |
+| Đổi ngang | 等价交换 | Even exchange | An exchange of pieces of the same value |
+| Dọa lại | 反威胁 | Counter-threat | The defender leaves the threat alone and threatens something at least as big (i07l3) |
+| Điểm yếu mới | — | New weakness | A defence stops the first threat and allows another attack (i07l4) |
 | Pháo đầu | 中炮 | Central Cannon | Red Cannon to the central file (C2=5, `h2-e2`) |
 | Bình phong mã | 屏风马 | Screen Horses | Black develops both Horses toward the centre (`h9-g7`, `b9-c7`) |
 | Thuận pháo | 顺炮 | Same-direction Cannons | Black answers C2=5 with C8=5 (`h7-e7`) |

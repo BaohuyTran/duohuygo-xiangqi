@@ -185,7 +185,7 @@ describe('what the lessons teach', () => {
   it('the learner is never in check in a defence: the threat has to be found on the board', () => {
     for (const id of [...items, ...Object.keys(DEFEND)]) expect(isGeneralAttacked(positionOf(byId(id)).board, positionOf(byId(id)).turn), id).toBe(false);
   });
-  it('a third of the check defences accept no General move, so moving the General is no general answer', () => {
+  it('three check defences accept a General step and the others do not: moving the General is no general answer', () => {
     const some = (pool as AssessmentItem[]).filter((e) => e.type !== 'combination' && rightOf(e.id!).some((k) => isGeneralMove(positionOf(e), k)));
     expect(some.map((e) => e.id)).toEqual(['i07-c01', 'i07-c02', 'i07-c10']);
   });

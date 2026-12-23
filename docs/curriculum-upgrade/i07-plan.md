@@ -49,7 +49,7 @@ npx tsx scripts/verify-lines.ts i07                  # the line i07l4-04
 - "tempting" = a wrong move with what it allows. For choices the row ends with the offered moves and their tags.
 - The line and the task have several positions, divided by " · ".
 
-**The arrow.** `ExerciseMeta.threat` is a move of the opponent. It is drawn on the board and named in a line under the prompt until the learner moves. The validator
+**The arrow.** `ExerciseMeta.threat` is a move of the opponent. It is drawn on the board until the learner moves, and a line under the prompt names it. The validator
 allows it on cards and on `move`, `decision` and `combination` items, only with assistance G2, only as a legal move of the side that is not to move, and
 the unit test proves that it is the threat the engine finds. At G1 and G0 the learner has to find the threat, because that is the first step of every defence.
 
@@ -248,7 +248,7 @@ verdicts hold at 8 plies (`lasts`, i06-plan.md §6). The guard of every table is
 
 **Checks have to settle the matter.** New in this unit. A check postpones every threat, so a table can call a check "sound" although only the next check keeps the position together. Perpetual
 check loses, so such a move is no defence. `settles` asks for more: after every reply to an accepted check, the learner has a move that gives no check and keeps what the check kept, or a forced mate
-within two. A position with an accepted check that fails this is not used. (Example: `i06:56:mix:def`, i3-i0.) Units i04 to i06 were not searched with this rule.
+within two. A position with an accepted check that fails this is not used. (Example: `i06:56:mix:def`, i3-i0.) A scan of the older units found nothing to change (DECISIONS D20 no. 5).
 
 **A `defend` item** is used only when every move that stops the mate within two is sound, because its judge looks only for the mate. All six have `depth: 2`.
 
