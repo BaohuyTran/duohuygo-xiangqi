@@ -90,7 +90,16 @@ export interface ExerciseMeta {
   assist?: AssistLevel;
   /** The four feedback parts of 02-curriculum.md §7 (required for G1/G0/TR move items, see `assist`). */
   feedback?: ItemFeedback;
+  /**
+   * The opponent's threat, drawn on the board as an arrow and named under the prompt until the learner moves (02 i07): the move the opponent
+   * would play if the learner passed. The validator proves that it wins: mate within 2, or at least WIN_MATERIAL_THRESHOLD points. It is help, so
+   * only `learn` cards and G2 items of the types in THREAT_TYPES may have it.
+   */
+  threat?: { from: string; to: string };
 }
+
+/** Item types that can show the opponent's threat (`threat`). */
+export const THREAT_TYPES = ['learn', 'move', 'combination', 'decision'] as const;
 
 export const ASSIST_LEVELS = ['G3', 'G2', 'G1', 'G0', 'TR'] as const;
 export type AssistLevel = (typeof ASSIST_LEVELS)[number];

@@ -37,6 +37,8 @@ export interface BoardProps {
   animateMove?: { from: Square; to: Square } | null;
   /** A piece just captured on `at`: drawn once, fading out under the arriving piece. */
   captured?: { at: Square; piece: Piece } | null;
+  /** A move the opponent threatens, drawn as an arrow over the pieces. Decoration only: the screen must also name the move in text. */
+  threat?: { from: Square; to: Square } | null;
   onSquareClick?: (sq: Square) => void;
   /**
    * The side at the bottom (default Red). With Black at the bottom the board is turned 180°: a point
@@ -56,6 +58,7 @@ export function Board({
   checkedGeneral,
   animateMove,
   captured,
+  threat,
   onSquareClick,
   orientation = 'red',
   fileNumbers = false,
@@ -304,6 +307,22 @@ export function Board({
           </g>
         );
       })}
+
+      {threat && <ThreatArrow from={at(threat.from)} to={at(threat.to)} />}
     </svg>
+  );
+}
+
+/** From the rim of the threatening piece to the point it wants to reach; taps go through it to the points below. */
+function ThreatArrow({ from, to }: { from: { x: number; y: number }; to: { x: number; y: number } }) {
+  const length = Math.hypot(to.x - from.x, to.y - from.y);
+  const [ux, uy] = [(to.x - from.x) / length, (to.y - from.y) / length];
+  // along the arrow and to its side, measured from the target point
+  const head = (back: number, side: number) => `${to.x - ux * back - uy * side},${to.y - uy * back + ux * side}`;
+  return (
+    <g data-testid="threat-arrow" aria-hidden pointerEvents="none" opacity="0.85">
+      <line x1={from.x + ux * 4.4} y1={from.y + uy * 4.4} x2={to.x - ux * 4} y2={to.y - uy * 4} stroke="#ea580c" strokeWidth="1.6" strokeLinecap="round" />
+      <polygon points={`${head(0.6, 0)} ${head(4.6, 2.4)} ${head(4.6, -2.4)}`} fill="#ea580c" />
+    </g>
   );
 }
