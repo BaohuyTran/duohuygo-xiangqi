@@ -1,20 +1,21 @@
 // Classifiers and seeds of unit i06 (S3.6.b, docs/curriculum-upgrade/i06-plan.md): what the old rows u8l1–u8l4 really show, and the
-// positions, defence methods and decision rule the plan relies on. Cheap on purpose (a few seconds): three small tables, no exact search.
+// positions, defence methods and decision rule the plan relies on. Cheap on purpose (a few seconds): five small tables.
 import { createHash } from 'node:crypto';
 import { readFileSync } from 'node:fs';
 import { describe, expect, it } from 'vitest';
 import { forcedWinMoves, legalMoves, makeMove, parseFen, squareName, toFen, type Position } from '../engine';
 import { positionOf } from '../lessons/answers';
-import { key, mv } from './i04-patterns';
-import { anatomy, attackOf, cast, defenceOf, inCheckOf, isQuiet, methodOf, patternsOf, sample, samplePosition, type Method, type Profile } from './i06-patterns';
+import { bal, key, mv } from './i04-patterns';
+import { anatomy, attackOf, cast, defenceOf, inCheckOf, isQuiet, lasts, methodOf, patternsOf, rowOf, rowsOf, sample, samplePosition, type Method, type Profile } from './i06-patterns';
+import { searchScore } from './proof-search';
 import type { PositionSpec } from './types';
 
 type OldRow = PositionSpec & { type: string; solution?: { from: string; to: string } | { from: string; to: string }[] };
 const u8 = JSON.parse(readFileSync('src/content/lessons/08-horse-and-chariot-mates.json', 'utf8')) as { lessons: { id: string; exercises: OldRow[] }[] };
-const rowOf = (ref: string) => u8.lessons.find((l) => l.id === ref.slice(0, 4))!.exercises[Number(ref.slice(5))];
-const at = (ref: string) => positionOf(rowOf(ref));
+const oldRow = (ref: string) => u8.lessons.find((l) => l.id === ref.slice(0, 4))!.exercises[Number(ref.slice(5))];
+const at = (ref: string) => positionOf(oldRow(ref));
 /** The position after `moves` from an old row (its stored line by default). */
-const after = (ref: string, moves = [rowOf(ref).solution ?? []].flat().map((s) => `${s.from}-${s.to}`)) => moves.reduce((p, m) => makeMove(p, mv(p, m)), at(ref));
+const after = (ref: string, moves = [oldRow(ref).solution ?? []].flat().map((s) => `${s.from}-${s.to}`)) => moves.reduce((p, m) => makeMove(p, mv(p, m)), at(ref));
 const without = (p: Position, square: string): Position => ({ ...p, board: p.board.map((x, s) => (squareName(s) === square ? null : x)) });
 
 describe('the old rows u8l1–u8l4 read by the classifier (plan §4)', () => {
@@ -67,9 +68,9 @@ describe('the old rows u8l1–u8l4 read by the classifier (plan §4)', () => {
   });
 
   it('the quiet first moves are u8l1#5, u8l2#3, u8l2#4, u8l3#2 and u8l4#5', () => {
-    const twoMoves = Object.keys(shown).filter((ref) => rowOf(ref).type === 'combination');
+    const twoMoves = Object.keys(shown).filter((ref) => oldRow(ref).type === 'combination');
     const quiet = twoMoves.filter((ref) => {
-      const s = [rowOf(ref).solution!].flat()[0];
+      const s = [oldRow(ref).solution!].flat()[0];
       return isQuiet(at(ref), mv(at(ref), `${s.from}-${s.to}`));
     });
     expect(quiet).toEqual(['u8l1#5', 'u8l2#3', 'u8l2#4', 'u8l3#2', 'u8l4#5']);
@@ -105,10 +106,11 @@ describe('seeds of the plan', () => {
     ['5756:tr:def', 'b6-c8', 'a7-b7', 'leg'], // the first move of a mate in two
     ['57679:rh:def', 'a7-a9', 'a9-c9', 'line'],
     ['1025:tr:def', 'd8-f8', 'd9-e8', 'stop'],
-    ['21018:kg:def', 'c6-f6', 'f1-f2', 'guard'],
-    ['21018:kg:def', 'c6-f6', 'g9-e7', 'file'],
+    ['115:kg:def', 'h5-d5', 'f1-d1', 'guard'],
+    ['115:kg:def', 'h5-d5', 'f9-e8', 'file'],
     ['105236:tr:def', 'a7-c8', 'e8-f7', 'exit'],
-    ['2224:rr:def', 'f5-d5', 'c8-c7', 'answer'],
+    ['2224:rr:def', 'f5-d5', 'c8-c7', 'back'], // the same Chariot steps in between
+    ['34800:kg:def', 'g1-d1', 'f7-e8', 'answer'], // the Advisor opens the rank for the Chariot
     ['6101:tr:def', 'e6-d6', 'b7-d7', null], // works only later in the line
     ['2224:rr:def', 'f5-d5', 'd8-d7', null], // does not stop the mate
   ])('%s: against %s, %s is "%s"', (seed, threat, move, method) => {
@@ -138,6 +140,21 @@ describe('seeds of the plan', () => {
     expect(d.steps).toEqual(['d9-e9']);
     expect(d.rows.filter((r) => r.cls === 'dubious').map((r) => r.move)).toEqual(['a9-b9']);
   });
+
+  it.each([
+    ['21018:kg:def', 'g9-e7', -2], // looks level for six plies, then an Elephant is lost
+    ['4404:rh:def', 'f7-g9', 0], // a refused move that is level again: no reason to refuse it
+  ])('%s is no item: %s stands at %i after 8 plies, against the verdict at 6 plies', (seed, move, later) => {
+    const p = sample(seed)!,
+      q = makeMove(p, mv(p, move));
+    const { cls } = rowOf(p, mv(p, move))!;
+    expect(cls).toBe(later < 0 ? 'target' : 'error');
+    expect(-searchScore(q, 7) - bal(p)).toBe(later);
+    const { rows } = rowsOf(p)!;
+    expect(rows.every((r) => r.cls === 'target' || r.cls === 'error')).toBe(true);
+    expect(lasts(p, rows)).toBe(false);
+    expect(defenceOf(p)).toBeNull();
+  }, 60000);
 
   it('in check: only the block of the Horse’s leg holds', () => {
     const p = sample('994:rh:after=b6-d7')!;

@@ -6,7 +6,7 @@ import { hasForcedWin, isGeneralAttacked, legalMoves, makeMove, PIECE_VALUES, ty
 import { checkMove, positionOf } from '../lessons/answers';
 import { flip, gives } from './i04-patterns';
 import { between, generalOf, patternOf as cannonPattern } from './i05-patterns';
-import { attackOf, checkersOf, matesIn1, patternsOf, type Pattern } from './i06-patterns';
+import { attackOf, checkersOf, LATE_NODES, matesIn1, patternsOf, type Pattern } from './i06-patterns';
 import { someMoveGains } from './proof-search';
 import type { ChoiceExercise, DecisionExercise, LearnExercise, MoveExercise } from './types';
 import { own, byId, lessonOf, keyOf, mv, after, bal, guardOk, keepsOver, punishers } from './i06-test-lib';
@@ -19,13 +19,13 @@ const THREAT: Record<string, { move: string; in: 1 | 2; shows: Pattern | 'horse 
   'i06l5-03': { move: 'a7-c8', in: 1, shows: 'trough' },
   'i06l5-04': { move: 'f5-d5', in: 1, shows: 'chariots' },
   'i06l5-06': { move: 'i3-d3', in: 1, shows: 'chariot-horse' },
-  'i06l5-07': { move: 'c6-f6', in: 1, shows: 'general' },
+  'i06l5-07': { move: 'h5-d5', in: 1, shows: 'general' },
   'i06l5-08': { move: 'a5-a9', in: 1, shows: 'chariots' },
   'i06l5-09': { move: 'f4-e6', in: 1, shows: 'horse behind cannon' },
   'i06l5-10': { move: 'd7-d9', in: 2, shows: 'chariots' },
   'i06-c03': { move: 'f6-g8', in: 1, shows: 'trough' },
   'i06-c05': { move: 'h8-h9', in: 1, shows: 'chariots' },
-  'i06-c09': { move: 'd8-f7', in: 1, shows: 'chariot-horse' },
+  'i06-c09': { move: 'e5-f7', in: 1, shows: 'chariot-horse' },
   'i06-c11': { move: 'e3-f3', in: 1, shows: 'general' },
   'i06-c13': { move: 'b6-c8', in: 2, shows: 'trough' },
   'i06-c14': { move: 'c4-f4', in: 2, shows: 'chariots' },
@@ -47,6 +47,19 @@ function classOf(id: string, p: Position, k: string): { cls: 'target' | 'error' 
   if (loses) return { cls: 'error', mate };
   return { cls: keepsOver(p, k, 4, -0.5) && keepsOver(p, k, 6, -0.5) && keepsOver(p, k, 5, -2) ? 'target' : 'dubious', mate };
 }
+
+/**
+ * The rule looks six plies ahead; this looks two plies further, at every move that is not mated. An accepted move is less than 2 points
+ * down (a Soldier at most). A refused move still loses at least 1 point, and more than every accepted move.
+ */
+function holdsLater(p: Position, classes: ReadonlyMap<string, ReturnType<typeof classOf>>) {
+  const over = (k: string, g: number) => keepsOver(p, k, 8, g, LATE_NODES);
+  const of = (cls: string) => [...classes].filter(([, c]) => c.cls === cls && !c.mate).map(([k]) => k);
+  const down = of('target').filter((k) => !over(k, -0.5));
+  for (const k of down) expect(over(k, -2), `${k} is accepted but loses 2 points within 8 plies`).toBe(true);
+  for (const k of of('error')) expect(over(k, down.length ? -2 : -1), `${k} is refused but as good as an accepted move after 8 plies`).toBe(false);
+}
+const classesOf = (id: string, p: Position) => new Map(legalMoves(p).map((m) => [keyOf(m), classOf(id, p, keyOf(m))]));
 
 /** The learner is not in check and has nothing better than defending; the opponent threatens exactly this mate. */
 function threatened(id: string, p: Position) {
@@ -78,10 +91,10 @@ const CLAIM: Record<string, (p: Position, k: string, t: string) => boolean> = {
     const z = comes(p, k, t)!;
     return isGeneralAttacked(z.board, z.turn) && legalMoves(z).some((r) => r.to === mv(flip(p), t).to);
   },
-  /** "You can now use another piece to answer the check." */
-  'i05.r.block': (p, k, t) => {
+  /** When the check comes, the piece that moves now can step in between. */
+  'i06.r.back': (p, k, t) => {
     const z = comes(p, k, t)!;
-    return isGeneralAttacked(z.board, z.turn) && legalMoves(z).some((r) => z.board[r.from]!.type !== 'general' && !z.board[r.to]);
+    return isGeneralAttacked(z.board, z.turn) && legalMoves(z).some((r) => r.from === mv(p, k).to && !z.board[r.to]);
   },
   /** A piece now stands between the two Generals when the learner's General steps onto that file. */
   'i06.r.file': (p, k, t) => {
@@ -129,20 +142,24 @@ describe('i06l5 cards', () => {
       threat = matesIn1(flip(p));
     expect(threat.map((m) => m.move)).toEqual(['i9-g8']);
     expect(threat[0].patterns).toContain('trough');
-    expect(classOf('i06l5-01', p, 'g9-h9').cls).toBe('target');
+    const classes = classesOf('i06l5-01', p);
+    expect(classes.get('g9-h9')!.cls).toBe('target');
+    holdsLater(p, classes);
     expect(CLAIM['i06.r.leg'](p, 'g9-h9', 'i9-g8')).toBe(true);
-  });
+  }, 60000);
   it('i06l5-02 (i06.m2): every step of the General is mated or loses; the interposition and the even exchange hold', () => {
     const p = positionOf(byId('i06l5-02') as LearnExercise),
       threat = matesIn1(flip(p));
     expect(threat.map((m) => [m.move, m.patterns])).toEqual([['a7-a9', ['chariot-horse']]]);
+    const classes = classesOf('i06l5-02', p);
     const steps = legalMoves(p).filter((m) => p.board[m.from]!.type === 'general').map(keyOf);
     expect(steps).toContain('d9-e9');
-    for (const k of steps) expect(classOf('i06l5-02', p, k).cls, k).toBe('error');
-    expect(classOf('i06l5-02', p, 'd9-e9').mate).toBe(1);
-    for (const k of ['a9-c9', 'a9-a7']) expect(classOf('i06l5-02', p, k).cls, k).toBe('target');
+    for (const k of steps) expect(classes.get(k)!.cls, k).toBe('error');
+    expect(classes.get('d9-e9')!.mate).toBe(1);
+    for (const k of ['a9-c9', 'a9-a7']) expect(classes.get(k)!.cls, k).toBe('target');
+    holdsLater(p, classes);
     expect(CLAIM['i06.r.exchange'](p, 'a9-a7', 'a7-a9')).toBe(true);
-  });
+  }, 60000);
 });
 
 for (const id of DEFEND)
@@ -154,7 +171,9 @@ for (const id of DEFEND)
     const stops = legalMoves(p).filter((m) => checkMove(e, m) === 'correct').map(keyOf);
     expect(stops).toContain(`${e.solution.from}-${e.solution.to}`);
     expect(stops.length * 3).toBeLessThanOrEqual(legalMoves(p).length);
-    for (const m of legalMoves(p)) expect(classOf(id, p, keyOf(m)).cls === 'target', keyOf(m)).toBe(stops.includes(keyOf(m)));
+    const classes = classesOf(id, p);
+    for (const [k, { cls }] of classes) expect(cls === 'target', k).toBe(stops.includes(k));
+    holdsLater(p, classes);
     expect(e.nature).toBe(stops.every((k) => quietMove(p, k)) ? 'quiet' : 'tactic');
     expect(e.prompt).toBe(`i06.p.stop.${{ trough: 'trough', chariots: 'pair', 'chariot-horse': 'team' }[THREAT[id].shows as 'trough']}`);
     if (e.feedback) expect(stops).not.toContain(e.feedback.temptingAlternative.move);
@@ -167,7 +186,7 @@ for (const id of DECISIONS)
     threatened(id, p);
     expect(e.guard).toEqual({ h: 3 });
     expect(e.table).toHaveLength(legalMoves(p).length);
-    const classes = new Map(legalMoves(p).map((m) => [keyOf(m), classOf(id, p, keyOf(m))]));
+    const classes = classesOf(id, p);
     const accepted = [...classes].filter(([, c]) => c.cls === 'target').map(([k]) => k);
     const stepHelps = accepted.some((k) => isGeneralMove(p, k));
     for (const [k, { cls, mate }] of classes) {
@@ -178,12 +197,13 @@ for (const id of DECISIONS)
       // i06.m2 is tagged only where moving the General never helps
       expect(row.misconception, k).toBe(cls === 'error' && isGeneralMove(p, k) && !stepHelps ? 'i06.m2' : undefined);
     }
+    holdsLater(p, classes);
     expect(accepted.length).toBeGreaterThan(0);
     expect(accepted.length * 3).toBeLessThanOrEqual(legalMoves(p).length);
     expect(e.alternatives).toBe(accepted.length === 1 ? false : undefined);
     expect(e.nature).toBe(accepted.every((k) => quietMove(p, k)) ? 'quiet' : 'tactic');
     expect(e.misconceptions).toEqual(e.table.some((r) => r.misconception) ? ['i06.m2'] : []);
-    if (e.assist === 'G1') expect(accepted).toContain(e.hints!.move);
+    if (e.assist === 'G1') expect([accepted.includes(e.hints!.move), e.table.find((r) => r.move === e.hints!.move)!.reason]).toEqual([true, 'i06.r.file']); // the hint shows the idea of the prompt
     else expect([e.hints, e.prompt]).toEqual([undefined, `a03.n.${e.side}`]);
     expect(accepted).not.toContain(e.feedback!.temptingAlternative.move);
     expect(punishers(p, e.feedback!.temptingAlternative.move).length).toBeGreaterThan(0);
@@ -196,15 +216,16 @@ for (const id of ANSWERS)
       p = positionOf(e);
     expect(checkersOf(p).map((s) => p.board[s]!.type)).toEqual([id === 'i06-c06' ? 'chariot' : 'horse']);
     const right = e.options.find((o) => o.correct)!.move!;
-    const targets = legalMoves(p).map(keyOf).filter((k) => classOf(id, p, k).cls === 'target');
-    expect(targets).toEqual([right]);
+    const classes = classesOf(id, p);
+    expect([...classes].filter(([, c]) => c.cls === 'target').map(([k]) => k)).toEqual([right]);
+    holdsLater(p, classes);
     expect(isGeneralMove(p, right)).toBe(false);
-    for (const m of legalMoves(p)) if (isGeneralMove(p, keyOf(m))) expect(classOf(id, p, keyOf(m)).cls, keyOf(m)).toBe('error');
+    for (const [k, { cls }] of classes) if (isGeneralMove(p, k)) expect(cls, k).toBe('error');
     for (const o of e.options.filter((x) => !x.correct)) {
-      expect(classOf(id, p, o.move!).cls, o.move).toBe('error');
+      expect(classes.get(o.move!)!.cls, o.move).toBe('error');
       expect(o.misconception, o.move).toBe(isGeneralMove(p, o.move!) ? 'i06.m2' : 'b08.m1');
     }
     expect(e.options.some((o) => o.misconception === 'i06.m2')).toBe(true);
     // at least one step of the General runs into mate at once
-    expect(e.options.some((o) => !o.correct && classOf(id, p, o.move!).mate === 1)).toBe(true);
+    expect(e.options.some((o) => !o.correct && classes.get(o.move!)!.mate === 1)).toBe(true);
   }, 60000);

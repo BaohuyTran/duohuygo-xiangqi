@@ -216,10 +216,11 @@ const legOf = (from: number, to: number) => (Math.abs(file(to) - file(from)) ===
  * - `guard`: the piece that arrives, or the piece that checks, can be taken when the check comes;
  * - `file`: a piece now stands between the two Generals, so the General may step onto that file;
  * - `exit`: the General has another point to step to when the check comes;
+ * - `back`: only the piece that moved can answer the check when it comes, by stepping in between;
  * - `answer`: another piece can answer the check when it comes;
  * - null: the threatened mate in one still works, or (mate in two) the defence works later in the line.
  */
-export type Method = 'check' | 'step' | 'capture' | 'exchange' | 'leg' | 'line' | 'stop' | 'guard' | 'file' | 'exit' | 'answer';
+export type Method = 'check' | 'step' | 'capture' | 'exchange' | 'leg' | 'line' | 'stop' | 'guard' | 'file' | 'exit' | 'back' | 'answer';
 export function methodOf(p: Position, m: Move, threat: string): Method | null {
   const q = makeMove(p, m);
   if (hasForcedWin(q, 1)) return null;
@@ -245,7 +246,7 @@ export function methodOf(p: Position, m: Move, threat: string): Method | null {
   if (replies.some((r) => r.to === a.to || checkersOf(z).includes(r.to))) return 'guard';
   if (!mate) return null;
   const steps = replies.filter((r) => z.board[r.from]!.type === 'general').map((r) => r.to);
-  if (!steps.length) return 'answer';
+  if (!steps.length) return replies.every((r) => r.from === m.to) ? 'back' : 'answer';
   const g = generalOf(z, q.turn);
   return steps.some((s) => file(s) === file(g) && between(g, s)!.includes(m.to)) ? 'file' : 'exit';
 }
@@ -270,9 +271,14 @@ export interface Row {
   general: boolean;
 }
 
-/** Most nodes of one null-window search of a table row, and of a whole table; a position that needs more is too expensive to prove. */
+/** Most nodes of one null-window search of a table row, of one 8-ply search of `lasts`, and of a whole table; a position that needs more is too expensive to prove. */
 export const ROW_NODES = 100_000;
+export const LATE_NODES = 700_000;
 export const TABLE_NODES = 250_000;
+
+/** Is the mover of `m` at most `g` up after `plies` plies, the move included (`g` < 0: at least that far down)? Gains count from the position BEFORE the move. */
+const gainAtMost = (p: Position, m: Move, plies: number, g: number, maxNodes = ROW_NODES) =>
+  searchAtLeast(makeMove(p, m), -bal(p) - g, { depth: plies - 1, maxNodes });
 
 /**
  * The class of a defender's move. `error`: the opponent mates by force within 2, or ≥ 1 point is lost at 6 plies. Otherwise the
@@ -287,18 +293,32 @@ export function rowOf(p: Position, m: Move): (Row & { nodes: number }) | null {
   for (const n of [1, 2] as const) if (hasForcedWin(q, n)) return { ...base, cls: 'error', mate: n, nodes: 0 };
   let nodes = 0,
     complete = true;
-  // gain of the mover over `plies` (the move included) ≤ g ⟺ the opponent scores at least -balance - g afterwards
-  const gainAtMost = (plies: number, g: number) => {
-    const r = searchAtLeast(q, -bal(p) - g, { depth: plies - 1, maxNodes: ROW_NODES });
+  const down = (plies: number, g: number) => {
+    const r = gainAtMost(p, m, plies, g);
     nodes += r.nodes;
     complete &&= r.complete;
     return r.value;
   };
   let cls: Row['cls'];
-  if (gainAtMost(6, -1)) cls = 'error';
-  else if (gainAtMost(4, -2)) cls = 'unclear';
-  else cls = gainAtMost(4, -0.5) || gainAtMost(6, -0.5) || gainAtMost(5, -2) ? 'dubious' : 'target';
+  if (down(6, -1)) cls = 'error';
+  else if (down(4, -2)) cls = 'unclear';
+  else cls = down(4, -0.5) || down(6, -0.5) || down(5, -2) ? 'dubious' : 'target';
   return complete ? { ...base, cls, mate: 0, nodes } : null;
+}
+
+/**
+ * The longer look at a finished table: does its verdict still hold at 8 plies? Every accepted move is less than 2 points down there
+ * (a Soldier at most), and every rejected move that is not mated is still at least 1 down, or 2 when an accepted move is down as well:
+ * so no rejected move is as good as an accepted one. False when a search hits the node limit.
+ */
+export function lasts(p: Position, rows: readonly Row[]): boolean {
+  const down = (r: Row, g: number) => {
+    const s = gainAtMost(p, mv(p, r.move), 8, g, LATE_NODES);
+    return s.complete ? s.value : null;
+  };
+  const late = rows.filter((r) => r.cls === 'target' && down(r, -0.5) !== false);
+  if (late.some((r) => down(r, -2) !== false)) return false;
+  return rows.every((r) => r.cls !== 'error' || r.mate || down(r, late.length ? -2 : -1) === true);
 }
 
 /**
@@ -349,7 +369,7 @@ export interface Defence {
 /**
  * The defender to move, not in check and without a win of its own; the opponent has exactly ONE mating move (depth 1), or exactly one
  * first move of a forced mate in 2 (depth 2; its line shows the pattern after every best defence). The complete table follows
- * `rowOf`: no unclear row, at least one accepted move and at most a third of them (`plain`: none of them a check).
+ * `rowOf`: no unclear row, at least one accepted move and at most a third of them (`plain`: none of them a check). It also `lasts`.
  */
 export function defenceOf(p: Position, wanted?: Pattern, maxNodes = TABLE_NODES, plain = false): Defence | null {
   if (isGeneralAttacked(p.board, p.turn)) return null;
@@ -377,7 +397,7 @@ export function defenceOf(p: Position, wanted?: Pattern, maxNodes = TABLE_NODES,
   const t = rowsOf(p, true, maxNodes, plain);
   if (!t) return null;
   const accepted = t.rows.filter((r) => r.cls === 'target').map((r) => ({ move: r.move, method: methodOf(p, mv(p, r.move), threat) }));
-  if (!accepted.length) return null;
+  if (!accepted.length || !lasts(p, t.rows)) return null;
   return { depth, threat, patterns, cannon, rows: t.rows, accepted, steps: t.rows.filter((r) => r.general && r.mate).map((r) => r.move), nodes: t.nodes };
 }
 
@@ -400,7 +420,7 @@ export function inCheckOf(p: Position): InCheck | null {
   const mated = (m: Move) => p.board[m.from]!.type === 'general' && hasForcedWin(makeMove(p, m), 2);
   if (!ms.some(mated) || ms.every((m) => p.board[m.from]!.type === 'general')) return null;
   const t = rowsOf(p);
-  if (!t || t.rows.some((r) => r.cls === 'unclear')) return null;
+  if (!t || t.rows.some((r) => r.cls === 'unclear') || !lasts(p, t.rows)) return null;
   const hold = t.rows.filter((r) => r.cls === 'target' && !r.general).map((r) => ({ move: r.move, method: answerOf(p, mv(p, r.move)) }));
   if (!hold.length) return null;
   const steps = t.rows

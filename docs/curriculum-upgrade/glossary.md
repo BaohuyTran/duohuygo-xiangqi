@@ -105,7 +105,7 @@ The Vietnamese names already in `src/i18n/messages.ts` are Verified there for Tr
 | Tiên nhân chỉ lộ | 仙人指路 | Soldier opening ("Immortal points the way") | Red's third- or seventh-file Soldier one step (e.g. `g3-g4`) |
 | Phi tượng | 飞相 | Elephant opening | An Elephant to the central point (e.g. `c0-e2`) |
 | Khởi mã | 起马 | Horse opening | A Horse first (e.g. `h0-g2`) |
-| Ngọa tào mã | 卧槽马 | Trough Horse (decided in D19; 卧槽 = the "trough" point beside the palace; **not** "palace corner") | A Horse on the point beside the enemy palace, one rank in front of its back rank, from which it checks the General. A Horse one rank lower is not called Trough Horse. The old title "Palcorner Horse" (`u8l1.title`) stays until `u8l1` retires (REL-2); the new lesson is `i06l1`. |
+| Ngọa tào mã | 卧槽马 | Trough Horse (decided in D19; 卧槽 = the "trough" point beside the palace; **not** "palace corner") | A Horse one rank in front of the enemy back rank, just beside the palace, helps give mate: it checks the General or covers an escape. A Horse one rank lower is not called Trough Horse. The old title "Palcorner Horse" (`u8l1.title`) stays until `u8l1` retires (REL-2); the new lesson is `i06l1`. |
 | Trùng pháo | 重炮 | Double Cannon | Two Cannons on one line, the front one screening the back one |
 | Muộn cung | 闷宫 | Smothered General | Cannon mate where the General's own pieces block it in |
 | Mã hậu pháo | 马后炮 | Horse-behind-Cannon | The Horse stands on the line between the Cannon and the enemy General, serving as the Cannon's screen, and covers the General's flight points |

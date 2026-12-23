@@ -31,7 +31,7 @@ const sourceOf = (from: string) =>
 type Family = 'trough' | 'pair' | 'team' | 'general' | 'side' | 'chariot';
 export interface Item {
   id: string;
-  /** card · mate (one or two moves) · pick (which move is best: the quiet one, i06.m1) · defend · decision · answer (in check, i06.m2). */
+  /** card · mate (one or two moves) · pick (which move is best: the right quiet one, i06.m1 and i06.m3) · defend · decision · answer (in check, i06.m2). */
   kind: 'card' | 'mate' | 'pick' | 'defend' | 'decision' | 'answer';
   from: string;
   assist?: 'G2' | 'G1' | 'G0' | 'TR';
@@ -43,6 +43,7 @@ export interface Item {
   wrong?: Record<string, string>;
   /** `defend`: the depth the judge uses (2 when a move stops the mate in one but allows a mate in two). */
   depth?: 2;
+  /** `defend`: the stored solution. `decision` at G1: the accepted move the hint shows. */
   solution?: string;
   misconceptions?: string[];
   /** Marked points of a card; by default the pieces the finished mate needs. */
@@ -53,16 +54,17 @@ export interface Item {
 }
 
 const M1 = 'i06.m1',
-  M2 = 'i06.m2';
+  M2 = 'i06.m2',
+  M3 = 'i06.m3';
 const LESSONS: Record<string, Item[]> = {
   i06l1: [
     { id: 'i06l1-01', kind: 'card', from: 'u8l1#0' },
-    { id: 'i06l1-02', kind: 'card', from: '13217:trlean:back=g8-f8', misconceptions: [M1], highlight: ['g8', 'f8', 'a7', 'c8'] },
+    { id: 'i06l1-02', kind: 'card', from: '13217:trlean:back=g8-f8', misconceptions: [M1, M3], highlight: ['g8', 'f8', 'a7', 'c8'] },
     { id: 'i06l1-03', kind: 'mate', from: 'u8l1#2', assist: 'G2', family: 'trough' },
     { id: 'i06l1-04', kind: 'mate', from: 'u8l1#4', assist: 'G2', family: 'trough' },
     { id: 'i06l1-05', kind: 'mate', from: 'u8l1#1', assist: 'G1', family: 'side', fb: 'trough', tempt: 'e8-d8' },
     { id: 'i06l1-06', kind: 'mate', from: 'u8l1#5', assist: 'G1', family: 'trough', tempt: 'i9-g8' },
-    { id: 'i06l1-07', kind: 'pick', from: '72786:tr:back=d2-e1:black', assist: 'G0', wrong: { 'a0-c1': M1, 'f1-e1': M1, 'f1-f0': M1 } },
+    { id: 'i06l1-07', kind: 'pick', from: '72786:tr:back=d2-e1:black', assist: 'G0', wrong: { 'a0-c1': M1, 'f1-f0': M1, 'f9-e8': M3 } },
     { id: 'i06l1-08', kind: 'mate', from: '14992:tr:black', assist: 'G0', fb: 'team', tempt: 'f3-d2' },
   ],
   i06l2: [
@@ -71,7 +73,7 @@ const LESSONS: Record<string, Item[]> = {
     { id: 'i06l2-03', kind: 'mate', from: 'u8l2#1', assist: 'G2', family: 'pair' },
     { id: 'i06l2-04', kind: 'mate', from: 'u8l2#4', assist: 'G1', family: 'pair', tempt: 'i9-g9' },
     { id: 'i06l2-05', kind: 'mate', from: 'u8l2#3', assist: 'G1', family: 'pair', tempt: 'a8-a7' },
-    { id: 'i06l2-06', kind: 'pick', from: '9301:rr:back=i1-i9:black', assist: 'G0', wrong: { 'i8-d8': M1, 'f1-d1': M1 } },
+    { id: 'i06l2-06', kind: 'pick', from: '9301:rr:back=i1-i9:black', assist: 'G0', wrong: { 'i8-d8': M1, 'f1-d1': M1, 'i8-i1': M3 } },
     { id: 'i06l2-07', kind: 'mate', from: '4174:rr:black', assist: 'G0', fb: 'pair', tempt: 'h5-h1' },
   ],
   i06l3: [
@@ -100,7 +102,7 @@ const LESSONS: Record<string, Item[]> = {
     { id: 'i06l5-04', kind: 'defend', from: '2224:rr:def', assist: 'G2', family: 'pair', depth: 2, solution: 'c8-c7' },
     { id: 'i06l5-05', kind: 'answer', from: '994:rh:after=b6-d7', assist: 'G1', wrong: { 'e9-e8': M2, 'e9-f9': M2, 'e9-d9': M2 } },
     { id: 'i06l5-06', kind: 'defend', from: '6063:rh:def', assist: 'G1', family: 'team', solution: 'f7-e8', tempt: 'd8-d7' },
-    { id: 'i06l5-07', kind: 'decision', from: '21018:kg:def', assist: 'G1', family: 'general', tempt: 'f9-f8' },
+    { id: 'i06l5-07', kind: 'decision', from: '115:kg:def', assist: 'G1', family: 'general', solution: 'f9-e8', tempt: 'd9-d8' },
     { id: 'i06l5-08', kind: 'decision', from: '103177:rr:def', assist: 'G0', tempt: 'e9-d9' },
     { id: 'i06l5-09', kind: 'decision', from: 'i05:21923:hc:def', assist: 'G0', tempt: 'e8-f8' },
     { id: 'i06l5-10', kind: 'decision', from: '2964:rrfull:def', assist: 'TR', tempt: 'i9-i0' },
@@ -111,7 +113,7 @@ const EXTRA: Item[] = [
   { id: 'i06-p02', kind: 'mate', from: 'u8l3#4', assist: 'G1', family: 'chariot', fb: 'general', tempt: 'b6-b9' },
 ];
 const CHECKS: Item[] = [
-  { id: 'i06-c01', kind: 'pick', from: '49681:tr:back=g8-f8', objective: 'i06l1', wrong: { 'b6-c8': M1, 'b6-d7': M1, 'g8-e8': M1 } },
+  { id: 'i06-c01', kind: 'pick', from: '49681:tr:back=g8-f8', objective: 'i06l1', wrong: { 'b6-c8': M1, 'g8-e8': M1, 'e1-f1': M3 } },
   { id: 'i06-c02', kind: 'mate', from: '11277:tr:black', objective: 'i06l1', fb: 'team', tempt: 'h3-f2' },
   { id: 'i06-c03', kind: 'decision', from: '105187:tr:def', objective: 'i06l1', tempt: 'd8-d0' },
   { id: 'i06-c04', kind: 'mate', from: '17171:rr:back=d5-d8', objective: 'i06l2', fb: 'pair', tempt: 'c9-d9' },
@@ -119,7 +121,7 @@ const CHECKS: Item[] = [
   { id: 'i06-c06', kind: 'answer', from: '1140:rr:after=a4-a8:black', objective: 'i06l2', wrong: { 'f1-f0': M2, 'b6-b1': 'b08.m1' } },
   { id: 'i06-c07', kind: 'mate', from: '15622:rh:black', objective: 'i06l3', fb: 'team', tempt: 'f5-e3' },
   { id: 'i06-c08', kind: 'mate', from: '11024:rh', objective: 'i06l3', fb: 'team', tempt: 'h8-g6' },
-  { id: 'i06-c09', kind: 'decision', from: '4404:rh:def', objective: 'i06l3', tempt: 'i9-i8' },
+  { id: 'i06-c09', kind: 'decision', from: '733562:rh:def', objective: 'i06l3', tempt: 'd4-e4' },
   { id: 'i06-c10', kind: 'mate', from: '11373:kg:black', objective: 'i06l4', fb: 'general', tempt: 'e4-e0' },
   { id: 'i06-c11', kind: 'decision', from: '24238:kg:def:black', objective: 'i06l4', tempt: 'd5-b5' },
   { id: 'i06-c12', kind: 'answer', from: '105:kg:after=i6-g7', objective: 'i06l4', wrong: { 'e8-f8': M2, 'e8-d8': M2, 'e8-e9': M2 } },
@@ -130,10 +132,13 @@ const CHECKS: Item[] = [
 ].map((x) => ({ ...x, assist: 'G0' as const, critical: x.kind === 'decision' || x.kind === 'answer' }) as Item);
 export const ITEMS: readonly Item[] = [...Object.values(LESSONS).flat(), ...EXTRA, ...CHECKS];
 
-/** Reason key of an accepted row, by the way it works. Every accepted capture of i06 is an even trade: a piece of the same value is lost elsewhere. */
-const REASON: Record<Method, string> = {
-  check: 'i05.r.check', step: 'i06.r.step', capture: 'i06.r.trade', exchange: 'i06.r.exchange', leg: 'i06.r.leg', line: 'i06.r.interpose',
-  stop: 'i05.r.stop', guard: 'i05.r.guard', file: 'i06.r.file', exit: 'i05.r.exit', answer: 'i05.r.block',
+/**
+ * Reason key of an accepted row, by the way it works. Every accepted capture of i06 is an even trade: a piece of the same value is lost elsewhere.
+ * No table accepts a piece that steps onto the line of the coming check (`line`), so that way has no text.
+ */
+const REASON: Readonly<Partial<Record<Method, string>>> = {
+  check: 'i05.r.check', step: 'i06.r.step', capture: 'i06.r.trade', exchange: 'i06.r.exchange', leg: 'i06.r.leg',
+  stop: 'i05.r.stop', guard: 'i05.r.guard', file: 'i06.r.file', exit: 'i05.r.exit', back: 'i06.r.back', answer: 'i05.r.block',
 };
 
 const sol = (k: string) => ({ from: k.slice(0, 2), to: k.slice(3) });
@@ -209,7 +214,9 @@ export function draft(it: Item): Draft {
     need(line.length, 'no mate with an i06 pattern');
     if (it.kind === 'pick') {
       need(found!.kind === 'quiet', 'the first move is not quiet');
-      for (const m of Object.keys(it.wrong!)) need(found!.loose.some((l) => l.move === m), `${m} is no check that spoils the attack`);
+      for (const [m, why] of Object.entries(it.wrong!))
+        if (why === M1) need(found!.loose.some((l) => l.move === m), `${m} is no check that spoils the attack`);
+        else need(isQuiet(p, mv(p, m)) && escapes(p, mv(p, m), 2).length, `${m} is no quiet move that leaves the opponent an answer`);
       return { item: pick(line[0], `i01.n.c.${p.turn}`, 'TC', wrongOptions((m) => m.replace('-', ''))), facts: `${size}; ${attackText(p, line, Object.keys(it.wrong!).map((m) => spoiled(p, m)))}`, nodes: 0 };
     }
     const facts = `${size}; ${attackText(p, line, it.tempt ? [spoiled(p, it.tempt)] : [])}`;
@@ -251,7 +258,11 @@ export function draft(it: Item): Draft {
   // i06.m2 is tagged only where moving the General never helps
   const tag = !d!.rows.some((r) => r.general && r.cls === 'target');
   const reason = (r: Row) => {
-    if (r.cls === 'target') return REASON[ok.find((a) => a.move === r.move)!.method ?? 'answer'];
+    if (r.cls === 'target') {
+      const method = ok.find((a) => a.move === r.move)!.method;
+      need(method && REASON[method], `${r.move}: no reason text for the method ${method}`);
+      return REASON[method!]!;
+    }
     need(r.cls === 'error', `${r.move} is ${r.cls}: it needs its own reason`);
     return r.mate === 1 ? 'i05.r.mate' : r.mate === 2 ? 'i05.r.mate2' : 'i06.r.loses';
   };
@@ -259,7 +270,7 @@ export function draft(it: Item): Draft {
   return {
     item: {
       type: 'decision', ...meta('DE', quiet ? 'quiet' : 'tactic', table.some((r) => 'misconception' in r) ? [M2] : []), prompt: neutral ? `a03.n.${p.turn}` : `i06.p.stop.${it.family}`,
-      guard: { h: 3 }, table, ...(ok.length === 1 ? { alternatives: false } : {}), feedback: feedback('stop'), ...(neutral ? {} : { hints: { idea: 'i05.h.stop', move: ok[0].move } }),
+      guard: { h: 3 }, table, ...(ok.length === 1 ? { alternatives: false } : {}), feedback: feedback('stop'), ...(neutral ? {} : { hints: { idea: 'i05.h.stop', move: it.solution } }),
     },
     facts, nodes: d!.nodes,
   };
@@ -308,10 +319,10 @@ export const SPARES: Record<string, string[]> = {
   'Attack · General': ['14738:kg:black', '14596:kg', '5822:kg', '122141:kglean:back=e1-f1:black', '62997:tr:back=e0-f0:black', '78856:kglean:back=d2-e2:black'],
   'Defence · Trough Horse': ['1380:tr:def', '100273:tr:def', '13521:tr:def', '1025:tr:def', '104082:tr:def', '6101:tr:def', '1185:tr:def', '109569:tr:def', '201209:trfull:def'],
   'Defence · Two Chariots': ['7049:rr:def', '6367:rr:def', '4426:rr:def', '9251:rr:def', '6899:rr:def', '171:rr:def', '105529:rr:def', '4970:rrfull:def'],
-  'Defence · Chariot and Horse': ['12119:rh:def', '57991:rh:def', '56653:rh:def', '63545:rh:def', '7121:rh:def', '23533:rh:def'],
-  'Defence · General': ['61429:kg:def', '32888:kg:def', '34800:kg:def', '67424:kg:def', '115:kg:def', '7076:kg:def', '45880:kg:def', '208903:kgfull:def'],
+  'Defence · Chariot and Horse': ['12119:rh:def', '56653:rh:def', '63545:rh:def', '7121:rh:def', '23533:rh:def', '721539:rh:def', '723593:rh:def', '739129:rh:def'],
+  'Defence · General': ['61429:kg:def', '32888:kg:def', '34800:kg:def', '7076:kg:def', '208903:kgfull:def'],
   'Defence · i05 pattern': ['i05:25239:hc:def', 'i05:14777:dcfull:def'],
-  'In check': ['28:tr:after=e7-g8', '770:rr:after=e5-e7', '516:rh:after=d7-e7', '865:rh:after=g6-g8', '961:kg:after=h5-g7'],
+  'In check': ['28:tr:after=e7-g8', '770:rr:after=e5-e7', '516:rh:after=d7-e7', '961:kg:after=h5-g7'],
 };
 /** The generated row of a spare: `| seed | side | facts |`. */
 export function spareText(from: string): { row: string; nodes: number } {

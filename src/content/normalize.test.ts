@@ -96,7 +96,7 @@ describe('normalize', () => {
     // + the 31 items of unit i04 (S3.5.d: 4 lessons, 7 learn cards + 24 practice items; the u10l1 items it reuses are 3 intended pairs below, the u11l2 card and
     //   exercise join the legacy group of u11l2#0 / #1 (the card shows the exercise's position), the unit pool items differ).
     // + the 35 items of unit i05 (S3.6.a: 4 lessons, 6 learn cards + 29 practice items; the 18 items of u7l1–u7l3 it reuses are intended pairs below).
-    // + the 40 items of unit i06 (S3.6.b: 5 lessons, 7 learn cards + 33 practice items; the 20 lesson items of u8l1–u8l3 it reuses are intended pairs below, u8l3#3 / #4 are in the unit pool).
+    // + the 40 items of unit i06 (S3.6.b: 5 lessons, 7 learn cards + 33 practice items; the 20 lesson items of u8l1–u8l4 it reuses are intended pairs below, u8l3#3 / #4 are in the unit pool).
     expect(entries).toHaveLength(723);
     const isNew = (ref: string) => /^[biaem]\d\d/.test(ref);
     // i08-g1 (S2.15, `line` → `play` from the initial position) joins the same intended group.

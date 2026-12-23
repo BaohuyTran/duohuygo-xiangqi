@@ -81,14 +81,22 @@ describe('the texts of i06', () => {
   });
 });
 
+/** A quiet attacking move is right because no reply helps: the texts of the i06.m1 items say so, not only what happens after one reply. */
+const saysEveryReply = (ref: string) => {
+  expect(text(ref, 'en'), `${ref} (en) speaks of every reply`).toMatch(/\b(every|any|whatever|no reply|no move|none|nothing|all)\b/i);
+  expect(text(ref, 'vi'), `${ref} (vi) speaks of every reply`).toMatch(/mọi|dù|bất kỳ|bất kể|không (có )?(cách|nước) nào/i);
+};
+
 describe('cards', () => {
-  it('i06l1-02 (i06.m1): the check that lets the General out, the quiet move and the mate', () => {
+  it('i06l1-02 (i06.m1): the check that lets the General out, the quiet move and the mate after every reply', () => {
     const p = positionOf(byId('i06l1-02')),
       ref = 'i06l1-02.text';
     names(ref, p, 'a7-c8', 'the hasty check');
     namesOneOf(ref, after(p, 'a7-c8'), parries(p, 'a7-c8'), 'the escape');
     names(ref, p, 'g8-f8', 'the quiet move');
     expect(finishes(p, 'g8-f8')).toEqual(['a7-c8']);
+    names(ref, after(after(p, 'g8-f8'), 'e7-g5'), 'a7-c8', 'the mate');
+    saysEveryReply(ref);
   });
   it('i06l5-01: the threat and a move that stops it', () => {
     const p = positionOf(byId('i06l5-01')),
@@ -152,7 +160,10 @@ describe('explanations and wrong answers', () => {
         right = e.options.find((o) => o.correct)!,
         attack = e.strand === 'TC';
       names(right.feedback, p, right.move!, 'the right move');
-      if (attack) namesOneOf(right.feedback, makeMove(after(p, right.move!), legalMoves(after(p, right.move!))[0]), finishes(p, right.move!), 'the mate that follows');
+      if (attack) {
+        namesOneOf(right.feedback, makeMove(after(p, right.move!), legalMoves(after(p, right.move!))[0]), finishes(p, right.move!), 'the mate that follows');
+        saysEveryReply(right.feedback);
+      }
       for (const o of e.options.filter((x) => !x.correct)) refutes(o.feedback, p, o.move!, attack ? parries(p, o.move!) : punishers(p, o.move!), [right.move!]);
     });
 });

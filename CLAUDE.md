@@ -86,7 +86,7 @@ vite-plugin-pwa (manifest + Workbox service worker, `registerType: 'autoUpdate'`
 │   ├── build-i05.ts        # Dev-time writer of the i05 lesson and check-pool JSON (status `verified`; stops on any broken rule)
 │   ├── generate-i06.ts     # Dev-time i06 (S3.6.b): seed search (`attack`, `quiet`, `defend`, `incheck`, `selfplay`), `legacy` audit of u8, `plan` re-proves docs/curriculum-upgrade/i06-plan.md, `show <seed>`
 │   ├── i06-items.ts        # The i06 items as data with their engine facts (used by generate-i06.ts and build-i06.ts)
-│   ├── build-i06.ts        # Dev-time writer of the i06 lesson and check-pool JSON (status `verified`; stops on any broken rule)
+│   ├── build-i06.ts        # Dev-time writer of the i06 lesson and check-pool JSON (status `verified`; stops when an engine fact of an item no longer holds)
 │   ├── review-hash.ts      # Prints id / version / contentHash of a unit's items for review records
 │   ├── ui-check.mjs        # Phone-size Playwright smoke check of the built app (used by the tester)
 │   ├── ui-fixtures/        # Test-only Black-orientation page for ui:check + the S2.19 preview fixture page (own vite configs; never in the app build)
@@ -597,8 +597,9 @@ Tests live next to the code as `*.test.ts(x)`. Component tests start with
   proves them again (keep the plan and `scripts/i06-items.ts` in step). `npx tsx scripts/build-i06.ts` writes both JSON files with status `verified` (it resets approved
   statuses). A pattern is named only from pieces the finished mate needs (`patternsOf`). Decision rule (`pilot-i06-defence.test.ts`): gains count from BEFORE the
   move, so an even exchange that stops the mate is a target (i04 / i05 count from after it: `dubious`); error = a forced mate within 2 or ≥ 1 lost at 6 plies; a position
-  where the guard `{h: 3}` fails with less than 1 lost is not used. Prompts of the pool, the transfer items and all G0 decisions do not say that there is a mate or a
-  threat. Decisions: DECISIONS D19. Counts: `docs/curriculum-upgrade/coverage.md` ("Intermediate").
+  where the guard `{h: 3}` fails with less than 1 lost is not used, nor one whose verdicts do not last at 8 plies (`lasts`: accepted moves < 2 down, no refused move as good as an
+  accepted one). `i06.m3` (any quiet preparing move is enough) is an addition to 02 i06: each contrast choice has two wrong checks (`i06.m1`) and one wrong quiet move.
+  Prompts of the pool, the transfer items and all G0 decisions do not say that there is a mate or a threat. Decisions: DECISIONS D19. Counts: `docs/curriculum-upgrade/coverage.md` ("Intermediate").
 - Pilot `i08` (S2.15: `i08l3` + `i08-g1`, Red) is `src/content/lessons/i08-central-cannon.json` (`verified` until review);
   `src/content/pilot-i08.test.ts` pins its ladder, deviations, contrasts and the material safety of accepted moves / replies.
 - Pilot `a03` (S2.16: `a03l1`–`a03l3` + `a03-g1`, both colours) is `src/content/lessons/a03-improving-pieces.json`, with the

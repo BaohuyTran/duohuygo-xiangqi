@@ -61,7 +61,7 @@ describe('unit i06 (S3.6.b)', () => {
     expect(i06.lessons[4].exercises.every((e) => e.side === 'black')).toBe(true);
     expect(own.every((e) => e.version === 1 && ['verified', 'reviewed'].includes(e.status!))).toBe(true);
     expect(new Set(own.map((e) => e.status)).size).toBe(1);
-    expect(byId('i06l1-02').misconceptions).toEqual(['i06.m1']);
+    expect(byId('i06l1-02').misconceptions).toEqual(['i06.m1', 'i06.m3']);
     expect(byId('i06l5-02').misconceptions).toEqual(['i06.m2']);
   });
 
@@ -152,7 +152,7 @@ describe('i06 cards', () => {
       expect([...e.highlight!].sort(), e.id).toEqual(anatomy(p)!.needed.map(squareName).sort());
     }
   });
-  it('i06l1-02 (i06.m1): only the quiet move forces mate; the check at once lets the General step out', () => {
+  it('i06l1-02 (i06.m1, i06.m3): only one quiet move forces mate, whatever the reply; the check at once lets the General step out', () => {
     const p = positionOf(byId('i06l1-02'));
     expect(forcedWinMoves(p, 2).map(keyOf)).toEqual(['g8-f8']);
     expect(isQuiet(p, mv(p, 'g8-f8'))).toBe(true);
@@ -163,6 +163,12 @@ describe('i06 cards', () => {
 });
 
 describe('i06 attacks', () => {
+  it('no practice item is left out: 30 mates and 3 contrast choices are proved here, the 18 defending items in pilot-i06-defence', () => {
+    const all = own.filter((e) => e.type !== 'learn'),
+      defending = all.filter((e) => e.strand === 'DE');
+    expect([attacks.length, picks.map((e) => e.id), defending.length]).toEqual([30, ['i06l1-07', 'i06l2-06', 'i06-c01'], 18]);
+    expect([...attacks, ...picks, ...defending].map((e) => e.id).sort()).toEqual(all.map((e) => e.id).sort());
+  });
   for (const e of attacks) {
     const id = e.id!,
       p = positionOf(e),
@@ -219,7 +225,7 @@ describe('i06 attacks', () => {
   });
 
   for (const e of picks)
-    it(`${e.id} (i06.m1): the quiet move is the only one that forces mate in two; every wrong option is a check after which none is forced`, () => {
+    it(`${e.id}: only the right quiet move forces mate in two; after the wrong checks (i06.m1) and the wrong quiet move (i06.m3) none is forced`, () => {
       const p = positionOf(e),
         right = e.options.find((o) => o.correct)!,
         wrong = e.options.filter((o) => !o.correct);
@@ -228,13 +234,14 @@ describe('i06 attacks', () => {
       expect(isQuiet(p, mv(p, right.move!))).toBe(true);
       const a = after(p, right.move!);
       for (const r of legalMoves(a)) expect(matesIn1(makeMove(a, r)).some((m) => m.patterns.includes(LESSON_PATTERN[lessonOf(e)])), keyOf(r)).toBe(true);
-      expect(wrong.length).toBeGreaterThanOrEqual(2);
+      // two checks and a quiet move: "take the option without a check" does not find the answer
+      expect(wrong.map((o) => o.misconception)).toEqual(['i06.m1', 'i06.m1', 'i06.m3']);
       for (const o of wrong) {
-        expect(o.misconception).toBe('i06.m1');
-        expect(gives(p, mv(p, o.move!)), o.move).toBe(true);
-        expect(escapes(p, mv(p, o.move!), 2).length, o.move).toBeGreaterThan(0);
+        const m = mv(p, o.move!);
+        expect(o.misconception === 'i06.m1' ? gives(p, m) : isQuiet(p, m), o.move).toBe(true);
+        expect(escapes(p, m, 2).length, o.move).toBeGreaterThan(0);
       }
-      expect(e.misconceptions).toEqual(['i06.m1']);
+      expect(e.misconceptions).toEqual(['i06.m1', 'i06.m3']);
     });
 
   it('at least one quiet first move in every attack lesson and in the check (i06.m1)', () => {

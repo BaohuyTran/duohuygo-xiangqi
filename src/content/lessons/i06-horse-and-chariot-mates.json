@@ -48,7 +48,8 @@
           },
           "side": "red",
           "misconceptions": [
-            "i06.m1"
+            "i06.m1",
+            "i06.m3"
           ],
           "fen": "3ak1b2/4a1R2/N3b4/P7P/9/9/9/3A5/3K5/2B3B2 w - - 0 1",
           "highlight": [
@@ -246,7 +247,8 @@
           "critical": false,
           "assist": "G0",
           "misconceptions": [
-            "i06.m1"
+            "i06.m1",
+            "i06.m3"
           ],
           "fen": "5a3/3k4P/3a5/6p2/9/2B6/2P6/4B4/5r3/n3KA1R1 b - - 0 1",
           "prompt": "i01.n.c.black",
@@ -266,17 +268,17 @@
             },
             {
               "id": "c",
-              "move": "f1-e1",
-              "correct": false,
-              "feedback": "i06l1-07.f1e1",
-              "misconception": "i06.m1"
-            },
-            {
-              "id": "d",
               "move": "f1-f0",
               "correct": false,
               "feedback": "i06l1-07.f1f0",
               "misconception": "i06.m1"
+            },
+            {
+              "id": "d",
+              "move": "f9-e8",
+              "correct": false,
+              "feedback": "i06l1-07.f9e8",
+              "misconception": "i06.m3"
             }
           ]
         },
@@ -578,7 +580,8 @@
           "critical": false,
           "assist": "G0",
           "misconceptions": [
-            "i06.m1"
+            "i06.m1",
+            "i06.m3"
           ],
           "fen": "3a1k3/8r/2R1b4/9/1P2N4/6B2/6P2/4B4/5r3/3K1A3 b - - 0 1",
           "prompt": "i01.n.c.black",
@@ -602,6 +605,13 @@
               "correct": false,
               "feedback": "i06l2-06.f1d1",
               "misconception": "i06.m1"
+            },
+            {
+              "id": "d",
+              "move": "i8-i1",
+              "correct": false,
+              "feedback": "i06l2-06.i8i1",
+              "misconception": "i06.m3"
             }
           ]
         },
@@ -1506,17 +1516,17 @@
             "kind": "generated",
             "generator": "i06-patterns",
             "generatorVersion": "1",
-            "seed": "21018:kg:def"
+            "seed": "115:kg:def"
           },
           "side": "black",
           "strand": "DE",
-          "nature": "tactic",
+          "nature": "quiet",
           "critical": false,
           "assist": "G1",
           "misconceptions": [
             "i06.m2"
           ],
-          "fen": "5kb2/9/9/2R6/p7p/9/9/5A3/5r3/2B1K4 b - - 0 1",
+          "fen": "2bk1ab2/9/9/9/7R1/5N3/8p/9/5r3/2B1K4 b - - 0 1",
           "prompt": "i06.p.stop.general",
           "guard": {
             "h": 3
@@ -1548,9 +1558,9 @@
             },
             {
               "move": "f1-d1",
-              "class": "error",
+              "class": "target",
               "source": "authored",
-              "reason": "i05.r.mate"
+              "reason": "i05.r.guard"
             },
             {
               "move": "f1-c1",
@@ -1572,9 +1582,21 @@
             },
             {
               "move": "f1-f2",
-              "class": "target",
+              "class": "error",
               "source": "authored",
-              "reason": "i05.r.guard"
+              "reason": "i05.r.mate"
+            },
+            {
+              "move": "f1-f3",
+              "class": "error",
+              "source": "authored",
+              "reason": "i05.r.mate"
+            },
+            {
+              "move": "f1-f4",
+              "class": "error",
+              "source": "authored",
+              "reason": "i05.r.mate"
             },
             {
               "move": "f1-f0",
@@ -1583,23 +1605,41 @@
               "reason": "i06.r.loses"
             },
             {
-              "move": "a5-a4",
+              "move": "i3-i2",
               "class": "error",
               "source": "authored",
               "reason": "i05.r.mate"
             },
             {
-              "move": "i5-i4",
+              "move": "i3-h3",
               "class": "error",
               "source": "authored",
               "reason": "i05.r.mate"
             },
             {
-              "move": "f9-f8",
+              "move": "c9-e7",
+              "class": "target",
+              "source": "authored",
+              "reason": "i06.r.file"
+            },
+            {
+              "move": "c9-a7",
+              "class": "error",
+              "source": "authored",
+              "reason": "i05.r.mate"
+            },
+            {
+              "move": "d9-d8",
               "class": "error",
               "source": "authored",
               "reason": "i05.r.mate",
               "misconception": "i06.m2"
+            },
+            {
+              "move": "f9-e8",
+              "class": "target",
+              "source": "authored",
+              "reason": "i06.r.file"
             },
             {
               "move": "g9-i7",
@@ -1619,13 +1659,13 @@
             "keyReply": "i06.fb.stop.key",
             "commonError": "i06.fb.stop.error",
             "temptingAlternative": {
-              "move": "f9-f8",
+              "move": "d9-d8",
               "text": "i06l5-07.tempt"
             }
           },
           "hints": {
             "idea": "i05.h.stop",
-            "move": "f1-f2"
+            "move": "f9-e8"
           }
         },
         {
