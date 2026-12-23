@@ -12,9 +12,11 @@
 //                                                                                re-proves the planned items (i06-items.ts) or the spares: their rows
 //                                                                                must stand in the plan, the drafts must pass the validators, and the
 //                                                                                move lines in the plan's tables must be legal and marked correctly
+//   npx tsx scripts/generate-i06.ts slower [--shard K/N]                           attack items whose prompt states no number of moves: is a rejected first
+//                                                                                move a forced mate all the same, only later (within SLOWER more moves)?
 // <pattern>: trough | chariots | chariot-horse | general. Seeds are described in src/content/i06-patterns.ts.
 import { readdirSync, readFileSync } from 'node:fs';
-import { hasForcedWin, isGeneralAttacked, legalMoves, makeMove, parseFen, squareName, toFen, type Position } from '../src/engine';
+import { hasForcedWin, isGeneralAttacked, legalMoves, makeMove, MATE_SCORE, parseFen, squareName, toFen, type Position } from '../src/engine';
 import { positionOf } from '../src/lessons/answers';
 import { bestCombinationReplies } from '../src/lessons/combination';
 import { bal, flip, gives, key, mv } from '../src/content/i04-patterns';
@@ -31,10 +33,12 @@ import {
   patternsOf,
   PROFILE_OF,
   sample,
+  SLOWER,
   TABLE_NODES,
   takeBack,
   type Pattern,
 } from '../src/content/i06-patterns';
+import { searchAtLeast } from '../src/content/proof-search';
 import { validateItem, validateUnits } from '../src/content/validate';
 import { validatePools } from '../src/content/validate-pools';
 import type { Unit } from '../src/content/types';
@@ -165,10 +169,35 @@ function replay(row: string, problem: (text: string) => void): number {
   return lines.length;
 }
 
+const shard = () => (has('shard') ? args[args.indexOf('--shard') + 1].split('/').map(Number) : [0, 1]);
+
+/**
+ * The check pool and the transfer items ask for "the best move". A first move that also mates by force, only later, would be marked wrong
+ * there without a reason, so none may exist. Every legal move is searched; the tests repeat it for the options and the tempting moves.
+ */
+function slower() {
+  const [k, n] = shard();
+  const jobs = ITEMS.filter((it) => it.kind === 'mate' && (it.objective || it.assist === 'TR')).flatMap((it) => {
+    const p = positionFrom(it.from);
+    const right = PATTERNS.map((x) => attackOf(p, x)).find(Boolean)!.first;
+    return legalMoves(p).filter((m) => key(m) !== right).map((m) => ({ id: it.id, p, m }));
+  });
+  let bad = 0;
+  jobs.forEach(({ id, p, m }, i) => {
+    if (i % n !== k) return;
+    const r = searchAtLeast(makeMove(p, m), -MATE_SCORE / 2, { depth: 2 * SLOWER, maxNodes: 5_000_000 });
+    if (r.complete && r.value) return;
+    bad++;
+    console.log(`!! ${id} ${key(m)}: ${r.complete ? `mates by force too, within ${SLOWER} more moves` : 'the search hits the node limit'}`);
+  });
+  console.log(`slower: ${jobs.length} rejected first moves of ${new Set(jobs.map((j) => j.id)).size} items (part ${k + 1} of ${n}), ${bad} problems, ${((Date.now() - t0) / 1000).toFixed(1)} s`);
+  if (bad) process.exitCode = 1;
+}
+
 /** Re-proves the planned items: facts, plan rows, and the content validators on the drafts (only the texts may be missing). */
 function plan() {
   const doc = readFileSync('docs/curriculum-upgrade/i06-plan.md', 'utf8');
-  const [k, n] = has('shard') ? args[args.indexOf('--shard') + 1].split('/').map(Number) : [0, 1];
+  const [k, n] = shard();
   const drafts = new Map<string, Draft>();
   const keys = new Set<string>();
   let nodes = 0,
@@ -223,6 +252,7 @@ function plan() {
 
 if (mode === 'legacy') legacy();
 else if (mode === 'plan') plan();
+else if (mode === 'slower') slower();
 else if (mode === 'show')
   for (const s of args.slice(1)) {
     const p = s.includes('/') ? parseFen(s) : positionFrom(s);
@@ -283,4 +313,4 @@ else if (mode === 'defend' && pattern === 'cannon') {
     }
   }
 }
-if (mode !== 'plan') console.error(`found ${found}, ${((Date.now() - t0) / 1000).toFixed(1)} s`);
+if (mode !== 'plan' && mode !== 'slower') console.error(`found ${found}, ${((Date.now() - t0) / 1000).toFixed(1)} s`);

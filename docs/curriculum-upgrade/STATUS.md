@@ -12,7 +12,11 @@ Procedure: [DRIVER.md](./DRIVER.md) · Work items: [BACKLOG.md](./BACKLOG.md) ·
   front piece, attack the front piece" is repetitive; the accepted moves of `i03-c12` are deep wins from 5 plies; the contrast items `i03l1-09`,
   `i03-c04` and `i03-c05` share one idea. (2) The local UI checks (`ui:check`, the preview walkthrough, `offline:check`) do not run on the owner's
   Windows machine (they spawn `npx` without a shell and use `process.kill(-pid)`); CI `build-e2e` runs them. Owner to decide on a small
-  separate PR.
+  separate PR. (3) Found while proving `i06`, not changed there: some approved defence tables of older units do not last at 8 plies (their rule looks 6 plies ahead).
+  `i05l4-08` accepts `b6-c8` and `i05-c14` accepts `f0-f1`, although the opponent then mates by force in four (confirmed with the engine's solver); `i05l4-08` also accepts
+  `b6-a8` and `b6-d7`, which lose a Horse, and `i04l4-03` accepts only `f7-f8`, which is 2 points down. Refused moves that are level again there: `i02l3-05` `b7-c5`, `i04l4-04`
+  `a7-b9`, `i04-c15` `f7-e7`, `i05-c10` `e8-d9`. These units are only in the preview; fix them with a new version and a new review before S3.8. `i01` was not scanned, and no older
+  unit was checked for a rejected first move that is only a slower mate (DECISIONS D19 no. 9).
 
 ## Agent ownership
 
@@ -29,8 +33,8 @@ Procedure: [DRIVER.md](./DRIVER.md) · Work items: [BACKLOG.md](./BACKLOG.md) ·
 - 2026-12-23 — **S3.6.b** `i06` (Horse and Chariot mating patterns and their defence): `reviewed`, records `reviews/i06.json` (58). Five lessons (7 learn
   cards, 33 practice items: Trough Horse, Two Chariots, Chariot and Horse, the General joins the attack with all 22 rows of `u8l1`–`u8l4`, and stopping the mate
   one move early), a unit pool of 2 and the check pool `i06-check` (16 items, ten critical defending items). Plan with every item: `i06-plan.md`. Decisions: D19. Positions
-  from seeds of `src/content/i06-patterns.ts`. Proofs: `pilot-i06.test.ts`, `pilot-i06-defence.test.ts`, `pilot-i06-texts.test.ts` and `i06-patterns.test.ts` (about 10 seconds
-  together). Texts by Codex. Reviews: in progress.
+  from seeds of `src/content/i06-patterns.ts`. Proofs: `pilot-i06.test.ts`, `pilot-i06-defence.test.ts`, `pilot-i06-texts.test.ts` and `i06-patterns.test.ts` (about one minute
+  in one run). Texts by Codex. Reviews: in progress.
 
 - 2026-12-23 — **Test run time** (owner: before `i06`): the first deploy of #23 was cancelled at the 45-minute job limit while the tests ran; the
   retry passed. Causes: the analysis search tested every pseudo-legal move of every node for check (most of its time), and the `i01`–`i05` proofs

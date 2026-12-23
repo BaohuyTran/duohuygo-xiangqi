@@ -8,7 +8,7 @@ import { positionOf } from '../lessons/answers';
 import { bestCombinationReplies, winningMoves } from '../lessons/combination';
 import { gives } from './i04-patterns';
 import { patternOf as cannonPattern, sample as sampleI05 } from './i05-patterns';
-import { anatomy, checkersOf, escapes, GENERATOR_VERSION, isQuiet, matesIn1, patternsOf, sample, type Pattern } from './i06-patterns';
+import { anatomy, checkersOf, escapes, GENERATOR_VERSION, holds, isQuiet, matesIn1, patternsOf, sample, type Pattern } from './i06-patterns';
 import { nearDuplicate } from './near-duplicate';
 import { normalKey } from './normalize';
 import { poolFiles } from './pools';
@@ -214,6 +214,8 @@ describe('i06 attacks', () => {
       expect(wins).not.toContain(keyOf(t));
       expect(gives(p, t)).toBe(id !== 'i06l1-06');
       expect(escapes(p, t, id === 'i06l2-04' ? 1 : 2).length).toBeGreaterThan(0); // i06l2-04 wins a Horse and mates later: its text says "not on the next move"
+      // a prompt that states no number of moves may not refuse a slower forced mate (`generate-i06.ts slower` searches every first move)
+      if (e.prompt.startsWith('a03.n.')) expect(escapes(p, t, 2).some((r) => holds(p, t, r)), `${keyOf(t)} mates too, only later`).toBe(true);
     });
   }
 
@@ -225,7 +227,7 @@ describe('i06 attacks', () => {
   });
 
   for (const e of picks)
-    it(`${e.id}: only the right quiet move forces mate in two; after the wrong checks (i06.m1) and the wrong quiet move (i06.m3) none is forced`, () => {
+    it(`${e.id}: only the right quiet move forces mate in two; after the wrong checks (i06.m1) and the wrong quiet move (i06.m3) none is forced, not even a slower one`, () => {
       const p = positionOf(e),
         right = e.options.find((o) => o.correct)!,
         wrong = e.options.filter((o) => !o.correct);
@@ -239,7 +241,7 @@ describe('i06 attacks', () => {
       for (const o of wrong) {
         const m = mv(p, o.move!);
         expect(o.misconception === 'i06.m1' ? gives(p, m) : isQuiet(p, m), o.move).toBe(true);
-        expect(escapes(p, m, 2).length, o.move).toBeGreaterThan(0);
+        expect(escapes(p, m, 2).some((r) => holds(p, m, r)), o.move).toBe(true);
       }
       expect(e.misconceptions).toEqual(['i06.m1', 'i06.m3']);
     });

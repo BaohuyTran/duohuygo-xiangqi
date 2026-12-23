@@ -7,7 +7,7 @@ import { legalMoves, makeMove, type Position } from '../engine';
 import { positionOf } from '../lessons/answers';
 import { formatMove } from '../notation/format';
 import { flip } from './i04-patterns';
-import { escapes, matesIn1 } from './i06-patterns';
+import { escapes, holds, matesIn1 } from './i06-patterns';
 import type { ChoiceExercise, CombinationExercise, DecisionExercise, Exercise, MoveExercise } from './types';
 import { i06, own, pool, practice, byId, texts, languages, keyOf, mv, after, punishers } from './i06-test-lib';
 
@@ -19,18 +19,24 @@ const step = (s: { from: string; to: string }) => `${s.from}-${s.to}`;
 function names(ref: string, p: Position, k: string, what: string) {
   for (const l of languages) expect(text(ref, l), `${ref} (${l}) names ${what}`).toContain(write(p, k, l));
 }
-/** `ref` names at least one of the moves `ks` of `p`, the same one in both languages. */
-function namesOneOf(ref: string, p: Position, ks: string[], what: string) {
-  const found = ks.some((k) => languages.every((l) => text(ref, l).includes(write(p, k, l))));
-  expect(found, `${ref} names ${what}: ${ks.map((k) => `${write(p, k, 'en')} · ${write(p, k, 'vi')}`).join(' or ')}`).toBe(true);
+/** `ref` names at least one of the moves `ks` of `p`, the same one in both languages. Returns the ones it names. */
+function namesOneOf(ref: string, p: Position, ks: string[], what: string): string[] {
+  const found = ks.filter((k) => languages.every((l) => text(ref, l).includes(write(p, k, l))));
+  expect(found.length, `${ref} names ${what}: ${ks.map((k) => `${write(p, k, 'en')} · ${write(p, k, 'vi')}`).join(' or ')}`).toBeGreaterThan(0);
+  return found;
 }
-/** `ref` answers the wrong move `k`: it names one of the replies that refute it, and no right move (unless a reply is written the same way). */
-function refutes(ref: string, p: Position, k: string, replies: string[], right: string[]) {
+/** `ref` answers the wrong move `k`: it names one of the replies that refute it, and no right move (unless a reply is written the same way). Returns the replies. */
+function refutes(ref: string, p: Position, k: string, replies: string[], right: string[]): string[] {
   const q = after(p, k);
-  namesOneOf(ref, q, replies, 'the reply that refutes the move');
+  const found = namesOneOf(ref, q, replies, 'the reply that refutes the move');
   for (const l of languages)
     for (const r of right) if (!replies.some((x) => write(q, x, l) === write(p, r, l))) expect(text(ref, l), `${ref} (${l}) gives the answer away`).not.toContain(write(p, r, l));
+  return found;
 }
+/** The replies named after an attacker's wrong move `k` really end the attack: no mate is forced after them, not even a slower one. */
+const endTheAttack = (ref: string, p: Position, k: string, replies: string[]) => {
+  for (const r of replies) expect(holds(p, mv(p, k), mv(after(p, k), r)), `${ref}: ${write(after(p, k), r, 'en')} only delays the mate`).toBe(true);
+};
 /** Replies to an attacker's wrong move after which no mate is forced within two moves, else at least none follows at once. */
 const parries = (p: Position, k: string) => (escapes(p, mv(p, k), 2).length ? escapes(p, mv(p, k), 2) : escapes(p, mv(p, k), 1)).map(keyOf);
 /** Mating moves that work after every reply to `k`. */
@@ -132,7 +138,9 @@ describe('explanations and wrong answers', () => {
       if (!e.feedback) return;
       const t = e.feedback.temptingAlternative;
       names(t.text, p, t.move, 'the tempting move');
-      refutes(t.text, p, t.move, parries(p, t.move), [line[0]]);
+      const replies = refutes(t.text, p, t.move, parries(p, t.move), [line[0]]);
+      // where the prompt states the number of moves, a slower mate is wrong too
+      if (e.prompt.startsWith('a03.n.')) endTheAttack(t.text, p, t.move, replies);
     });
 
   for (const e of own.filter((x) => x.type === 'move' && x.goal.kind === 'defend') as MoveExercise[])
@@ -164,6 +172,9 @@ describe('explanations and wrong answers', () => {
         namesOneOf(right.feedback, makeMove(after(p, right.move!), legalMoves(after(p, right.move!))[0]), finishes(p, right.move!), 'the mate that follows');
         saysEveryReply(right.feedback);
       }
-      for (const o of e.options.filter((x) => !x.correct)) refutes(o.feedback, p, o.move!, attack ? parries(p, o.move!) : punishers(p, o.move!), [right.move!]);
+      for (const o of e.options.filter((x) => !x.correct)) {
+        const replies = refutes(o.feedback, p, o.move!, attack ? parries(p, o.move!) : punishers(p, o.move!), [right.move!]);
+        if (attack) endTheAttack(o.feedback, p, o.move!, replies);
+      }
     });
 });

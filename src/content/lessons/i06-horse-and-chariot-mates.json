@@ -608,9 +608,9 @@
             },
             {
               "id": "d",
-              "move": "i8-i1",
+              "move": "f1-f2",
               "correct": false,
-              "feedback": "i06l2-06.i8i1",
+              "feedback": "i06l2-06.f1f2",
               "misconception": "i06.m3"
             }
           ]

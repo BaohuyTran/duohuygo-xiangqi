@@ -7,7 +7,7 @@ import { positionOf } from '../src/lessons/answers';
 import { bal, flip, gives, key, mv } from '../src/content/i04-patterns';
 import { patternOf as cannonPattern, sample as sampleI05 } from '../src/content/i05-patterns';
 import {
-  anatomy, attackOf, cast, checkersOf, defenceOf, escapes, GENERATOR_VERSION, inCheckOf, isQuiet, matesIn1, PATTERNS, patternsOf, sample, type Method, type Row,
+  anatomy, attackOf, cast, checkersOf, defenceOf, escapes, GENERATOR_VERSION, holds, inCheckOf, isQuiet, matesIn1, PATTERNS, patternsOf, sample, type Method, type Row,
 } from '../src/content/i06-patterns';
 
 /* eslint-disable @typescript-eslint/no-explicit-any */
@@ -73,7 +73,7 @@ const LESSONS: Record<string, Item[]> = {
     { id: 'i06l2-03', kind: 'mate', from: 'u8l2#1', assist: 'G2', family: 'pair' },
     { id: 'i06l2-04', kind: 'mate', from: 'u8l2#4', assist: 'G1', family: 'pair', tempt: 'i9-g9' },
     { id: 'i06l2-05', kind: 'mate', from: 'u8l2#3', assist: 'G1', family: 'pair', tempt: 'a8-a7' },
-    { id: 'i06l2-06', kind: 'pick', from: '9301:rr:back=i1-i9:black', assist: 'G0', wrong: { 'i8-d8': M1, 'f1-d1': M1, 'i8-i1': M3 } },
+    { id: 'i06l2-06', kind: 'pick', from: '9301:rr:back=i1-i9:black', assist: 'G0', wrong: { 'i8-d8': M1, 'f1-d1': M1, 'f1-f2': M3 } },
     { id: 'i06l2-07', kind: 'mate', from: '4174:rr:black', assist: 'G0', fb: 'pair', tempt: 'h5-h1' },
   ],
   i06l3: [
@@ -116,7 +116,7 @@ const CHECKS: Item[] = [
   { id: 'i06-c01', kind: 'pick', from: '49681:tr:back=g8-f8', objective: 'i06l1', wrong: { 'b6-c8': M1, 'g8-e8': M1, 'e1-f1': M3 } },
   { id: 'i06-c02', kind: 'mate', from: '11277:tr:black', objective: 'i06l1', fb: 'team', tempt: 'h3-f2' },
   { id: 'i06-c03', kind: 'decision', from: '105187:tr:def', objective: 'i06l1', tempt: 'd8-d0' },
-  { id: 'i06-c04', kind: 'mate', from: '17171:rr:back=d5-d8', objective: 'i06l2', fb: 'pair', tempt: 'c9-d9' },
+  { id: 'i06-c04', kind: 'mate', from: '5131:rr', objective: 'i06l2', fb: 'pair', tempt: 'c5-c8' },
   { id: 'i06-c05', kind: 'decision', from: '6463:rr:def', objective: 'i06l2', tempt: 'e9-d9' },
   { id: 'i06-c06', kind: 'answer', from: '1140:rr:after=a4-a8:black', objective: 'i06l2', wrong: { 'f1-f0': M2, 'b6-b1': 'b08.m1' } },
   { id: 'i06-c07', kind: 'mate', from: '15622:rh:black', objective: 'i06l3', fb: 'team', tempt: 'f5-e3' },
@@ -144,10 +144,14 @@ const REASON: Readonly<Partial<Record<Method, string>>> = {
 const sol = (k: string) => ({ from: k.slice(0, 2), to: k.slice(3) });
 const signed = (n: number) => (n > 0 ? `+${n}` : `${n}`.replace('-', '−'));
 const plus = (p: Position, k: string) => `${k}${gives(p, mv(p, k)) ? '+' : ''}`;
-/** A wrong attacking move with the reply that refutes it: no forced mate within two more moves, else at least no mate in the next one. */
+/** Some reply to the attacker's move `k` leaves no forced mate: `k` is wrong, not only slower. */
+const fails = (p: Position, k: string) => escapes(p, mv(p, k), 2).some((r) => holds(p, mv(p, k), r));
+/** A wrong attacking move with the reply that refutes it, or that delays the mate longest when the move mates all the same, only later. */
 function spoiled(p: Position, k: string): string {
-  const reply = escapes(p, mv(p, k), 2)[0];
-  return `${plus(p, k)} ${key(reply ?? escapes(p, mv(p, k), 1)[0])}${reply ? '' : ' (no mate next move)'}`;
+  const m = mv(p, k),
+    two = escapes(p, m, 2);
+  const reply = two.find((r) => holds(p, m, r));
+  return `${plus(p, k)} ${key(reply ?? two[0] ?? escapes(p, m, 1)[0])}${reply ? '' : ' (a slower mate)'}`;
 }
 /** What a wrong defensive move allows. */
 const punished = (p: Position, r: Row) => {
@@ -214,11 +218,13 @@ export function draft(it: Item): Draft {
     need(line.length, 'no mate with an i06 pattern');
     if (it.kind === 'pick') {
       need(found!.kind === 'quiet', 'the first move is not quiet');
-      for (const [m, why] of Object.entries(it.wrong!))
-        if (why === M1) need(found!.loose.some((l) => l.move === m), `${m} is no check that spoils the attack`);
-        else need(isQuiet(p, mv(p, m)) && escapes(p, mv(p, m), 2).length, `${m} is no quiet move that leaves the opponent an answer`);
+      for (const [m, why] of Object.entries(it.wrong!)) {
+        need(why === M1 ? gives(p, mv(p, m)) : isQuiet(p, mv(p, m)), `${m} is no ${why === M1 ? 'check' : 'quiet move'}`);
+        need(fails(p, m), `${m} mates by force too, only later`);
+      }
       return { item: pick(line[0], `i01.n.c.${p.turn}`, 'TC', wrongOptions((m) => m.replace('-', ''))), facts: `${size}; ${attackText(p, line, Object.keys(it.wrong!).map((m) => spoiled(p, m)))}`, nodes: 0 };
     }
+    if (open) need(fails(p, it.tempt!), `${it.tempt} mates by force too, only later: the prompt does not ask for a mate in ${line.length}`);
     const facts = `${size}; ${attackText(p, line, it.tempt ? [spoiled(p, it.tempt)] : [])}`;
     const prompt = !neutral ? `i06.p.${it.family}.mate${line.length === 1 ? 1 : 2}` : `${open ? 'a03.n' : line.length === 1 ? 'i05.n.mate1' : 'i03.n.mate'}.${p.turn}`;
     const fb = it.assist === 'G2' ? {} : { feedback: feedback(it.fb ?? it.family!) };
@@ -314,11 +320,11 @@ function defenceText(p: Position, d: NonNullable<ReturnType<typeof defenceOf>>, 
 /** Vetted spare candidates (facts re-proven by `plan --spares`), by use. */
 export const SPARES: Record<string, string[]> = {
   'Attack · Trough Horse': ['13993:tr:black', '16605:tr', '13755:tr', '9097:tr:back=d2-e1', '57223:trlean:back=a8-d8:black', '6672:trfull', '1243:trfull', '5028:trfull'],
-  'Attack · Two Chariots': ['40437:rr:back=e1-f0:black', '10100:rr:black', '6337:rr:black', '5131:rr', '12215:rr', '11984:rrlean:back=c8-f8', '41941:rrlean:back=f1-f8', '57307:rrlean:back=e3-a3'],
+  'Attack · Two Chariots': ['40437:rr:back=e1-f0:black', '10100:rr:black', '6337:rr:black', '17171:rr:back=d5-d8', '12215:rr', '11984:rrlean:back=c8-f8', '41941:rrlean:back=f1-f8', '57307:rrlean:back=e3-a3'],
   'Attack · Chariot and Horse': ['13284:rh', '6946:rh:black', '11430:rh', '59964:rh:back=d8-b7:black', '542187:rh:back=e5-d7:black', '137214:rhlean:back=c5-d7:black'],
   'Attack · General': ['14738:kg:black', '14596:kg', '5822:kg', '122141:kglean:back=e1-f1:black', '62997:tr:back=e0-f0:black', '78856:kglean:back=d2-e2:black'],
   'Defence · Trough Horse': ['1380:tr:def', '100273:tr:def', '13521:tr:def', '1025:tr:def', '104082:tr:def', '6101:tr:def', '1185:tr:def', '109569:tr:def', '201209:trfull:def'],
-  'Defence · Two Chariots': ['7049:rr:def', '6367:rr:def', '4426:rr:def', '9251:rr:def', '6899:rr:def', '171:rr:def', '105529:rr:def', '4970:rrfull:def'],
+  'Defence · Two Chariots': ['7049:rr:def', '6367:rr:def', '4426:rr:def', '9251:rr:def', '6899:rr:def', '171:rr:def', '105529:rr:def', '35918:rrfull:def'],
   'Defence · Chariot and Horse': ['12119:rh:def', '56653:rh:def', '63545:rh:def', '7121:rh:def', '23533:rh:def', '721539:rh:def', '723593:rh:def', '739129:rh:def'],
   'Defence · General': ['61429:kg:def', '32888:kg:def', '34800:kg:def', '7076:kg:def', '208903:kgfull:def'],
   'Defence · i05 pattern': ['i05:25239:hc:def', 'i05:14777:dcfull:def'],

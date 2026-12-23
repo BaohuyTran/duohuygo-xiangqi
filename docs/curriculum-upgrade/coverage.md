@@ -640,15 +640,17 @@ only at G2 and G1.
 
 **Rules checked by `pilot-i06.test.ts`.** Every attacking item has one first move, mates after every reply with the least number of moves and finishes in the
 pattern its texts name; the tempting move spoils the mate. In the contrast choices the right first move is quiet,
-two wrong options are checks (`i06.m1`) and one is a quiet move that the opponent can answer (`i06.m3`).
+two wrong options are checks (`i06.m1`) and one is a quiet move that the opponent can answer (`i06.m3`). A wrong option is never a slower forced mate, nor is the
+tempting move of an item whose prompt states no number of moves.
 Structure, prompts, reuse, near duplicates and two unexposed check forms are pinned as in i05.
 
 **Rules checked by `pilot-i06-defence.test.ts`.** The opponent, given the move, mates within two moves. Gains count from before the learner's move. `error` = a forced mate
 within 2, or a loss of ≥ 1 at 6 plies; accepted = the guard `{h: 3}` passes and nothing is lost at 4 and 6 plies (and less than 2 at 5 plies); no table has a `dubious` row. The verdicts must
-still hold at 8 plies: accepted moves are less than 2 down, and no refused move is as good as an accepted one. At most a third of the legal moves are accepted. Every reason of an accepted row is checked on the board (a later answer to the check by another piece or by the piece that moved, a guarded point, the Horse's leg, the Generals' file, a General step, an even exchange, an even trade). `i06.m2` is tagged only
+still hold at 8 plies: accepted moves are less than 2 down, and no refused move is as good as an accepted one. At most a third of the legal moves are accepted. Every reason of an accepted row is checked on the board (a later block by the piece that moved, a guarded point, the Horse's leg, the Generals' file, a General step, an even exchange, an even trade). `i06.m2` is tagged only
 where no General step is right; in `i06l5-04` and `i06l5-09` one is.
 
-**Texts (`pilot-i06-texts.test.ts`).** Every text names the moves it relies on in the learner's notation, the texts of a right quiet move say that no reply helps, no text before a retry gives away a right move, and the prompts of the
+**Texts (`pilot-i06-texts.test.ts`).** Every text names the moves it relies on in the learner's notation, the `i06.m1` card and the three
+right contrast options say that every reply allows the mate, no text before a retry gives away a right move, and the prompts of the
 check pool, the transfer items and the G0 decisions do not say that there is a mate or a threat.
 
 ### Misconceptions
@@ -670,7 +672,7 @@ check pool, the transfer items and the G0 decisions do not say that there is a m
 | i05.m3 | A check from the pattern is already mate | i05l1-02 | the options of i05l1-08, i05-c03 and i05-c06 that check but leave an escape |
 | i06.m1 | The attack needs a check every move | i06l1-02 | the two wrong checks in each of the choices i06l1-07, i06l2-06 and i06-c01 (they let the General out or lose a piece) |
 | i06.m2 | Defending means moving the General | i06l5-02 | all wrong options of i06l5-05 and i06-c12, one of i06-c06; the wrong General steps in the tables of i06l5-07, -08, -10 and i06-c03, -c05, -c11, -c13 to -c16 |
-| i06.m3 | Any quiet preparing move is enough | i06l1-02 | the wrong quiet move in each of the choices i06l1-07, i06l2-06 and i06-c01 (one reply saves the General) |
+| i06.m3 | Any quiet preparing move is enough | i06l1-02 | the wrong quiet move in each of the choices i06l1-07, i06l2-06 and i06-c01 (at least one reply saves the General) |
 
 ### Check pool
 

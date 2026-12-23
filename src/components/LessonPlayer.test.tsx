@@ -207,12 +207,12 @@ describe('LessonPlayer', () => {
       );
       press('Continue'); // learn
 
-      // Two Chariots, mate in 2 (Ri7-i8+, Ke8-e9, Rh6-h9#). A quiet move lets Black escape.
+      // Two Chariots, mate in 2 (Ri7-i8+, Ke8-e9, Rh6-h9#). A quiet first move does not force it.
       expect(screen.getByText('Combination')).toBeTruthy();
       expect(screen.getByTestId('combination-status').textContent).toMatch(/moves left: 2/);
       tap('h6');
       tap('h5');
-      expect(screen.getByRole('alert').textContent).toMatch(/lets Black escape/);
+      expect(screen.getByRole('alert').textContent).toMatch(/doesn’t guarantee checkmate/);
       expect(onMistake).toHaveBeenCalledOnce();
       press('Try again');
 

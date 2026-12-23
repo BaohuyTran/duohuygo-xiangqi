@@ -245,14 +245,17 @@ The owner asked the implementer to decide the six open questions of `i06-plan.md
 6. **Even exchanges** are right answers when they stop the mate, because 02 teaches "the interposition or exchange that holds". Gains are counted from the position before the
    move. `i04` and `i05` counted from the position after it, so there an even exchange is `dubious`. Their approved tables stay as they are.
 
-The independent chess review agreed with the six decisions and led to two more:
+The independent chess review agreed with the six decisions and led to three more:
 
 7. **A longer look at the defences.** The verdicts of a defence table must still hold at 8 plies: every accepted move is less than 2 points down there, and every refused move
-   without a mate still loses (at least 1 point, or at least 2 when an accepted move is down as well). The rule of 6 plies let two positions through: in one an accepted move lost
+   without a mate is still worse (an `error` loses at least 1 point, a `dubious` move at least half a point, and both at least 2 when an accepted move is down as well). The rule of 6 plies let two positions through: in one an accepted move lost
    an Elephant at ply 8, in the other two refused moves were level again. Both were replaced. A slow loss of 1 point stays possible, so the shared feedback says only that no
    material is lost right away.
-8. **`i06.m3`, "any quiet preparing move is enough"**, is added to 02, as `i05.m3` was. In the three contrast choices the right move was the only one without a check, so it could be
+8. **`i06.m3`, "any quiet preparing move is enough"**, is an addition to the two misconceptions of design 02, as `i05.m3` was in i05. In the three contrast choices the right move was the only one without a check, so it could be
    found without looking at the board. One wrong option is now a quiet move that the opponent can answer, and the texts say that no reply helps after the right one.
+9. **No slower mate as a wrong answer.** The check pool and the transfer items ask for "the best move" and state no number of moves. There, and in the contrast choices, a wrong first move
+   must fail: some reply leaves no forced mate within four more moves. The first quiet option of `i06l2-06` was a forced mate in four, and so was the tempting check of the first
+   `i06-c04`; both were replaced. Where the prompt states "mate in two", a slower mate stays wrong, and `combination.wrong.mate` says why. The older units were not checked for this.
 
 A reservation of the review on no. 5 is kept as a note: a failed defence in the objectives `i06l1`–`i06l4` brings mostly attacking practice, and the card `i06l5-02` only when the
 wrong move moved the General. A finer rule would change the remediation of every unit.

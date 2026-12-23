@@ -14,6 +14,7 @@ import {
   isGeneralAttacked,
   legalMoves,
   makeMove,
+  MATE_SCORE,
   opposite,
   PIECE_VALUES,
   positionFromPieces,
@@ -153,6 +154,18 @@ export function escapes(p: Position, m: Move, n: number): Move[] {
   return legalMoves(q)
     .filter((r) => !hasForcedWin(makeMove(q, r), n))
     .sort((a, b) => order(a) - order(b));
+}
+
+/** A wrong attacking move must fail, not only win more slowly: this many further moves are searched for a forced mate. */
+export const SLOWER = 4;
+/**
+ * After the attacker's `m` and the reply `r`: is no mate forced within `SLOWER` more moves? One null-window search; it follows captures
+ * further, so it finds a few longer mates too. A wrong move of an item whose prompt states no number of moves needs such a reply.
+ */
+export function holds(p: Position, m: Move, r: Move): boolean {
+  const s = searchAtLeast(makeMove(makeMove(p, m), r), MATE_SCORE / 2, { depth: 2 * SLOWER - 1, maxNodes: LATE_NODES });
+  if (!s.complete) throw new Error(`${key(m)} ${key(r)}: the search for a slower mate hits the node limit`);
+  return !s.value;
 }
 
 /**
@@ -308,8 +321,9 @@ export function rowOf(p: Position, m: Move): (Row & { nodes: number }) | null {
 
 /**
  * The longer look at a finished table: does its verdict still hold at 8 plies? Every accepted move is less than 2 points down there
- * (a Soldier at most), and every rejected move that is not mated is still at least 1 down, or 2 when an accepted move is down as well:
- * so no rejected move is as good as an accepted one. False when a search hits the node limit.
+ * (a Soldier at most), and every rejected move that is not mated is still down: an error by at least 1, a dubious move by at least ½, and
+ * both by at least 2 when an accepted move is down as well. So no rejected move is as good as an accepted one. False when a search hits the
+ * node limit.
  */
 export function lasts(p: Position, rows: readonly Row[]): boolean {
   const down = (r: Row, g: number) => {
@@ -318,7 +332,7 @@ export function lasts(p: Position, rows: readonly Row[]): boolean {
   };
   const late = rows.filter((r) => r.cls === 'target' && down(r, -0.5) !== false);
   if (late.some((r) => down(r, -2) !== false)) return false;
-  return rows.every((r) => r.cls !== 'error' || r.mate || down(r, late.length ? -2 : -1) === true);
+  return rows.every((r) => r.cls === 'target' || r.mate || down(r, late.length ? -2 : r.cls === 'dubious' ? -0.5 : -1) === true);
 }
 
 /**

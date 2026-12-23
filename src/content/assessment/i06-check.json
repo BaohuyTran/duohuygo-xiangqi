@@ -275,7 +275,7 @@
         "kind": "generated",
         "generator": "i06-patterns",
         "generatorVersion": "1",
-        "seed": "17171:rr:back=d5-d8"
+        "seed": "5131:rr"
       },
       "side": "red",
       "strand": "TC",
@@ -283,7 +283,7 @@
       "critical": false,
       "assist": "G0",
       "misconceptions": [],
-      "fen": "2Rak4/9/6r2/9/p2Rp4/8r/9/9/4A4/4KA3 w - - 0 1",
+      "fen": "5ab2/r3k4/6R2/4p4/2R6/9/4r1P1P/5A3/3KA4/9 w - - 0 1",
       "unit": "i06",
       "objective": "i06l2",
       "prompt": "a03.n.red",
@@ -291,16 +291,16 @@
       "moves": 2,
       "solution": [
         {
-          "from": "d5",
-          "to": "d8"
+          "from": "g7",
+          "to": "g8"
         },
         {
-          "from": "i4",
-          "to": "h4"
+          "from": "e8",
+          "to": "e9"
         },
         {
-          "from": "c9",
-          "to": "d9"
+          "from": "c5",
+          "to": "c9"
         }
       ],
       "explanation": "i06-c04.x",
@@ -309,7 +309,7 @@
         "keyReply": "i06.fb.pair.key",
         "commonError": "i06.fb.pair.error",
         "temptingAlternative": {
-          "move": "c9-d9",
+          "move": "c5-c8",
           "text": "i06-c04.tempt"
         }
       }
