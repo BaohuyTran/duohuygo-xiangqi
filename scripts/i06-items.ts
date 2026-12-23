@@ -144,7 +144,7 @@ const REASON: Readonly<Partial<Record<Method, string>>> = {
 const sol = (k: string) => ({ from: k.slice(0, 2), to: k.slice(3) });
 const signed = (n: number) => (n > 0 ? `+${n}` : `${n}`.replace('-', '−'));
 const plus = (p: Position, k: string) => `${k}${gives(p, mv(p, k)) ? '+' : ''}`;
-/** Some reply to the attacker's move `k` leaves no forced mate: `k` is wrong, not only slower. */
+/** Some reply to the attacker's move `k` leaves no forced mate within `SLOWER` more moves: `k` is wrong, not only slower. */
 const fails = (p: Position, k: string) => escapes(p, mv(p, k), 2).some((r) => holds(p, mv(p, k), r));
 /** A wrong attacking move with the reply that refutes it, or that delays the mate longest when the move mates all the same, only later. */
 function spoiled(p: Position, k: string): string {

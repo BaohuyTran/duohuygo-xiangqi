@@ -84,7 +84,7 @@ vite-plugin-pwa (manifest + Workbox service worker, `registerType: 'autoUpdate'`
 │   ├── generate-i05.ts     # Dev-time seed search of i05 (S3.6.a): `mate`, `defend`, `incheck`, `selfplay`
 │   ├── i05-table.ts        # Dev-time complete move table of an i05 defence decision
 │   ├── build-i05.ts        # Dev-time writer of the i05 lesson and check-pool JSON (status `verified`; stops on any broken rule)
-│   ├── generate-i06.ts     # Dev-time i06 (S3.6.b): seed search (`attack`, `quiet`, `defend`, `incheck`, `selfplay`), `legacy` audit of u8, `plan` re-proves docs/curriculum-upgrade/i06-plan.md, `slower` (no rejected move is a slower mate), `show <seed>`
+│   ├── generate-i06.ts     # Dev-time i06 (S3.6.b): seed search (`attack`, `quiet`, `defend`, `incheck`, `selfplay`), `legacy` audit of u8, `plan` re-proves docs/curriculum-upgrade/i06-plan.md, `slower` (checks rejected first moves in six attacks for forced mate within four more moves), `show <seed>`
 │   ├── i06-items.ts        # The i06 items as data with their engine facts (used by generate-i06.ts and build-i06.ts)
 │   ├── build-i06.ts        # Dev-time writer of the i06 lesson and check-pool JSON (status `verified`; stops when an engine fact of an item no longer holds)
 │   ├── review-hash.ts      # Prints id / version / contentHash of a unit's items for review records
@@ -599,7 +599,8 @@ Tests live next to the code as `*.test.ts(x)`. Component tests start with
   move, so an even exchange that stops the mate is a target (i04 / i05 count from after it: `dubious`); error = a forced mate within 2 or ≥ 1 lost at 6 plies; a position
   where the guard `{h: 3}` fails with less than 1 lost is not used, nor one whose verdicts do not last at 8 plies (`lasts`: accepted moves < 2 down, no refused move as good as an
   accepted one). `i06.m3` (any quiet preparing move is enough) is an addition to 02 i06: each contrast choice has two wrong checks (`i06.m1`) and one wrong quiet move.
-  A wrong first move is never a slower forced mate where the prompt states no number of moves (`holds`; `npx tsx scripts/generate-i06.ts slower` searches them all).
+  For attacks with no move count in the prompt, each rejected first move has a reply that rules out forced mate within four more moves (`holds`): `npx tsx scripts/generate-i06.ts slower`
+  checks all alternatives in six board exercises; the tests check the tempting moves and the wrong options in the three contrast choices.
   Prompts of the pool, the transfer items and all G0 decisions do not say that there is a mate or a threat. Decisions: DECISIONS D19. Counts: `docs/curriculum-upgrade/coverage.md` ("Intermediate").
 - Pilot `i08` (S2.15: `i08l3` + `i08-g1`, Red) is `src/content/lessons/i08-central-cannon.json` (`verified` until review);
   `src/content/pilot-i08.test.ts` pins its ladder, deviations, contrasts and the material safety of accepted moves / replies.

@@ -216,7 +216,7 @@ describe('i06 attacks', () => {
       expect(escapes(p, t, id === 'i06l2-04' ? 1 : 2).length).toBeGreaterThan(0); // i06l2-04 wins a Horse and mates later: its text says "not on the next move"
       // a prompt that states no number of moves may not refuse a slower forced mate (`generate-i06.ts slower` searches every first move)
       if (e.prompt.startsWith('a03.n.')) expect(escapes(p, t, 2).some((r) => holds(p, t, r)), `${keyOf(t)} mates too, only later`).toBe(true);
-    });
+    }, 120000);
   }
 
   it('i06l4-08 (transfer) mixes the units: a Double Cannon of i05 that needs the General, on a fuller board', () => {
@@ -227,7 +227,7 @@ describe('i06 attacks', () => {
   });
 
   for (const e of picks)
-    it(`${e.id}: only the right quiet move forces mate in two; after the wrong checks (i06.m1) and the wrong quiet move (i06.m3) none is forced, not even a slower one`, () => {
+    it(`${e.id}: only the right quiet move forces mate in two; after the wrong checks (i06.m1) and the wrong quiet move (i06.m3) some reply leaves none within four more moves`, () => {
       const p = positionOf(e),
         right = e.options.find((o) => o.correct)!,
         wrong = e.options.filter((o) => !o.correct);
@@ -244,7 +244,7 @@ describe('i06 attacks', () => {
         expect(escapes(p, m, 2).some((r) => holds(p, m, r)), o.move).toBe(true);
       }
       expect(e.misconceptions).toEqual(['i06.m1', 'i06.m3']);
-    });
+    }, 120000);
 
   it('at least one quiet first move in every attack lesson and in the check (i06.m1)', () => {
     const quiet = [...attacks.filter((e) => isQuiet(positionOf(e), mv(positionOf(e), lineOf(e)[0]))), ...picks];

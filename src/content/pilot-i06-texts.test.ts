@@ -33,7 +33,7 @@ function refutes(ref: string, p: Position, k: string, replies: string[], right: 
     for (const r of right) if (!replies.some((x) => write(q, x, l) === write(p, r, l))) expect(text(ref, l), `${ref} (${l}) gives the answer away`).not.toContain(write(p, r, l));
   return found;
 }
-/** The replies named after an attacker's wrong move `k` really end the attack: no mate is forced after them, not even a slower one. */
+/** The replies named after an attacker's wrong move `k` really end the attack: no mate is forced within four more moves (`SLOWER`). */
 const endTheAttack = (ref: string, p: Position, k: string, replies: string[]) => {
   for (const r of replies) expect(holds(p, mv(p, k), mv(after(p, k), r)), `${ref}: ${write(after(p, k), r, 'en')} only delays the mate`).toBe(true);
 };
@@ -141,7 +141,7 @@ describe('explanations and wrong answers', () => {
       const replies = refutes(t.text, p, t.move, parries(p, t.move), [line[0]]);
       // where the prompt states the number of moves, a slower mate is wrong too
       if (e.prompt.startsWith('a03.n.')) endTheAttack(t.text, p, t.move, replies);
-    });
+    }, 120000);
 
   for (const e of own.filter((x) => x.type === 'move' && x.goal.kind === 'defend') as MoveExercise[])
     it(`${e.id}: the threat and the move that stops it${e.feedback ? ', and the tempting move' : ''}`, () => {
@@ -176,5 +176,5 @@ describe('explanations and wrong answers', () => {
         const replies = refutes(o.feedback, p, o.move!, attack ? parries(p, o.move!) : punishers(p, o.move!), [right.move!]);
         if (attack) endTheAttack(o.feedback, p, o.move!, replies);
       }
-    });
+    }, 120000);
 });

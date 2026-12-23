@@ -640,8 +640,8 @@ only at G2 and G1.
 
 **Rules checked by `pilot-i06.test.ts`.** Every attacking item has one first move, mates after every reply with the least number of moves and finishes in the
 pattern its texts name; the tempting move spoils the mate. In the contrast choices the right first move is quiet,
-two wrong options are checks (`i06.m1`) and one is a quiet move that the opponent can answer (`i06.m3`). A wrong option is never a slower forced mate, nor is the
-tempting move of an item whose prompt states no number of moves.
+two wrong options are checks (`i06.m1`) and one is a quiet move that the opponent can answer (`i06.m3`). No wrong contrast option or tempting move in an
+attack without a stated move count forces mate within four more moves.
 Structure, prompts, reuse, near duplicates and two unexposed check forms are pinned as in i05.
 
 **Rules checked by `pilot-i06-defence.test.ts`.** The opponent, given the move, mates within two moves. Gains count from before the learner's move. `error` = a forced mate
@@ -670,7 +670,7 @@ check pool, the transfer items and the G0 decisions do not say that there is a m
 | i05.m1 | A Cannon checks with no screen | i05l1-02 | the options of the choices i05l1-08, i05-c03 and i05-c06 where a Cannon stands on the General's open line |
 | i05.m2 | Any block stops a Cannon check | i05l4-02 | the options of i05l4-06 and i05-c15 where the blocking piece becomes a screen for mate |
 | i05.m3 | A check from the pattern is already mate | i05l1-02 | the options of i05l1-08, i05-c03 and i05-c06 that check but leave an escape |
-| i06.m1 | The attack needs a check every move | i06l1-02 | the two wrong checks in each of the choices i06l1-07, i06l2-06 and i06-c01 (they let the General out or lose a piece) |
+| i06.m1 | The attack needs a check every move | i06l1-02 | the two wrong checks in each of the choices i06l1-07, i06l2-06 and i06-c01 (the opponent escapes, blocks the check or takes the checking piece) |
 | i06.m2 | Defending means moving the General | i06l5-02 | all wrong options of i06l5-05 and i06-c12, one of i06-c06; the wrong General steps in the tables of i06l5-07, -08, -10 and i06-c03, -c05, -c11, -c13 to -c16 |
 | i06.m3 | Any quiet preparing move is enough | i06l1-02 | the wrong quiet move in each of the choices i06l1-07, i06l2-06 and i06-c01 (at least one reply saves the General) |
 

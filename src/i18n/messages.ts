@@ -9044,11 +9044,11 @@ export const messages = {
     vi: 'Sau X4.8, đối phương chiếu bí ngay bằng M4.3.',
   },
   'i06-c04.tempt': {
-    en: 'R7+3 gives check, but the enemy Chariot takes yours along the same rank with R1=3.',
-    vi: 'X7.3 chiếu, nhưng Xe đối phương đi ngang X1-3 bắt Xe của bạn.',
+    en: 'R7+3 checks, but R1=3 takes your Chariot along the rank. You can win the Chariot back, but you lose the mate in two.',
+    vi: 'X7.3 chiếu, nhưng Xe đối phương đi ngang X1-3 bắt Xe của bạn. Bạn có thể bắt lại Xe nhưng không còn cách chiếu bí trong hai nước.',
   },
   'i06-c04.x': {
-    en: 'R3+1 checks. After K5-1, your other Chariot mates along the back rank with R7+4. After K5+1, it mates with R7+2. Your first Chariot keeps the General from returning to its starting point.',
+    en: 'R3+1 checks. After K5-1, your other Chariot mates along the back rank with R7+4. After K5+1, it mates with R7+2. Your first Chariot keeps the General from returning to the middle rank of the palace.',
     vi: 'X3.1 chiếu. Nếu Tướng lùi Tg5/1, Xe kia chiếu bí trên hàng cuối bằng X7.4. Nếu Tướng tiến Tg5.1, Xe kia chiếu bí bằng X7.2. Xe thứ nhất không cho Tướng trở về chỗ cũ.',
   },
   'i06-c05.tempt': {

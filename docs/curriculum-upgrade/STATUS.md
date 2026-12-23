@@ -34,7 +34,13 @@ Procedure: [DRIVER.md](./DRIVER.md) · Work items: [BACKLOG.md](./BACKLOG.md) ·
   cards, 33 practice items: Trough Horse, Two Chariots, Chariot and Horse, the General joins the attack with all 22 rows of `u8l1`–`u8l4`, and stopping the mate
   one move early), a unit pool of 2 and the check pool `i06-check` (16 items, ten critical defending items). Plan with every item: `i06-plan.md`. Decisions: D19. Positions
   from seeds of `src/content/i06-patterns.ts`. Proofs: `pilot-i06.test.ts`, `pilot-i06-defence.test.ts`, `pilot-i06-texts.test.ts` and `i06-patterns.test.ts` (about one minute
-  in one run). Texts by Codex. Reviews: in progress.
+  in one run). Texts by Codex. Reviews: wording (Codex, independent of the copywriter) attempt 1 CHANGES_REQUESTED (Trough Horse defined too narrowly, a
+  piece said to stand between the Generals one move too early, a capture called a check), attempt 2 CHANGES_REQUESTED (an escape shown one move too late, old
+  test times, a coverage sentence), attempt 3 CHANGES_REQUESTED (documents only: `i06-c04` missing from a list, the four-move search described without its limit),
+  attempt 4 in progress; content-reviewer attempt 1 CHANGES_REQUESTED (`i06l5-07` accepted a move that loses an Elephant later, a false reason in `i06-c15`, Red's
+  recapture shown as the learner's move in the card `i06l5-02`, no text said that every reply allows the mate), attempt 2 CHANGES_REQUESTED (a wrong option of
+  `i06l2-06` was itself a forced mate, only slower), attempt 3 APPROVE; code reviewer attempt 1 CHANGES_REQUESTED (the coverage list of proven reasons), attempt 2
+  CHANGES_REQUESTED (that list again, a component test that expected the old shared text, test times that disagreed), attempt 3 APPROVE.
 
 - 2026-12-23 — **Test run time** (owner: before `i06`): the first deploy of #23 was cancelled at the 45-minute job limit while the tests ran; the
   retry passed. Causes: the analysis search tested every pseudo-legal move of every node for check (most of its time), and the `i01`–`i05` proofs
