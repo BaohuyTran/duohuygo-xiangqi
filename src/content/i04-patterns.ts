@@ -7,6 +7,7 @@
 import { placementProblems } from './legality';
 import { swapColours } from './normalize';
 import { legalAttackers } from '../analysis/features';
+import { moveScore, searchScore } from './proof-search';
 import {
   forcedWinMoves,
   hasForcedWin,
@@ -14,12 +15,10 @@ import {
   legalMoves,
   makeMove,
   materialBalance,
-  moveScore,
   opposite,
   PIECE_VALUES,
   positionFromPieces,
   pseudoLegalTargets,
-  searchScore,
   squareName,
   type Move,
   type Position,

@@ -2,12 +2,12 @@
 // Proof rules F.1 to F.7 of the brief: the battery is the only danger, the accepted set is complete (all parries, exact
 // depths), every method is classified by `methodOf`, and the 13 items together meet the variety targets.
 import { describe, expect, it } from 'vitest';
-import { isGeneralAttacked, legalMoves, makeMove, moveScore, parseFen, squareName, toFen } from '../engine';
-import { searchAtLeast } from '../analysis/search';
+import { isGeneralAttacked, legalMoves, makeMove, parseFen, squareName, toFen } from '../engine';
 import { positionOf } from '../lessons/answers';
 import { isAccepted } from '../lessons/decision';
 import { formatMove } from '../notation/format';
 import { normalKey } from './normalize';
+import { moveScore, searchAtLeast, someMoveGains } from './proof-search';
 import { battery, discoveries, flip, game, methodOf, checkers, type Method } from './i03-patterns';
 import type { ChoiceExercise, DecisionExercise, Exercise } from './types';
 import { bal, bestReplyKeys, checkTempting, gain4, gainAt, guardOk, i03, keyOf, languages, mv, own, pool, texts } from './i03-test-lib';
@@ -94,7 +94,7 @@ for (const e of batteries) {
       for (const m of moves) {
         const k = keyOf(m),
           z = makeMove(p, m);
-        const quiet = !legalMoves(z).some((r) => moveScore(z, r, 4) - bal(z) >= 1);
+        const quiet = !someMoveGains(z, 4, 1);
         const eight = () => {
           const r = searchAtLeast(z, -bal(p) + 0.5, { depth: 7, maxNodes: 5e8 });
           expect(r.complete, k).toBe(true);
@@ -144,7 +144,7 @@ for (const e of batteries) {
         }
       }
     },
-    // the full-board transfer item (47 legal moves, depth-8 searches) needs about 8 minutes on a loaded machine
+    // the full-board transfer item has 47 legal moves and depth-8 searches
     id === 'i03l3-08' ? 1500000 : 420000,
   );
 

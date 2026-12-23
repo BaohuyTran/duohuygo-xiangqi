@@ -5,23 +5,20 @@ import {
   legalMoves,
   makeMove,
   materialBalance,
-  moveScore,
   parseFen,
   parseSquare,
-  searchScore,
   squareName,
   START_FEN,
   toFen,
   type Move,
   type Position,
 } from '../engine';
-import { searchMove } from '../analysis/search';
 import { checkCombinationMove } from '../lessons/combination';
-import { syncSafety } from '../lessons/decision-table';
 import { messages } from '../i18n/messages';
 import { formatMove } from '../notation/format';
 import { retiredLegacyUnits } from './retired-legacy';
 import { poolFiles } from './pools';
+import { moveScore, searchMove, searchScore, syncSafety } from './proof-search';
 import { allUnits } from './index';
 import type { AssessmentItem, CombinationExercise, DecisionExercise, Exercise, Unit } from './types';
 

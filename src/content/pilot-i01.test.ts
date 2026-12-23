@@ -9,19 +9,18 @@
 // i01 has no mate claims (a quiet unit): no item carries a `claim`, and no accepted move allows a forced mate within 2.
 // The §5.7 checks of i01-g1: `npx tsx scripts/verify-practical.ts i01 --runs 20`.
 import { describe, expect, it } from 'vitest';
-import { hasForcedWin, legalMoves, makeMove, materialBalance, moveScore, parseFen, squareName, START_FEN, toFen, type Move, type Position } from '../engine';
-import { searchAtLeast } from '../analysis/search';
+import { hasForcedWin, legalMoves, makeMove, materialBalance, parseFen, squareName, START_FEN, toFen, type Move, type Position } from '../engine';
 import { evaluatePredicate, type Predicate } from '../analysis/judge';
 import { pieceMobility } from '../analysis/features';
 import { assembleCheckForm } from '../assessment/checks';
 import { positionOf } from '../lessons/answers';
-import { syncSafety } from '../lessons/decision-table';
 import { isAccepted } from '../lessons/decision';
 import { messages } from '../i18n/messages';
 import { formatMove } from '../notation/format';
 import { nearDuplicate } from './near-duplicate';
 import { normalKey } from './normalize';
 import { poolFiles } from './pools';
+import { moveScore, searchAtLeast, syncSafety } from './proof-search';
 import { allUnits } from './index';
 import type { AssessmentItem, ChoiceExercise, DecisionExercise, Exercise, LineLearnerNode, LineOpponentNode, MoveTableEntry, PlayExercise, Unit } from './types';
 

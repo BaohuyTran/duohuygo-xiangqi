@@ -8,17 +8,16 @@ import {
   legalMoves,
   makeMove,
   materialBalance,
-  moveScore,
   opposite,
   parseFen,
   pseudoLegalTargets,
-  searchScore,
   squareName,
   START_FEN,
   type Move,
   type Position,
 } from '../engine';
 import { legalTargetsOf } from '../analysis/features';
+import { moveScore, searchScore } from './proof-search';
 
 export const key = (m: Move) => squareName(m.from) + '-' + squareName(m.to);
 export const flip = (p: Position): Position => ({ ...p, turn: opposite(p.turn) });

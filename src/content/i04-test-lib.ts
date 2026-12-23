@@ -1,11 +1,10 @@
 // TEST-ONLY helpers shared by pilot-i04.test.ts and pilot-i04-sac.test.ts (unit i04, S3.5.d).
 import { expect } from 'vitest';
-import { legalMoves, makeMove, materialBalance, moveScore, parseFen, searchScore, START_FEN, toFen, type Move, type Position } from '../engine';
-import { searchAtLeast, searchMove } from '../analysis/search';
-import { syncSafety } from '../lessons/decision-table';
+import { legalMoves, makeMove, materialBalance, parseFen, START_FEN, toFen, type Move, type Position } from '../engine';
 import { messages } from '../i18n/messages';
 import { formatMove } from '../notation/format';
 import { poolFiles } from './pools';
+import { moveScore, searchAtLeast, searchMove, searchScore, syncSafety } from './proof-search';
 import { allUnits } from './index';
 import { game } from './i03-patterns';
 import { classify, sample, type Tactic } from './i04-patterns';

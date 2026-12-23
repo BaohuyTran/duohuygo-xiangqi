@@ -4,13 +4,11 @@ import {
   legalMoves,
   materialBalance,
   makeMove,
-  moveScore,
   pseudoLegalTargets,
   toFen,
   squareName,
   findGeneral,
 } from '../engine';
-import { searchAtLeast } from '../analysis/search';
 import { legalTargetsOf } from '../analysis/features';
 import { assembleCheckForm } from '../assessment/checks';
 import { positionOf } from '../lessons/answers';
@@ -19,6 +17,7 @@ import { isAccepted } from '../lessons/decision';
 import { nearDuplicate } from './near-duplicate';
 import { normalKey, swapColours } from './normalize';
 import { poolFiles } from './pools';
+import { moveScore, searchAtLeast } from './proof-search';
 import { allUnits } from './index';
 import { sample, game, discoveries, line, flip, checkers, netWinFailure } from './i03-patterns';
 import type { AssessmentItem, ChoiceExercise, CombinationExercise, Exercise, LearnExercise } from './types';
