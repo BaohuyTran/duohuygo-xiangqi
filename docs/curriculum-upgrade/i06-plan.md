@@ -1,16 +1,17 @@
 # Unit i06: plan (S3.6.b)
 
-Preparation of unit i06 "Horse and Chariot mating patterns and their defence", 2026-12-23, based on `fe1cd46` (i05 merged).
-The plan fixes positions, item types, sources, misconceptions, the check pool and the proofs. It contains no final wording: that is
-Codex's `docs/curriculum-upgrade/i06-copy-prep.md` (commit `354f24e` on another branch), called "the copy draft" below.
-Nothing here is loaded by the app yet.
+Plan of unit i06 "Horse and Chariot mating patterns and their defence", written on 2026-12-23 and built from on the same day. It fixes positions,
+item types, sources, misconceptions, the check pool and the proofs. The open questions are decided (§12, DECISIONS D19).
+It contains no final wording. The texts are in `src/i18n/messages.ts`. Their first draft is Codex's `i06-copy-prep.md`, called "the copy draft" below.
 
 | Part | File |
 | --- | --- |
 | Positions from seeds, classifiers, decision rule (test-only) | `src/content/i06-patterns.ts` |
 | Test of the classifiers and of the seeds | `src/content/i06-patterns.test.ts` |
-| The planned items as data; drafts with text keys, in memory only | `scripts/i06-items.ts` |
+| The items as data, their facts and their drafts with text keys | `scripts/i06-items.ts` |
 | Seed search, audit of the old lessons, re-proof of this plan | `scripts/generate-i06.ts` |
+| Writer of the two content files | `scripts/build-i06.ts` |
+| Proofs of the built unit | `src/content/pilot-i06.test.ts`, `pilot-i06-defence.test.ts`, `pilot-i06-texts.test.ts`, `i06-test-lib.ts` |
 
 The engine rows in this plan are generated. These commands prove them again (they write nothing; missing text keys are only counted):
 
@@ -33,8 +34,8 @@ npx tsx scripts/generate-i06.ts show 14992:tr:black u8l3#3   # board and facts o
 - **Check pool:** 16 items over five objectives (3 · 3 · 3 · 3 · 4), 6 attack and 10 defence. Every form has at least 3 own defending items, and
   every first form leaves a second form without a repeated item (§5).
 - **Candidates:** 102 generated positions are vetted: 36 are used, 66 are spare (§7, appendix).
-- **Proof time:** about 45 seconds of processor time for the whole unit, measured in one process (§8).
-- **Decisions needed:** §12.
+- **Proof time:** about 10 seconds for the three proof files of the unit (§8).
+- **Decisions:** §12 and DECISIONS D19.
 
 ## 2. How to read the tables
 
@@ -51,13 +52,15 @@ npx tsx scripts/generate-i06.ts show 14992:tr:black u8l3#3   # board and facts o
 
 **Keys, unless a note says otherwise.** Card `<id>.text`. Explanation `<id>.x`. Tempting text `<id>.tempt`. Choice options `<id>.ok` and `<id>.<move>`.
 
-| Item | G2 and G1 prompt | G0, TR and pool prompt | Feedback (not at G2) |
-| --- | --- | --- | --- |
-| Mate in one | `i06.p.<family>.mate1` | `i05.n.mate1.<side>` | `i06.fb.<family>.*` |
-| Mate in two | `i06.p.<family>.mate2` | `i03.n.mate.<side>` | `i06.fb.<family>.*` |
-| Which move is best? | – | `i06.n.pick.<side>` | per option |
-| In check | `i06.p.answer` | `i06.n.pick.<side>` | per option |
-| Stop the mate | `i06.p.stop.<family>` | `i05.n.def.<side>` | `i06.fb.stop.*`, and a reason for every row of a table |
+| Item | G2 and G1 prompt | G0 prompt in a lesson | Transfer and pool prompt | Feedback (not at G2) |
+| --- | --- | --- | --- | --- |
+| Mate in one | `i06.p.<family>.mate1` | – | `a03.n.<side>` | `i06.fb.<family>.*` |
+| Mate in two | `i06.p.<family>.mate2` | `i03.n.mate.<side>` | `a03.n.<side>` | `i06.fb.<family>.*` |
+| Which move is best? | – | `i01.n.c.<side>` | `i01.n.c.<side>` | per option |
+| In check | `i06.p.answer` | – | `i01.n.c.<side>` | per option |
+| Stop the mate | `i06.p.stop.<family>` | `a03.n.<side>` | `a03.n.<side>` | `i06.fb.stop.*`, and a reason for every row of a table |
+
+`a03.n` = "Play the best move", `i01.n.c` = "Which move is best?": only a G0 mate inside a lesson says that there is a mate (D19).
 
 Families: `trough` in i06l1, `pair` in i06l2, `team` in i06l3, `general` in i06l4. In i06l5 the family names the pattern that threatens: `trough` in -03, `pair` in -04,
 `team` in -06, `general` in -07.
@@ -82,7 +85,7 @@ The ladder and the lesson sizes fit `content.test.ts` (5–8 practice items; G2 
 | Id | Type · assist | Side | Source | Engine facts | Misconception | Notes for the texts |
 | --- | --- | --- | --- | --- | --- | --- |
 | i06l1-01 | learn | Red | `u8l1#0` | 6p −1; Hc8 checks, needs Kd1 Pf8 [trough + general] | – | Pattern card. The Horse checks from c8, beside the palace. The Soldier covers e8 and f9; on d9 the General would face the red General. Remove "corner" (tag NAME). |
-| i06l1-02 | learn | Red | `13217:trlean:back=g8-f8` | 13p +13; g8-f8 (quiet) e7-g5 a7-c8#, the same mate after all 7 replies; Hc8 checks, needs Rf8 [trough]; tempting a7-c8+ e9-f9, g8-e8+ d9-e8, g8-g9+ e7-g9 | `i06.m1` | Card for `i06.m1`. The check at once lets the General out: `a7-c8+ e9-f9`. The quiet `g8-f8 e7-g5 a7-c8#` first covers e8 and f9. 13 points up, so a card and no exercise. Highlight g8, f8, a7, c8. |
+| i06l1-02 | learn | Red | `13217:trlean:back=g8-f8` | 13p +13; g8-f8 (quiet) e7-g5 a7-c8#, the same mate after all 7 replies; Hc8 checks, needs Rf8 [trough]; tempting a7-c8+ e9-f9, g8-e8+ d9-e8, g8-g9+ e7-g9 | `i06.m1` | Card for `i06.m1`. The check at once lets the General out: `a7-c8+ e9-f9`. The quiet `g8-f8 e7-g5 a7-c8#` first covers f9, the only open exit (Black's own Advisors stand on d9 and e8). 13 points up, so a card and no exercise. Highlight g8, f8, a7, c8. |
 | i06l1-03 | move, checkmate · G2 | Red | `u8l1#2` | 7p −1.5; f6-g8#; Hg8 checks, needs Kf1 Rd8 [trough + general] | – | Shows the pattern. `f6-g8#`: the Chariot covers e8 and d9; on f9 the Generals would face. |
 | i06l1-04 | move, checkmate · G2 | Red | `u8l1#4` | 10p +0.5; d8-f8#; Hc8 checks, needs Kd0 Rf8 [trough + general] | – | Shows the pattern, but the Chariot moves: `d8-f8#` clears the Horse's leg on d8, so the Horse gives a discovered check. The text must name the piece that moves and the piece that checks. |
 | i06l1-05 | move, checkmate · G1 | Red | `u8l1#1` | 9p −10; b9-c7#; Hc7 checks, needs Pe8 [none of the four]; tempting e8-d8+ d9-e9 | – | Does **not** show it (§4): Horse on c7, General in the corner d9. `b9-c7#`: one Soldier covers both exits. Prompt `i06.p.side.mate1`; do not write "Trough Horse". Tempting `e8-d8+ d9-e9`. |
@@ -139,7 +142,7 @@ The ladder and the lesson sizes fit `content.test.ts` (5–8 practice items; G2 
 | i06l5-06 | move, defend · G1 | Black | `6063:rh:def` | 11p −1; threat i3-d3#, Rd3 checks, needs Hc7 [chariot-horse]; holds f7-e8 (answer); General mated at once d8-d7; 13 legal; tempting d8-d7 (then i3-d3#) | – | Threat `i3-d3#`. `f7-e8 i3-d3+ e8-d7`: the Advisor can now step in between. Tempting `d8-d7 i3-d3#`. |
 | i06l5-07 | decision · G1 | Black | `21018:kg:def` | 9p 0; threat c6-f6#, Rf6 checks, needs Ke0 Af2 [general]; holds f1-f2 (guard), g9-e7 (file); General mated at once f9-f8; loses material f1-e1 f1-f0; 15 legal; tempting f9-f8 (then c6-f6#) | `i06.m2` | Threat `c6-f6#`. `f1-f2 c6-f6+ f2-f6`: the Chariot takes the Advisor and guards the f-file. `g9-e7 c6-f6+ f9-e9`: the Elephant stands between the Generals. `f1-e1+ e0-e1` and `f1-f0+ e0-f0` lose the Chariot. `f9-f8` is tagged `i06.m2`. |
 | i06l5-08 | decision · G0 | Black | `103177:rr:def` | 14p 0; threat a5-a9#, Ra9 checks, needs Rf8 [chariots]; holds a9-a5 (capture); General mated at once e9-d9; loses material f4-f8 f4-f0 d7-e8 a9-b9 a9-c9 a9-d9 a9-a8 a9-a7 a9-a6; 26 legal; tempting e9-d9 (then a5-a9#) | `i06.m2` | Threat `a5-a9#`. `a9-a5 f8-f4` is an even trade of Chariots: the row needs its own reason (§10). `f4-f8 a5-a9+ e9-e8 a9-a8+ e8-e9 a8-f8` loses a Chariot. `e9-d9` is tagged `i06.m2`. |
-| i06l5-09 | decision · G0 | Black | `i05:21923:hc:def` | 11p −1; threat f4-e6#, Ce4 checks, needs He6 [i05 horse]; holds e8-d8 (step), e8-e9 (step); General mated at once e8-f8; loses material g1-g5 a7-c9 a7-c5 e8-e7; 26 legal; tempting e8-f8 (then f4-e6#) | – | An i05 threat (Horse behind Cannon): `f4-e6#`. Here a General step is right, `e8-d8` or `e8-e9`, so `i06.m2` is not learned as "never move the General". No tag. `e8-f8 f4-e6#`; `e8-e7` loses two points. |
+| i06l5-09 | decision · G0 | Black | `i05:21923:hc:def` | 11p −1; threat f4-e6#, Ce4 checks, needs He6 [i05 horse]; holds e8-d8 (step), e8-e9 (step); General mated at once e8-f8; loses material g1-g5 a7-c9 a7-c5 e8-e7; 26 legal; tempting e8-f8 (then f4-e6#) | – | An i05 threat (Horse behind Cannon): `f4-e6#`. Here a General step is right, `e8-d8` or `e8-e9`, so `i06.m2` is not learned as "never move the General": when the check comes, the General can still step away (`e8-d8 f4-e6+ d8-d9`, `e8-e9 f4-e6+ e9-d9`). No tag. `e8-f8 f4-e6#`; `e8-e7` loses two points. |
 | i06l5-10 | decision · TR | Black | `2964:rrfull:def` | 18p 0; threat d7-d9+ and mate in two [chariots]; holds d9-e8 (guard), f9-e8 (guard); General mated in two e9-e8; loses material b2-d2 b2-b8 b2-b9 e7-g9 e7-g5 e7-c5 a8-d8 a8-f8 a8-g8 a8-i8 i9-h9 i9-g9 i9-i8; 42 legal; tempting i9-i0 (mate in two) | `i06.m2` | Threat `d7-d9+ e9-e8 h6-h8#`. `d9-e8 d7-d9+ e8-d9` and `f9-e8 d7-d9+ e8-d9`: the Advisor on e8 takes the Chariot. `i9-i0 d7-d9+ e9-e8 h6-h8#` wins a Cannon and loses the game. `e9-e8 h6-h8+ e8-e9 d7-d9#` is tagged `i06.m2`. After e7-g9, e7-g5, e7-c5 and i9-g9 a mate in three follows too. |
 
 ### Unit pool
@@ -204,21 +207,17 @@ every position. Where a position does not show the pattern, its text must say wh
    Chariot and Horse mate. `u8l1#1` is a Horse and a Soldier.
    As far as I know, Chinese books have separate names for these points: 卧槽马 for c8 / g8, 钓鱼马 ("fishing Horse") for c7 / g7, and 挂角马 for the
    palace corners d7 / f7, so the old English title "Palcorner Horse" named a third pattern. This comes from general knowledge and not from a repository
-   source; the terminology reviewer must confirm it before a text uses any of these names. The neutral prompt `i06.p.side.mate1` of the copy draft is right for
-   `u8l1#1`.
+   source. The unit uses only "Trough Horse", for c8 / g8 (D19). The neutral prompt `i06.p.side.mate1` of the copy draft is right for `u8l1#1`.
 
 ### Where the old rows go
 
-05 §4 puts `u8l1#1`–`#5` in i06l1 and `u8l3#1`–`#4` in i06l3. I propose three changes:
+05 §4 puts `u8l1#1`–`#5` in i06l1 and `u8l3#1`–`#4` in i06l3. Three rows go elsewhere (D19):
 
 - `u8l1#3` moves to i06l3 as a G2 item, because it is a Chariot and Horse mate.
 - `u8l3#3` and `u8l3#4` move to the unit pool (More practice), because a lesson called "Chariot and Horse" should not train mates where the
   Horse is idle.
 
-**If these moves are refused:** `u8l1#3` becomes a third G1 item of i06l1 (then 7 practice items) with the prompt `i06.p.side.mate1`, `u8l3#1` becomes G2, and
-`u8l3#3` and `#4` stay in i06l3 as G1 items with the prompt `i06.p.chariot.mate2` and a text that says "here the Horse does not help". Both versions fit the ladder.
-
-**Rules of 05.** T2 holds in both versions: every new lesson i06l1–i06l4 keeps core items of its old lesson, so the planned targets of `LEGACY_MAP`
+**Rules of 05.** T2 holds: every new lesson i06l1–i06l4 keeps core items of its old lesson, so the planned targets of `LEGACY_MAP`
 (`u8l1`–`u8l4` → `i06l1`–`i06l4`) need no change. NAME: the title and the card of i06l1. FB: each row gets its own explanation, and G1 rows the four
 feedback parts. LEAK: old rows stand only at G2 and G1, never at G0, TR or in the check pool. BLK: met by new Black items, not by colour twins (as in i05).
 
@@ -232,10 +231,10 @@ feedback parts. LEAK: old rows stand only at G2 and G1, never at G0, TR or in th
 | i06l2 | 1 | 2 | c04–c06 |
 | i06l3 | 2 | 1 | c07–c09 |
 | i06l4 | 1 | 2 | c10–c12 |
-| i06l5 | – | 4 | c13–c16, critical |
+| i06l5 | – | 4 | c13–c16 |
 | **Total** | **6** | **10** | 9 Black, 7 Red |
 
-A form has 8 items: 6 own ones and 2 from earlier units. The 6 own items must cover five objectives, so only one objective can come twice.
+All ten defending items are `critical` (D19). A form has 8 items: 6 own ones and 2 from earlier units. The 6 own items must cover five objectives, so only one objective can come twice.
 `DEFENDER_UNITS` asks for at least 3 own defending items. So i06l5 alone cannot supply them, and the attack lessons need defending items too: "the
 Trough Horse threatens; stop it" belongs to i06l1. I compared six blueprints over all possible first forms and with 200 seeds of the real form builder:
 
@@ -259,16 +258,16 @@ All are G0, without hints or highlights. No position comes from `u8`.
 | --- | --- | --- | --- | --- | --- | --- |
 | i06-c01 | choice · G0 | Red | `49681:tr:back=g8-f8` | 15p −0.5; g8-f8 (quiet) g5-g4 b6-c8#, the same mate after all 22 replies; Hc8 checks, needs Rf8 [trough]; tempting b6-c8+ e9-f9, b6-d7+ h7-d7, g8-e8+ d9-e8 | `i06.m1` | Contrast, all wrong options `i06.m1`. `g8-f8 g5-g4 b6-c8#`; after three of the 22 replies a second Horse move mates too (`g8-f8 e7-c9 b6-d7#`). The checks fail: `b6-c8+ e9-f9`; `b6-d7+ h7-d7` loses the Horse, `g8-e8+ d9-e8` the Chariot. |
 | i06-c02 | combination · G0 | Black | `11277:tr:black` | 12p −0.5; h3-g1+ e0-f0 a2-f2#, 3 replies, also e0-d0 a2-d2#, e0-e1 a2-a1#; Rf2 checks, needs Hg1 [trough]; tempting h3-f2+ e0-f0 | – | `h3-g1+ e0-f0 a2-f2#`, `h3-g1+ e0-d0 a2-d2#`, `h3-g1+ e0-e1 a2-a1#`: write "after …". Feedback family `team`. Tempting `h3-f2+ e0-f0`. |
-| i06-c03 | decision · G0 | Black | `105187:tr:def` | 16p −2; threat f6-g8#, Hg8 checks, needs Rf3 [trough]; holds e8-f9 (guard), e8-f7 (leg), e8-d7 (guard); loses material d8-d1 e9-f9; 20 legal; tempting d8-d0 (then f6-g8#) | `i06.m2` | Threat `f6-g8#`. `e8-f7` stands on the Horse's leg; `e8-f9 f6-g8+ d8-g8` and `e8-d7 f6-g8+ d8-g8` open the rank for the Chariot. Tempting `d8-d0 f6-g8#` wins an Advisor and loses the game. `e9-f9` (tagged `i06.m2`) loses two points. |
+| i06-c03 | decision · G0 critical | Black | `105187:tr:def` | 16p −2; threat f6-g8#, Hg8 checks, needs Rf3 [trough]; holds e8-f9 (guard), e8-f7 (leg), e8-d7 (guard); loses material d8-d1 e9-f9; 20 legal; tempting d8-d0 (then f6-g8#) | `i06.m2` | Threat `f6-g8#`. `e8-f7` stands on the Horse's leg; `e8-f9 f6-g8+ d8-g8` and `e8-d7 f6-g8+ d8-g8` open the rank for the Chariot. Tempting `d8-d0 f6-g8#` wins an Advisor and loses the game. `e9-f9` (tagged `i06.m2`) loses two points. |
 | i06-c04 | combination · G0 | Red | `17171:rr:back=d5-d8` | 11p 0; d5-d8 (quiet) i4-h4 c9-d9#, the same mate after all 37 replies; Rd9 checks, needs Rd8 [chariots]; tempting c9-d9+ e9-e8 | – | Quiet: `d5-d8 i4-h4 c9-d9#`. A combination and not a choice, because the tempting check `c9-d9+ e9-e8` wins material. |
-| i06-c05 | decision · G0 | Black | `6463:rr:def` | 15p +1; threat h8-h9#, Rh9 checks, needs Rf8 [chariots]; holds f1-f8 (exchange); General mated at once e9-d9; loses material f1-h1 f1-e1 f1-f0; 30 legal; tempting e9-d9 (then h8-h9#) | `i06.m2` | Threat `h8-h9#`. Only the even exchange `f1-f8 h8-f8` holds. `f1-h1`, `f1-e1+` and `f1-f0+` lose the Chariot and run into a mate in three. `e9-d9` is tagged `i06.m2`. |
-| i06-c06 | choice, in check · G0 | Red | `1140:rr:after=a4-a8:black` | 11p +1; in check from Ra1; holds d0-e1 (line); wrong f1-f0 (then c0-d0#), b6-b1 (loses material); 3 legal | `i06.m2`, `b08.m1` | `d0-e1 a1-e1+ f1-e1`: the Advisor steps in between and is protected. `f1-f0 c0-d0#` (`i06.m2`); `b6-b1 a1-b1+` loses the Chariot (`b08.m1`). Only three legal moves, so three options. |
+| i06-c05 | decision · G0 critical | Black | `6463:rr:def` | 15p +1; threat h8-h9#, Rh9 checks, needs Rf8 [chariots]; holds f1-f8 (exchange); General mated at once e9-d9; loses material f1-h1 f1-e1 f1-f0; 30 legal; tempting e9-d9 (then h8-h9#) | `i06.m2` | Threat `h8-h9#`. Only the even exchange `f1-f8 h8-f8` holds. `f1-h1`, `f1-e1+` and `f1-f0+` lose the Chariot and run into a mate in three. `e9-d9` is tagged `i06.m2`. |
+| i06-c06 | choice, in check · G0 critical | Red | `1140:rr:after=a4-a8:black` | 11p +1; in check from Ra1; holds d0-e1 (line); wrong f1-f0 (then c0-d0#), b6-b1 (loses material); 3 legal | `i06.m2`, `b08.m1` | `d0-e1 a1-e1+ f1-e1`: the Advisor steps in between and is protected. `f1-f0 c0-d0#` (`i06.m2`); `b6-b1 a1-b1+` loses the Chariot (`b08.m1`). Only three legal moves, so three options. |
 | i06-c07 | combination · G0 | Black | `15622:rh:black` | 15p +1.5; f5-g3+ f1-e1 a5-e5#, 2 replies, also f1-f2 a5-f5#; Re5 checks, needs Hg3 [chariot-horse]; tempting f5-e3+ f1-e1 | – | `f5-g3+ f1-e1 a5-e5#`, `f5-g3+ f1-f2 a5-f5#`: write "after …". Tempting `f5-e3+ f1-e1`. |
 | i06-c08 | move, checkmate · G0 | Red | `11024:rh` | 14p 0; h8-f7#; Ri8 checks, needs Hf7 [chariot-horse]; tempting h8-g6+ e8-e9 | – | Discovered check: `h8-f7#`. The Horse opens the rank for the Chariot and covers e9. Tempting `h8-g6+ e8-e9`: the same check, but the Horse goes to the wrong point. |
-| i06-c09 | decision · G0 | Black | `4404:rh:def` | 13p 0; threat d8-f7#, Hf7 checks, needs Ra8 [chariot-horse]; holds f7-d8 (exchange), f9-e8 (leg); loses material f7-g9 f7-e5 f7-h8 f7-d6 d9-e8 e9-e8 i9-i8 i9-i7; 24 legal; tempting i9-i8 (loses material) | `i06.m2` | Threat `d8-f7#`. `f7-d8 a8-d8` is an even exchange of Horses; `f9-e8` stands on the Horse's leg. Tempting `i9-i8 d8-f7+ i8-f8 a8-f8` loses a Horse and a Chariot. `e9-e8 d8-e6+ e8-e9 a8-a4` (tagged `i06.m2`) loses a Soldier. |
+| i06-c09 | decision · G0 critical | Black | `4404:rh:def` | 13p 0; threat d8-f7#, Hf7 checks, needs Ra8 [chariot-horse]; holds f7-d8 (exchange), f9-e8 (leg); loses material f7-g9 f7-e5 f7-h8 f7-d6 d9-e8 e9-e8 i9-i8 i9-i7; 24 legal; tempting i9-i8 (loses material) | `i06.m2` | Threat `d8-f7#`. `f7-d8 a8-d8` is an even exchange of Horses; `f9-e8` stands on the Horse's leg. Tempting `i9-i8 d8-f7+ i8-f8 a8-f8` loses a Horse and a Chariot. `e9-e8 d8-e6+ e8-e9 a8-a4` (tagged `i06.m2`) loses a Soldier. |
 | i06-c10 | combination · G0 | Black | `11373:kg:black` | 10p −2; e4-f4+ i2-f2 f4-f2#, the only reply; Rf2 checks, needs Ke7 [general]; tempting e4-e0+ f0-f1 | – | `e4-f4+ i2-f2 f4-f2#`: the black General covers the e-file. Tempting `e4-e0+ f0-f1`. |
-| i06-c11 | decision · G0 | Red | `24238:kg:def:black` | 11p +2; threat e3-f3#, Rf3 checks, needs Ke7 [general]; holds c0-e2 (file), g0-e2 (file), d2-e1 (file); General mated at once f0-f1; loses material d5-e5 d5-f5 d5-d7 d5-d3; 21 legal; tempting d5-b5 (then e3-f3#) | `i06.m2` | Threat `e3-f3#`. An Elephant or the Advisor closes the e-file: `c0-e2 e3-f3+ f0-e0`, `g0-e2 e3-f3+ f0-e0`, `d2-e1 e3-f3+ f0-e0`. Tempting `d5-b5 e3-f3#` wins a Horse and loses the game. `f0-f1` is tagged `i06.m2`. |
-| i06-c12 | choice, in check · G0 | Black | `105:kg:after=i6-g7` | 11p +1; in check from Hg7; holds f6-f7 (leg); wrong e8-f8 (then d6-f6#), e8-d8 (then d6-d7#), e8-e9 (loses material); 4 legal | `i06.m2` | All three wrong options `i06.m2`. `f6-f7` blocks the Horse's leg. `e8-f8 d6-f6#`, `e8-d8 d6-d7#`; `e8-e9 d6-f6` loses the Chariot. |
+| i06-c11 | decision · G0 critical | Red | `24238:kg:def:black` | 11p +2; threat e3-f3#, Rf3 checks, needs Ke7 [general]; holds c0-e2 (file), g0-e2 (file), d2-e1 (file); General mated at once f0-f1; loses material d5-e5 d5-f5 d5-d7 d5-d3; 21 legal; tempting d5-b5 (then e3-f3#) | `i06.m2` | Threat `e3-f3#`. An Elephant or the Advisor closes the e-file: `c0-e2 e3-f3+ f0-e0`, `g0-e2 e3-f3+ f0-e0`, `d2-e1 e3-f3+ f0-e0`. Tempting `d5-b5 e3-f3#` wins a Horse and loses the game. `f0-f1` is tagged `i06.m2`. |
+| i06-c12 | choice, in check · G0 critical | Black | `105:kg:after=i6-g7` | 11p +1; in check from Hg7; holds f6-f7 (leg); wrong e8-f8 (then d6-f6#), e8-d8 (then d6-d7#), e8-e9 (loses material); 4 legal | `i06.m2` | All three wrong options `i06.m2`. `f6-f7` blocks the Horse's leg. `e8-f8 d6-f6#`, `e8-d8 d6-d7#`; `e8-e9 d6-f6` loses the Chariot. |
 | i06-c13 | decision · G0 critical | Black | `5756:tr:def` | 11p −1; threat b6-c8+ and mate in two [trough]; holds a7-b7 (leg), a7-c7 (guard); General mated in two e9-e8; loses material a7-d7 a7-a8 f9-e8; 19 legal; tempting e9-e8 (mate in two) | `i06.m2` | Threat `b6-c8+ e9-e8 h1-h8#`. `a7-b7` stands on the Horse's leg, `a7-c7` guards c8. `e9-e8 h1-h8+ e8-e9 b6-c8#` is tagged `i06.m2`. `f9-e8` loses the Chariot and runs into a mate in three. |
 | i06-c14 | decision · G0 critical | Red | `104574:rr:def:black` | 14p −0.5; threat c4-f4+ and mate in two [chariots]; holds e2-c4 (capture), c3-c4 (capture); General mated in two f1-f2; loses material a0-e0 a0-a3 a0-a4 f0-e1 c3-f3; 26 legal; tempting f1-f2 (mate in two) | `i06.m2` | Threat `c4-f4+ c3-f3 f4-f3#`. `e2-c4 e0-a0` and `c3-c4 e0-a0` are even trades of Chariots: these rows need their own reasons (§10). `f1-f2 c4-f4+ c3-f3 f4-f3#` is tagged `i06.m2`. |
 | i06-c15 | decision · G0 critical | Black | `56089:kg:def` | 11p +1; threat f0-d0#, Rd0 checks, needs Ke2 Hf5 [chariot-horse + general]; holds f4-e4 (file), i5-i8 (answer), f9-e8 (file); General mated at once d9-d8; loses material i5-i0 c9-e7; 22 legal; tempting i5-f5 (mate in two) | `i06.m2` | Threat `f0-d0#`. `f4-e4 f0-d0+ d9-e9` and `f9-e8 f0-d0+ d9-e9` close the e-file; `i5-i8 f0-d0+ i8-d8` steps in between. Tempting `i5-f5 f0-d0+ f5-d5 d0-d5#` wins a Horse and loses the game. `d9-d8` is tagged `i06.m2`. |
@@ -276,7 +275,7 @@ All are G0, without hints or highlights. No position comes from `u8`.
 
 ## 6. Decision rule
 
-Gains are counted from the position **before** the learner's move, with the best play for both sides (`src/analysis/search.ts`). The first rule that fits decides:
+Gains are counted from the position **before** the learner's move, with the best play for both sides (`src/content/proof-search.ts`). The first rule that fits decides:
 
 1. The opponent can force mate within two moves → `error`.
 2. At least 1 point is lost at 6 plies → `error`, "you lose material".
@@ -332,42 +331,30 @@ What the search showed: quiet first moves with near-equal material (within 2 poi
 i06l4-07, i06-c01, i06-c04) and six are spares (`9097`, `1243`, `40437`, `59964`, `542187`, `62997`).
 So the card i06l1-02 uses a position with a clear material lead. Self-play games gave no usable defence, so the transfer items use fuller sampled boards (18 pieces).
 
-## 8. Test plan
+## 8. Proofs
 
-The proofs of the later build should need about 45 seconds of processor time in total. Measured on this computer in one process:
+Measured on one machine, all in one run of 10 seconds:
 
 | Test file | What it proves | Time |
 | --- | --- | ---: |
-| `i06-patterns.test.ts` (in this branch) | the result of §4 for all 22 old rows, the two claims, a few seeds with their exact positions, every defence method, the exchange rule, and a fingerprint of the sampler (15 profiles, 60 seeds each) | 2 s |
-| `pilot-i06.test.ts` (build) | structure, ladder, sources re-created from seeds, T2 positions and lines, tags, neutral prompts, no accepted move named in a wrong answer; every attack item: one first move, every reply mated, the named pattern, tempting moves refuted; notation in the texts; near duplicates; three check forms for 20 seeds | 1 s for the engine facts; about 5 s with the text checks (estimate) |
-| `pilot-i06-defence.test.ts` (build) | one test per item, so `-t "i06l5-08 "` runs one: threat, complete table (class of every legal move), accepted moves with their methods and reasons, the `i06.m2` steps | 13 s |
-| `validate-shard-*.test.ts` (exists) | the content validators for the new unit and pool | 23 s |
+| `i06-patterns.test.ts` | the result of §4 for all 22 old rows, the two claims, a few seeds with their exact positions, every defence method, the exchange rule, and a fingerprint of the sampler (15 profiles, 60 seeds each) | 2 s |
+| `pilot-i06.test.ts` | structure, ladder, prompts, sources re-created from seeds, T2 positions and lines, near duplicates, two check forms for 10 seeds; cards; every attack item: one first move, every reply mated, the finish shows what its texts talk about, the tempting move spoils the attack | 2 s |
+| `pilot-i06-defence.test.ts` | one test per item, so `-t "i06l5-08:"` runs one: the threat, the class of every legal move from the rule of §6, every reason shown for an accepted move as a fact of the board, the `i06.m2` steps | 8 s |
+| `pilot-i06-texts.test.ts` | every text exists in both languages and is used; each names the moves it relies on in the learner's notation; no text before a retry names a right move; neutral prompts and shared texts stay neutral | 1 s |
 
 What keeps it cheap:
 
 - **Null windows.** A table row needs only answers such as "is at least 1 point lost at 6 plies?". `searchAtLeast` answers that without the exact score. On all 58
-  vetted defence and in-check positions and on the 9 decision tables of i05 it gave the same classes as exact search. On the i06 boards with 17 or more pieces it was 3.6 to 7.6 times faster.
-- **Limits.** `ROW_NODES` and `TABLE_NODES` throw out positions that are expensive to prove. The most expensive used item (i06l5-10) takes 3.4 s.
-- **One proof per fact.** The tests compare the stored tables with `rowsOf`. Exact search as a second opinion stays in the search phase and is not repeated in the tests.
+  vetted defence and in-check positions and on the 9 decision tables of i05 it gave the same classes as exact search.
+- **`proof-search.ts`** (PR #24): the same answers as the engine and the analysis layer, remembered per position.
+- **Limits.** `ROW_NODES` and `TABLE_NODES` throw out positions that are expensive to prove. The most expensive used item (i06l5-10) takes 2.4 s.
 - **No depth 3 and no 8-ply searches.** Every mate here has one or two moves.
-- Slow tests carry the usual 120 s limit, although none should need more than 5 s.
 
-**Remark on the 45-minute limit of the deploy job, not part of this task.** A full local run of the suite with five workers took 36 minutes. The slowest files:
-
-| Test file | Time in that run |
-| --- | ---: |
-| `pilot-b10.test.ts` | 29 min |
-| `pilot-i03-defence.test.ts` | 28 min |
-| `pilot-i01.test.ts` | 15 min |
-| `pilot-pb.test.ts` | 11 min |
-| `pilot-i02.test.ts` | 10 min |
-
-One file runs in one process, so the first two set the length of the whole run. Splitting them into several files would shorten it without weakening a check.
-Null windows may help as well. I measured that only for `pilot-i05-defence.test.ts`: alone it takes 122 s, with null windows about 40 s.
+The rule of the tables is written twice, in `rowOf` (search for candidates) and in `pilot-i06-defence.test.ts` (proof), so the proof does not repeat the code that made the tables.
 
 ## 9. Deviations from the design
 
-1. **Old rows** (05 §4): `u8l1#3` in i06l3; `u8l3#3` and `#4` in the unit pool (§4).
+1. **Old rows** (05 §4): `u8l1#3` in i06l3; `u8l3#3` and `#4` in the unit pool (§4, D19).
 2. **Highlights** (02 "Guided: … with highlights"): `move` and `combination` items have no highlight field. The cards show the pattern, G2 prompts name it, G1
    combinations have a text hint. Same as i05.
 3. **Independent items** (02 "reused items without highlights"): the G0 items are new positions, mostly Black. The old rows stay at G2 and G1.
@@ -375,15 +362,15 @@ Null windows may help as well. I measured that only for `pilot-i05-defence.test.
 5. **Contrast items:** i06l1 and i06l2 have a choice. In i06l3 and i06l4 the contrast is a combination whose tempting check is the same idea one move too early (i06l3-06, i06l4-07).
    The positions found for a choice there had wrong checks that win more than 2 points, which makes "which move is best?" unclear.
 6. **Defending items in the pool** carry the objective of the pattern they stop (§5).
-7. **Decision rule:** even exchanges are accepted (§6).
+7. **Decision rule:** even exchanges are accepted (§6, D19).
 8. **Transfer:** i06l4-08 (Red, attack, mixed with the Double Cannon of i05) and i06l5-10 (Black, defence). i06l5-09 is an extra i05 defence at G0. That covers "both colours, mixed with i05".
 
 ## 10. For the text writer
 
 Corrections and gaps in the copy draft, found with the engine:
 
-- **Missing key:** `i06.r.step`, the reason for an accepted General step (i06l5-09: `e8-d8`, `e8-e9`).
-- **Own reasons needed:** i06l5-08 `a9-a5` and i06-c14 `e2-c4`, `c3-c4`. The learner takes a Chariot, but the opponent then takes one elsewhere. `i06.r.capture` tells only half of it.
+- **New reasons:** `i06.r.step` for an accepted General step (i06l5-09: `e8-d8`, `e8-e9`). `i06.r.trade` for i06l5-08 `a9-a5` and i06-c14 `e2-c4`, `c3-c4`: the learner takes a
+  Chariot, but the opponent then takes one elsewhere. `i06.r.loses` for every row that loses material, because `i05.r.loses` ("you stop the immediate mate") does not fit a mate in two.
 - **`i06l2-05`:** after `a8-a7+` the Elephant takes the Chariot (`c9-a7`). The draft says that the General escapes. That is legal too, but not the refutation to show.
 - **`i06.fb.trough.key` speaks of a mating Horse.** In i06l1-08 and i06-c02 the Chariot mates, so they use the family `team`.
 - **Finishes that depend on the reply:** i06l1-08, i06l2-03, i06l2-07, i06l3-05, i06l3-06, i06l3-07, i06-c02, i06-c07. Write "after …". In all other mates in two one move mates after every reply.
@@ -391,27 +378,24 @@ Corrections and gaps in the copy draft, found with the engine:
 - **`i06.r.dubious` is not needed:** no decision table of this plan has a dubious row (only the card i06l5-02 has one, and its text leaves it out).
 - **Loss of a piece and a mate in three:** see the end of §6.
 
-`plan --keys` lists every key the drafts use that `messages.ts` does not have yet (145 keys).
+The unit has 143 text keys of its own. `plan --keys` lists the ones that `messages.ts` does not have.
 
-## 11. Build steps
+## 11. After the build
 
-1. Texts into `src/i18n/messages.ts` (both languages), after the wording review.
-2. `scripts/build-i06.ts`: write `lessons/i06-….json` and `assessment/i06-check.json` from `ITEMS` and `build` with status `verified`, as `build-i05.ts` does.
-3. The two pilot tests of §8.
-4. Shared files that know the list of units: `src/content/normalize.test.ts` (corpus counts, intended pairs), `src/content/release.test.ts`, `src/components/assessmentRuns.test.ts`,
-   `scripts/ui-walkthrough/walkthrough.ts`.
-5. `src/content/reviews/i06.json`, `docs/curriculum-upgrade/coverage.md`, `BACKLOG.md`, `STATUS.md`, `CLAUDE.md` (the unit's paragraph and the new files).
-6. When the old Intermediate lessons retire (REL-2), `scripts/i06-items.ts` and the test must read `u8` from its frozen copy.
+- `npx tsx scripts/build-i06.ts` writes `lessons/i06-horse-and-chariot-mates.json` and `assessment/i06-check.json` from `ITEMS` with status `verified`. Running it after the review
+  resets the approved statuses.
+- When the old Intermediate lessons retire (REL-2), `scripts/i06-items.ts` and the tests must read `u8` from its frozen copy.
 
-## 12. Open questions
+## 12. Decisions
 
-1. **Old rows:** accept the three moves of §4, or keep all rows in the lessons of 05?
-2. **Names:** "Trough Horse" (glossary proposal) or "Ngọa tào Horse" (02) in English? Is a Horse on c7 / g7 to be named at all?
-3. **Critical items:** I propose only the four items of i06l5. In i05 all seven defending items are critical. Here that would be ten, and one wrong defence out of three or more would
-   mean "not mastered".
-4. **Mate prompts in the pool:** "Checkmate in two moves" tells the learner that there is a mate. i05 does the same; 03 §4.2 asks for prompts that do not. Keep it?
-5. **Remediation:** a failed defending item of i06l1–i06l4 sends the learner to the attack lesson, because its objective is that lesson. Acceptable, or should i06l5 be added?
-6. **Exchange rule:** does the content reviewer accept even exchanges as right answers (§6)?
+The owner asked the implementer to decide the six open questions of the preparation. DECISIONS D19 has the reasons.
+
+1. **Old rows:** the three moves of §4 are accepted.
+2. **Names:** "Trough Horse" for a Horse on c8 / g8 (c1 / g1). A Horse on c7 / g7 gets no name.
+3. **Critical items:** all ten defending items of the check pool.
+4. **Prompts:** the pool, the transfer items and all G0 decisions do not say that there is a mate or a threat.
+5. **Remediation:** the default. A failed defending item brings the practice of its objective's lesson and the card of its misconception tag.
+6. **Exchange rule:** even exchanges are right answers.
 
 ## Appendix: spare candidates
 

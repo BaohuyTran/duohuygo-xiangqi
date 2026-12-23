@@ -44,7 +44,7 @@ function finishes(p: Position, k: string): string[] {
 const used = new Set<string>();
 const collect = (x: unknown): void => {
   if (typeof x === 'string') {
-    if (/^i06/.test(x) && x.includes('.') && !/^i06\.m\d$/.test(x)) used.add(x);
+    if (x.startsWith('i06') && x.includes('.') && !/^i06\.m\d$/.test(x)) used.add(x);
   } else if (x && typeof x === 'object') Object.values(x).forEach(collect);
 };
 collect(i06);
@@ -53,7 +53,7 @@ collect(pool);
 describe('the texts of i06', () => {
   it('exist in both languages, and none is left over', () => {
     expect([...used].filter((k) => !texts[k]?.en.trim() || !texts[k]?.vi.trim())).toEqual([]);
-    expect(Object.keys(texts).filter((k) => /^i06/.test(k) && !used.has(k))).toEqual([]);
+    expect(Object.keys(texts).filter((k) => k.startsWith('i06') && !used.has(k))).toEqual([]);
   });
 
   it('use the notation of the learner: no internal square name, no placeholder', () => {

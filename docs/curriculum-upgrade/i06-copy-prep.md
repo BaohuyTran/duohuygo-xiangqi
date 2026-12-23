@@ -1,5 +1,7 @@
 # i06 · Horse and Chariot mates and how to stop them
 
+**Superseded.** This is the first draft and is kept as a record. The texts of i06 are in `src/i18n/messages.ts`; the names are decided in DECISIONS D19 and the glossary.
+
 S3.6.b · English and Vietnamese copy draft for independent review. No wording is approved here. Proposed keys follow the i05 structure in [messages.ts](../../src/i18n/messages.ts) at `fe1cd46`.
 
 ## 1. Names and usage

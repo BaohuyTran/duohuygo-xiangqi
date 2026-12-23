@@ -21,7 +21,7 @@ const items = (unit: string) =>
   [...allUnits.find((u) => u.id === unit)!.lessons.flatMap((l) => l.exercises), ...(poolFiles[`${unit}-check`].items as AssessmentItem[])].filter(
     (e): e is Exercise => e.type === 'decision' || e.type === 'choice' || e.type === 'combination',
   );
-const units = ['b10', 'i01', 'i02', 'i03', 'i04', 'i05'];
+const units = ['b10', 'i01', 'i02', 'i03', 'i04', 'i05', 'i06'];
 
 describe('proof-search answers like the engine', () => {
   it('every move at 2 plies, and the position at 1 and 2 plies (sparse ones also at 3), score as the engine scores them', () => {

@@ -227,3 +227,26 @@ Source: `docs/curriculum-upgrade/measurements.md` §3 (headless Chromium throttl
   (03 §6): the half-exposed rule does not hold for `xb`.
 - Reason: every spare task needs its own §5.7 run (20 seeds) and a content review, and the games are seeded and vary
   anyway (the partner and the learner's own moves change every run). Spare tasks per slot are a follow-up item.
+
+## D19 — 2026-12-23 — Unit i06: old rows, name, critical items, prompts, exchanges (S3.6.b)
+
+The owner asked the implementer to decide the six open questions of `i06-plan.md` §12. The independent content review checks the result.
+
+1. **Old rows (05 §4).** `u8l1#3` moves to `i06l3` (it is a Chariot and Horse mate). `u8l3#3` and `#4` move to the unit pool (`i06-p01`, `i06-p02`), because
+   the Horse plays no part in them. Positions and lines stay (T2). The planned `LEGACY_MAP` targets `u8l1`–`u8l4` → `i06l1`–`i06l4` still hold.
+2. **Name.** "Trough Horse" / "Ngọa tào mã" (glossary proposal of S2.3) replaces the "Ngọa tào Horse" of design 02. It names a needed Horse on the point beside
+   the palace, one rank in front of the back rank (c8 / g8, c1 / g1). A mate by a Horse one rank lower gets no name: its text says what the pieces do.
+3. **Critical items.** All ten defending items of `i06-check` are `critical`, not only the four of `i06l5`. 03 §4.1 counts "escaping mate in one" as safety-critical, and
+   `i02`, `i03` and `i05` do the same. Consequence: one wrong defence means "not mastered yet", also at 80 points or more. Lesson items stay non-critical.
+4. **Prompts.** In the check pool, the transfer items and all G0 decisions the prompt does not say that there is a mate or a threat (03 §4.2): `a03.n.<side>` and
+   `i01.n.c.<side>`. This is stricter than `i05`. A G0 mate inside a lesson states its goal, as in `i03`–`i05`.
+5. **Remediation.** The default of 03 §4.4, no code change. A failed defending item brings the G1 / G0 items of its objective's lesson, and the tag `i06.m2` adds the
+   card `i06l5-02`.
+6. **Even exchanges** are right answers when they stop the mate, because 02 teaches "the interposition or exchange that holds". Gains are counted from the position before the
+   move. `i04` and `i05` counted from the position after it, so there an even exchange is `dubious`. Their approved tables stay as they are.
+
+Two consequences for texts and cards:
+
+- **`combination.wrong.mate`** and its `.neutral` twin told every learner to "look for checks first". That contradicts `i06.m1` and was wrong for 42 stored mates of older units,
+  whose right first move gives no check. The new wording is true for checks, captures and quiet moves.
+- The four pattern cards mark the pieces the finished mate needs (02 i06, "with highlights"). `move` and `combination` items have no highlight field.

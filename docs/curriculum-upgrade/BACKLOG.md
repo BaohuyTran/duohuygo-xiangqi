@@ -142,7 +142,7 @@ flags depth 3 "measured within budget" per task; S2.20 records each R6 task's vo
 | S3.3b | Lazy-load new-course units and pools per level (gate follow-up, STATUS 2026-11-12): the default build's main chunk contains no new-course lesson or pool JSON; preview/served levels load on demand, offline precache kept | S3.3 | done 2026-12-06 |
 | S3.4 | Release REL-1 | S3.3, S3.3a, S3.3b | done (REL-1 live, PR #18) |
 | S3.5 | Units i01–i04 | S3.3 · after S3.4 | done 2026-12-22 (i01 #19, i02 #20, i03 #21, i04 #22) |
-| S3.6 | Units i05–i07 | S3.5 | in-progress (i05 S3.6.a delivered by its own PR; i06, i07 todo) |
+| S3.6 | Units i05–i07 | S3.5 | in-progress (i05 #23; i06 S3.6.b delivered by its own PR; i07 todo) |
 | S3.7 | Units i08, i09–i11 | S3.6 | todo |
 | S3.8 | Release REL-2 | S3.7, S3.4 | todo |
 | S3.9 | Units a01, a02, a03, a04 | S3.7 · after S3.8 | todo |

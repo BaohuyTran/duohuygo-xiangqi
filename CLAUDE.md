@@ -84,6 +84,9 @@ vite-plugin-pwa (manifest + Workbox service worker, `registerType: 'autoUpdate'`
 │   ├── generate-i05.ts     # Dev-time seed search of i05 (S3.6.a): `mate`, `defend`, `incheck`, `selfplay`
 │   ├── i05-table.ts        # Dev-time complete move table of an i05 defence decision
 │   ├── build-i05.ts        # Dev-time writer of the i05 lesson and check-pool JSON (status `verified`; stops on any broken rule)
+│   ├── generate-i06.ts     # Dev-time i06 (S3.6.b): seed search (`attack`, `quiet`, `defend`, `incheck`, `selfplay`), `legacy` audit of u8, `plan` re-proves docs/curriculum-upgrade/i06-plan.md, `show <seed>`
+│   ├── i06-items.ts        # The i06 items as data with their engine facts (used by generate-i06.ts and build-i06.ts)
+│   ├── build-i06.ts        # Dev-time writer of the i06 lesson and check-pool JSON (status `verified`; stops on any broken rule)
 │   ├── review-hash.ts      # Prints id / version / contentHash of a unit's items for review records
 │   ├── ui-check.mjs        # Phone-size Playwright smoke check of the built app (used by the tester)
 │   ├── ui-fixtures/        # Test-only Black-orientation page for ui:check + the S2.19 preview fixture page (own vite configs; never in the app build)
@@ -154,6 +157,12 @@ vite-plugin-pwa (manifest + Workbox service worker, `registerType: 'autoUpdate'`
     │   ├── i05-test-lib.ts # TEST-ONLY helpers shared by the two i05 pilot tests
     │   ├── pilot-i05.test.ts # Proofs for lessons/i05-cannon-mates.json and assessment/i05-check.json (structure, sources, patterns, choices, texts)
     │   ├── pilot-i05-defence.test.ts # The i05 defences (`defend` items, complete decision tables, in-check choices)
+    │   ├── i06-patterns.ts # TEST-ONLY seeded i06 positions (`sample`), patterns named from the pieces a mate needs (`patternsOf`), defence methods and the table rule (`rowOf`)
+    │   ├── i06-test-lib.ts # TEST-ONLY helpers shared by the three i06 pilot tests
+    │   ├── i06-patterns.test.ts # What the old rows u8l1–u8l4 show, defence methods, a fingerprint of the sampler
+    │   ├── pilot-i06.test.ts # Proofs for lessons/i06-horse-and-chariot-mates.json and assessment/i06-check.json (structure, sources, cards, every attack item)
+    │   ├── pilot-i06-defence.test.ts # The i06 defences: the class of every legal move and the reason of every accepted one, one test per item
+    │   ├── pilot-i06-texts.test.ts # The i06 texts: the moves each must name, no leaked answer, neutral prompts, no unused key
     │   ├── retired-legacy/ # TEST-ONLY frozen copies of the retired legacy units u1–u4 (u1.json …); `retired-legacy.ts` loads them (+ `preRel1Units`, the pre-REL-1 course injected by App tests). Never imported by app code
     │   └── index.ts        # EAGER loader (tests/scripts only): `allUnits`, `units` (path Home shows), `COURSE_PREVIEW`, `allLessons`, `findLesson`
     ├── lessons/
@@ -580,6 +589,16 @@ Tests live next to the code as `*.test.ts(x)`. Component tests start with
   `npx tsx scripts/build-i05.ts` with status `verified` (it resets approved statuses: edit JSON through it only before review). Decision rule
   (`pilot-i05-defence.test.ts`): accepted = no opponent mate within 2 + guard `{h: 3}` + ≥ 0 at 4 and 6 plies + no reply ≥ 2 within 4 plies.
   `i05.m3` (a check from the pattern is already mate) is an addition to 02 i05. Counts: `docs/curriculum-upgrade/coverage.md` ("Intermediate").
+- Unit `i06` (S3.6.b; `reviewed`, record `reviews/i06.json`, in the preview until the level release S3.8) is
+  `src/content/lessons/i06-horse-and-chariot-mates.json` + `assessment/i06-check.json` (16 items: 3 · 3 · 3 · 3 · 4, six attack and ten defence, all ten
+  defending items critical; two forms of 6 own + 2 earlier items). Five lessons: Trough Horse (6 practice), Two Chariots (6), Chariot and Horse (6), the General joins
+  the attack (7), stop it one move early (8); all 22 rows of `u8` reused (T2; `u8l3#3` / `#4` are the unit pool `i06-p01` / `-p02`); TR `i06l4-08` (Red, attack) and
+  `i06l5-10` (Black, defend). No practical task. The item tables with their engine facts are in `docs/curriculum-upgrade/i06-plan.md`; `npx tsx scripts/generate-i06.ts plan`
+  proves them again (keep the plan and `scripts/i06-items.ts` in step). `npx tsx scripts/build-i06.ts` writes both JSON files with status `verified` (it resets approved
+  statuses). A pattern is named only from pieces the finished mate needs (`patternsOf`). Decision rule (`pilot-i06-defence.test.ts`): gains count from BEFORE the
+  move, so an even exchange that stops the mate is a target (i04 / i05 count from after it: `dubious`); error = a forced mate within 2 or ≥ 1 lost at 6 plies; a position
+  where the guard `{h: 3}` fails with less than 1 lost is not used. Prompts of the pool, the transfer items and all G0 decisions do not say that there is a mate or a
+  threat. Decisions: DECISIONS D19. Counts: `docs/curriculum-upgrade/coverage.md` ("Intermediate").
 - Pilot `i08` (S2.15: `i08l3` + `i08-g1`, Red) is `src/content/lessons/i08-central-cannon.json` (`verified` until review);
   `src/content/pilot-i08.test.ts` pins its ladder, deviations, contrasts and the material safety of accepted moves / replies.
 - Pilot `a03` (S2.16: `a03l1`–`a03l3` + `a03-g1`, both colours) is `src/content/lessons/a03-improving-pieces.json`, with the

@@ -6,7 +6,8 @@ Procedure: [DRIVER.md](./DRIVER.md) · Work items: [BACKLOG.md](./BACKLOG.md) ·
 
 - **Step:** 3 — Curriculum production (step 2 gate passed 2026-11-12; merged into `main`)
 - **Active items:** S3.6 Intermediate B (i05–i07), one unit per PR. REL-1 is live. S3.5 is complete: `i01` (#19), `i02` (#20), `i03` (#21) and
-  `i04` (#22, `7f3b93c`, deployed 2026-12-22) are merged. S3.6.a `i05` is `reviewed`; the next units are `i06`, then `i07`.
+  `i04` (#22, `7f3b93c`, deployed 2026-12-22) are merged. S3.6.a `i05` (#23, `fe1cd46`) is merged; S3.6.b `i06` is `reviewed` and delivered by its own PR. The next unit is
+  `i07`.
 - **Open follow-ups:** (1) i03, non-blocking (any change alters approved hashes and needs an i03 re-review): the card / hint wording "take the
   front piece, attack the front piece" is repetitive; the accepted moves of `i03-c12` are deep wins from 5 plies; the contrast items `i03l1-09`,
   `i03-c04` and `i03-c05` share one idea. (2) The local UI checks (`ui:check`, the preview walkthrough, `offline:check`) do not run on the owner's
@@ -24,6 +25,12 @@ Procedure: [DRIVER.md](./DRIVER.md) · Work items: [BACKLOG.md](./BACKLOG.md) ·
 | state docs, git | driver | `STATUS.md`, `DECISIONS.md`, `BACKLOG.md`, `DRIVER.md` |
 
 ## Completed work and evidence
+
+- 2026-12-23 — **S3.6.b** `i06` (Horse and Chariot mating patterns and their defence): `reviewed`, records `reviews/i06.json` (58). Five lessons (7 learn
+  cards, 33 practice items: Trough Horse, Two Chariots, Chariot and Horse, the General joins the attack with all 22 rows of `u8l1`–`u8l4`, and stopping the mate
+  one move early), a unit pool of 2 and the check pool `i06-check` (16 items, ten critical defending items). Plan with every item: `i06-plan.md`. Decisions: D19. Positions
+  from seeds of `src/content/i06-patterns.ts`. Proofs: `pilot-i06.test.ts`, `pilot-i06-defence.test.ts`, `pilot-i06-texts.test.ts` and `i06-patterns.test.ts` (about 10 seconds
+  together). Texts by Codex. Reviews: in progress.
 
 - 2026-12-23 — **Test run time** (owner: before `i06`): the first deploy of #23 was cancelled at the 45-minute job limit while the tests ran; the
   retry passed. Causes: the analysis search tested every pseudo-legal move of every node for check (most of its time), and the `i01`–`i05` proofs

@@ -3,7 +3,7 @@ import { expect } from 'vitest';
 import { forcedWinMoves, hasForcedWin, legalMoves, type Position } from '../engine';
 import { poolFiles } from './pools';
 import { allUnits } from './index';
-import { bal, keyOf, mv, after } from './i04-test-lib';
+import { bal, keyOf, after } from './i04-test-lib';
 import { matesIn1, ROW_NODES } from './i06-patterns';
 import { searchAtLeast, searchMove } from './proof-search';
 import type { AssessmentItem, Exercise, Unit } from './types';
@@ -18,7 +18,7 @@ export const pool = poolFiles['i06-check'].items as AssessmentItem[];
 export const own: Exercise[] = [...lessonItems, ...unitPool, ...pool];
 export const byId = (id: string) => own.find((e) => e.id === id) as Exercise;
 /** The lesson an item tests: its own lesson, or a pool item's `objective`. */
-export const lessonOf = (e: Exercise) => (e as AssessmentItem).objective ?? e.id!.slice(0, 5);
+export const lessonOf = (e: Exercise): string => (e as AssessmentItem).objective ?? e.id!.slice(0, 5);
 
 /**
  * Does the mover of `key` end `plies` plies later (the move included, best play) with more than `g`? Gains count from the
@@ -39,6 +39,3 @@ export function punishers(p: Position, key: string): string[] {
     .filter((r) => searchMove(q, r, { depth: 5 }).score >= 1 - bal(p))
     .map(keyOf);
 }
-/** The moves of `keys` as they are written in the texts. */
-export const isLegalKey = (p: Position, key: string) => legalMoves(p).some((m) => keyOf(m) === key);
-export { mv as moveOf };
