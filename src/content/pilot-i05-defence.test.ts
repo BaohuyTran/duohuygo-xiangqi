@@ -1,11 +1,12 @@
 // Unit i05, lesson i05l4 and the critical check items: seeing a Cannon mate one move early and stopping it (02 i05, i05.m2).
 // Every decision table is re-derived from its rule (6-ply searches of every guard-passing move).
 import { describe, expect, it } from 'vitest';
-import { hasForcedWin, isGeneralAttacked, legalMoves, makeMove, materialBalance, moveScore, opposite, type Position } from '../engine';
+import { hasForcedWin, isGeneralAttacked, legalMoves, makeMove, opposite, type Position } from '../engine';
 import { checkMove, positionOf } from '../lessons/answers';
 import { formatMove } from '../notation/format';
 import { blockBecomesScreen, cannonChecks, matesIn1, methodOf } from './i05-patterns';
 import { flip, gives } from './i04-patterns';
+import { someMoveGains } from './proof-search';
 import type { ChoiceExercise, DecisionExercise, LearnExercise, MoveExercise } from './types';
 import { own, byId, lessonOf, texts, languages, keyOf, mv, after, gain4, gainAt, guardOk, bestReplyKeys, notation } from './i05-test-lib';
 
@@ -32,7 +33,7 @@ function classOf(id: string, p: Position, k: string): { cls: 'target' | 'error' 
   const g6 = gainAt(p, k, 6);
   if (!guard) expect(g6, `${id} ${k}: fails the guard but keeps the material`).toBeLessThanOrEqual(-1);
   if (g6 <= -1) return { cls: 'error', mate };
-  const quiet = !legalMoves(q).some((r) => moveScore(q, r, 4) - materialBalance(q.board, q.turn) >= 2);
+  const quiet = !someMoveGains(q, 4, 2);
   return { cls: g4 >= 0 && g6 >= 0 && quiet ? 'target' : 'dubious', mate };
 }
 

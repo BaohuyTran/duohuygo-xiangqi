@@ -15,6 +15,11 @@
 // Determinism: move generation is in square order, ordering uses a stable sort, the table is
 // fresh for every call, and limits are counted in nodes, never in time. The same call gives the
 // same result on every device.
+//
+// Legality is tested lazily: a pseudo-legal move only when it is played, and "has a legal move" stops at
+// the first one. Testing every move first took most of the time and changes nothing: illegal moves are
+// skipped before they count as nodes, and dropping them before or after the stable sort leaves the legal
+// ones in the same order. Node counts decide 'not-checked' verdicts, so search.test.ts pins them.
 import { MATE_SCORE, PIECE_VALUES, isGeneralAttacked, opposite, pseudoLegalTargets } from '../engine';
 import type { Board, Color, Move, Piece, PieceType, Position } from '../engine';
 import { materialEval, type Evaluator } from './eval';
@@ -146,10 +151,23 @@ class Searcher {
     if (this.nodes > this.maxNodes || this.abort?.aborted) throw STOP;
   }
 
-  /** Legal moves of `turn` on the scratch board, in square order. */
-  private legal(turn: Color): Move[] {
+  /** Pseudo-legal moves of `turn` in square order, or only its captures. The caller skips the illegal ones. */
+  private pseudoLegal(turn: Color, capturesOnly = false): Move[] {
     const board = this.board;
     const moves: Move[] = [];
+    for (let from = 0; from < board.length; from++) {
+      const p = board[from];
+      if (!p || p.color !== turn) continue;
+      for (const to of pseudoLegalTargets(board, from)) {
+        if (!capturesOnly || board[to] !== null) moves.push({ from, to });
+      }
+    }
+    return moves;
+  }
+
+  /** Does `turn` have a legal move? Stops at the first one. */
+  private hasLegalMove(turn: Color): boolean {
+    const board = this.board;
     for (let from = 0; from < board.length; from++) {
       const p = board[from];
       if (!p || p.color !== turn) continue;
@@ -157,12 +175,13 @@ class Searcher {
         const captured = board[to];
         board[to] = p;
         board[from] = null;
-        if (!isGeneralAttacked(board, turn)) moves.push({ from, to });
+        const legal = !isGeneralAttacked(board, turn);
         board[from] = p;
         board[to] = captured;
+        if (legal) return true;
       }
     }
-    return moves;
+    return false;
   }
 
   /** MVV/LVA (same key as the engine), with the table move first. Stable sort: deterministic. */
@@ -203,29 +222,30 @@ class Searcher {
   quiesce(turn: Color, alpha: number, beta: number, ply: number, qdepth: number): number {
     this.visit();
     const board = this.board;
-    const all = this.legal(turn);
-    if (all.length === 0) return -MATE_SCORE + ply;
     const inCheck = isGeneralAttacked(board, turn);
     let best = -Infinity;
-    if (!inCheck) {
+    if (!inCheck || qdepth >= QUIESCENCE_LIMIT) {
+      if (!this.hasLegalMove(turn)) return -MATE_SCORE + ply;
       best = this.evaluate(board, turn);
       if (best >= beta || qdepth >= QUIESCENCE_LIMIT) return best;
       if (best > alpha) alpha = best;
-    } else if (qdepth >= QUIESCENCE_LIMIT) {
-      return this.evaluate(board, turn);
     }
-    const moves = this.order(inCheck ? all : all.filter((m) => board[m.to] !== null), -1);
+    // In check every evasion is searched (none: mated); otherwise only captures.
     const enemy = opposite(turn);
-    for (const m of moves) {
+    for (const m of this.order(this.pseudoLegal(turn, !inCheck), -1)) {
       const { hi, lo } = this;
       const captured = this.make(m);
+      if (isGeneralAttacked(board, turn)) {
+        this.unmake(m, captured, hi, lo);
+        continue;
+      }
       const score = -this.quiesce(enemy, -beta, -alpha, ply + 1, qdepth + 1);
       this.unmake(m, captured, hi, lo);
       if (score > best) best = score;
       if (score > alpha) alpha = score;
       if (alpha >= beta) break;
     }
-    return best;
+    return best === -Infinity ? -MATE_SCORE + ply : best;
   }
 
   negamax(turn: Color, depth: number, alpha: number, beta: number, ply: number, pv: Move[]): number {
@@ -244,20 +264,19 @@ class Searcher {
         return s;
       }
     }
-    const moves = this.legal(turn);
-    if (moves.length === 0) {
-      pv.length = 0;
-      return -MATE_SCORE + ply;
-    }
     const alpha0 = alpha;
     const enemy = opposite(turn);
     const child: Move[] = [];
     let best = -Infinity;
     let bestMove = -1;
     pv.length = 0;
-    for (const m of this.order(moves, entry ? entry.move : -1)) {
+    for (const m of this.order(this.pseudoLegal(turn), entry ? entry.move : -1)) {
       const { hi, lo } = this;
       const captured = this.make(m);
+      if (isGeneralAttacked(this.board, turn)) {
+        this.unmake(m, captured, hi, lo);
+        continue;
+      }
       const score = -this.negamax(enemy, depth - 1, -beta, -alpha, ply + 1, child);
       this.unmake(m, captured, hi, lo);
       if (score > best) {
@@ -271,6 +290,7 @@ class Searcher {
       }
       if (alpha >= beta) break;
     }
+    if (bestMove < 0) return -MATE_SCORE + ply; // no legal move
     const flag = best <= alpha0 ? UPPER : best >= beta ? LOWER : EXACT;
     this.table.set(key, { depth, score: toTable(best, ply), flag, move: bestMove, pv: flag === EXACT ? pv.slice() : null });
     return best;

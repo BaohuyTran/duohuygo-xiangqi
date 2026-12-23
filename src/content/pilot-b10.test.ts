@@ -4,18 +4,16 @@
 // tasks are slower (~15 min): `npx tsx scripts/verify-practical.ts b10 --runs 20`.
 import { describe, expect, it } from 'vitest';
 import { hasForcedWin, legalMoves, makeMove, materialBalance, parseFen, squareName, START_FEN, toFen, type Move, type Position } from '../engine';
-import { search } from '../analysis';
-import { searchAtLeast } from '../analysis/search';
 import { evaluatePredicate, type Predicate } from '../analysis/judge';
 import { assembleCheckForm } from '../assessment/checks';
 import { partnerPlan } from '../assessment/practical';
 import { scoringWeights } from '../assessment/rubrics';
 import { positionOf } from '../lessons/answers';
-import { syncSafety } from '../lessons/decision-table';
 import { isAccepted, parseMoveKey } from '../lessons/decision';
 import { nearDuplicate } from './near-duplicate';
 import { normalKey } from './normalize';
 import { poolFiles } from './pools';
+import { search, searchAtLeast, syncSafety } from './proof-search';
 import { allUnits } from './index';
 import type { AssessmentItem, ChoiceExercise, DecisionExercise, Exercise, LineExercise, LineLearnerNode, MoveTableEntry, PlayExercise, ReviewExercise, Unit } from './types';
 

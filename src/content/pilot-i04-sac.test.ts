@@ -1,11 +1,12 @@
 // Unit i04, lesson i04l4 and the critical check items: "when the sacrifice fails" (02 i04, i04.m1). The opponent threatens
 // to win material (or mate); a check that offers a piece looks tempting and loses; the right moves keep the material.
-// Slow (6-ply searches of every guard-passing move): run per item with -t "i04l4-03 ".
+// 6-ply searches of every guard-passing move; one item alone: -t "i04l4-03 ".
 import { describe, expect, it } from 'vitest';
-import { hasForcedWin, isGeneralAttacked, legalMoves, makeMove, materialBalance, moveScore, type Position } from '../engine';
+import { hasForcedWin, isGeneralAttacked, legalMoves, makeMove, type Position } from '../engine';
 import { positionOf } from '../lessons/answers';
 import { formatMove } from '../notation/format';
 import { flip, gives } from './i04-patterns';
+import { someMoveGains } from './proof-search';
 import type { ChoiceExercise, DecisionExercise } from './types';
 import { own, byId, texts, languages, keyOf, mv, gain4, gainAt, guardOk, bestReplyKeys, claimOf, selfPlayState } from './i04-test-lib';
 
@@ -15,10 +16,7 @@ const SAC = ['i04l4-02', 'i04l4-03', 'i04l4-04', 'i04l4-06', 'i04l4-07', 'i04-c1
 const checkOffer = (p: Position, key: string) => gives(p, mv(p, key)) && legalMoves(after(p, key)).some((r) => keyOf(r).endsWith('-' + key.slice(3)));
 const after = (p: Position, key: string) => makeMove(p, mv(p, key));
 /** After the move, the opponent has no reply winning ≥ 2 within 4 plies. */
-const quietAfter = (p: Position, key: string) => {
-  const q = after(p, key);
-  return !legalMoves(q).some((r) => moveScore(q, r, 4) - materialBalance(q.board, q.turn) >= 2);
-};
+const quietAfter = (p: Position, key: string) => !someMoveGains(after(p, key), 4, 2);
 /** The class rule of the i04l4 tables (as the i02 defence decisions, guard {h: 3}). */
 function classOf(id: string, p: Position, key: string): { cls: 'target' | 'error' | 'dubious'; g4: number; g6: number } {
   const g4 = gain4(p, key);

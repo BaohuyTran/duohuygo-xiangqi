@@ -140,19 +140,20 @@ vite-plugin-pwa (manifest + Workbox service worker, `registerType: 'autoUpdate'`
     │   ├── release.ts      # Release states REL-0/REL-P/REL-1–5, unit order (track rank, then file name), course path, T1 checks
     │   ├── reviews/        # <unitId>.json review records + hash.ts (contentHash), gate.ts (release test), index.ts (TEST-ONLY loader; never import from app code)
     │   ├── drafts/         # Unreviewed material; never loaded by any glob
+    │   ├── proof-search.ts # TEST-ONLY searches of the content proofs (see "Content proofs"): the engine's and the analysis layer's answers, remembered per position; `someMoveGains`
     │   ├── i02-patterns.ts # TEST-ONLY seeded samplers of the i02 pattern positions (`samplePosition`, `sampleFork`, `sampleTrap`, `samplePin`); pure functions of a seed, pinned in pilot-i02.test.ts
     │   ├── i03-patterns.ts # TEST-ONLY seeded i03 patterns (`sample`, batteries `battery` / `methodOf`, `discoveries`, `netWinFailure`, self-play `game`)
     │   ├── i03-test-lib.ts # TEST-ONLY helpers shared by the two i03 pilot tests (loaders, gains, guard, tempting-text check)
     │   ├── pilot-i03.test.ts # Proofs for lessons/i03-discovered-attacks.json and assessment/i03-check.json (combinations, mates, contrasts, answer decisions)
-    │   ├── pilot-i03-defence.test.ts # The 13 battery defences of i03 (complete accepted sets, methods, variety targets); slow: run per item
+    │   ├── pilot-i03-defence.test.ts # The 13 battery defences of i03 (complete accepted sets, methods, variety targets)
     │   ├── i04-patterns.ts # TEST-ONLY seeded i04 positions (`sample`, constructed defended targets `sampleCore`) and motif classifiers (`classify`, `unsound`, `defendersOfTarget`, `boardWin`)
     │   ├── i04-test-lib.ts # TEST-ONLY helpers shared by the two i04 pilot tests (loaders, gains, guard, `tacticOf`, self-play replay)
     │   ├── pilot-i04.test.ts # Proofs for lessons/i04-removing-defenders.json and assessment/i04-check.json (structure, sources, combinations, motifs, cards, choices)
-    │   ├── pilot-i04-sac.test.ts # The "sacrifice fails" decisions and choices of i04 (complete tables at guard {h: 3}); slow: run per item
+    │   ├── pilot-i04-sac.test.ts # The "sacrifice fails" decisions and choices of i04 (complete tables at guard {h: 3})
     │   ├── i05-patterns.ts # TEST-ONLY seeded i05 positions (`sample`), mate patterns (`patternOf`) and defence methods (`methodOf`)
     │   ├── i05-test-lib.ts # TEST-ONLY helpers shared by the two i05 pilot tests
     │   ├── pilot-i05.test.ts # Proofs for lessons/i05-cannon-mates.json and assessment/i05-check.json (structure, sources, patterns, choices, texts)
-    │   ├── pilot-i05-defence.test.ts # The i05 defences (`defend` items, complete decision tables, in-check choices); slow: run per item
+    │   ├── pilot-i05-defence.test.ts # The i05 defences (`defend` items, complete decision tables, in-check choices)
     │   ├── retired-legacy/ # TEST-ONLY frozen copies of the retired legacy units u1–u4 (u1.json …); `retired-legacy.ts` loads them (+ `preRel1Units`, the pre-REL-1 course injected by App tests). Never imported by app code
     │   └── index.ts        # EAGER loader (tests/scripts only): `allUnits`, `units` (path Home shows), `COURSE_PREVIEW`, `allLessons`, `findLesson`
     ├── lessons/
@@ -184,7 +185,7 @@ vite-plugin-pwa (manifest + Workbox service worker, `registerType: 'autoUpdate'`
     │   └── play-fixtures.ts# TEST-ONLY play / review fixtures (also `verify-practical.ts --fixtures`)
     ├── play/               # Training partners (policies.ts), game record (record.ts), training-ruleset adjudicator (adjudicate.ts), seeded RNG (rng.ts), index.ts. Pure: NO React/DOM/storage/gamification/clock/Math.random (enforced by purity.test.ts)
     ├── analysis/           # Pure analysis layer (no React/DOM, no gamification; imports only '../engine'; enforced by purity.test.ts)
-    │   ├── search.ts       # Iterative-deepening alpha-beta + Zobrist TT, node limit, abort flag → { score, pv, depth, nodes, complete }
+    │   ├── search.ts       # Iterative-deepening alpha-beta + Zobrist TT, node limit, abort flag → { score, pv, depth, nodes, complete }; legality is tested when a move is played
     │   ├── eval.ts         # materialEval (= engine material) and featureEvaluator (terms reported separately; weights not validated: S2.18 kept `pressing` out of use, D16)
     │   ├── features.ts     # Control maps (cannons by capture squares), hanging/en-prise, mobility, horse legs, cannon screens, pieces ahead, general-file exposure, soldiers, palace, development
     │   ├── judge.ts        # 03 §5.3 safety horizons + signals, a06 threat, forcing-attack winning capture, declarative predicates
@@ -364,6 +365,11 @@ Tests live next to the code as `*.test.ts(x)`. Component tests start with
   `src/content/served.test.ts` proves lazy = eager for every release state and walks the app's static imports;
   `npm run offline:check` fails when the entry chunk contains a new-course item id or a content chunk is not precached.
 - `npx vitest run src/content` validates all content and plays every exercise through the engine.
+- **Content proofs** (`pilot-*.test.ts` and their `*-patterns.ts` / `*-test-lib.ts`): new ones take `moveScore`, `searchScore`, `search`,
+  `searchMove`, `searchAtLeast` and `syncSafety` from `src/content/proof-search.ts`, not from the engine or the analysis layer: the same answers
+  (`proof-search.test.ts`), several times faster than the engine's solver and remembered per position. Ask "has the opponent a reply that gains ≥ g?"
+  with `someMoveGains(after, depth, g)` (one search), never by scoring every reply. The deploy job runs the whole suite within its 45-minute limit on a
+  4-core runner (3 test workers), so measure the proofs of a new unit before its PR; splitting a slow file does not shorten the run, less work does.
 - Units have a `track`, in order: `basics` (the legacy files 01–04 were retired in REL-1; Basic is now the new-course units b01–b10),
   `intermediate` (files 07–10, ids u7–u10: cannon mates, horse/chariot mates, tactics, combinations),
   `advanced` (11–12: discovered check, decoys, stopping mate in 2, mate in 3), `expert` (13–14: only-move
@@ -425,7 +431,8 @@ Tests live next to the code as `*.test.ts(x)`. Component tests start with
 ## Analysis layer (curriculum upgrade, `src/analysis`)
 
 - With `materialEval`, a complete `search`/`searchMove` equals the engine's `searchScore`/`moveScore` exactly (tested).
-  Keep it that way: the transposition table only cuts off at the same remaining depth.
+  Keep it that way: the transposition table only cuts off at the same remaining depth. Node counts are behaviour too
+  (they decide 'not-checked'): `search.test.ts` pins them, so a faster search must visit the same nodes.
 - Verdicts depend on node limits, never on time (default 20,000 nodes per search). A stopped search means
   'not-checked': no penalty and no credit. `hasForcedWin` calls (k ≤ 2) ignore `abort`; only the Worker (S2.5) can stop
   them.
@@ -548,8 +555,8 @@ Tests live next to the code as `*.test.ts(x)`. Component tests start with
   Reuse follows 05 §4 for `u11l1` and `u9l2`. The Advisor block in `i03l2-07` answers both checks because the Chariot is the Cannon’s screen.
   No practical task. The transfer item `i03l3-08` is Black to move at ply 67 (29 pieces) of the seeded self-play game 2600007. The 16 check items split 5 / 5 / 6 by objective,
   the last 6 critical (the battery defences). Two forms each use 6 own and 2 earlier items. Tests: `pilot-i03.test.ts` (combinations, mates, contrasts, answer decisions, texts) and `pilot-i03-defence.test.ts`
-  (the 13 battery defences: one battery, COMPLETE accepted set at guard `{h: 3}`, >= 0 at 4, 6 and 8 plies, no one-point reply within 4 plies; the variety targets; run it per item with `-t "i03l3-04 "`, the
-  depth-8 searches take minutes), sharing `src/content/i03-test-lib.ts`. Rules beyond i02: win-material combinations and contrasts keep the learner >= 2 points up ON THE BOARD after every best reply and the
+  (the 13 battery defences: one battery, COMPLETE accepted set at guard `{h: 3}`, >= 0 at 4, 6 and 8 plies, no one-point reply within 4 plies; the variety targets; one item
+  alone: `-t "i03l3-04 "`), sharing `src/content/i03-test-lib.ts`. Rules beyond i02: win-material combinations and contrasts keep the learner >= 2 points up ON THE BOARD after every best reply and the
   recapture (A7/D, `netWinFailure`); with several accepted moves the accepted ones are at most 1/3 of the LEGAL moves; every battery method on the card and hint is accepted in some lesson item;
   a Chariot battery is tagged `i03.m3`, a Cannon battery `i03.m2` (never crossed). `npx tsx scripts/generate-i03.ts bat:ch --from N --count M` searches batteries (`scripts/i03-defset.ts` computes the complete
   accepted set); `screen:def` and the other profiles search the combinations. See `docs/curriculum-upgrade/coverage.md` (Intermediate) for the tables and counts.
@@ -571,7 +578,7 @@ Tests live next to the code as `*.test.ts(x)`. Component tests start with
   defend), and the fuller G0 attack `i05l4-10` (Red). No unit pool, no practical task. Positions: `src/content/i05-patterns.ts` (seed
   `"<n>:<profile>[:def|:after=<move>][:black]"`); `patternOf` names the pattern of a mate, `methodOf` the way a defence works. Both JSON files are written by
   `npx tsx scripts/build-i05.ts` with status `verified` (it resets approved statuses: edit JSON through it only before review). Decision rule
-  (`pilot-i05-defence.test.ts`, slow): accepted = no opponent mate within 2 + guard `{h: 3}` + ≥ 0 at 4 and 6 plies + no reply ≥ 2 within 4 plies.
+  (`pilot-i05-defence.test.ts`): accepted = no opponent mate within 2 + guard `{h: 3}` + ≥ 0 at 4 and 6 plies + no reply ≥ 2 within 4 plies.
   `i05.m3` (a check from the pattern is already mate) is an addition to 02 i05. Counts: `docs/curriculum-upgrade/coverage.md` ("Intermediate").
 - Pilot `i08` (S2.15: `i08l3` + `i08-g1`, Red) is `src/content/lessons/i08-central-cannon.json` (`verified` until review);
   `src/content/pilot-i08.test.ts` pins its ladder, deviations, contrasts and the material safety of accepted moves / replies.

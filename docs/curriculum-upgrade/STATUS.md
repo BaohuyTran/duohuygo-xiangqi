@@ -25,6 +25,16 @@ Procedure: [DRIVER.md](./DRIVER.md) · Work items: [BACKLOG.md](./BACKLOG.md) ·
 
 ## Completed work and evidence
 
+- 2026-12-23 — **Test run time** (owner: before `i06`): the first deploy of #23 was cancelled at the 45-minute job limit while the tests ran; the
+  retry passed. Causes: the analysis search tested every pseudo-legal move of every node for check (most of its time), and the `i01`–`i05` proofs
+  took their scores from the engine's slower full-window solver, `i03`–`i05` even for every reply to a move. Now `src/analysis/search.ts` tests
+  legality when a move is played (same scores, lines and node counts; the counts are pinned in `search.test.ts`) and these proofs use
+  `src/content/proof-search.ts` (the engine's answers, remembered; `someMoveGains` asks for a winning reply in one search). `src/engine`, the
+  workflows, every assertion and every time limit are unchanged. Full suite on one machine, 6 workers: 9,670 → 1,852 s of test time, 39:48 → 5:37
+  minutes. Both runs were recorded assertion by assertion: every content proof makes the same checks on the same values; of all 2,154 earlier tests
+  only 16 recorded other values (random session seeds, clocks, scans of the source files). 10 tests are new. Splitting `pilot-b10` and
+  `pilot-i03-defence` was evaluated and is not needed: the CI workers share the total work, and the longest file is 15 % of it.
+
 - 2026-12-22 — **S3.6.a** `i05` (Cannon mating patterns and their defence): `reviewed`, records `reviews/i05.json` (51). Four lessons (6 learn
   cards, 29 practice items: Double Cannon, Smothered General, Horse behind Cannon with all 18 rows of `u7l1`–`u7l3`, and defending one move
   early) and the check pool `i05-check` (16 items, seven critical defending items; every form holds at least 3 own `DE` items, `DEFENDER_UNITS`).
