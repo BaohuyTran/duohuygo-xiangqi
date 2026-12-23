@@ -1,8 +1,8 @@
 // Dev-time: the planned items of unit i06 (S3.6.b) as data, their facts from the engine and their drafts in memory (text KEYS only).
 // Writes no file: `npx tsx scripts/generate-i06.ts plan` prints the item rows of docs/curriculum-upgrade/i06-plan.md, checks that the
-// plan contains them, and runs the content validators on the drafts. The later build script can start from ITEMS, POOL and `draft`.
+// plan contains them, and runs the content validators on the drafts; `npx tsx scripts/build-i06.ts` writes the two content files.
 import { readFileSync } from 'node:fs';
-import { legalMoves, makeMove, toFen, type Position } from '../src/engine';
+import { legalMoves, makeMove, squareName, toFen, type Position } from '../src/engine';
 import { positionOf } from '../src/lessons/answers';
 import { bal, flip, gives, key, mv } from '../src/content/i04-patterns';
 import { patternOf as cannonPattern, sample as sampleI05 } from '../src/content/i05-patterns';
@@ -45,7 +45,9 @@ export interface Item {
   depth?: 2;
   solution?: string;
   misconceptions?: string[];
+  /** Marked points of a card; by default the pieces the finished mate needs. */
   highlight?: string[];
+  /** Pool items: the lesson the item tests, and `critical` for every defending item (03 §4.1, DECISIONS D19). */
   objective?: string;
   critical?: boolean;
 }
@@ -121,16 +123,16 @@ const CHECKS: Item[] = [
   { id: 'i06-c10', kind: 'mate', from: '11373:kg:black', objective: 'i06l4', fb: 'general', tempt: 'e4-e0' },
   { id: 'i06-c11', kind: 'decision', from: '24238:kg:def:black', objective: 'i06l4', tempt: 'd5-b5' },
   { id: 'i06-c12', kind: 'answer', from: '105:kg:after=i6-g7', objective: 'i06l4', wrong: { 'e8-f8': M2, 'e8-d8': M2, 'e8-e9': M2 } },
-  { id: 'i06-c13', kind: 'decision', from: '5756:tr:def', objective: 'i06l5', critical: true, tempt: 'e9-e8' },
-  { id: 'i06-c14', kind: 'decision', from: '104574:rr:def:black', objective: 'i06l5', critical: true, tempt: 'f1-f2' },
-  { id: 'i06-c15', kind: 'decision', from: '56089:kg:def', objective: 'i06l5', critical: true, tempt: 'i5-f5' },
-  { id: 'i06-c16', kind: 'decision', from: '28435:rh:def:black', objective: 'i06l5', critical: true, tempt: 'f0-e0' },
-].map((x) => ({ ...x, assist: 'G0' as const }) as Item);
+  { id: 'i06-c13', kind: 'decision', from: '5756:tr:def', objective: 'i06l5', tempt: 'e9-e8' },
+  { id: 'i06-c14', kind: 'decision', from: '104574:rr:def:black', objective: 'i06l5', tempt: 'f1-f2' },
+  { id: 'i06-c15', kind: 'decision', from: '56089:kg:def', objective: 'i06l5', tempt: 'i5-f5' },
+  { id: 'i06-c16', kind: 'decision', from: '28435:rh:def:black', objective: 'i06l5', tempt: 'f0-e0' },
+].map((x) => ({ ...x, assist: 'G0' as const, critical: x.kind === 'decision' || x.kind === 'answer' }) as Item);
 export const ITEMS: readonly Item[] = [...Object.values(LESSONS).flat(), ...EXTRA, ...CHECKS];
 
-/** Reason key of an accepted row, by the way it works. `i06.r.step` is not in the copy draft yet. */
+/** Reason key of an accepted row, by the way it works. Every accepted capture of i06 is an even trade: a piece of the same value is lost elsewhere. */
 const REASON: Record<Method, string> = {
-  check: 'i05.r.check', step: 'i06.r.step', capture: 'i06.r.capture', exchange: 'i06.r.exchange', leg: 'i06.r.leg', line: 'i06.r.interpose',
+  check: 'i05.r.check', step: 'i06.r.step', capture: 'i06.r.trade', exchange: 'i06.r.exchange', leg: 'i06.r.leg', line: 'i06.r.interpose',
   stop: 'i05.r.stop', guard: 'i05.r.guard', file: 'i06.r.file', exit: 'i05.r.exit', answer: 'i05.r.block',
 };
 
@@ -173,6 +175,8 @@ export function draft(it: Item): Draft {
   };
   const o = isLegacy(it.from) ? old(it.from) : null;
   const neutral = it.assist === 'G0' || it.assist === 'TR';
+  /** The pool, the transfer items and all G0 decisions never say whether there is a mate or a threat (03 §4.2, DECISIONS D19); a G0 mate of a lesson states its goal. */
+  const open = !!it.objective || it.assist === 'TR';
   const place = o ? { pieces: o.pieces, ...(o.type === 'learn' && o.turn ? { turn: o.turn } : {}) } : { fen: toFen(p) };
   const meta = (strand: string, nature: string, misconceptions: string[] = []) => ({
     id: it.id, version: 1, status: 'verified', source: sourceOf(it.from), side: p.turn, strand, nature, critical: it.critical ?? false, assist: it.assist, misconceptions,
@@ -192,8 +196,9 @@ export function draft(it: Item): Draft {
     const d = legalMoves(p).length ? defenceOf(p) : null;
     const a = legalMoves(p).length ? PATTERNS.map((x) => attackOf(p, x)).find(Boolean) : null;
     const facts = d ? defenceText(p, d) : a ? attackText(p, lineOf(a), a.loose.map((l) => spoiled(p, l.move))) : finish(p);
+    const highlight = it.highlight ?? anatomy(p)?.needed.map(squareName);
     return {
-      item: { type: 'learn', id: it.id, version: 1, status: 'verified', source: sourceOf(it.from), side: o ? 'red' : p.turn, misconceptions: it.misconceptions ?? [], ...place, ...(it.highlight ? { highlight: it.highlight } : {}), text: `${it.id}.text` },
+      item: { type: 'learn', id: it.id, version: 1, status: 'verified', source: sourceOf(it.from), side: o ? 'red' : p.turn, misconceptions: it.misconceptions ?? [], ...place, ...(highlight ? { highlight } : {}), text: `${it.id}.text` },
       facts: `${size}; ${facts}`, nodes: d?.nodes ?? 0,
     };
   }
@@ -205,10 +210,10 @@ export function draft(it: Item): Draft {
     if (it.kind === 'pick') {
       need(found!.kind === 'quiet', 'the first move is not quiet');
       for (const m of Object.keys(it.wrong!)) need(found!.loose.some((l) => l.move === m), `${m} is no check that spoils the attack`);
-      return { item: pick(line[0], `i06.n.pick.${p.turn}`, 'TC', wrongOptions((m) => m.replace('-', ''))), facts: `${size}; ${attackText(p, line, Object.keys(it.wrong!).map((m) => spoiled(p, m)))}`, nodes: 0 };
+      return { item: pick(line[0], `i01.n.c.${p.turn}`, 'TC', wrongOptions((m) => m.replace('-', ''))), facts: `${size}; ${attackText(p, line, Object.keys(it.wrong!).map((m) => spoiled(p, m)))}`, nodes: 0 };
     }
     const facts = `${size}; ${attackText(p, line, it.tempt ? [spoiled(p, it.tempt)] : [])}`;
-    const prompt = !neutral ? `i06.p.${it.family}.mate${line.length === 1 ? 1 : 2}` : `${line.length === 1 ? 'i05.n.mate1' : 'i03.n.mate'}.${p.turn}`;
+    const prompt = !neutral ? `i06.p.${it.family}.mate${line.length === 1 ? 1 : 2}` : `${open ? 'a03.n' : line.length === 1 ? 'i05.n.mate1' : 'i03.n.mate'}.${p.turn}`;
     const fb = it.assist === 'G2' ? {} : { feedback: feedback(it.fb ?? it.family!) };
     const hint = isQuiet(p, mv(p, line[0])) ? 'quiet' : (it.fb ?? it.family);
     const item =
@@ -224,7 +229,7 @@ export function draft(it: Item): Draft {
     const row = (m: string) => c!.rows.find((r) => r.move === m)!;
     for (const m of Object.keys(it.wrong!)) need(row(m)?.cls === 'error', `${m} is not an error`);
     return {
-      item: pick(c!.hold[0].move, neutral ? `i06.n.pick.${p.turn}` : 'i06.p.answer', 'DE', wrongOptions((m) => m.replace('-', ''))),
+      item: pick(c!.hold[0].move, neutral ? `i01.n.c.${p.turn}` : 'i06.p.answer', 'DE', wrongOptions((m) => m.replace('-', ''))),
       facts: `${size}; in check from ${cast(p, checkersOf(p))}; holds ${c!.hold[0].move} (${c!.hold[0].method}); wrong ${Object.keys(it.wrong!).map((m) => punished(p, row(m))).join(', ')}; ${c!.rows.length} legal`, nodes: c!.nodes,
     };
   }
@@ -247,13 +252,14 @@ export function draft(it: Item): Draft {
   const tag = !d!.rows.some((r) => r.general && r.cls === 'target');
   const reason = (r: Row) => {
     if (r.cls === 'target') return REASON[ok.find((a) => a.move === r.move)!.method ?? 'answer'];
-    return r.cls === 'dubious' ? 'i06.r.dubious' : r.mate === 1 ? 'i05.r.mate' : r.mate === 2 ? 'i05.r.mate2' : 'i05.r.loses';
+    need(r.cls === 'error', `${r.move} is ${r.cls}: it needs its own reason`);
+    return r.mate === 1 ? 'i05.r.mate' : r.mate === 2 ? 'i05.r.mate2' : 'i06.r.loses';
   };
   const table = d!.rows.map((r) => ({ move: r.move, class: r.cls, source: 'authored', reason: reason(r), ...(tag && r.general && r.cls === 'error' ? { misconception: M2 } : {}) }));
   return {
     item: {
-      type: 'decision', ...meta('DE', quiet ? 'quiet' : 'tactic', table.some((r) => 'misconception' in r) ? [M2] : []), prompt: neutral ? `i05.n.def.${p.turn}` : `i06.p.stop.${it.family}`,
-      guard: { h: 3 }, table, ...(ok.length === 1 ? { alternatives: false } : {}), feedback: feedback('stop'), ...(neutral ? {} : { hints: { idea: 'i06.h.stop', move: ok[0].move } }),
+      type: 'decision', ...meta('DE', quiet ? 'quiet' : 'tactic', table.some((r) => 'misconception' in r) ? [M2] : []), prompt: neutral ? `a03.n.${p.turn}` : `i06.p.stop.${it.family}`,
+      guard: { h: 3 }, table, ...(ok.length === 1 ? { alternatives: false } : {}), feedback: feedback('stop'), ...(neutral ? {} : { hints: { idea: 'i05.h.stop', move: ok[0].move } }),
     },
     facts, nodes: d!.nodes,
   };

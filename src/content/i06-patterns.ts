@@ -23,7 +23,7 @@ import {
   type Move,
   type Position,
 } from '../engine';
-import { searchAtLeast } from '../analysis/search';
+import { searchAtLeast } from './proof-search';
 import { bal, flip, gives, key, mv } from './i04-patterns';
 import { between, generalOf, palaceSteps, patternOf as cannonPattern } from './i05-patterns';
 
