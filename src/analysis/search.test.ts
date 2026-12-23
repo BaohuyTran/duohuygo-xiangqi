@@ -2,6 +2,7 @@ import { describe, expect, it } from 'vitest';
 import {
   MATE_SCORE,
   START_FEN,
+  isInCheck,
   isLegalMove,
   legalMoves,
   makeMove,
@@ -114,6 +115,31 @@ describe('search result', () => {
     expect(search(pos, { depth: 3 })).toEqual(search(pos, { depth: 3 }));
     const feat = featureEvaluator();
     expect(search(pos, { depth: 2, evaluate: feat })).toEqual(search(pos, { depth: 2, evaluate: feat }));
+  });
+
+  // Node limits decide 'not-checked' verdicts, so the counts are behaviour, not only cost. These come from the search that
+  // tested every move of every node for legality; testing legality only when a move is played must not change them.
+  it('visits the pinned number of nodes (quiet, tactical, in check, no legal move, features, null window, limits)', () => {
+    const mid = parseFen(MID);
+    const counts = (pos: Position, depths: number[]) => depths.map((depth) => search(pos, { depth }).nodes);
+    expect(counts(parseFen(START_FEN), [0, 1, 2, 3])).toEqual([9, 60, 1063, 4681]);
+    expect(counts(mid, [0, 1, 2, 3, 4])).toEqual([8, 63, 952, 3411, 11967]);
+    expect(TACTICAL.map((fen) => counts(parseFen(fen), [0, 2, 4]))).toEqual([[3, 91, 1551], [3, 110, 2182], [2, 66, 727], [9, 131, 2496], [1, 322, 6849]]);
+    // Black is in check after the first move of the mate in 2 (every evasion is searched), and mated at the end of the line.
+    const mate = parseFen(TACTICAL[0]);
+    const line = search(mate, { depth: 3 }).pv.reduce<Position[]>((ps, m) => [...ps, makeMove(ps[ps.length - 1], m)], [mate]);
+    expect(line.map((p) => [isInCheck(p), legalMoves(p).length === 0])).toEqual([[false, false], [true, false], [false, false], [true, true]]);
+    expect(line.map((p) => counts(p, [0, 1, 3]))).toEqual([[3, 26, 622], [4, 4, 114], [3, 27, 706], [1, 1, 3]]);
+    // Stalemate: Black's General may step to d9, f9 or e8, all covered; not in check. One node per iteration.
+    const stalemate = positionFromPieces({ e9: 'k', d0: 'R', f0: 'R', e7: 'P', e1: 'K' }, 'black');
+    expect([isInCheck(stalemate), legalMoves(stalemate).length]).toEqual([false, 0]);
+    expect([0, 2].map((depth) => search(stalemate, { depth }))).toEqual([0, 2].map((depth) => ({ score: -MATE_SCORE, pv: [], depth, nodes: Math.max(depth, 1), complete: true })));
+    const tactical = parseFen(TACTICAL[4]);
+    expect(legalMoves(tactical).reduce((n, m) => n + searchMove(tactical, m, { depth: 3 }).nodes, 0)).toBe(17080);
+    expect(randomPositions(12, 21, 7).map((p) => search(p, { depth: 2 }).nodes)).toEqual([220, 372, 246, 518, 173, 368, 369, 464, 394, 304, 508, 466]);
+    expect(search(mid, { depth: 2, evaluate: featureEvaluator() }).nodes).toBe(1041);
+    expect([0, 0.5, 2].map((t) => searchAtLeast(mid, t, { depth: 4 }))).toEqual([{ value: true, nodes: 1917, complete: true }, { value: true, nodes: 2144, complete: true }, { value: false, nodes: 7455, complete: true }]);
+    expect([700, 5000].map((maxNodes) => search(mid, { depth: 5, maxNodes })).map((r) => [r.depth, r.nodes, r.complete])).toEqual([[1, 701, false], [3, 5001, false]]);
   });
 
   it('the node limit stops the search and returns the deepest finished iteration', () => {

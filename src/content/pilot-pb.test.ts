@@ -6,16 +6,14 @@
 // The §5.7 checks of the two games are slower: `npx tsx scripts/verify-practical.ts pb-g --runs 20`.
 import { describe, expect, it } from 'vitest';
 import { gameStatus, isInCheck, legalMoves, makeMove, materialBalance, squareName, type Move, type Position } from '../engine';
-import { search } from '../analysis';
-import { searchAtLeast } from '../analysis/search';
 import { evaluatePredicate, type Predicate } from '../analysis/judge';
 import { assembleJ1, assembleJ2, j2Length } from '../assessment/placement';
 import { partnerPlan } from '../assessment/practical';
 import { scoringWeights } from '../assessment/rubrics';
 import { bestCaptureGain, captureGain, checkCapture, checkMove, positionOf } from '../lessons/answers';
-import { syncSafety } from '../lessons/decision-table';
 import { isAccepted } from '../lessons/decision';
 import { poolFiles } from './pools';
+import { search, searchAtLeast, syncSafety } from './proof-search';
 import { allUnits } from './index';
 import type { AssessmentItem, CaptureExercise, DecisionExercise, MoveExercise, PlayExercise } from './types';
 
@@ -148,8 +146,7 @@ describe('placement pool pb (S3.4.a)', () => {
     }
   }, 120_000);
 
-  // One test per decision item (each with its own time limit): together the 6-ply searches take ~10 minutes on CI,
-  // more than one test's limit under the full parallel load.
+  // One test per decision item, each with its own time limit (6-ply searches).
   const decisions = pb.filter((x) => x.type === 'decision') as unknown as DecisionExercise[];
   it('there are decision items to check', () => expect(decisions.length).toBeGreaterThan(0));
   for (const i of decisions) {

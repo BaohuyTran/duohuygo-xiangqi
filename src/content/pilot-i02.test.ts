@@ -16,22 +16,21 @@
 // i02 has no practical task (02 i02: "Practical task —"), so there is no §5.7 check.
 import { describe, expect, it } from 'vitest';
 import {
-  hasForcedWin, isGeneralAttacked, legalMoves, makeMove, materialBalance, moveScore, opposite, parseFen, parseSquare, PIECE_VALUES, pseudoLegalTargets,
-  searchScore, squareName, START_FEN, toFen, type Move, type PieceType, type Position,
+  hasForcedWin, isGeneralAttacked, legalMoves, makeMove, materialBalance, opposite, parseFen, parseSquare, PIECE_VALUES, pseudoLegalTargets,
+  squareName, START_FEN, toFen, type Move, type PieceType, type Position,
 } from '../engine';
-import { searchAtLeast, searchMove } from '../analysis/search';
 import { legalAttackers, legalTargetsOf } from '../analysis/features';
 import { assembleCheckForm } from '../assessment/checks';
 import { positionOf } from '../lessons/answers';
 import { bestCombinationReplies, checkCombinationMove, isWinningMove } from '../lessons/combination';
 import { isAccepted } from '../lessons/decision';
-import { syncSafety } from '../lessons/decision-table';
 import { messages } from '../i18n/messages';
 import { formatMove, sideFileNumber } from '../notation/format';
 import { retiredLegacyUnits } from './retired-legacy';
 import { nearDuplicate } from './near-duplicate';
 import { normalKey, swapColours } from './normalize';
 import { poolFiles } from './pools';
+import { moveScore, searchAtLeast, searchMove, searchScore, syncSafety } from './proof-search';
 import { allUnits } from './index';
 import { samplePin, samplePinThreat, samplePosition, sampleFork, sampleTrap, type ForkPiece, type PinKind } from './i02-patterns';
 import type { AssessmentItem, ChoiceExercise, CombinationExercise, DecisionExercise, Exercise, LearnExercise, SelectSquaresExercise, Unit } from './types';

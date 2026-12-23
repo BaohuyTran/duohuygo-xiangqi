@@ -49,6 +49,9 @@ after most moves.
 
 ## 2. Results (median ms; PROXY — headless Chromium, not a phone; all columns from the run of §1)
 
+> 2026-12-23: the search now tests legality only when a move is played (same results and node counts, about four times
+> less time per node on a desktop in Node.js). The times below are older and were not measured again.
+
 | Workload | Pieces | 1× | 4× | 6× | Nodes / notes |
 | --- | ---: | ---: | ---: | ---: | --- |
 | **A.1 raw** `search(start, 2/3/4)` | 32 | 27 / 91 / 492 | 59 / 122 / 1,619 | 189 / 359 / 2,957 | 1,063 / 4,681 / 42,293 nodes (d = 4 exceeds the 20,000 per-search cap) |
