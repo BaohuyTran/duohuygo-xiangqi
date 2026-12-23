@@ -339,6 +339,7 @@ export const messages = {
   'lesson.retry': { en: 'Try again', vi: 'Thử lại' },
   'lesson.clear': { en: 'Clear', vi: 'Bỏ chọn' },
   'lesson.selected': { en: '{n} selected', vi: 'Đã chọn {n}' },
+  'lesson.threat': { en: 'The arrow shows your opponent’s threat: {move}.', vi: 'Mũi tên chỉ đòn dọa của đối phương: {move}.' },
   'lesson.type.learn': { en: 'New idea', vi: 'Kiến thức mới' },
   'lesson.type.select-squares': { en: 'Tap the points', vi: 'Chạm vào các điểm' },
   'lesson.type.move': { en: 'Make a move', vi: 'Đi một nước' },
@@ -9596,6 +9597,596 @@ export const messages = {
     vi: 'Ngăn chiếu bí trước một nước',
   },
   // ---------- end i06 ----------
+  // ---------- i07 (S3.6.c) ----------
+  'i07-c01.tempt': {
+    en: 'TODO i07',
+    vi: 'TODO i07',
+  },
+  'i07-c02.tempt': {
+    en: 'TODO i07',
+    vi: 'TODO i07',
+  },
+  'i07-c03.tempt': {
+    en: 'TODO i07',
+    vi: 'TODO i07',
+  },
+  'i07-c04.tempt': {
+    en: 'TODO i07',
+    vi: 'TODO i07',
+  },
+  'i07-c05.b3b7': {
+    en: 'TODO i07',
+    vi: 'TODO i07',
+  },
+  'i07-c05.b3c3': {
+    en: 'TODO i07',
+    vi: 'TODO i07',
+  },
+  'i07-c05.c8b8': {
+    en: 'TODO i07',
+    vi: 'TODO i07',
+  },
+  'i07-c05.ok': {
+    en: 'TODO i07',
+    vi: 'TODO i07',
+  },
+  'i07-c06.tempt': {
+    en: 'TODO i07',
+    vi: 'TODO i07',
+  },
+  'i07-c07.tempt': {
+    en: 'TODO i07',
+    vi: 'TODO i07',
+  },
+  'i07-c08.tempt': {
+    en: 'TODO i07',
+    vi: 'TODO i07',
+  },
+  'i07-c09.tempt': {
+    en: 'TODO i07',
+    vi: 'TODO i07',
+  },
+  'i07-c09.x': {
+    en: 'TODO i07',
+    vi: 'TODO i07',
+  },
+  'i07-c10.b9b2': {
+    en: 'TODO i07',
+    vi: 'TODO i07',
+  },
+  'i07-c10.b9f9': {
+    en: 'TODO i07',
+    vi: 'TODO i07',
+  },
+  'i07-c10.h7h6': {
+    en: 'TODO i07',
+    vi: 'TODO i07',
+  },
+  'i07-c10.ok': {
+    en: 'TODO i07',
+    vi: 'TODO i07',
+  },
+  'i07-c11.tempt': {
+    en: 'TODO i07',
+    vi: 'TODO i07',
+  },
+  'i07-c12.tempt': {
+    en: 'TODO i07',
+    vi: 'TODO i07',
+  },
+  'i07-c13.tempt': {
+    en: 'TODO i07',
+    vi: 'TODO i07',
+  },
+  'i07-c14.f0f1': {
+    en: 'TODO i07',
+    vi: 'TODO i07',
+  },
+  'i07-c14.g0e2': {
+    en: 'TODO i07',
+    vi: 'TODO i07',
+  },
+  'i07-c14.i0i1': {
+    en: 'TODO i07',
+    vi: 'TODO i07',
+  },
+  'i07-c14.ok': {
+    en: 'TODO i07',
+    vi: 'TODO i07',
+  },
+  'i07-c15.tempt': {
+    en: 'TODO i07',
+    vi: 'TODO i07',
+  },
+  'i07-c16.tempt': {
+    en: 'TODO i07',
+    vi: 'TODO i07',
+  },
+  'i07-g1.done': {
+    en: 'TODO i07',
+    vi: 'TODO i07',
+  },
+  'i07-g1.n1.f8f7': {
+    en: 'TODO i07',
+    vi: 'TODO i07',
+  },
+  'i07-g1.n1.reply': {
+    en: 'TODO i07',
+    vi: 'TODO i07',
+  },
+  'i07-g1.n2.e5f5': {
+    en: 'TODO i07',
+    vi: 'TODO i07',
+  },
+  'i07-g1.n2.e8d8': {
+    en: 'TODO i07',
+    vi: 'TODO i07',
+  },
+  'i07-g1.n2.reply': {
+    en: 'TODO i07',
+    vi: 'TODO i07',
+  },
+  'i07-g1.n3.d8d7': {
+    en: 'TODO i07',
+    vi: 'TODO i07',
+  },
+  'i07-g1.n3.d9e8': {
+    en: 'TODO i07',
+    vi: 'TODO i07',
+  },
+  'i07-g1.n3.f9e8': {
+    en: 'TODO i07',
+    vi: 'TODO i07',
+  },
+  'i07-g1.n3.reply': {
+    en: 'TODO i07',
+    vi: 'TODO i07',
+  },
+  'i07-g1.n4a.e5h5': {
+    en: 'TODO i07',
+    vi: 'TODO i07',
+  },
+  'i07-g1.n4a.e7g6': {
+    en: 'TODO i07',
+    vi: 'TODO i07',
+  },
+  'i07-g1.n4b.e5h5': {
+    en: 'TODO i07',
+    vi: 'TODO i07',
+  },
+  'i07-g1.n4b.e7g6': {
+    en: 'TODO i07',
+    vi: 'TODO i07',
+  },
+  'i07-g1.p': {
+    en: 'TODO i07',
+    vi: 'TODO i07',
+  },
+  'i07-g1.x': {
+    en: 'TODO i07',
+    vi: 'TODO i07',
+  },
+  'i07-p01.tempt': {
+    en: 'TODO i07',
+    vi: 'TODO i07',
+  },
+  'i07-p01.x': {
+    en: 'TODO i07',
+    vi: 'TODO i07',
+  },
+  'i07-p02.tempt': {
+    en: 'TODO i07',
+    vi: 'TODO i07',
+  },
+  'i07-p02.x': {
+    en: 'TODO i07',
+    vi: 'TODO i07',
+  },
+  'i07-p03.tempt': {
+    en: 'TODO i07',
+    vi: 'TODO i07',
+  },
+  'i07-p03.x': {
+    en: 'TODO i07',
+    vi: 'TODO i07',
+  },
+  'i07.desc': {
+    en: 'TODO i07',
+    vi: 'TODO i07',
+  },
+  'i07.fb.counter.error': {
+    en: 'TODO i07',
+    vi: 'TODO i07',
+  },
+  'i07.fb.counter.key': {
+    en: 'TODO i07',
+    vi: 'TODO i07',
+  },
+  'i07.fb.counter.purpose': {
+    en: 'TODO i07',
+    vi: 'TODO i07',
+  },
+  'i07.fb.later.error': {
+    en: 'TODO i07',
+    vi: 'TODO i07',
+  },
+  'i07.fb.later.key': {
+    en: 'TODO i07',
+    vi: 'TODO i07',
+  },
+  'i07.fb.later.purpose': {
+    en: 'TODO i07',
+    vi: 'TODO i07',
+  },
+  'i07.fb.race.error': {
+    en: 'TODO i07',
+    vi: 'TODO i07',
+  },
+  'i07.fb.race.key': {
+    en: 'TODO i07',
+    vi: 'TODO i07',
+  },
+  'i07.fb.race.purpose': {
+    en: 'TODO i07',
+    vi: 'TODO i07',
+  },
+  'i07.fb.trade.error': {
+    en: 'TODO i07',
+    vi: 'TODO i07',
+  },
+  'i07.fb.trade.key': {
+    en: 'TODO i07',
+    vi: 'TODO i07',
+  },
+  'i07.fb.trade.purpose': {
+    en: 'TODO i07',
+    vi: 'TODO i07',
+  },
+  'i07.h.counter': {
+    en: 'TODO i07',
+    vi: 'TODO i07',
+  },
+  'i07.h.later': {
+    en: 'TODO i07',
+    vi: 'TODO i07',
+  },
+  'i07.h.race': {
+    en: 'TODO i07',
+    vi: 'TODO i07',
+  },
+  'i07.h.time': {
+    en: 'TODO i07',
+    vi: 'TODO i07',
+  },
+  'i07.h.trade': {
+    en: 'TODO i07',
+    vi: 'TODO i07',
+  },
+  'i07.h.two': {
+    en: 'TODO i07',
+    vi: 'TODO i07',
+  },
+  'i07.p.counter': {
+    en: 'TODO i07',
+    vi: 'TODO i07',
+  },
+  'i07.p.fork': {
+    en: 'TODO i07',
+    vi: 'TODO i07',
+  },
+  'i07.p.later': {
+    en: 'TODO i07',
+    vi: 'TODO i07',
+  },
+  'i07.p.line': {
+    en: 'TODO i07',
+    vi: 'TODO i07',
+  },
+  'i07.p.one': {
+    en: 'TODO i07',
+    vi: 'TODO i07',
+  },
+  'i07.p.race': {
+    en: 'TODO i07',
+    vi: 'TODO i07',
+  },
+  'i07.p.time': {
+    en: 'TODO i07',
+    vi: 'TODO i07',
+  },
+  'i07.p.trade': {
+    en: 'TODO i07',
+    vi: 'TODO i07',
+  },
+  'i07.p.two': {
+    en: 'TODO i07',
+    vi: 'TODO i07',
+  },
+  'i07.r.check': {
+    en: 'TODO i07',
+    vi: 'TODO i07',
+  },
+  'i07.r.counter': {
+    en: 'TODO i07',
+    vi: 'TODO i07',
+  },
+  'i07.r.holds': {
+    en: 'TODO i07',
+    vi: 'TODO i07',
+  },
+  'i07.r.later.loses': {
+    en: 'TODO i07',
+    vi: 'TODO i07',
+  },
+  'i07.r.later.mate': {
+    en: 'TODO i07',
+    vi: 'TODO i07',
+  },
+  'i07.r.slow.loses': {
+    en: 'TODO i07',
+    vi: 'TODO i07',
+  },
+  'i07.r.slow.mate': {
+    en: 'TODO i07',
+    vi: 'TODO i07',
+  },
+  'i07.r.trade.loses': {
+    en: 'TODO i07',
+    vi: 'TODO i07',
+  },
+  'i07.r.trade.mate': {
+    en: 'TODO i07',
+    vi: 'TODO i07',
+  },
+  'i07.title': {
+    en: 'TODO i07',
+    vi: 'TODO i07',
+  },
+  'i07l1-01.text': {
+    en: 'TODO i07',
+    vi: 'TODO i07',
+  },
+  'i07l1-02.x': {
+    en: 'TODO i07',
+    vi: 'TODO i07',
+  },
+  'i07l1-03.x': {
+    en: 'TODO i07',
+    vi: 'TODO i07',
+  },
+  'i07l1-04.tempt': {
+    en: 'TODO i07',
+    vi: 'TODO i07',
+  },
+  'i07l1-04.x': {
+    en: 'TODO i07',
+    vi: 'TODO i07',
+  },
+  'i07l1-05.text': {
+    en: 'TODO i07',
+    vi: 'TODO i07',
+  },
+  'i07l1-06.tempt': {
+    en: 'TODO i07',
+    vi: 'TODO i07',
+  },
+  'i07l1-06.x': {
+    en: 'TODO i07',
+    vi: 'TODO i07',
+  },
+  'i07l1-07.tempt': {
+    en: 'TODO i07',
+    vi: 'TODO i07',
+  },
+  'i07l1-07.x': {
+    en: 'TODO i07',
+    vi: 'TODO i07',
+  },
+  'i07l1-08.tempt': {
+    en: 'TODO i07',
+    vi: 'TODO i07',
+  },
+  'i07l1-08.x': {
+    en: 'TODO i07',
+    vi: 'TODO i07',
+  },
+  'i07l1-09.tempt': {
+    en: 'TODO i07',
+    vi: 'TODO i07',
+  },
+  'i07l1-09.x': {
+    en: 'TODO i07',
+    vi: 'TODO i07',
+  },
+  'i07l1.title': {
+    en: 'TODO i07',
+    vi: 'TODO i07',
+  },
+  'i07l2-01.text': {
+    en: 'TODO i07',
+    vi: 'TODO i07',
+  },
+  'i07l2-02.x': {
+    en: 'TODO i07',
+    vi: 'TODO i07',
+  },
+  'i07l2-03.x': {
+    en: 'TODO i07',
+    vi: 'TODO i07',
+  },
+  'i07l2-04.text': {
+    en: 'TODO i07',
+    vi: 'TODO i07',
+  },
+  'i07l2-05.tempt': {
+    en: 'TODO i07',
+    vi: 'TODO i07',
+  },
+  'i07l2-05.x': {
+    en: 'TODO i07',
+    vi: 'TODO i07',
+  },
+  'i07l2-06.tempt': {
+    en: 'TODO i07',
+    vi: 'TODO i07',
+  },
+  'i07l2-06.x': {
+    en: 'TODO i07',
+    vi: 'TODO i07',
+  },
+  'i07l2-07.c7h7': {
+    en: 'TODO i07',
+    vi: 'TODO i07',
+  },
+  'i07l2-07.e9f9': {
+    en: 'TODO i07',
+    vi: 'TODO i07',
+  },
+  'i07l2-07.h9h7': {
+    en: 'TODO i07',
+    vi: 'TODO i07',
+  },
+  'i07l2-07.ok': {
+    en: 'TODO i07',
+    vi: 'TODO i07',
+  },
+  'i07l2-08.tempt': {
+    en: 'TODO i07',
+    vi: 'TODO i07',
+  },
+  'i07l2-08.x': {
+    en: 'TODO i07',
+    vi: 'TODO i07',
+  },
+  'i07l2.title': {
+    en: 'TODO i07',
+    vi: 'TODO i07',
+  },
+  'i07l3-01.text': {
+    en: 'TODO i07',
+    vi: 'TODO i07',
+  },
+  'i07l3-02.x': {
+    en: 'TODO i07',
+    vi: 'TODO i07',
+  },
+  'i07l3-03.x': {
+    en: 'TODO i07',
+    vi: 'TODO i07',
+  },
+  'i07l3-04.text': {
+    en: 'TODO i07',
+    vi: 'TODO i07',
+  },
+  'i07l3-05.tempt': {
+    en: 'TODO i07',
+    vi: 'TODO i07',
+  },
+  'i07l3-05.x': {
+    en: 'TODO i07',
+    vi: 'TODO i07',
+  },
+  'i07l3-06.tempt': {
+    en: 'TODO i07',
+    vi: 'TODO i07',
+  },
+  'i07l3-06.x': {
+    en: 'TODO i07',
+    vi: 'TODO i07',
+  },
+  'i07l3-07.d5d0': {
+    en: 'TODO i07',
+    vi: 'TODO i07',
+  },
+  'i07l3-07.e8f9': {
+    en: 'TODO i07',
+    vi: 'TODO i07',
+  },
+  'i07l3-07.i8f8': {
+    en: 'TODO i07',
+    vi: 'TODO i07',
+  },
+  'i07l3-07.ok': {
+    en: 'TODO i07',
+    vi: 'TODO i07',
+  },
+  'i07l3-08.tempt': {
+    en: 'TODO i07',
+    vi: 'TODO i07',
+  },
+  'i07l3-08.x': {
+    en: 'TODO i07',
+    vi: 'TODO i07',
+  },
+  'i07l3.title': {
+    en: 'TODO i07',
+    vi: 'TODO i07',
+  },
+  'i07l4-01.text': {
+    en: 'TODO i07',
+    vi: 'TODO i07',
+  },
+  'i07l4-02.x': {
+    en: 'TODO i07',
+    vi: 'TODO i07',
+  },
+  'i07l4-03.x': {
+    en: 'TODO i07',
+    vi: 'TODO i07',
+  },
+  'i07l4-04.done': {
+    en: 'TODO i07',
+    vi: 'TODO i07',
+  },
+  'i07l4-04.n1.reply': {
+    en: 'TODO i07',
+    vi: 'TODO i07',
+  },
+  'i07l4-04.tempt': {
+    en: 'TODO i07',
+    vi: 'TODO i07',
+  },
+  'i07l4-04.x': {
+    en: 'TODO i07',
+    vi: 'TODO i07',
+  },
+  'i07l4-05.tempt': {
+    en: 'TODO i07',
+    vi: 'TODO i07',
+  },
+  'i07l4-05.x': {
+    en: 'TODO i07',
+    vi: 'TODO i07',
+  },
+  'i07l4-06.b3b7': {
+    en: 'TODO i07',
+    vi: 'TODO i07',
+  },
+  'i07l4-06.b3g3': {
+    en: 'TODO i07',
+    vi: 'TODO i07',
+  },
+  'i07l4-06.f9g9': {
+    en: 'TODO i07',
+    vi: 'TODO i07',
+  },
+  'i07l4-06.ok': {
+    en: 'TODO i07',
+    vi: 'TODO i07',
+  },
+  'i07l4-07.tempt': {
+    en: 'TODO i07',
+    vi: 'TODO i07',
+  },
+  'i07l4-07.x': {
+    en: 'TODO i07',
+    vi: 'TODO i07',
+  },
+  'i07l4.title': {
+    en: 'TODO i07',
+    vi: 'TODO i07',
+  },
+  // ---------- end i07 ----------
 } satisfies Record<string, Entry>;
 
 export type MessageKey = keyof typeof messages;

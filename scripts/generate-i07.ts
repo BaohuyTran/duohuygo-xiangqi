@@ -1,4 +1,6 @@
-// Dev-time seed search of unit i07 (S3.6.c). One JSON line per match; run at most 6 processes at once on the shared computer.
+// Dev-time (S3.6.c): seed search of unit i07, one JSON line per match, and the re-proof of its plan. Run at most 6 processes at once on a shared computer.
+//   npx tsx scripts/generate-i07.ts plan [--print] [--keys] [--part K/N]                   re-proves the planned items (i07-items.ts): their rows must stand in
+//        docs/curriculum-upgrade/i07-plan.md and the drafts must pass the validators; keys = the text keys still to write; part = every Nth item, from K (0…N−1)
 //   npx tsx scripts/generate-i07.ts defend <family> <profile> [--from N] [--seconds S] [--kind mate1|mate2|capture|fork] [--ways a,b] [--late N] [--slow N] [--clean] [--trade] [--black]
 //        the learner stops a threat; ways = every accepted move works in one of these ways; late / slow = at least N wrong moves of i07.m1 / i07.m2;
 //        clean = every move that is not mated within two is accepted (a `move` item with goal `defend`, depth 2);
@@ -6,10 +8,15 @@
 //   npx tsx scripts/generate-i07.ts faster <family> <profile> [--from N] [--seconds S]     threatened with mate, the learner mates first by checks
 //   npx tsx scripts/generate-i07.ts show <seed> ...                                        board and facts of single positions
 // <family>: arena | fork | i06. Seeds are described in src/content/i07-patterns.ts.
+import { readdirSync, readFileSync } from 'node:fs';
+import type { Unit } from '../src/content/types';
+import { validateItem, validateUnits } from '../src/content/validate';
+import { validatePools } from '../src/content/validate-pools';
 import { hasForcedWin, isGeneralAttacked, legalMoves, makeMove, toFen, type Position } from '../src/engine';
 import { bal, flip, gives, mv } from '../src/content/i04-patterns';
 import { matesIn1, type Row } from '../src/content/i06-patterns';
 import { factsOf, fasterOf, isLate, isSlow, isWrongTrade, sample, wayOf, type Defence } from '../src/content/i07-patterns';
+import { build, draft, ITEMS, rowText, type Draft } from './i07-items';
 
 const args = process.argv.slice(2);
 const opt = (name: string, d: number) => (args.includes(`--${name}`) ? Number(args[args.indexOf(`--${name}`) + 1]) : d);
@@ -83,5 +90,45 @@ function show() {
   }
 }
 
+/** Re-proves the planned items: facts, plan rows, and the content validators on the drafts (only the texts may be missing). */
+function plan() {
+  const t0 = Date.now();
+  const doc = readFileSync('docs/curriculum-upgrade/i07-plan.md', 'utf8');
+  const [k, n] = (text('part') ?? '0/1').split('/').map(Number);
+  const drafts = new Map<string, Draft>(),
+    keys = new Set<string>();
+  let bad = 0;
+  const problem = (what: string) => {
+    const key = /key "([^"]+)" is missing from/.exec(what)?.[1];
+    if (key) return void keys.add(key);
+    bad++;
+    console.log(`!! ${what}`);
+  };
+  ITEMS.forEach((it, i) => {
+    if (i % n !== k) return;
+    try {
+      const d = draft(it),
+        row = rowText(it, d);
+      drafts.set(it.id, d);
+      if (args.includes('--print')) console.log(row);
+      if (!doc.includes(row)) problem(`${it.id}: this row is not in the plan:\n   ${row}`);
+      // a part checks its items one by one; the whole run validates the unit and the pool (a pool item's `objective` is a lesson id)
+      if (n > 1 && it.kind !== 'card' && it.kind !== 'play') for (const p of validateItem({ ...d.item, objective: undefined })) problem(`${it.id}: ${p}`);
+    } catch (e) {
+      problem((e as Error).message);
+    }
+  });
+  if (n === 1 && drafts.size === ITEMS.length) {
+    const { unit, pool } = build(drafts);
+    const units = readdirSync('src/content/lessons').map((f) => JSON.parse(readFileSync(`src/content/lessons/${f}`, 'utf8')) as Unit).filter((u) => u.id !== 'i07');
+    for (const p of validateUnits([unit])) problem(p);
+    for (const p of validatePools({ 'i07-check': pool }, [...units, unit as unknown as Unit])) problem(p);
+  }
+  if (args.includes('--keys')) console.log([...keys].sort().join('\n'));
+  console.log(`${drafts.size} items, ${keys.size} text keys to write, ${bad} problems, ${((Date.now() - t0) / 1000).toFixed(1)} s`);
+  if (bad) process.exitCode = 1;
+}
+
 if (mode === 'show') show();
+else if (mode === 'plan') plan();
 else search();

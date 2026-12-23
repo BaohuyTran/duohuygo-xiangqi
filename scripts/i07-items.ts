@@ -95,7 +95,7 @@ const LESSONS: Record<string, Item[]> = {
     { id: 'i07l2-03', kind: 'defend', from: 'i06:48794:rr:def:black', assist: 'G2', prompt: 'trade', depth: 2, solution: 'h4-h0' },
     { id: 'i07l2-04', kind: 'card', from: 'i06:117517:mix:def', misconceptions: [M3] },
     { id: 'i07l2-05', kind: 'decision', from: 'i06:8939:mix:def:black', assist: 'G1', prompt: 'trade', fb: 'trade', hint: 'trade', solution: 'g5-i4', tempt: 'd6-d3' },
-    { id: 'i07l2-06', kind: 'decision', from: 'fork:330:mix', assist: 'G1', prompt: 'fork', fb: 'trade', hint: 'trade', solution: 'c7-c5', tempt: 'c7-b7' },
+    { id: 'i07l2-06', kind: 'decision', from: 'fork:66357:rhlean', assist: 'G1', prompt: 'fork', fb: 'trade', hint: 'trade', solution: 'f9-g7', tempt: 'f9-e7' },
     { id: 'i07l2-07', kind: 'pick', from: 'i06:183211:mix:def', assist: 'G0', right: 'h9-f9', wrong: { 'h9-h7': M3, 'c7-h7': M3, 'e9-f9': M1 } },
     { id: 'i07l2-08', kind: 'decision', from: 'i06:99385:mix:def', assist: 'G0', fb: 'trade', tempt: 'h9-i9' },
   ],
@@ -163,10 +163,12 @@ const wrongTrade = (p: Position, r: Row) => isWrongTrade(p, r) && ['chariot', 'h
 /** The misconception a wrong move shows: a trade that does not help, a threat that is too slow, or an answer to the first threat only. */
 export const tagOf = (p: Position, f: Fact): string | null => (wrongTrade(p, f) ? M3 : isSlow(f) ? M2 : isLate(f) ? M1 : null);
 const WRONG: Record<string, string> = { [M1]: 'i07.r.later', [M2]: 'i07.r.slow', [M3]: 'i07.r.trade' };
+/** What a wrong move allows, in general words. */
+const plainReason = (r: Row) => (r.mate === 1 ? 'i05.r.mate' : r.mate === 2 ? 'i05.r.mate2' : 'i06.r.loses');
 /** Reason key of a wrong row: its misconception, and whether the opponent then mates within two or wins material. */
 export const wrongReason = (p: Position, f: Fact): string => {
   const tag = tagOf(p, f);
-  return tag ? `${WRONG[tag]}.${f.mate ? 'mate' : 'loses'}` : f.mate === 1 ? 'i05.r.mate' : f.mate === 2 ? 'i05.r.mate2' : 'i06.r.loses';
+  return tag ? `${WRONG[tag]}.${f.mate ? 'mate' : 'loses'}` : plainReason(f);
 };
 
 export interface Draft {
@@ -351,16 +353,21 @@ function treeItem(it: Item, p: Position, size: string, meta: Meta, need: (ok: un
     const table = rows.map((r) => {
       const accepted = r.move in n;
       if (play) {
-        // the task judges by the level's guard; a move that passes it and still loses is refused by hand
-        const v = guard(q, mv(q, r.move), { itemId: it.id }) as { safe?: boolean };
-        if (!accepted && !v.safe) return { move: r.move, class: 'error', source: 'computed' };
-        if (!accepted && r.cls !== 'error') return { move: r.move, class: 'dubious', source: 'computed' };
+        // the task judges by the level's guard; before the last node a move that passes it and still loses is refused by hand
+        const m = mv(q, r.move),
+          forcing = !!q.board[m.to] || gives(q, m); // the author decides captures and checks (04 §5.3)
+        const v = guard(q, m, { itemId: it.id }) as { safe?: boolean };
+        if (!accepted && !v.safe) return { move: r.move, class: 'error', ...(forcing ? { source: 'authored', reason: plainReason(r) } : { source: 'computed' }) };
+        if (!accepted && (last || r.cls !== 'error')) {
+          need(!forcing, `node ${path.join(' ')}: ${r.move} needs its own reason`);
+          return { move: r.move, class: 'dubious', source: 'computed' };
+        }
         return { move: r.move, class: accepted ? 'target' : 'error', source: 'authored', reason: `${name}.${flat(r.move)}` };
       }
       const tag = t && r.cls === 'error' ? tagOf(q, r) : null;
       if (tag) tags.add(tag);
       need(r.cls === 'target' || r.cls === 'error', `${r.move} is ${r.cls}`);
-      const reason = r.cls === 'target' ? (t && reasonOf(q, r.move, t)) || 'i07.r.holds' : t ? wrongReason(q, r) : r.mate === 1 ? 'i05.r.mate' : r.mate === 2 ? 'i05.r.mate2' : 'i06.r.loses';
+      const reason = r.cls === 'target' ? (t && reasonOf(q, r.move, t)) || 'i07.r.holds' : t ? wrongReason(q, r) : plainReason(r);
       return { move: r.move, class: r.cls, source: 'authored', reason, ...(tag ? { misconception: tag } : {}) };
     });
     const pass = table.filter((r) => r.class !== 'error').length;
