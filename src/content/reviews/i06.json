@@ -1,0 +1,2325 @@
+{
+  "unit": "i06",
+  "records": [
+    {
+      "id": "i06l1-01",
+      "version": 1,
+      "contentHash": "a7a12d4d6700f233199239940319e0b27f2ae88762afb1eaecb2cc71e941e241",
+      "author": "implementer-S3.6.b",
+      "checks": [
+        {
+          "name": "content validator + pool validator + release test + i06-patterns + pilot-i06 + pilot-i06-defence + pilot-i06-texts",
+          "tool": "npx vitest run src/content",
+          "result": "pass",
+          "at": "2026-12-23"
+        }
+      ],
+      "reviews": [
+        {
+          "role": "wording-reviewer",
+          "by": "codex-wording-reviewer-S3.6.b",
+          "at": "2026-12-23",
+          "verdict": "approve",
+          "scope": [
+            "en",
+            "vi"
+          ],
+          "notes": "Codex wording review, independent of the Codex copywriter. Attempt 1 (2e5af66) changes requested: Trough Horse defined too narrowly, a piece said to stand between the Generals one move too early, a capture called a check. Attempt 2 (2403aa0) changes requested: i06l1-07.f9e8 showed the escape one move too late, old test times, one coverage sentence. Attempt 3 (cf96fcf) changes requested: every learner text accepted, two document points. Attempt 4 (025291d): approve, whole unit."
+        },
+        {
+          "role": "content-reviewer",
+          "by": "content-reviewer-S3.6.b",
+          "at": "2026-12-23",
+          "verdict": "approve",
+          "scope": [
+            "chess",
+            "en",
+            "vi",
+            "assessment"
+          ],
+          "notes": "Attempt 1 (2e5af66) changes requested: i06l5-07 accepted a move that loses an Elephant at ply 8, a false reason in i06-c15, Red's recapture shown as the learner's move in i06l5-02, no text said that every reply allows the mate. Attempt 2 (2403aa0) changes requested: a wrong option of i06l2-06 was a forced mate in four. Attempt 3 (cf96fcf): approve, new i06-c04 and i06l2-06 option checked, no slower mate among 172 rejected first moves; confirmed at 025291d for the last two i06-c04 texts."
+        }
+      ]
+    },
+    {
+      "id": "i06l1-02",
+      "version": 1,
+      "contentHash": "33eed6b6b8596a77f377934c232d3ac14db8f3bbf866c442d446c53e98bfa0c8",
+      "author": "implementer-S3.6.b",
+      "checks": [
+        {
+          "name": "content validator + pool validator + release test + i06-patterns + pilot-i06 + pilot-i06-defence + pilot-i06-texts",
+          "tool": "npx vitest run src/content",
+          "result": "pass",
+          "at": "2026-12-23"
+        }
+      ],
+      "reviews": [
+        {
+          "role": "wording-reviewer",
+          "by": "codex-wording-reviewer-S3.6.b",
+          "at": "2026-12-23",
+          "verdict": "approve",
+          "scope": [
+            "en",
+            "vi"
+          ],
+          "notes": "Codex wording review, independent of the Codex copywriter. Attempt 1 (2e5af66) changes requested: Trough Horse defined too narrowly, a piece said to stand between the Generals one move too early, a capture called a check. Attempt 2 (2403aa0) changes requested: i06l1-07.f9e8 showed the escape one move too late, old test times, one coverage sentence. Attempt 3 (cf96fcf) changes requested: every learner text accepted, two document points. Attempt 4 (025291d): approve, whole unit."
+        },
+        {
+          "role": "content-reviewer",
+          "by": "content-reviewer-S3.6.b",
+          "at": "2026-12-23",
+          "verdict": "approve",
+          "scope": [
+            "chess",
+            "en",
+            "vi",
+            "assessment"
+          ],
+          "notes": "Attempt 1 (2e5af66) changes requested: i06l5-07 accepted a move that loses an Elephant at ply 8, a false reason in i06-c15, Red's recapture shown as the learner's move in i06l5-02, no text said that every reply allows the mate. Attempt 2 (2403aa0) changes requested: a wrong option of i06l2-06 was a forced mate in four. Attempt 3 (cf96fcf): approve, new i06-c04 and i06l2-06 option checked, no slower mate among 172 rejected first moves; confirmed at 025291d for the last two i06-c04 texts."
+        }
+      ]
+    },
+    {
+      "id": "i06l1-03",
+      "version": 1,
+      "contentHash": "128922a85692e9cacb05fb9473b123ec6074c10f75f14b04a8860512e1209330",
+      "author": "implementer-S3.6.b",
+      "checks": [
+        {
+          "name": "content validator + pool validator + release test + i06-patterns + pilot-i06 + pilot-i06-defence + pilot-i06-texts",
+          "tool": "npx vitest run src/content",
+          "result": "pass",
+          "at": "2026-12-23"
+        }
+      ],
+      "reviews": [
+        {
+          "role": "wording-reviewer",
+          "by": "codex-wording-reviewer-S3.6.b",
+          "at": "2026-12-23",
+          "verdict": "approve",
+          "scope": [
+            "en",
+            "vi"
+          ],
+          "notes": "Codex wording review, independent of the Codex copywriter. Attempt 1 (2e5af66) changes requested: Trough Horse defined too narrowly, a piece said to stand between the Generals one move too early, a capture called a check. Attempt 2 (2403aa0) changes requested: i06l1-07.f9e8 showed the escape one move too late, old test times, one coverage sentence. Attempt 3 (cf96fcf) changes requested: every learner text accepted, two document points. Attempt 4 (025291d): approve, whole unit."
+        },
+        {
+          "role": "content-reviewer",
+          "by": "content-reviewer-S3.6.b",
+          "at": "2026-12-23",
+          "verdict": "approve",
+          "scope": [
+            "chess",
+            "en",
+            "vi",
+            "assessment"
+          ],
+          "notes": "Attempt 1 (2e5af66) changes requested: i06l5-07 accepted a move that loses an Elephant at ply 8, a false reason in i06-c15, Red's recapture shown as the learner's move in i06l5-02, no text said that every reply allows the mate. Attempt 2 (2403aa0) changes requested: a wrong option of i06l2-06 was a forced mate in four. Attempt 3 (cf96fcf): approve, new i06-c04 and i06l2-06 option checked, no slower mate among 172 rejected first moves; confirmed at 025291d for the last two i06-c04 texts."
+        }
+      ]
+    },
+    {
+      "id": "i06l1-04",
+      "version": 1,
+      "contentHash": "f485e966db8813207a225818d257f07ca7f3f9e44c932d4be3325cb4d7a350a1",
+      "author": "implementer-S3.6.b",
+      "checks": [
+        {
+          "name": "content validator + pool validator + release test + i06-patterns + pilot-i06 + pilot-i06-defence + pilot-i06-texts",
+          "tool": "npx vitest run src/content",
+          "result": "pass",
+          "at": "2026-12-23"
+        }
+      ],
+      "reviews": [
+        {
+          "role": "wording-reviewer",
+          "by": "codex-wording-reviewer-S3.6.b",
+          "at": "2026-12-23",
+          "verdict": "approve",
+          "scope": [
+            "en",
+            "vi"
+          ],
+          "notes": "Codex wording review, independent of the Codex copywriter. Attempt 1 (2e5af66) changes requested: Trough Horse defined too narrowly, a piece said to stand between the Generals one move too early, a capture called a check. Attempt 2 (2403aa0) changes requested: i06l1-07.f9e8 showed the escape one move too late, old test times, one coverage sentence. Attempt 3 (cf96fcf) changes requested: every learner text accepted, two document points. Attempt 4 (025291d): approve, whole unit."
+        },
+        {
+          "role": "content-reviewer",
+          "by": "content-reviewer-S3.6.b",
+          "at": "2026-12-23",
+          "verdict": "approve",
+          "scope": [
+            "chess",
+            "en",
+            "vi",
+            "assessment"
+          ],
+          "notes": "Attempt 1 (2e5af66) changes requested: i06l5-07 accepted a move that loses an Elephant at ply 8, a false reason in i06-c15, Red's recapture shown as the learner's move in i06l5-02, no text said that every reply allows the mate. Attempt 2 (2403aa0) changes requested: a wrong option of i06l2-06 was a forced mate in four. Attempt 3 (cf96fcf): approve, new i06-c04 and i06l2-06 option checked, no slower mate among 172 rejected first moves; confirmed at 025291d for the last two i06-c04 texts."
+        }
+      ]
+    },
+    {
+      "id": "i06l1-05",
+      "version": 1,
+      "contentHash": "27fb0d000f509555ebe09bc2a8281f7100e1d8f08c3a7f1cb2534b90d372e71a",
+      "author": "implementer-S3.6.b",
+      "checks": [
+        {
+          "name": "content validator + pool validator + release test + i06-patterns + pilot-i06 + pilot-i06-defence + pilot-i06-texts",
+          "tool": "npx vitest run src/content",
+          "result": "pass",
+          "at": "2026-12-23"
+        }
+      ],
+      "reviews": [
+        {
+          "role": "wording-reviewer",
+          "by": "codex-wording-reviewer-S3.6.b",
+          "at": "2026-12-23",
+          "verdict": "approve",
+          "scope": [
+            "en",
+            "vi"
+          ],
+          "notes": "Codex wording review, independent of the Codex copywriter. Attempt 1 (2e5af66) changes requested: Trough Horse defined too narrowly, a piece said to stand between the Generals one move too early, a capture called a check. Attempt 2 (2403aa0) changes requested: i06l1-07.f9e8 showed the escape one move too late, old test times, one coverage sentence. Attempt 3 (cf96fcf) changes requested: every learner text accepted, two document points. Attempt 4 (025291d): approve, whole unit."
+        },
+        {
+          "role": "content-reviewer",
+          "by": "content-reviewer-S3.6.b",
+          "at": "2026-12-23",
+          "verdict": "approve",
+          "scope": [
+            "chess",
+            "en",
+            "vi",
+            "assessment"
+          ],
+          "notes": "Attempt 1 (2e5af66) changes requested: i06l5-07 accepted a move that loses an Elephant at ply 8, a false reason in i06-c15, Red's recapture shown as the learner's move in i06l5-02, no text said that every reply allows the mate. Attempt 2 (2403aa0) changes requested: a wrong option of i06l2-06 was a forced mate in four. Attempt 3 (cf96fcf): approve, new i06-c04 and i06l2-06 option checked, no slower mate among 172 rejected first moves; confirmed at 025291d for the last two i06-c04 texts."
+        }
+      ]
+    },
+    {
+      "id": "i06l1-06",
+      "version": 1,
+      "contentHash": "4a4c09b967627609222fa54ae296fb048c80073f75028a515b6cfcbe195d6532",
+      "author": "implementer-S3.6.b",
+      "checks": [
+        {
+          "name": "content validator + pool validator + release test + i06-patterns + pilot-i06 + pilot-i06-defence + pilot-i06-texts",
+          "tool": "npx vitest run src/content",
+          "result": "pass",
+          "at": "2026-12-23"
+        }
+      ],
+      "reviews": [
+        {
+          "role": "wording-reviewer",
+          "by": "codex-wording-reviewer-S3.6.b",
+          "at": "2026-12-23",
+          "verdict": "approve",
+          "scope": [
+            "en",
+            "vi"
+          ],
+          "notes": "Codex wording review, independent of the Codex copywriter. Attempt 1 (2e5af66) changes requested: Trough Horse defined too narrowly, a piece said to stand between the Generals one move too early, a capture called a check. Attempt 2 (2403aa0) changes requested: i06l1-07.f9e8 showed the escape one move too late, old test times, one coverage sentence. Attempt 3 (cf96fcf) changes requested: every learner text accepted, two document points. Attempt 4 (025291d): approve, whole unit."
+        },
+        {
+          "role": "content-reviewer",
+          "by": "content-reviewer-S3.6.b",
+          "at": "2026-12-23",
+          "verdict": "approve",
+          "scope": [
+            "chess",
+            "en",
+            "vi",
+            "assessment"
+          ],
+          "notes": "Attempt 1 (2e5af66) changes requested: i06l5-07 accepted a move that loses an Elephant at ply 8, a false reason in i06-c15, Red's recapture shown as the learner's move in i06l5-02, no text said that every reply allows the mate. Attempt 2 (2403aa0) changes requested: a wrong option of i06l2-06 was a forced mate in four. Attempt 3 (cf96fcf): approve, new i06-c04 and i06l2-06 option checked, no slower mate among 172 rejected first moves; confirmed at 025291d for the last two i06-c04 texts."
+        }
+      ]
+    },
+    {
+      "id": "i06l1-07",
+      "version": 1,
+      "contentHash": "b9a3f121bd8da27a7403f26477679f4bb1933673a9ec947ce5125fcbb286bafc",
+      "author": "implementer-S3.6.b",
+      "checks": [
+        {
+          "name": "content validator + pool validator + release test + i06-patterns + pilot-i06 + pilot-i06-defence + pilot-i06-texts",
+          "tool": "npx vitest run src/content",
+          "result": "pass",
+          "at": "2026-12-23"
+        }
+      ],
+      "reviews": [
+        {
+          "role": "wording-reviewer",
+          "by": "codex-wording-reviewer-S3.6.b",
+          "at": "2026-12-23",
+          "verdict": "approve",
+          "scope": [
+            "en",
+            "vi"
+          ],
+          "notes": "Codex wording review, independent of the Codex copywriter. Attempt 1 (2e5af66) changes requested: Trough Horse defined too narrowly, a piece said to stand between the Generals one move too early, a capture called a check. Attempt 2 (2403aa0) changes requested: i06l1-07.f9e8 showed the escape one move too late, old test times, one coverage sentence. Attempt 3 (cf96fcf) changes requested: every learner text accepted, two document points. Attempt 4 (025291d): approve, whole unit."
+        },
+        {
+          "role": "content-reviewer",
+          "by": "content-reviewer-S3.6.b",
+          "at": "2026-12-23",
+          "verdict": "approve",
+          "scope": [
+            "chess",
+            "en",
+            "vi",
+            "assessment"
+          ],
+          "notes": "Attempt 1 (2e5af66) changes requested: i06l5-07 accepted a move that loses an Elephant at ply 8, a false reason in i06-c15, Red's recapture shown as the learner's move in i06l5-02, no text said that every reply allows the mate. Attempt 2 (2403aa0) changes requested: a wrong option of i06l2-06 was a forced mate in four. Attempt 3 (cf96fcf): approve, new i06-c04 and i06l2-06 option checked, no slower mate among 172 rejected first moves; confirmed at 025291d for the last two i06-c04 texts."
+        }
+      ]
+    },
+    {
+      "id": "i06l1-08",
+      "version": 1,
+      "contentHash": "542e0e287b9338288bedc9e1588918a9185e223f5105f8234a871e7d0d589ecb",
+      "author": "implementer-S3.6.b",
+      "checks": [
+        {
+          "name": "content validator + pool validator + release test + i06-patterns + pilot-i06 + pilot-i06-defence + pilot-i06-texts",
+          "tool": "npx vitest run src/content",
+          "result": "pass",
+          "at": "2026-12-23"
+        }
+      ],
+      "reviews": [
+        {
+          "role": "wording-reviewer",
+          "by": "codex-wording-reviewer-S3.6.b",
+          "at": "2026-12-23",
+          "verdict": "approve",
+          "scope": [
+            "en",
+            "vi"
+          ],
+          "notes": "Codex wording review, independent of the Codex copywriter. Attempt 1 (2e5af66) changes requested: Trough Horse defined too narrowly, a piece said to stand between the Generals one move too early, a capture called a check. Attempt 2 (2403aa0) changes requested: i06l1-07.f9e8 showed the escape one move too late, old test times, one coverage sentence. Attempt 3 (cf96fcf) changes requested: every learner text accepted, two document points. Attempt 4 (025291d): approve, whole unit."
+        },
+        {
+          "role": "content-reviewer",
+          "by": "content-reviewer-S3.6.b",
+          "at": "2026-12-23",
+          "verdict": "approve",
+          "scope": [
+            "chess",
+            "en",
+            "vi",
+            "assessment"
+          ],
+          "notes": "Attempt 1 (2e5af66) changes requested: i06l5-07 accepted a move that loses an Elephant at ply 8, a false reason in i06-c15, Red's recapture shown as the learner's move in i06l5-02, no text said that every reply allows the mate. Attempt 2 (2403aa0) changes requested: a wrong option of i06l2-06 was a forced mate in four. Attempt 3 (cf96fcf): approve, new i06-c04 and i06l2-06 option checked, no slower mate among 172 rejected first moves; confirmed at 025291d for the last two i06-c04 texts."
+        }
+      ]
+    },
+    {
+      "id": "i06l2-01",
+      "version": 1,
+      "contentHash": "a6bb56bcedd1b5f928702d94e46b9c374f92a243912bd84ec5a07764dcf3d88d",
+      "author": "implementer-S3.6.b",
+      "checks": [
+        {
+          "name": "content validator + pool validator + release test + i06-patterns + pilot-i06 + pilot-i06-defence + pilot-i06-texts",
+          "tool": "npx vitest run src/content",
+          "result": "pass",
+          "at": "2026-12-23"
+        }
+      ],
+      "reviews": [
+        {
+          "role": "wording-reviewer",
+          "by": "codex-wording-reviewer-S3.6.b",
+          "at": "2026-12-23",
+          "verdict": "approve",
+          "scope": [
+            "en",
+            "vi"
+          ],
+          "notes": "Codex wording review, independent of the Codex copywriter. Attempt 1 (2e5af66) changes requested: Trough Horse defined too narrowly, a piece said to stand between the Generals one move too early, a capture called a check. Attempt 2 (2403aa0) changes requested: i06l1-07.f9e8 showed the escape one move too late, old test times, one coverage sentence. Attempt 3 (cf96fcf) changes requested: every learner text accepted, two document points. Attempt 4 (025291d): approve, whole unit."
+        },
+        {
+          "role": "content-reviewer",
+          "by": "content-reviewer-S3.6.b",
+          "at": "2026-12-23",
+          "verdict": "approve",
+          "scope": [
+            "chess",
+            "en",
+            "vi",
+            "assessment"
+          ],
+          "notes": "Attempt 1 (2e5af66) changes requested: i06l5-07 accepted a move that loses an Elephant at ply 8, a false reason in i06-c15, Red's recapture shown as the learner's move in i06l5-02, no text said that every reply allows the mate. Attempt 2 (2403aa0) changes requested: a wrong option of i06l2-06 was a forced mate in four. Attempt 3 (cf96fcf): approve, new i06-c04 and i06l2-06 option checked, no slower mate among 172 rejected first moves; confirmed at 025291d for the last two i06-c04 texts."
+        }
+      ]
+    },
+    {
+      "id": "i06l2-02",
+      "version": 1,
+      "contentHash": "7317175eaa7aada97228004f504ae5ec87b87edc44225699f721a77e4a1ee13a",
+      "author": "implementer-S3.6.b",
+      "checks": [
+        {
+          "name": "content validator + pool validator + release test + i06-patterns + pilot-i06 + pilot-i06-defence + pilot-i06-texts",
+          "tool": "npx vitest run src/content",
+          "result": "pass",
+          "at": "2026-12-23"
+        }
+      ],
+      "reviews": [
+        {
+          "role": "wording-reviewer",
+          "by": "codex-wording-reviewer-S3.6.b",
+          "at": "2026-12-23",
+          "verdict": "approve",
+          "scope": [
+            "en",
+            "vi"
+          ],
+          "notes": "Codex wording review, independent of the Codex copywriter. Attempt 1 (2e5af66) changes requested: Trough Horse defined too narrowly, a piece said to stand between the Generals one move too early, a capture called a check. Attempt 2 (2403aa0) changes requested: i06l1-07.f9e8 showed the escape one move too late, old test times, one coverage sentence. Attempt 3 (cf96fcf) changes requested: every learner text accepted, two document points. Attempt 4 (025291d): approve, whole unit."
+        },
+        {
+          "role": "content-reviewer",
+          "by": "content-reviewer-S3.6.b",
+          "at": "2026-12-23",
+          "verdict": "approve",
+          "scope": [
+            "chess",
+            "en",
+            "vi",
+            "assessment"
+          ],
+          "notes": "Attempt 1 (2e5af66) changes requested: i06l5-07 accepted a move that loses an Elephant at ply 8, a false reason in i06-c15, Red's recapture shown as the learner's move in i06l5-02, no text said that every reply allows the mate. Attempt 2 (2403aa0) changes requested: a wrong option of i06l2-06 was a forced mate in four. Attempt 3 (cf96fcf): approve, new i06-c04 and i06l2-06 option checked, no slower mate among 172 rejected first moves; confirmed at 025291d for the last two i06-c04 texts."
+        }
+      ]
+    },
+    {
+      "id": "i06l2-03",
+      "version": 1,
+      "contentHash": "e78471cfd0fe85859c0adf996bf5b1e36685d428511f021d426ed8e5f79b4fcc",
+      "author": "implementer-S3.6.b",
+      "checks": [
+        {
+          "name": "content validator + pool validator + release test + i06-patterns + pilot-i06 + pilot-i06-defence + pilot-i06-texts",
+          "tool": "npx vitest run src/content",
+          "result": "pass",
+          "at": "2026-12-23"
+        }
+      ],
+      "reviews": [
+        {
+          "role": "wording-reviewer",
+          "by": "codex-wording-reviewer-S3.6.b",
+          "at": "2026-12-23",
+          "verdict": "approve",
+          "scope": [
+            "en",
+            "vi"
+          ],
+          "notes": "Codex wording review, independent of the Codex copywriter. Attempt 1 (2e5af66) changes requested: Trough Horse defined too narrowly, a piece said to stand between the Generals one move too early, a capture called a check. Attempt 2 (2403aa0) changes requested: i06l1-07.f9e8 showed the escape one move too late, old test times, one coverage sentence. Attempt 3 (cf96fcf) changes requested: every learner text accepted, two document points. Attempt 4 (025291d): approve, whole unit."
+        },
+        {
+          "role": "content-reviewer",
+          "by": "content-reviewer-S3.6.b",
+          "at": "2026-12-23",
+          "verdict": "approve",
+          "scope": [
+            "chess",
+            "en",
+            "vi",
+            "assessment"
+          ],
+          "notes": "Attempt 1 (2e5af66) changes requested: i06l5-07 accepted a move that loses an Elephant at ply 8, a false reason in i06-c15, Red's recapture shown as the learner's move in i06l5-02, no text said that every reply allows the mate. Attempt 2 (2403aa0) changes requested: a wrong option of i06l2-06 was a forced mate in four. Attempt 3 (cf96fcf): approve, new i06-c04 and i06l2-06 option checked, no slower mate among 172 rejected first moves; confirmed at 025291d for the last two i06-c04 texts."
+        }
+      ]
+    },
+    {
+      "id": "i06l2-04",
+      "version": 1,
+      "contentHash": "0419a6df978446a1858dea018138ab7523ffc7777c8588b692216af9f523b506",
+      "author": "implementer-S3.6.b",
+      "checks": [
+        {
+          "name": "content validator + pool validator + release test + i06-patterns + pilot-i06 + pilot-i06-defence + pilot-i06-texts",
+          "tool": "npx vitest run src/content",
+          "result": "pass",
+          "at": "2026-12-23"
+        }
+      ],
+      "reviews": [
+        {
+          "role": "wording-reviewer",
+          "by": "codex-wording-reviewer-S3.6.b",
+          "at": "2026-12-23",
+          "verdict": "approve",
+          "scope": [
+            "en",
+            "vi"
+          ],
+          "notes": "Codex wording review, independent of the Codex copywriter. Attempt 1 (2e5af66) changes requested: Trough Horse defined too narrowly, a piece said to stand between the Generals one move too early, a capture called a check. Attempt 2 (2403aa0) changes requested: i06l1-07.f9e8 showed the escape one move too late, old test times, one coverage sentence. Attempt 3 (cf96fcf) changes requested: every learner text accepted, two document points. Attempt 4 (025291d): approve, whole unit."
+        },
+        {
+          "role": "content-reviewer",
+          "by": "content-reviewer-S3.6.b",
+          "at": "2026-12-23",
+          "verdict": "approve",
+          "scope": [
+            "chess",
+            "en",
+            "vi",
+            "assessment"
+          ],
+          "notes": "Attempt 1 (2e5af66) changes requested: i06l5-07 accepted a move that loses an Elephant at ply 8, a false reason in i06-c15, Red's recapture shown as the learner's move in i06l5-02, no text said that every reply allows the mate. Attempt 2 (2403aa0) changes requested: a wrong option of i06l2-06 was a forced mate in four. Attempt 3 (cf96fcf): approve, new i06-c04 and i06l2-06 option checked, no slower mate among 172 rejected first moves; confirmed at 025291d for the last two i06-c04 texts."
+        }
+      ]
+    },
+    {
+      "id": "i06l2-05",
+      "version": 1,
+      "contentHash": "ee4fc57b55bab0abbb2eab7a887d0db245337b2841f9a902a8e4662ce670ece0",
+      "author": "implementer-S3.6.b",
+      "checks": [
+        {
+          "name": "content validator + pool validator + release test + i06-patterns + pilot-i06 + pilot-i06-defence + pilot-i06-texts",
+          "tool": "npx vitest run src/content",
+          "result": "pass",
+          "at": "2026-12-23"
+        }
+      ],
+      "reviews": [
+        {
+          "role": "wording-reviewer",
+          "by": "codex-wording-reviewer-S3.6.b",
+          "at": "2026-12-23",
+          "verdict": "approve",
+          "scope": [
+            "en",
+            "vi"
+          ],
+          "notes": "Codex wording review, independent of the Codex copywriter. Attempt 1 (2e5af66) changes requested: Trough Horse defined too narrowly, a piece said to stand between the Generals one move too early, a capture called a check. Attempt 2 (2403aa0) changes requested: i06l1-07.f9e8 showed the escape one move too late, old test times, one coverage sentence. Attempt 3 (cf96fcf) changes requested: every learner text accepted, two document points. Attempt 4 (025291d): approve, whole unit."
+        },
+        {
+          "role": "content-reviewer",
+          "by": "content-reviewer-S3.6.b",
+          "at": "2026-12-23",
+          "verdict": "approve",
+          "scope": [
+            "chess",
+            "en",
+            "vi",
+            "assessment"
+          ],
+          "notes": "Attempt 1 (2e5af66) changes requested: i06l5-07 accepted a move that loses an Elephant at ply 8, a false reason in i06-c15, Red's recapture shown as the learner's move in i06l5-02, no text said that every reply allows the mate. Attempt 2 (2403aa0) changes requested: a wrong option of i06l2-06 was a forced mate in four. Attempt 3 (cf96fcf): approve, new i06-c04 and i06l2-06 option checked, no slower mate among 172 rejected first moves; confirmed at 025291d for the last two i06-c04 texts."
+        }
+      ]
+    },
+    {
+      "id": "i06l2-06",
+      "version": 1,
+      "contentHash": "a25ddb035b017dcfb6a6531eed7e879c2701b67d6cf1c89ed74cb43d1679c982",
+      "author": "implementer-S3.6.b",
+      "checks": [
+        {
+          "name": "content validator + pool validator + release test + i06-patterns + pilot-i06 + pilot-i06-defence + pilot-i06-texts",
+          "tool": "npx vitest run src/content",
+          "result": "pass",
+          "at": "2026-12-23"
+        }
+      ],
+      "reviews": [
+        {
+          "role": "wording-reviewer",
+          "by": "codex-wording-reviewer-S3.6.b",
+          "at": "2026-12-23",
+          "verdict": "approve",
+          "scope": [
+            "en",
+            "vi"
+          ],
+          "notes": "Codex wording review, independent of the Codex copywriter. Attempt 1 (2e5af66) changes requested: Trough Horse defined too narrowly, a piece said to stand between the Generals one move too early, a capture called a check. Attempt 2 (2403aa0) changes requested: i06l1-07.f9e8 showed the escape one move too late, old test times, one coverage sentence. Attempt 3 (cf96fcf) changes requested: every learner text accepted, two document points. Attempt 4 (025291d): approve, whole unit."
+        },
+        {
+          "role": "content-reviewer",
+          "by": "content-reviewer-S3.6.b",
+          "at": "2026-12-23",
+          "verdict": "approve",
+          "scope": [
+            "chess",
+            "en",
+            "vi",
+            "assessment"
+          ],
+          "notes": "Attempt 1 (2e5af66) changes requested: i06l5-07 accepted a move that loses an Elephant at ply 8, a false reason in i06-c15, Red's recapture shown as the learner's move in i06l5-02, no text said that every reply allows the mate. Attempt 2 (2403aa0) changes requested: a wrong option of i06l2-06 was a forced mate in four. Attempt 3 (cf96fcf): approve, new i06-c04 and i06l2-06 option checked, no slower mate among 172 rejected first moves; confirmed at 025291d for the last two i06-c04 texts."
+        }
+      ]
+    },
+    {
+      "id": "i06l2-07",
+      "version": 1,
+      "contentHash": "d963e4130f4ee5bc2e69d72775838fbce047bebd2632cbd11a2bdac0e18db952",
+      "author": "implementer-S3.6.b",
+      "checks": [
+        {
+          "name": "content validator + pool validator + release test + i06-patterns + pilot-i06 + pilot-i06-defence + pilot-i06-texts",
+          "tool": "npx vitest run src/content",
+          "result": "pass",
+          "at": "2026-12-23"
+        }
+      ],
+      "reviews": [
+        {
+          "role": "wording-reviewer",
+          "by": "codex-wording-reviewer-S3.6.b",
+          "at": "2026-12-23",
+          "verdict": "approve",
+          "scope": [
+            "en",
+            "vi"
+          ],
+          "notes": "Codex wording review, independent of the Codex copywriter. Attempt 1 (2e5af66) changes requested: Trough Horse defined too narrowly, a piece said to stand between the Generals one move too early, a capture called a check. Attempt 2 (2403aa0) changes requested: i06l1-07.f9e8 showed the escape one move too late, old test times, one coverage sentence. Attempt 3 (cf96fcf) changes requested: every learner text accepted, two document points. Attempt 4 (025291d): approve, whole unit."
+        },
+        {
+          "role": "content-reviewer",
+          "by": "content-reviewer-S3.6.b",
+          "at": "2026-12-23",
+          "verdict": "approve",
+          "scope": [
+            "chess",
+            "en",
+            "vi",
+            "assessment"
+          ],
+          "notes": "Attempt 1 (2e5af66) changes requested: i06l5-07 accepted a move that loses an Elephant at ply 8, a false reason in i06-c15, Red's recapture shown as the learner's move in i06l5-02, no text said that every reply allows the mate. Attempt 2 (2403aa0) changes requested: a wrong option of i06l2-06 was a forced mate in four. Attempt 3 (cf96fcf): approve, new i06-c04 and i06l2-06 option checked, no slower mate among 172 rejected first moves; confirmed at 025291d for the last two i06-c04 texts."
+        }
+      ]
+    },
+    {
+      "id": "i06l3-01",
+      "version": 1,
+      "contentHash": "25dd30b0d7f9799531eec9eaea8ae7aca7e8e9d4e4882987f2f7f1ee07a0c11a",
+      "author": "implementer-S3.6.b",
+      "checks": [
+        {
+          "name": "content validator + pool validator + release test + i06-patterns + pilot-i06 + pilot-i06-defence + pilot-i06-texts",
+          "tool": "npx vitest run src/content",
+          "result": "pass",
+          "at": "2026-12-23"
+        }
+      ],
+      "reviews": [
+        {
+          "role": "wording-reviewer",
+          "by": "codex-wording-reviewer-S3.6.b",
+          "at": "2026-12-23",
+          "verdict": "approve",
+          "scope": [
+            "en",
+            "vi"
+          ],
+          "notes": "Codex wording review, independent of the Codex copywriter. Attempt 1 (2e5af66) changes requested: Trough Horse defined too narrowly, a piece said to stand between the Generals one move too early, a capture called a check. Attempt 2 (2403aa0) changes requested: i06l1-07.f9e8 showed the escape one move too late, old test times, one coverage sentence. Attempt 3 (cf96fcf) changes requested: every learner text accepted, two document points. Attempt 4 (025291d): approve, whole unit."
+        },
+        {
+          "role": "content-reviewer",
+          "by": "content-reviewer-S3.6.b",
+          "at": "2026-12-23",
+          "verdict": "approve",
+          "scope": [
+            "chess",
+            "en",
+            "vi",
+            "assessment"
+          ],
+          "notes": "Attempt 1 (2e5af66) changes requested: i06l5-07 accepted a move that loses an Elephant at ply 8, a false reason in i06-c15, Red's recapture shown as the learner's move in i06l5-02, no text said that every reply allows the mate. Attempt 2 (2403aa0) changes requested: a wrong option of i06l2-06 was a forced mate in four. Attempt 3 (cf96fcf): approve, new i06-c04 and i06l2-06 option checked, no slower mate among 172 rejected first moves; confirmed at 025291d for the last two i06-c04 texts."
+        }
+      ]
+    },
+    {
+      "id": "i06l3-02",
+      "version": 1,
+      "contentHash": "0159fffc9ecd9c6d7870c14bd2b35a765a349cc163461ce57c8b26364ccad2a9",
+      "author": "implementer-S3.6.b",
+      "checks": [
+        {
+          "name": "content validator + pool validator + release test + i06-patterns + pilot-i06 + pilot-i06-defence + pilot-i06-texts",
+          "tool": "npx vitest run src/content",
+          "result": "pass",
+          "at": "2026-12-23"
+        }
+      ],
+      "reviews": [
+        {
+          "role": "wording-reviewer",
+          "by": "codex-wording-reviewer-S3.6.b",
+          "at": "2026-12-23",
+          "verdict": "approve",
+          "scope": [
+            "en",
+            "vi"
+          ],
+          "notes": "Codex wording review, independent of the Codex copywriter. Attempt 1 (2e5af66) changes requested: Trough Horse defined too narrowly, a piece said to stand between the Generals one move too early, a capture called a check. Attempt 2 (2403aa0) changes requested: i06l1-07.f9e8 showed the escape one move too late, old test times, one coverage sentence. Attempt 3 (cf96fcf) changes requested: every learner text accepted, two document points. Attempt 4 (025291d): approve, whole unit."
+        },
+        {
+          "role": "content-reviewer",
+          "by": "content-reviewer-S3.6.b",
+          "at": "2026-12-23",
+          "verdict": "approve",
+          "scope": [
+            "chess",
+            "en",
+            "vi",
+            "assessment"
+          ],
+          "notes": "Attempt 1 (2e5af66) changes requested: i06l5-07 accepted a move that loses an Elephant at ply 8, a false reason in i06-c15, Red's recapture shown as the learner's move in i06l5-02, no text said that every reply allows the mate. Attempt 2 (2403aa0) changes requested: a wrong option of i06l2-06 was a forced mate in four. Attempt 3 (cf96fcf): approve, new i06-c04 and i06l2-06 option checked, no slower mate among 172 rejected first moves; confirmed at 025291d for the last two i06-c04 texts."
+        }
+      ]
+    },
+    {
+      "id": "i06l3-03",
+      "version": 1,
+      "contentHash": "c94c46fca432d58a99d1e5d977fbea57c5be9d0de49e92e25fbe45f594cf73ff",
+      "author": "implementer-S3.6.b",
+      "checks": [
+        {
+          "name": "content validator + pool validator + release test + i06-patterns + pilot-i06 + pilot-i06-defence + pilot-i06-texts",
+          "tool": "npx vitest run src/content",
+          "result": "pass",
+          "at": "2026-12-23"
+        }
+      ],
+      "reviews": [
+        {
+          "role": "wording-reviewer",
+          "by": "codex-wording-reviewer-S3.6.b",
+          "at": "2026-12-23",
+          "verdict": "approve",
+          "scope": [
+            "en",
+            "vi"
+          ],
+          "notes": "Codex wording review, independent of the Codex copywriter. Attempt 1 (2e5af66) changes requested: Trough Horse defined too narrowly, a piece said to stand between the Generals one move too early, a capture called a check. Attempt 2 (2403aa0) changes requested: i06l1-07.f9e8 showed the escape one move too late, old test times, one coverage sentence. Attempt 3 (cf96fcf) changes requested: every learner text accepted, two document points. Attempt 4 (025291d): approve, whole unit."
+        },
+        {
+          "role": "content-reviewer",
+          "by": "content-reviewer-S3.6.b",
+          "at": "2026-12-23",
+          "verdict": "approve",
+          "scope": [
+            "chess",
+            "en",
+            "vi",
+            "assessment"
+          ],
+          "notes": "Attempt 1 (2e5af66) changes requested: i06l5-07 accepted a move that loses an Elephant at ply 8, a false reason in i06-c15, Red's recapture shown as the learner's move in i06l5-02, no text said that every reply allows the mate. Attempt 2 (2403aa0) changes requested: a wrong option of i06l2-06 was a forced mate in four. Attempt 3 (cf96fcf): approve, new i06-c04 and i06l2-06 option checked, no slower mate among 172 rejected first moves; confirmed at 025291d for the last two i06-c04 texts."
+        }
+      ]
+    },
+    {
+      "id": "i06l3-04",
+      "version": 1,
+      "contentHash": "7e6358c9d7b9ec75e00a20c41e177474f6f691b26f40549ee22aed7bd924d7c6",
+      "author": "implementer-S3.6.b",
+      "checks": [
+        {
+          "name": "content validator + pool validator + release test + i06-patterns + pilot-i06 + pilot-i06-defence + pilot-i06-texts",
+          "tool": "npx vitest run src/content",
+          "result": "pass",
+          "at": "2026-12-23"
+        }
+      ],
+      "reviews": [
+        {
+          "role": "wording-reviewer",
+          "by": "codex-wording-reviewer-S3.6.b",
+          "at": "2026-12-23",
+          "verdict": "approve",
+          "scope": [
+            "en",
+            "vi"
+          ],
+          "notes": "Codex wording review, independent of the Codex copywriter. Attempt 1 (2e5af66) changes requested: Trough Horse defined too narrowly, a piece said to stand between the Generals one move too early, a capture called a check. Attempt 2 (2403aa0) changes requested: i06l1-07.f9e8 showed the escape one move too late, old test times, one coverage sentence. Attempt 3 (cf96fcf) changes requested: every learner text accepted, two document points. Attempt 4 (025291d): approve, whole unit."
+        },
+        {
+          "role": "content-reviewer",
+          "by": "content-reviewer-S3.6.b",
+          "at": "2026-12-23",
+          "verdict": "approve",
+          "scope": [
+            "chess",
+            "en",
+            "vi",
+            "assessment"
+          ],
+          "notes": "Attempt 1 (2e5af66) changes requested: i06l5-07 accepted a move that loses an Elephant at ply 8, a false reason in i06-c15, Red's recapture shown as the learner's move in i06l5-02, no text said that every reply allows the mate. Attempt 2 (2403aa0) changes requested: a wrong option of i06l2-06 was a forced mate in four. Attempt 3 (cf96fcf): approve, new i06-c04 and i06l2-06 option checked, no slower mate among 172 rejected first moves; confirmed at 025291d for the last two i06-c04 texts."
+        }
+      ]
+    },
+    {
+      "id": "i06l3-05",
+      "version": 1,
+      "contentHash": "b6e8038fba18172b60e18be605d934d528b69dc76ce9312f437a8465fb03f9bd",
+      "author": "implementer-S3.6.b",
+      "checks": [
+        {
+          "name": "content validator + pool validator + release test + i06-patterns + pilot-i06 + pilot-i06-defence + pilot-i06-texts",
+          "tool": "npx vitest run src/content",
+          "result": "pass",
+          "at": "2026-12-23"
+        }
+      ],
+      "reviews": [
+        {
+          "role": "wording-reviewer",
+          "by": "codex-wording-reviewer-S3.6.b",
+          "at": "2026-12-23",
+          "verdict": "approve",
+          "scope": [
+            "en",
+            "vi"
+          ],
+          "notes": "Codex wording review, independent of the Codex copywriter. Attempt 1 (2e5af66) changes requested: Trough Horse defined too narrowly, a piece said to stand between the Generals one move too early, a capture called a check. Attempt 2 (2403aa0) changes requested: i06l1-07.f9e8 showed the escape one move too late, old test times, one coverage sentence. Attempt 3 (cf96fcf) changes requested: every learner text accepted, two document points. Attempt 4 (025291d): approve, whole unit."
+        },
+        {
+          "role": "content-reviewer",
+          "by": "content-reviewer-S3.6.b",
+          "at": "2026-12-23",
+          "verdict": "approve",
+          "scope": [
+            "chess",
+            "en",
+            "vi",
+            "assessment"
+          ],
+          "notes": "Attempt 1 (2e5af66) changes requested: i06l5-07 accepted a move that loses an Elephant at ply 8, a false reason in i06-c15, Red's recapture shown as the learner's move in i06l5-02, no text said that every reply allows the mate. Attempt 2 (2403aa0) changes requested: a wrong option of i06l2-06 was a forced mate in four. Attempt 3 (cf96fcf): approve, new i06-c04 and i06l2-06 option checked, no slower mate among 172 rejected first moves; confirmed at 025291d for the last two i06-c04 texts."
+        }
+      ]
+    },
+    {
+      "id": "i06l3-06",
+      "version": 1,
+      "contentHash": "a9451f5203f3a4cc0b15aca966c268ef690e8a0ec0d3c4a5ec82b0edbb05b614",
+      "author": "implementer-S3.6.b",
+      "checks": [
+        {
+          "name": "content validator + pool validator + release test + i06-patterns + pilot-i06 + pilot-i06-defence + pilot-i06-texts",
+          "tool": "npx vitest run src/content",
+          "result": "pass",
+          "at": "2026-12-23"
+        }
+      ],
+      "reviews": [
+        {
+          "role": "wording-reviewer",
+          "by": "codex-wording-reviewer-S3.6.b",
+          "at": "2026-12-23",
+          "verdict": "approve",
+          "scope": [
+            "en",
+            "vi"
+          ],
+          "notes": "Codex wording review, independent of the Codex copywriter. Attempt 1 (2e5af66) changes requested: Trough Horse defined too narrowly, a piece said to stand between the Generals one move too early, a capture called a check. Attempt 2 (2403aa0) changes requested: i06l1-07.f9e8 showed the escape one move too late, old test times, one coverage sentence. Attempt 3 (cf96fcf) changes requested: every learner text accepted, two document points. Attempt 4 (025291d): approve, whole unit."
+        },
+        {
+          "role": "content-reviewer",
+          "by": "content-reviewer-S3.6.b",
+          "at": "2026-12-23",
+          "verdict": "approve",
+          "scope": [
+            "chess",
+            "en",
+            "vi",
+            "assessment"
+          ],
+          "notes": "Attempt 1 (2e5af66) changes requested: i06l5-07 accepted a move that loses an Elephant at ply 8, a false reason in i06-c15, Red's recapture shown as the learner's move in i06l5-02, no text said that every reply allows the mate. Attempt 2 (2403aa0) changes requested: a wrong option of i06l2-06 was a forced mate in four. Attempt 3 (cf96fcf): approve, new i06-c04 and i06l2-06 option checked, no slower mate among 172 rejected first moves; confirmed at 025291d for the last two i06-c04 texts."
+        }
+      ]
+    },
+    {
+      "id": "i06l3-07",
+      "version": 1,
+      "contentHash": "a660dc8782231bbf4a7f78f6f9552c5713c67e9b9b92be112620fe9df2383d36",
+      "author": "implementer-S3.6.b",
+      "checks": [
+        {
+          "name": "content validator + pool validator + release test + i06-patterns + pilot-i06 + pilot-i06-defence + pilot-i06-texts",
+          "tool": "npx vitest run src/content",
+          "result": "pass",
+          "at": "2026-12-23"
+        }
+      ],
+      "reviews": [
+        {
+          "role": "wording-reviewer",
+          "by": "codex-wording-reviewer-S3.6.b",
+          "at": "2026-12-23",
+          "verdict": "approve",
+          "scope": [
+            "en",
+            "vi"
+          ],
+          "notes": "Codex wording review, independent of the Codex copywriter. Attempt 1 (2e5af66) changes requested: Trough Horse defined too narrowly, a piece said to stand between the Generals one move too early, a capture called a check. Attempt 2 (2403aa0) changes requested: i06l1-07.f9e8 showed the escape one move too late, old test times, one coverage sentence. Attempt 3 (cf96fcf) changes requested: every learner text accepted, two document points. Attempt 4 (025291d): approve, whole unit."
+        },
+        {
+          "role": "content-reviewer",
+          "by": "content-reviewer-S3.6.b",
+          "at": "2026-12-23",
+          "verdict": "approve",
+          "scope": [
+            "chess",
+            "en",
+            "vi",
+            "assessment"
+          ],
+          "notes": "Attempt 1 (2e5af66) changes requested: i06l5-07 accepted a move that loses an Elephant at ply 8, a false reason in i06-c15, Red's recapture shown as the learner's move in i06l5-02, no text said that every reply allows the mate. Attempt 2 (2403aa0) changes requested: a wrong option of i06l2-06 was a forced mate in four. Attempt 3 (cf96fcf): approve, new i06-c04 and i06l2-06 option checked, no slower mate among 172 rejected first moves; confirmed at 025291d for the last two i06-c04 texts."
+        }
+      ]
+    },
+    {
+      "id": "i06l4-01",
+      "version": 1,
+      "contentHash": "b1fa26785c5d4d71c9ec7593cdbbaa89c74dd592aa9a464a777875d108bb9001",
+      "author": "implementer-S3.6.b",
+      "checks": [
+        {
+          "name": "content validator + pool validator + release test + i06-patterns + pilot-i06 + pilot-i06-defence + pilot-i06-texts",
+          "tool": "npx vitest run src/content",
+          "result": "pass",
+          "at": "2026-12-23"
+        }
+      ],
+      "reviews": [
+        {
+          "role": "wording-reviewer",
+          "by": "codex-wording-reviewer-S3.6.b",
+          "at": "2026-12-23",
+          "verdict": "approve",
+          "scope": [
+            "en",
+            "vi"
+          ],
+          "notes": "Codex wording review, independent of the Codex copywriter. Attempt 1 (2e5af66) changes requested: Trough Horse defined too narrowly, a piece said to stand between the Generals one move too early, a capture called a check. Attempt 2 (2403aa0) changes requested: i06l1-07.f9e8 showed the escape one move too late, old test times, one coverage sentence. Attempt 3 (cf96fcf) changes requested: every learner text accepted, two document points. Attempt 4 (025291d): approve, whole unit."
+        },
+        {
+          "role": "content-reviewer",
+          "by": "content-reviewer-S3.6.b",
+          "at": "2026-12-23",
+          "verdict": "approve",
+          "scope": [
+            "chess",
+            "en",
+            "vi",
+            "assessment"
+          ],
+          "notes": "Attempt 1 (2e5af66) changes requested: i06l5-07 accepted a move that loses an Elephant at ply 8, a false reason in i06-c15, Red's recapture shown as the learner's move in i06l5-02, no text said that every reply allows the mate. Attempt 2 (2403aa0) changes requested: a wrong option of i06l2-06 was a forced mate in four. Attempt 3 (cf96fcf): approve, new i06-c04 and i06l2-06 option checked, no slower mate among 172 rejected first moves; confirmed at 025291d for the last two i06-c04 texts."
+        }
+      ]
+    },
+    {
+      "id": "i06l4-02",
+      "version": 1,
+      "contentHash": "fcfe2b55b624adc6dcb0ae364b8f1f513c23f85afac510135b0d100dc05a697b",
+      "author": "implementer-S3.6.b",
+      "checks": [
+        {
+          "name": "content validator + pool validator + release test + i06-patterns + pilot-i06 + pilot-i06-defence + pilot-i06-texts",
+          "tool": "npx vitest run src/content",
+          "result": "pass",
+          "at": "2026-12-23"
+        }
+      ],
+      "reviews": [
+        {
+          "role": "wording-reviewer",
+          "by": "codex-wording-reviewer-S3.6.b",
+          "at": "2026-12-23",
+          "verdict": "approve",
+          "scope": [
+            "en",
+            "vi"
+          ],
+          "notes": "Codex wording review, independent of the Codex copywriter. Attempt 1 (2e5af66) changes requested: Trough Horse defined too narrowly, a piece said to stand between the Generals one move too early, a capture called a check. Attempt 2 (2403aa0) changes requested: i06l1-07.f9e8 showed the escape one move too late, old test times, one coverage sentence. Attempt 3 (cf96fcf) changes requested: every learner text accepted, two document points. Attempt 4 (025291d): approve, whole unit."
+        },
+        {
+          "role": "content-reviewer",
+          "by": "content-reviewer-S3.6.b",
+          "at": "2026-12-23",
+          "verdict": "approve",
+          "scope": [
+            "chess",
+            "en",
+            "vi",
+            "assessment"
+          ],
+          "notes": "Attempt 1 (2e5af66) changes requested: i06l5-07 accepted a move that loses an Elephant at ply 8, a false reason in i06-c15, Red's recapture shown as the learner's move in i06l5-02, no text said that every reply allows the mate. Attempt 2 (2403aa0) changes requested: a wrong option of i06l2-06 was a forced mate in four. Attempt 3 (cf96fcf): approve, new i06-c04 and i06l2-06 option checked, no slower mate among 172 rejected first moves; confirmed at 025291d for the last two i06-c04 texts."
+        }
+      ]
+    },
+    {
+      "id": "i06l4-03",
+      "version": 1,
+      "contentHash": "b843e89eecbc992851dc05617837f3425078ccb5393b104791b8c01600d245f9",
+      "author": "implementer-S3.6.b",
+      "checks": [
+        {
+          "name": "content validator + pool validator + release test + i06-patterns + pilot-i06 + pilot-i06-defence + pilot-i06-texts",
+          "tool": "npx vitest run src/content",
+          "result": "pass",
+          "at": "2026-12-23"
+        }
+      ],
+      "reviews": [
+        {
+          "role": "wording-reviewer",
+          "by": "codex-wording-reviewer-S3.6.b",
+          "at": "2026-12-23",
+          "verdict": "approve",
+          "scope": [
+            "en",
+            "vi"
+          ],
+          "notes": "Codex wording review, independent of the Codex copywriter. Attempt 1 (2e5af66) changes requested: Trough Horse defined too narrowly, a piece said to stand between the Generals one move too early, a capture called a check. Attempt 2 (2403aa0) changes requested: i06l1-07.f9e8 showed the escape one move too late, old test times, one coverage sentence. Attempt 3 (cf96fcf) changes requested: every learner text accepted, two document points. Attempt 4 (025291d): approve, whole unit."
+        },
+        {
+          "role": "content-reviewer",
+          "by": "content-reviewer-S3.6.b",
+          "at": "2026-12-23",
+          "verdict": "approve",
+          "scope": [
+            "chess",
+            "en",
+            "vi",
+            "assessment"
+          ],
+          "notes": "Attempt 1 (2e5af66) changes requested: i06l5-07 accepted a move that loses an Elephant at ply 8, a false reason in i06-c15, Red's recapture shown as the learner's move in i06l5-02, no text said that every reply allows the mate. Attempt 2 (2403aa0) changes requested: a wrong option of i06l2-06 was a forced mate in four. Attempt 3 (cf96fcf): approve, new i06-c04 and i06l2-06 option checked, no slower mate among 172 rejected first moves; confirmed at 025291d for the last two i06-c04 texts."
+        }
+      ]
+    },
+    {
+      "id": "i06l4-04",
+      "version": 1,
+      "contentHash": "a9e2ee160d2812836ca0f8205701bfc06b31fc3195e3bc3ac4c3e34966145e4d",
+      "author": "implementer-S3.6.b",
+      "checks": [
+        {
+          "name": "content validator + pool validator + release test + i06-patterns + pilot-i06 + pilot-i06-defence + pilot-i06-texts",
+          "tool": "npx vitest run src/content",
+          "result": "pass",
+          "at": "2026-12-23"
+        }
+      ],
+      "reviews": [
+        {
+          "role": "wording-reviewer",
+          "by": "codex-wording-reviewer-S3.6.b",
+          "at": "2026-12-23",
+          "verdict": "approve",
+          "scope": [
+            "en",
+            "vi"
+          ],
+          "notes": "Codex wording review, independent of the Codex copywriter. Attempt 1 (2e5af66) changes requested: Trough Horse defined too narrowly, a piece said to stand between the Generals one move too early, a capture called a check. Attempt 2 (2403aa0) changes requested: i06l1-07.f9e8 showed the escape one move too late, old test times, one coverage sentence. Attempt 3 (cf96fcf) changes requested: every learner text accepted, two document points. Attempt 4 (025291d): approve, whole unit."
+        },
+        {
+          "role": "content-reviewer",
+          "by": "content-reviewer-S3.6.b",
+          "at": "2026-12-23",
+          "verdict": "approve",
+          "scope": [
+            "chess",
+            "en",
+            "vi",
+            "assessment"
+          ],
+          "notes": "Attempt 1 (2e5af66) changes requested: i06l5-07 accepted a move that loses an Elephant at ply 8, a false reason in i06-c15, Red's recapture shown as the learner's move in i06l5-02, no text said that every reply allows the mate. Attempt 2 (2403aa0) changes requested: a wrong option of i06l2-06 was a forced mate in four. Attempt 3 (cf96fcf): approve, new i06-c04 and i06l2-06 option checked, no slower mate among 172 rejected first moves; confirmed at 025291d for the last two i06-c04 texts."
+        }
+      ]
+    },
+    {
+      "id": "i06l4-05",
+      "version": 1,
+      "contentHash": "0329057560baac5f9bcb7741cf49fbc67294f2a74ea20c593d74702cee9ab73c",
+      "author": "implementer-S3.6.b",
+      "checks": [
+        {
+          "name": "content validator + pool validator + release test + i06-patterns + pilot-i06 + pilot-i06-defence + pilot-i06-texts",
+          "tool": "npx vitest run src/content",
+          "result": "pass",
+          "at": "2026-12-23"
+        }
+      ],
+      "reviews": [
+        {
+          "role": "wording-reviewer",
+          "by": "codex-wording-reviewer-S3.6.b",
+          "at": "2026-12-23",
+          "verdict": "approve",
+          "scope": [
+            "en",
+            "vi"
+          ],
+          "notes": "Codex wording review, independent of the Codex copywriter. Attempt 1 (2e5af66) changes requested: Trough Horse defined too narrowly, a piece said to stand between the Generals one move too early, a capture called a check. Attempt 2 (2403aa0) changes requested: i06l1-07.f9e8 showed the escape one move too late, old test times, one coverage sentence. Attempt 3 (cf96fcf) changes requested: every learner text accepted, two document points. Attempt 4 (025291d): approve, whole unit."
+        },
+        {
+          "role": "content-reviewer",
+          "by": "content-reviewer-S3.6.b",
+          "at": "2026-12-23",
+          "verdict": "approve",
+          "scope": [
+            "chess",
+            "en",
+            "vi",
+            "assessment"
+          ],
+          "notes": "Attempt 1 (2e5af66) changes requested: i06l5-07 accepted a move that loses an Elephant at ply 8, a false reason in i06-c15, Red's recapture shown as the learner's move in i06l5-02, no text said that every reply allows the mate. Attempt 2 (2403aa0) changes requested: a wrong option of i06l2-06 was a forced mate in four. Attempt 3 (cf96fcf): approve, new i06-c04 and i06l2-06 option checked, no slower mate among 172 rejected first moves; confirmed at 025291d for the last two i06-c04 texts."
+        }
+      ]
+    },
+    {
+      "id": "i06l4-06",
+      "version": 1,
+      "contentHash": "5f848bc912ba55de3c2f09c7f0a593338c23fda25970fdbc1d61c20d91b90e98",
+      "author": "implementer-S3.6.b",
+      "checks": [
+        {
+          "name": "content validator + pool validator + release test + i06-patterns + pilot-i06 + pilot-i06-defence + pilot-i06-texts",
+          "tool": "npx vitest run src/content",
+          "result": "pass",
+          "at": "2026-12-23"
+        }
+      ],
+      "reviews": [
+        {
+          "role": "wording-reviewer",
+          "by": "codex-wording-reviewer-S3.6.b",
+          "at": "2026-12-23",
+          "verdict": "approve",
+          "scope": [
+            "en",
+            "vi"
+          ],
+          "notes": "Codex wording review, independent of the Codex copywriter. Attempt 1 (2e5af66) changes requested: Trough Horse defined too narrowly, a piece said to stand between the Generals one move too early, a capture called a check. Attempt 2 (2403aa0) changes requested: i06l1-07.f9e8 showed the escape one move too late, old test times, one coverage sentence. Attempt 3 (cf96fcf) changes requested: every learner text accepted, two document points. Attempt 4 (025291d): approve, whole unit."
+        },
+        {
+          "role": "content-reviewer",
+          "by": "content-reviewer-S3.6.b",
+          "at": "2026-12-23",
+          "verdict": "approve",
+          "scope": [
+            "chess",
+            "en",
+            "vi",
+            "assessment"
+          ],
+          "notes": "Attempt 1 (2e5af66) changes requested: i06l5-07 accepted a move that loses an Elephant at ply 8, a false reason in i06-c15, Red's recapture shown as the learner's move in i06l5-02, no text said that every reply allows the mate. Attempt 2 (2403aa0) changes requested: a wrong option of i06l2-06 was a forced mate in four. Attempt 3 (cf96fcf): approve, new i06-c04 and i06l2-06 option checked, no slower mate among 172 rejected first moves; confirmed at 025291d for the last two i06-c04 texts."
+        }
+      ]
+    },
+    {
+      "id": "i06l4-07",
+      "version": 1,
+      "contentHash": "b7840d0c901e98c05449da4a2ebdaae003583df99828bbc16ad94f8bf4ca4ac0",
+      "author": "implementer-S3.6.b",
+      "checks": [
+        {
+          "name": "content validator + pool validator + release test + i06-patterns + pilot-i06 + pilot-i06-defence + pilot-i06-texts",
+          "tool": "npx vitest run src/content",
+          "result": "pass",
+          "at": "2026-12-23"
+        }
+      ],
+      "reviews": [
+        {
+          "role": "wording-reviewer",
+          "by": "codex-wording-reviewer-S3.6.b",
+          "at": "2026-12-23",
+          "verdict": "approve",
+          "scope": [
+            "en",
+            "vi"
+          ],
+          "notes": "Codex wording review, independent of the Codex copywriter. Attempt 1 (2e5af66) changes requested: Trough Horse defined too narrowly, a piece said to stand between the Generals one move too early, a capture called a check. Attempt 2 (2403aa0) changes requested: i06l1-07.f9e8 showed the escape one move too late, old test times, one coverage sentence. Attempt 3 (cf96fcf) changes requested: every learner text accepted, two document points. Attempt 4 (025291d): approve, whole unit."
+        },
+        {
+          "role": "content-reviewer",
+          "by": "content-reviewer-S3.6.b",
+          "at": "2026-12-23",
+          "verdict": "approve",
+          "scope": [
+            "chess",
+            "en",
+            "vi",
+            "assessment"
+          ],
+          "notes": "Attempt 1 (2e5af66) changes requested: i06l5-07 accepted a move that loses an Elephant at ply 8, a false reason in i06-c15, Red's recapture shown as the learner's move in i06l5-02, no text said that every reply allows the mate. Attempt 2 (2403aa0) changes requested: a wrong option of i06l2-06 was a forced mate in four. Attempt 3 (cf96fcf): approve, new i06-c04 and i06l2-06 option checked, no slower mate among 172 rejected first moves; confirmed at 025291d for the last two i06-c04 texts."
+        }
+      ]
+    },
+    {
+      "id": "i06l4-08",
+      "version": 1,
+      "contentHash": "c27bcfd2b311cd5aca7f09c3ec2c423bf677c48bdee40b1379787b5dc331c363",
+      "author": "implementer-S3.6.b",
+      "checks": [
+        {
+          "name": "content validator + pool validator + release test + i06-patterns + pilot-i06 + pilot-i06-defence + pilot-i06-texts",
+          "tool": "npx vitest run src/content",
+          "result": "pass",
+          "at": "2026-12-23"
+        }
+      ],
+      "reviews": [
+        {
+          "role": "wording-reviewer",
+          "by": "codex-wording-reviewer-S3.6.b",
+          "at": "2026-12-23",
+          "verdict": "approve",
+          "scope": [
+            "en",
+            "vi"
+          ],
+          "notes": "Codex wording review, independent of the Codex copywriter. Attempt 1 (2e5af66) changes requested: Trough Horse defined too narrowly, a piece said to stand between the Generals one move too early, a capture called a check. Attempt 2 (2403aa0) changes requested: i06l1-07.f9e8 showed the escape one move too late, old test times, one coverage sentence. Attempt 3 (cf96fcf) changes requested: every learner text accepted, two document points. Attempt 4 (025291d): approve, whole unit."
+        },
+        {
+          "role": "content-reviewer",
+          "by": "content-reviewer-S3.6.b",
+          "at": "2026-12-23",
+          "verdict": "approve",
+          "scope": [
+            "chess",
+            "en",
+            "vi",
+            "assessment"
+          ],
+          "notes": "Attempt 1 (2e5af66) changes requested: i06l5-07 accepted a move that loses an Elephant at ply 8, a false reason in i06-c15, Red's recapture shown as the learner's move in i06l5-02, no text said that every reply allows the mate. Attempt 2 (2403aa0) changes requested: a wrong option of i06l2-06 was a forced mate in four. Attempt 3 (cf96fcf): approve, new i06-c04 and i06l2-06 option checked, no slower mate among 172 rejected first moves; confirmed at 025291d for the last two i06-c04 texts."
+        }
+      ]
+    },
+    {
+      "id": "i06l5-01",
+      "version": 1,
+      "contentHash": "6f807f3b85bfa7fe3889ffbd733f5f0c6803bce20115137138a923d754550f29",
+      "author": "implementer-S3.6.b",
+      "checks": [
+        {
+          "name": "content validator + pool validator + release test + i06-patterns + pilot-i06 + pilot-i06-defence + pilot-i06-texts",
+          "tool": "npx vitest run src/content",
+          "result": "pass",
+          "at": "2026-12-23"
+        }
+      ],
+      "reviews": [
+        {
+          "role": "wording-reviewer",
+          "by": "codex-wording-reviewer-S3.6.b",
+          "at": "2026-12-23",
+          "verdict": "approve",
+          "scope": [
+            "en",
+            "vi"
+          ],
+          "notes": "Codex wording review, independent of the Codex copywriter. Attempt 1 (2e5af66) changes requested: Trough Horse defined too narrowly, a piece said to stand between the Generals one move too early, a capture called a check. Attempt 2 (2403aa0) changes requested: i06l1-07.f9e8 showed the escape one move too late, old test times, one coverage sentence. Attempt 3 (cf96fcf) changes requested: every learner text accepted, two document points. Attempt 4 (025291d): approve, whole unit."
+        },
+        {
+          "role": "content-reviewer",
+          "by": "content-reviewer-S3.6.b",
+          "at": "2026-12-23",
+          "verdict": "approve",
+          "scope": [
+            "chess",
+            "en",
+            "vi",
+            "assessment"
+          ],
+          "notes": "Attempt 1 (2e5af66) changes requested: i06l5-07 accepted a move that loses an Elephant at ply 8, a false reason in i06-c15, Red's recapture shown as the learner's move in i06l5-02, no text said that every reply allows the mate. Attempt 2 (2403aa0) changes requested: a wrong option of i06l2-06 was a forced mate in four. Attempt 3 (cf96fcf): approve, new i06-c04 and i06l2-06 option checked, no slower mate among 172 rejected first moves; confirmed at 025291d for the last two i06-c04 texts."
+        }
+      ]
+    },
+    {
+      "id": "i06l5-02",
+      "version": 1,
+      "contentHash": "dbce5e9ce7968b8876d92c5c656f14701c5b363437989b11e8ab72434ab089d5",
+      "author": "implementer-S3.6.b",
+      "checks": [
+        {
+          "name": "content validator + pool validator + release test + i06-patterns + pilot-i06 + pilot-i06-defence + pilot-i06-texts",
+          "tool": "npx vitest run src/content",
+          "result": "pass",
+          "at": "2026-12-23"
+        }
+      ],
+      "reviews": [
+        {
+          "role": "wording-reviewer",
+          "by": "codex-wording-reviewer-S3.6.b",
+          "at": "2026-12-23",
+          "verdict": "approve",
+          "scope": [
+            "en",
+            "vi"
+          ],
+          "notes": "Codex wording review, independent of the Codex copywriter. Attempt 1 (2e5af66) changes requested: Trough Horse defined too narrowly, a piece said to stand between the Generals one move too early, a capture called a check. Attempt 2 (2403aa0) changes requested: i06l1-07.f9e8 showed the escape one move too late, old test times, one coverage sentence. Attempt 3 (cf96fcf) changes requested: every learner text accepted, two document points. Attempt 4 (025291d): approve, whole unit."
+        },
+        {
+          "role": "content-reviewer",
+          "by": "content-reviewer-S3.6.b",
+          "at": "2026-12-23",
+          "verdict": "approve",
+          "scope": [
+            "chess",
+            "en",
+            "vi",
+            "assessment"
+          ],
+          "notes": "Attempt 1 (2e5af66) changes requested: i06l5-07 accepted a move that loses an Elephant at ply 8, a false reason in i06-c15, Red's recapture shown as the learner's move in i06l5-02, no text said that every reply allows the mate. Attempt 2 (2403aa0) changes requested: a wrong option of i06l2-06 was a forced mate in four. Attempt 3 (cf96fcf): approve, new i06-c04 and i06l2-06 option checked, no slower mate among 172 rejected first moves; confirmed at 025291d for the last two i06-c04 texts."
+        }
+      ]
+    },
+    {
+      "id": "i06l5-03",
+      "version": 1,
+      "contentHash": "21de83b2152e6d4c375e759bc008c71c0ad6a0bbb966a752bdc1e2cb67c9cddf",
+      "author": "implementer-S3.6.b",
+      "checks": [
+        {
+          "name": "content validator + pool validator + release test + i06-patterns + pilot-i06 + pilot-i06-defence + pilot-i06-texts",
+          "tool": "npx vitest run src/content",
+          "result": "pass",
+          "at": "2026-12-23"
+        }
+      ],
+      "reviews": [
+        {
+          "role": "wording-reviewer",
+          "by": "codex-wording-reviewer-S3.6.b",
+          "at": "2026-12-23",
+          "verdict": "approve",
+          "scope": [
+            "en",
+            "vi"
+          ],
+          "notes": "Codex wording review, independent of the Codex copywriter. Attempt 1 (2e5af66) changes requested: Trough Horse defined too narrowly, a piece said to stand between the Generals one move too early, a capture called a check. Attempt 2 (2403aa0) changes requested: i06l1-07.f9e8 showed the escape one move too late, old test times, one coverage sentence. Attempt 3 (cf96fcf) changes requested: every learner text accepted, two document points. Attempt 4 (025291d): approve, whole unit."
+        },
+        {
+          "role": "content-reviewer",
+          "by": "content-reviewer-S3.6.b",
+          "at": "2026-12-23",
+          "verdict": "approve",
+          "scope": [
+            "chess",
+            "en",
+            "vi",
+            "assessment"
+          ],
+          "notes": "Attempt 1 (2e5af66) changes requested: i06l5-07 accepted a move that loses an Elephant at ply 8, a false reason in i06-c15, Red's recapture shown as the learner's move in i06l5-02, no text said that every reply allows the mate. Attempt 2 (2403aa0) changes requested: a wrong option of i06l2-06 was a forced mate in four. Attempt 3 (cf96fcf): approve, new i06-c04 and i06l2-06 option checked, no slower mate among 172 rejected first moves; confirmed at 025291d for the last two i06-c04 texts."
+        }
+      ]
+    },
+    {
+      "id": "i06l5-04",
+      "version": 1,
+      "contentHash": "370da1ca8fe75120047d05fd6c81ab358049c200e463a1b4401bc21ac08dfe38",
+      "author": "implementer-S3.6.b",
+      "checks": [
+        {
+          "name": "content validator + pool validator + release test + i06-patterns + pilot-i06 + pilot-i06-defence + pilot-i06-texts",
+          "tool": "npx vitest run src/content",
+          "result": "pass",
+          "at": "2026-12-23"
+        }
+      ],
+      "reviews": [
+        {
+          "role": "wording-reviewer",
+          "by": "codex-wording-reviewer-S3.6.b",
+          "at": "2026-12-23",
+          "verdict": "approve",
+          "scope": [
+            "en",
+            "vi"
+          ],
+          "notes": "Codex wording review, independent of the Codex copywriter. Attempt 1 (2e5af66) changes requested: Trough Horse defined too narrowly, a piece said to stand between the Generals one move too early, a capture called a check. Attempt 2 (2403aa0) changes requested: i06l1-07.f9e8 showed the escape one move too late, old test times, one coverage sentence. Attempt 3 (cf96fcf) changes requested: every learner text accepted, two document points. Attempt 4 (025291d): approve, whole unit."
+        },
+        {
+          "role": "content-reviewer",
+          "by": "content-reviewer-S3.6.b",
+          "at": "2026-12-23",
+          "verdict": "approve",
+          "scope": [
+            "chess",
+            "en",
+            "vi",
+            "assessment"
+          ],
+          "notes": "Attempt 1 (2e5af66) changes requested: i06l5-07 accepted a move that loses an Elephant at ply 8, a false reason in i06-c15, Red's recapture shown as the learner's move in i06l5-02, no text said that every reply allows the mate. Attempt 2 (2403aa0) changes requested: a wrong option of i06l2-06 was a forced mate in four. Attempt 3 (cf96fcf): approve, new i06-c04 and i06l2-06 option checked, no slower mate among 172 rejected first moves; confirmed at 025291d for the last two i06-c04 texts."
+        }
+      ]
+    },
+    {
+      "id": "i06l5-05",
+      "version": 1,
+      "contentHash": "3b851349cd97225ed89b22500de30104a4d045e4b1cfbc125b90a292be895c9c",
+      "author": "implementer-S3.6.b",
+      "checks": [
+        {
+          "name": "content validator + pool validator + release test + i06-patterns + pilot-i06 + pilot-i06-defence + pilot-i06-texts",
+          "tool": "npx vitest run src/content",
+          "result": "pass",
+          "at": "2026-12-23"
+        }
+      ],
+      "reviews": [
+        {
+          "role": "wording-reviewer",
+          "by": "codex-wording-reviewer-S3.6.b",
+          "at": "2026-12-23",
+          "verdict": "approve",
+          "scope": [
+            "en",
+            "vi"
+          ],
+          "notes": "Codex wording review, independent of the Codex copywriter. Attempt 1 (2e5af66) changes requested: Trough Horse defined too narrowly, a piece said to stand between the Generals one move too early, a capture called a check. Attempt 2 (2403aa0) changes requested: i06l1-07.f9e8 showed the escape one move too late, old test times, one coverage sentence. Attempt 3 (cf96fcf) changes requested: every learner text accepted, two document points. Attempt 4 (025291d): approve, whole unit."
+        },
+        {
+          "role": "content-reviewer",
+          "by": "content-reviewer-S3.6.b",
+          "at": "2026-12-23",
+          "verdict": "approve",
+          "scope": [
+            "chess",
+            "en",
+            "vi",
+            "assessment"
+          ],
+          "notes": "Attempt 1 (2e5af66) changes requested: i06l5-07 accepted a move that loses an Elephant at ply 8, a false reason in i06-c15, Red's recapture shown as the learner's move in i06l5-02, no text said that every reply allows the mate. Attempt 2 (2403aa0) changes requested: a wrong option of i06l2-06 was a forced mate in four. Attempt 3 (cf96fcf): approve, new i06-c04 and i06l2-06 option checked, no slower mate among 172 rejected first moves; confirmed at 025291d for the last two i06-c04 texts."
+        }
+      ]
+    },
+    {
+      "id": "i06l5-06",
+      "version": 1,
+      "contentHash": "7fb9235136828794915206287cdf308b3dbbda77d07b7c1b2684a3fbb87db11a",
+      "author": "implementer-S3.6.b",
+      "checks": [
+        {
+          "name": "content validator + pool validator + release test + i06-patterns + pilot-i06 + pilot-i06-defence + pilot-i06-texts",
+          "tool": "npx vitest run src/content",
+          "result": "pass",
+          "at": "2026-12-23"
+        }
+      ],
+      "reviews": [
+        {
+          "role": "wording-reviewer",
+          "by": "codex-wording-reviewer-S3.6.b",
+          "at": "2026-12-23",
+          "verdict": "approve",
+          "scope": [
+            "en",
+            "vi"
+          ],
+          "notes": "Codex wording review, independent of the Codex copywriter. Attempt 1 (2e5af66) changes requested: Trough Horse defined too narrowly, a piece said to stand between the Generals one move too early, a capture called a check. Attempt 2 (2403aa0) changes requested: i06l1-07.f9e8 showed the escape one move too late, old test times, one coverage sentence. Attempt 3 (cf96fcf) changes requested: every learner text accepted, two document points. Attempt 4 (025291d): approve, whole unit."
+        },
+        {
+          "role": "content-reviewer",
+          "by": "content-reviewer-S3.6.b",
+          "at": "2026-12-23",
+          "verdict": "approve",
+          "scope": [
+            "chess",
+            "en",
+            "vi",
+            "assessment"
+          ],
+          "notes": "Attempt 1 (2e5af66) changes requested: i06l5-07 accepted a move that loses an Elephant at ply 8, a false reason in i06-c15, Red's recapture shown as the learner's move in i06l5-02, no text said that every reply allows the mate. Attempt 2 (2403aa0) changes requested: a wrong option of i06l2-06 was a forced mate in four. Attempt 3 (cf96fcf): approve, new i06-c04 and i06l2-06 option checked, no slower mate among 172 rejected first moves; confirmed at 025291d for the last two i06-c04 texts."
+        }
+      ]
+    },
+    {
+      "id": "i06l5-07",
+      "version": 1,
+      "contentHash": "dd6269bce60099935083afc713ca4e83e1a6c61f61a302128baf7509d86bdbc3",
+      "author": "implementer-S3.6.b",
+      "checks": [
+        {
+          "name": "content validator + pool validator + release test + i06-patterns + pilot-i06 + pilot-i06-defence + pilot-i06-texts",
+          "tool": "npx vitest run src/content",
+          "result": "pass",
+          "at": "2026-12-23"
+        }
+      ],
+      "reviews": [
+        {
+          "role": "wording-reviewer",
+          "by": "codex-wording-reviewer-S3.6.b",
+          "at": "2026-12-23",
+          "verdict": "approve",
+          "scope": [
+            "en",
+            "vi"
+          ],
+          "notes": "Codex wording review, independent of the Codex copywriter. Attempt 1 (2e5af66) changes requested: Trough Horse defined too narrowly, a piece said to stand between the Generals one move too early, a capture called a check. Attempt 2 (2403aa0) changes requested: i06l1-07.f9e8 showed the escape one move too late, old test times, one coverage sentence. Attempt 3 (cf96fcf) changes requested: every learner text accepted, two document points. Attempt 4 (025291d): approve, whole unit."
+        },
+        {
+          "role": "content-reviewer",
+          "by": "content-reviewer-S3.6.b",
+          "at": "2026-12-23",
+          "verdict": "approve",
+          "scope": [
+            "chess",
+            "en",
+            "vi",
+            "assessment"
+          ],
+          "notes": "Attempt 1 (2e5af66) changes requested: i06l5-07 accepted a move that loses an Elephant at ply 8, a false reason in i06-c15, Red's recapture shown as the learner's move in i06l5-02, no text said that every reply allows the mate. Attempt 2 (2403aa0) changes requested: a wrong option of i06l2-06 was a forced mate in four. Attempt 3 (cf96fcf): approve, new i06-c04 and i06l2-06 option checked, no slower mate among 172 rejected first moves; confirmed at 025291d for the last two i06-c04 texts."
+        }
+      ]
+    },
+    {
+      "id": "i06l5-08",
+      "version": 1,
+      "contentHash": "8743b911ed271fef38eaa129da1cca041cccd4d459b60e3302f2e7f1fee4aec1",
+      "author": "implementer-S3.6.b",
+      "checks": [
+        {
+          "name": "content validator + pool validator + release test + i06-patterns + pilot-i06 + pilot-i06-defence + pilot-i06-texts",
+          "tool": "npx vitest run src/content",
+          "result": "pass",
+          "at": "2026-12-23"
+        }
+      ],
+      "reviews": [
+        {
+          "role": "wording-reviewer",
+          "by": "codex-wording-reviewer-S3.6.b",
+          "at": "2026-12-23",
+          "verdict": "approve",
+          "scope": [
+            "en",
+            "vi"
+          ],
+          "notes": "Codex wording review, independent of the Codex copywriter. Attempt 1 (2e5af66) changes requested: Trough Horse defined too narrowly, a piece said to stand between the Generals one move too early, a capture called a check. Attempt 2 (2403aa0) changes requested: i06l1-07.f9e8 showed the escape one move too late, old test times, one coverage sentence. Attempt 3 (cf96fcf) changes requested: every learner text accepted, two document points. Attempt 4 (025291d): approve, whole unit."
+        },
+        {
+          "role": "content-reviewer",
+          "by": "content-reviewer-S3.6.b",
+          "at": "2026-12-23",
+          "verdict": "approve",
+          "scope": [
+            "chess",
+            "en",
+            "vi",
+            "assessment"
+          ],
+          "notes": "Attempt 1 (2e5af66) changes requested: i06l5-07 accepted a move that loses an Elephant at ply 8, a false reason in i06-c15, Red's recapture shown as the learner's move in i06l5-02, no text said that every reply allows the mate. Attempt 2 (2403aa0) changes requested: a wrong option of i06l2-06 was a forced mate in four. Attempt 3 (cf96fcf): approve, new i06-c04 and i06l2-06 option checked, no slower mate among 172 rejected first moves; confirmed at 025291d for the last two i06-c04 texts."
+        }
+      ]
+    },
+    {
+      "id": "i06l5-09",
+      "version": 1,
+      "contentHash": "66bcf53b698e49b3b57642e5939ee9ebe2120ff37084d94e25ad73f3fbed4203",
+      "author": "implementer-S3.6.b",
+      "checks": [
+        {
+          "name": "content validator + pool validator + release test + i06-patterns + pilot-i06 + pilot-i06-defence + pilot-i06-texts",
+          "tool": "npx vitest run src/content",
+          "result": "pass",
+          "at": "2026-12-23"
+        }
+      ],
+      "reviews": [
+        {
+          "role": "wording-reviewer",
+          "by": "codex-wording-reviewer-S3.6.b",
+          "at": "2026-12-23",
+          "verdict": "approve",
+          "scope": [
+            "en",
+            "vi"
+          ],
+          "notes": "Codex wording review, independent of the Codex copywriter. Attempt 1 (2e5af66) changes requested: Trough Horse defined too narrowly, a piece said to stand between the Generals one move too early, a capture called a check. Attempt 2 (2403aa0) changes requested: i06l1-07.f9e8 showed the escape one move too late, old test times, one coverage sentence. Attempt 3 (cf96fcf) changes requested: every learner text accepted, two document points. Attempt 4 (025291d): approve, whole unit."
+        },
+        {
+          "role": "content-reviewer",
+          "by": "content-reviewer-S3.6.b",
+          "at": "2026-12-23",
+          "verdict": "approve",
+          "scope": [
+            "chess",
+            "en",
+            "vi",
+            "assessment"
+          ],
+          "notes": "Attempt 1 (2e5af66) changes requested: i06l5-07 accepted a move that loses an Elephant at ply 8, a false reason in i06-c15, Red's recapture shown as the learner's move in i06l5-02, no text said that every reply allows the mate. Attempt 2 (2403aa0) changes requested: a wrong option of i06l2-06 was a forced mate in four. Attempt 3 (cf96fcf): approve, new i06-c04 and i06l2-06 option checked, no slower mate among 172 rejected first moves; confirmed at 025291d for the last two i06-c04 texts."
+        }
+      ]
+    },
+    {
+      "id": "i06l5-10",
+      "version": 1,
+      "contentHash": "6b07d5c269e7f63c26e1397ee89439f0333fd1a43a7192e61af5ac2fa76ab6ab",
+      "author": "implementer-S3.6.b",
+      "checks": [
+        {
+          "name": "content validator + pool validator + release test + i06-patterns + pilot-i06 + pilot-i06-defence + pilot-i06-texts",
+          "tool": "npx vitest run src/content",
+          "result": "pass",
+          "at": "2026-12-23"
+        }
+      ],
+      "reviews": [
+        {
+          "role": "wording-reviewer",
+          "by": "codex-wording-reviewer-S3.6.b",
+          "at": "2026-12-23",
+          "verdict": "approve",
+          "scope": [
+            "en",
+            "vi"
+          ],
+          "notes": "Codex wording review, independent of the Codex copywriter. Attempt 1 (2e5af66) changes requested: Trough Horse defined too narrowly, a piece said to stand between the Generals one move too early, a capture called a check. Attempt 2 (2403aa0) changes requested: i06l1-07.f9e8 showed the escape one move too late, old test times, one coverage sentence. Attempt 3 (cf96fcf) changes requested: every learner text accepted, two document points. Attempt 4 (025291d): approve, whole unit."
+        },
+        {
+          "role": "content-reviewer",
+          "by": "content-reviewer-S3.6.b",
+          "at": "2026-12-23",
+          "verdict": "approve",
+          "scope": [
+            "chess",
+            "en",
+            "vi",
+            "assessment"
+          ],
+          "notes": "Attempt 1 (2e5af66) changes requested: i06l5-07 accepted a move that loses an Elephant at ply 8, a false reason in i06-c15, Red's recapture shown as the learner's move in i06l5-02, no text said that every reply allows the mate. Attempt 2 (2403aa0) changes requested: a wrong option of i06l2-06 was a forced mate in four. Attempt 3 (cf96fcf): approve, new i06-c04 and i06l2-06 option checked, no slower mate among 172 rejected first moves; confirmed at 025291d for the last two i06-c04 texts."
+        }
+      ]
+    },
+    {
+      "id": "i06-p01",
+      "version": 1,
+      "contentHash": "84ad24fadf2d4877fcddbbda1668fb81e48f6e4b39698121691ae58d681c5021",
+      "author": "implementer-S3.6.b",
+      "checks": [
+        {
+          "name": "content validator + pool validator + release test + i06-patterns + pilot-i06 + pilot-i06-defence + pilot-i06-texts",
+          "tool": "npx vitest run src/content",
+          "result": "pass",
+          "at": "2026-12-23"
+        }
+      ],
+      "reviews": [
+        {
+          "role": "wording-reviewer",
+          "by": "codex-wording-reviewer-S3.6.b",
+          "at": "2026-12-23",
+          "verdict": "approve",
+          "scope": [
+            "en",
+            "vi"
+          ],
+          "notes": "Codex wording review, independent of the Codex copywriter. Attempt 1 (2e5af66) changes requested: Trough Horse defined too narrowly, a piece said to stand between the Generals one move too early, a capture called a check. Attempt 2 (2403aa0) changes requested: i06l1-07.f9e8 showed the escape one move too late, old test times, one coverage sentence. Attempt 3 (cf96fcf) changes requested: every learner text accepted, two document points. Attempt 4 (025291d): approve, whole unit."
+        },
+        {
+          "role": "content-reviewer",
+          "by": "content-reviewer-S3.6.b",
+          "at": "2026-12-23",
+          "verdict": "approve",
+          "scope": [
+            "chess",
+            "en",
+            "vi",
+            "assessment"
+          ],
+          "notes": "Attempt 1 (2e5af66) changes requested: i06l5-07 accepted a move that loses an Elephant at ply 8, a false reason in i06-c15, Red's recapture shown as the learner's move in i06l5-02, no text said that every reply allows the mate. Attempt 2 (2403aa0) changes requested: a wrong option of i06l2-06 was a forced mate in four. Attempt 3 (cf96fcf): approve, new i06-c04 and i06l2-06 option checked, no slower mate among 172 rejected first moves; confirmed at 025291d for the last two i06-c04 texts."
+        }
+      ]
+    },
+    {
+      "id": "i06-p02",
+      "version": 1,
+      "contentHash": "7583643e6161e21435182e0f4339b67b1a0ae6ceac41429dd007205b2d493f33",
+      "author": "implementer-S3.6.b",
+      "checks": [
+        {
+          "name": "content validator + pool validator + release test + i06-patterns + pilot-i06 + pilot-i06-defence + pilot-i06-texts",
+          "tool": "npx vitest run src/content",
+          "result": "pass",
+          "at": "2026-12-23"
+        }
+      ],
+      "reviews": [
+        {
+          "role": "wording-reviewer",
+          "by": "codex-wording-reviewer-S3.6.b",
+          "at": "2026-12-23",
+          "verdict": "approve",
+          "scope": [
+            "en",
+            "vi"
+          ],
+          "notes": "Codex wording review, independent of the Codex copywriter. Attempt 1 (2e5af66) changes requested: Trough Horse defined too narrowly, a piece said to stand between the Generals one move too early, a capture called a check. Attempt 2 (2403aa0) changes requested: i06l1-07.f9e8 showed the escape one move too late, old test times, one coverage sentence. Attempt 3 (cf96fcf) changes requested: every learner text accepted, two document points. Attempt 4 (025291d): approve, whole unit."
+        },
+        {
+          "role": "content-reviewer",
+          "by": "content-reviewer-S3.6.b",
+          "at": "2026-12-23",
+          "verdict": "approve",
+          "scope": [
+            "chess",
+            "en",
+            "vi",
+            "assessment"
+          ],
+          "notes": "Attempt 1 (2e5af66) changes requested: i06l5-07 accepted a move that loses an Elephant at ply 8, a false reason in i06-c15, Red's recapture shown as the learner's move in i06l5-02, no text said that every reply allows the mate. Attempt 2 (2403aa0) changes requested: a wrong option of i06l2-06 was a forced mate in four. Attempt 3 (cf96fcf): approve, new i06-c04 and i06l2-06 option checked, no slower mate among 172 rejected first moves; confirmed at 025291d for the last two i06-c04 texts."
+        }
+      ]
+    },
+    {
+      "id": "i06-c01",
+      "version": 1,
+      "contentHash": "7d52e19e44de155977014f60b3affaeeb55a8695d812a5aa9bbd58f036b68d3e",
+      "author": "implementer-S3.6.b",
+      "checks": [
+        {
+          "name": "content validator + pool validator + release test + i06-patterns + pilot-i06 + pilot-i06-defence + pilot-i06-texts",
+          "tool": "npx vitest run src/content",
+          "result": "pass",
+          "at": "2026-12-23"
+        }
+      ],
+      "reviews": [
+        {
+          "role": "wording-reviewer",
+          "by": "codex-wording-reviewer-S3.6.b",
+          "at": "2026-12-23",
+          "verdict": "approve",
+          "scope": [
+            "en",
+            "vi"
+          ],
+          "notes": "Codex wording review, independent of the Codex copywriter. Attempt 1 (2e5af66) changes requested: Trough Horse defined too narrowly, a piece said to stand between the Generals one move too early, a capture called a check. Attempt 2 (2403aa0) changes requested: i06l1-07.f9e8 showed the escape one move too late, old test times, one coverage sentence. Attempt 3 (cf96fcf) changes requested: every learner text accepted, two document points. Attempt 4 (025291d): approve, whole unit."
+        },
+        {
+          "role": "content-reviewer",
+          "by": "content-reviewer-S3.6.b",
+          "at": "2026-12-23",
+          "verdict": "approve",
+          "scope": [
+            "chess",
+            "en",
+            "vi",
+            "assessment"
+          ],
+          "notes": "Attempt 1 (2e5af66) changes requested: i06l5-07 accepted a move that loses an Elephant at ply 8, a false reason in i06-c15, Red's recapture shown as the learner's move in i06l5-02, no text said that every reply allows the mate. Attempt 2 (2403aa0) changes requested: a wrong option of i06l2-06 was a forced mate in four. Attempt 3 (cf96fcf): approve, new i06-c04 and i06l2-06 option checked, no slower mate among 172 rejected first moves; confirmed at 025291d for the last two i06-c04 texts."
+        }
+      ]
+    },
+    {
+      "id": "i06-c02",
+      "version": 1,
+      "contentHash": "18c293e840d9e29b4d67bb70ad967d8317ecc8e717ff34b030a558db9243370b",
+      "author": "implementer-S3.6.b",
+      "checks": [
+        {
+          "name": "content validator + pool validator + release test + i06-patterns + pilot-i06 + pilot-i06-defence + pilot-i06-texts",
+          "tool": "npx vitest run src/content",
+          "result": "pass",
+          "at": "2026-12-23"
+        }
+      ],
+      "reviews": [
+        {
+          "role": "wording-reviewer",
+          "by": "codex-wording-reviewer-S3.6.b",
+          "at": "2026-12-23",
+          "verdict": "approve",
+          "scope": [
+            "en",
+            "vi"
+          ],
+          "notes": "Codex wording review, independent of the Codex copywriter. Attempt 1 (2e5af66) changes requested: Trough Horse defined too narrowly, a piece said to stand between the Generals one move too early, a capture called a check. Attempt 2 (2403aa0) changes requested: i06l1-07.f9e8 showed the escape one move too late, old test times, one coverage sentence. Attempt 3 (cf96fcf) changes requested: every learner text accepted, two document points. Attempt 4 (025291d): approve, whole unit."
+        },
+        {
+          "role": "content-reviewer",
+          "by": "content-reviewer-S3.6.b",
+          "at": "2026-12-23",
+          "verdict": "approve",
+          "scope": [
+            "chess",
+            "en",
+            "vi",
+            "assessment"
+          ],
+          "notes": "Attempt 1 (2e5af66) changes requested: i06l5-07 accepted a move that loses an Elephant at ply 8, a false reason in i06-c15, Red's recapture shown as the learner's move in i06l5-02, no text said that every reply allows the mate. Attempt 2 (2403aa0) changes requested: a wrong option of i06l2-06 was a forced mate in four. Attempt 3 (cf96fcf): approve, new i06-c04 and i06l2-06 option checked, no slower mate among 172 rejected first moves; confirmed at 025291d for the last two i06-c04 texts."
+        }
+      ]
+    },
+    {
+      "id": "i06-c03",
+      "version": 1,
+      "contentHash": "b956f4cc1a5fc64e81c298617bf6f12008e29702166b69f591392a4864a1dc9f",
+      "author": "implementer-S3.6.b",
+      "checks": [
+        {
+          "name": "content validator + pool validator + release test + i06-patterns + pilot-i06 + pilot-i06-defence + pilot-i06-texts",
+          "tool": "npx vitest run src/content",
+          "result": "pass",
+          "at": "2026-12-23"
+        }
+      ],
+      "reviews": [
+        {
+          "role": "wording-reviewer",
+          "by": "codex-wording-reviewer-S3.6.b",
+          "at": "2026-12-23",
+          "verdict": "approve",
+          "scope": [
+            "en",
+            "vi"
+          ],
+          "notes": "Codex wording review, independent of the Codex copywriter. Attempt 1 (2e5af66) changes requested: Trough Horse defined too narrowly, a piece said to stand between the Generals one move too early, a capture called a check. Attempt 2 (2403aa0) changes requested: i06l1-07.f9e8 showed the escape one move too late, old test times, one coverage sentence. Attempt 3 (cf96fcf) changes requested: every learner text accepted, two document points. Attempt 4 (025291d): approve, whole unit."
+        },
+        {
+          "role": "content-reviewer",
+          "by": "content-reviewer-S3.6.b",
+          "at": "2026-12-23",
+          "verdict": "approve",
+          "scope": [
+            "chess",
+            "en",
+            "vi",
+            "assessment"
+          ],
+          "notes": "Attempt 1 (2e5af66) changes requested: i06l5-07 accepted a move that loses an Elephant at ply 8, a false reason in i06-c15, Red's recapture shown as the learner's move in i06l5-02, no text said that every reply allows the mate. Attempt 2 (2403aa0) changes requested: a wrong option of i06l2-06 was a forced mate in four. Attempt 3 (cf96fcf): approve, new i06-c04 and i06l2-06 option checked, no slower mate among 172 rejected first moves; confirmed at 025291d for the last two i06-c04 texts."
+        }
+      ]
+    },
+    {
+      "id": "i06-c04",
+      "version": 1,
+      "contentHash": "4a67301ab89945304b2454d4d07e305e419992a3dbb595fcb5c206adfbebb0c3",
+      "author": "implementer-S3.6.b",
+      "checks": [
+        {
+          "name": "content validator + pool validator + release test + i06-patterns + pilot-i06 + pilot-i06-defence + pilot-i06-texts",
+          "tool": "npx vitest run src/content",
+          "result": "pass",
+          "at": "2026-12-23"
+        }
+      ],
+      "reviews": [
+        {
+          "role": "wording-reviewer",
+          "by": "codex-wording-reviewer-S3.6.b",
+          "at": "2026-12-23",
+          "verdict": "approve",
+          "scope": [
+            "en",
+            "vi"
+          ],
+          "notes": "Codex wording review, independent of the Codex copywriter. Attempt 1 (2e5af66) changes requested: Trough Horse defined too narrowly, a piece said to stand between the Generals one move too early, a capture called a check. Attempt 2 (2403aa0) changes requested: i06l1-07.f9e8 showed the escape one move too late, old test times, one coverage sentence. Attempt 3 (cf96fcf) changes requested: every learner text accepted, two document points. Attempt 4 (025291d): approve, whole unit."
+        },
+        {
+          "role": "content-reviewer",
+          "by": "content-reviewer-S3.6.b",
+          "at": "2026-12-23",
+          "verdict": "approve",
+          "scope": [
+            "chess",
+            "en",
+            "vi",
+            "assessment"
+          ],
+          "notes": "Attempt 1 (2e5af66) changes requested: i06l5-07 accepted a move that loses an Elephant at ply 8, a false reason in i06-c15, Red's recapture shown as the learner's move in i06l5-02, no text said that every reply allows the mate. Attempt 2 (2403aa0) changes requested: a wrong option of i06l2-06 was a forced mate in four. Attempt 3 (cf96fcf): approve, new i06-c04 and i06l2-06 option checked, no slower mate among 172 rejected first moves; confirmed at 025291d for the last two i06-c04 texts."
+        }
+      ]
+    },
+    {
+      "id": "i06-c05",
+      "version": 1,
+      "contentHash": "31ff92f608040bfb9f7b9853f2e9609186e0a430c56dbce6e1403ac9b3874ecc",
+      "author": "implementer-S3.6.b",
+      "checks": [
+        {
+          "name": "content validator + pool validator + release test + i06-patterns + pilot-i06 + pilot-i06-defence + pilot-i06-texts",
+          "tool": "npx vitest run src/content",
+          "result": "pass",
+          "at": "2026-12-23"
+        }
+      ],
+      "reviews": [
+        {
+          "role": "wording-reviewer",
+          "by": "codex-wording-reviewer-S3.6.b",
+          "at": "2026-12-23",
+          "verdict": "approve",
+          "scope": [
+            "en",
+            "vi"
+          ],
+          "notes": "Codex wording review, independent of the Codex copywriter. Attempt 1 (2e5af66) changes requested: Trough Horse defined too narrowly, a piece said to stand between the Generals one move too early, a capture called a check. Attempt 2 (2403aa0) changes requested: i06l1-07.f9e8 showed the escape one move too late, old test times, one coverage sentence. Attempt 3 (cf96fcf) changes requested: every learner text accepted, two document points. Attempt 4 (025291d): approve, whole unit."
+        },
+        {
+          "role": "content-reviewer",
+          "by": "content-reviewer-S3.6.b",
+          "at": "2026-12-23",
+          "verdict": "approve",
+          "scope": [
+            "chess",
+            "en",
+            "vi",
+            "assessment"
+          ],
+          "notes": "Attempt 1 (2e5af66) changes requested: i06l5-07 accepted a move that loses an Elephant at ply 8, a false reason in i06-c15, Red's recapture shown as the learner's move in i06l5-02, no text said that every reply allows the mate. Attempt 2 (2403aa0) changes requested: a wrong option of i06l2-06 was a forced mate in four. Attempt 3 (cf96fcf): approve, new i06-c04 and i06l2-06 option checked, no slower mate among 172 rejected first moves; confirmed at 025291d for the last two i06-c04 texts."
+        }
+      ]
+    },
+    {
+      "id": "i06-c06",
+      "version": 1,
+      "contentHash": "95755df25c9b90ef1d7da5c1da2faca1389247754842206c3f8bd3412bb110d1",
+      "author": "implementer-S3.6.b",
+      "checks": [
+        {
+          "name": "content validator + pool validator + release test + i06-patterns + pilot-i06 + pilot-i06-defence + pilot-i06-texts",
+          "tool": "npx vitest run src/content",
+          "result": "pass",
+          "at": "2026-12-23"
+        }
+      ],
+      "reviews": [
+        {
+          "role": "wording-reviewer",
+          "by": "codex-wording-reviewer-S3.6.b",
+          "at": "2026-12-23",
+          "verdict": "approve",
+          "scope": [
+            "en",
+            "vi"
+          ],
+          "notes": "Codex wording review, independent of the Codex copywriter. Attempt 1 (2e5af66) changes requested: Trough Horse defined too narrowly, a piece said to stand between the Generals one move too early, a capture called a check. Attempt 2 (2403aa0) changes requested: i06l1-07.f9e8 showed the escape one move too late, old test times, one coverage sentence. Attempt 3 (cf96fcf) changes requested: every learner text accepted, two document points. Attempt 4 (025291d): approve, whole unit."
+        },
+        {
+          "role": "content-reviewer",
+          "by": "content-reviewer-S3.6.b",
+          "at": "2026-12-23",
+          "verdict": "approve",
+          "scope": [
+            "chess",
+            "en",
+            "vi",
+            "assessment"
+          ],
+          "notes": "Attempt 1 (2e5af66) changes requested: i06l5-07 accepted a move that loses an Elephant at ply 8, a false reason in i06-c15, Red's recapture shown as the learner's move in i06l5-02, no text said that every reply allows the mate. Attempt 2 (2403aa0) changes requested: a wrong option of i06l2-06 was a forced mate in four. Attempt 3 (cf96fcf): approve, new i06-c04 and i06l2-06 option checked, no slower mate among 172 rejected first moves; confirmed at 025291d for the last two i06-c04 texts."
+        }
+      ]
+    },
+    {
+      "id": "i06-c07",
+      "version": 1,
+      "contentHash": "7696ccab01bfac4884964ab3a45f702da9457b6c1c522f583c4f64a5c098f6cf",
+      "author": "implementer-S3.6.b",
+      "checks": [
+        {
+          "name": "content validator + pool validator + release test + i06-patterns + pilot-i06 + pilot-i06-defence + pilot-i06-texts",
+          "tool": "npx vitest run src/content",
+          "result": "pass",
+          "at": "2026-12-23"
+        }
+      ],
+      "reviews": [
+        {
+          "role": "wording-reviewer",
+          "by": "codex-wording-reviewer-S3.6.b",
+          "at": "2026-12-23",
+          "verdict": "approve",
+          "scope": [
+            "en",
+            "vi"
+          ],
+          "notes": "Codex wording review, independent of the Codex copywriter. Attempt 1 (2e5af66) changes requested: Trough Horse defined too narrowly, a piece said to stand between the Generals one move too early, a capture called a check. Attempt 2 (2403aa0) changes requested: i06l1-07.f9e8 showed the escape one move too late, old test times, one coverage sentence. Attempt 3 (cf96fcf) changes requested: every learner text accepted, two document points. Attempt 4 (025291d): approve, whole unit."
+        },
+        {
+          "role": "content-reviewer",
+          "by": "content-reviewer-S3.6.b",
+          "at": "2026-12-23",
+          "verdict": "approve",
+          "scope": [
+            "chess",
+            "en",
+            "vi",
+            "assessment"
+          ],
+          "notes": "Attempt 1 (2e5af66) changes requested: i06l5-07 accepted a move that loses an Elephant at ply 8, a false reason in i06-c15, Red's recapture shown as the learner's move in i06l5-02, no text said that every reply allows the mate. Attempt 2 (2403aa0) changes requested: a wrong option of i06l2-06 was a forced mate in four. Attempt 3 (cf96fcf): approve, new i06-c04 and i06l2-06 option checked, no slower mate among 172 rejected first moves; confirmed at 025291d for the last two i06-c04 texts."
+        }
+      ]
+    },
+    {
+      "id": "i06-c08",
+      "version": 1,
+      "contentHash": "89882aeaa68d976bd931858f8337634ff83ae5feedbb0847c8123176a309c2fc",
+      "author": "implementer-S3.6.b",
+      "checks": [
+        {
+          "name": "content validator + pool validator + release test + i06-patterns + pilot-i06 + pilot-i06-defence + pilot-i06-texts",
+          "tool": "npx vitest run src/content",
+          "result": "pass",
+          "at": "2026-12-23"
+        }
+      ],
+      "reviews": [
+        {
+          "role": "wording-reviewer",
+          "by": "codex-wording-reviewer-S3.6.b",
+          "at": "2026-12-23",
+          "verdict": "approve",
+          "scope": [
+            "en",
+            "vi"
+          ],
+          "notes": "Codex wording review, independent of the Codex copywriter. Attempt 1 (2e5af66) changes requested: Trough Horse defined too narrowly, a piece said to stand between the Generals one move too early, a capture called a check. Attempt 2 (2403aa0) changes requested: i06l1-07.f9e8 showed the escape one move too late, old test times, one coverage sentence. Attempt 3 (cf96fcf) changes requested: every learner text accepted, two document points. Attempt 4 (025291d): approve, whole unit."
+        },
+        {
+          "role": "content-reviewer",
+          "by": "content-reviewer-S3.6.b",
+          "at": "2026-12-23",
+          "verdict": "approve",
+          "scope": [
+            "chess",
+            "en",
+            "vi",
+            "assessment"
+          ],
+          "notes": "Attempt 1 (2e5af66) changes requested: i06l5-07 accepted a move that loses an Elephant at ply 8, a false reason in i06-c15, Red's recapture shown as the learner's move in i06l5-02, no text said that every reply allows the mate. Attempt 2 (2403aa0) changes requested: a wrong option of i06l2-06 was a forced mate in four. Attempt 3 (cf96fcf): approve, new i06-c04 and i06l2-06 option checked, no slower mate among 172 rejected first moves; confirmed at 025291d for the last two i06-c04 texts."
+        }
+      ]
+    },
+    {
+      "id": "i06-c09",
+      "version": 1,
+      "contentHash": "38247464425ce4af98d5e17a5b24cdaffc2511aae0db7aecfad8a8bc997c43bc",
+      "author": "implementer-S3.6.b",
+      "checks": [
+        {
+          "name": "content validator + pool validator + release test + i06-patterns + pilot-i06 + pilot-i06-defence + pilot-i06-texts",
+          "tool": "npx vitest run src/content",
+          "result": "pass",
+          "at": "2026-12-23"
+        }
+      ],
+      "reviews": [
+        {
+          "role": "wording-reviewer",
+          "by": "codex-wording-reviewer-S3.6.b",
+          "at": "2026-12-23",
+          "verdict": "approve",
+          "scope": [
+            "en",
+            "vi"
+          ],
+          "notes": "Codex wording review, independent of the Codex copywriter. Attempt 1 (2e5af66) changes requested: Trough Horse defined too narrowly, a piece said to stand between the Generals one move too early, a capture called a check. Attempt 2 (2403aa0) changes requested: i06l1-07.f9e8 showed the escape one move too late, old test times, one coverage sentence. Attempt 3 (cf96fcf) changes requested: every learner text accepted, two document points. Attempt 4 (025291d): approve, whole unit."
+        },
+        {
+          "role": "content-reviewer",
+          "by": "content-reviewer-S3.6.b",
+          "at": "2026-12-23",
+          "verdict": "approve",
+          "scope": [
+            "chess",
+            "en",
+            "vi",
+            "assessment"
+          ],
+          "notes": "Attempt 1 (2e5af66) changes requested: i06l5-07 accepted a move that loses an Elephant at ply 8, a false reason in i06-c15, Red's recapture shown as the learner's move in i06l5-02, no text said that every reply allows the mate. Attempt 2 (2403aa0) changes requested: a wrong option of i06l2-06 was a forced mate in four. Attempt 3 (cf96fcf): approve, new i06-c04 and i06l2-06 option checked, no slower mate among 172 rejected first moves; confirmed at 025291d for the last two i06-c04 texts."
+        }
+      ]
+    },
+    {
+      "id": "i06-c10",
+      "version": 1,
+      "contentHash": "34a010e8293ada219703cc5e19fbeb3363f62da0aeb3cdb84ceaf4200189f88d",
+      "author": "implementer-S3.6.b",
+      "checks": [
+        {
+          "name": "content validator + pool validator + release test + i06-patterns + pilot-i06 + pilot-i06-defence + pilot-i06-texts",
+          "tool": "npx vitest run src/content",
+          "result": "pass",
+          "at": "2026-12-23"
+        }
+      ],
+      "reviews": [
+        {
+          "role": "wording-reviewer",
+          "by": "codex-wording-reviewer-S3.6.b",
+          "at": "2026-12-23",
+          "verdict": "approve",
+          "scope": [
+            "en",
+            "vi"
+          ],
+          "notes": "Codex wording review, independent of the Codex copywriter. Attempt 1 (2e5af66) changes requested: Trough Horse defined too narrowly, a piece said to stand between the Generals one move too early, a capture called a check. Attempt 2 (2403aa0) changes requested: i06l1-07.f9e8 showed the escape one move too late, old test times, one coverage sentence. Attempt 3 (cf96fcf) changes requested: every learner text accepted, two document points. Attempt 4 (025291d): approve, whole unit."
+        },
+        {
+          "role": "content-reviewer",
+          "by": "content-reviewer-S3.6.b",
+          "at": "2026-12-23",
+          "verdict": "approve",
+          "scope": [
+            "chess",
+            "en",
+            "vi",
+            "assessment"
+          ],
+          "notes": "Attempt 1 (2e5af66) changes requested: i06l5-07 accepted a move that loses an Elephant at ply 8, a false reason in i06-c15, Red's recapture shown as the learner's move in i06l5-02, no text said that every reply allows the mate. Attempt 2 (2403aa0) changes requested: a wrong option of i06l2-06 was a forced mate in four. Attempt 3 (cf96fcf): approve, new i06-c04 and i06l2-06 option checked, no slower mate among 172 rejected first moves; confirmed at 025291d for the last two i06-c04 texts."
+        }
+      ]
+    },
+    {
+      "id": "i06-c11",
+      "version": 1,
+      "contentHash": "0f7102ccba88da8ae72c08b1a48d9cf72a8a88dcac94ead92251bc22538dd69f",
+      "author": "implementer-S3.6.b",
+      "checks": [
+        {
+          "name": "content validator + pool validator + release test + i06-patterns + pilot-i06 + pilot-i06-defence + pilot-i06-texts",
+          "tool": "npx vitest run src/content",
+          "result": "pass",
+          "at": "2026-12-23"
+        }
+      ],
+      "reviews": [
+        {
+          "role": "wording-reviewer",
+          "by": "codex-wording-reviewer-S3.6.b",
+          "at": "2026-12-23",
+          "verdict": "approve",
+          "scope": [
+            "en",
+            "vi"
+          ],
+          "notes": "Codex wording review, independent of the Codex copywriter. Attempt 1 (2e5af66) changes requested: Trough Horse defined too narrowly, a piece said to stand between the Generals one move too early, a capture called a check. Attempt 2 (2403aa0) changes requested: i06l1-07.f9e8 showed the escape one move too late, old test times, one coverage sentence. Attempt 3 (cf96fcf) changes requested: every learner text accepted, two document points. Attempt 4 (025291d): approve, whole unit."
+        },
+        {
+          "role": "content-reviewer",
+          "by": "content-reviewer-S3.6.b",
+          "at": "2026-12-23",
+          "verdict": "approve",
+          "scope": [
+            "chess",
+            "en",
+            "vi",
+            "assessment"
+          ],
+          "notes": "Attempt 1 (2e5af66) changes requested: i06l5-07 accepted a move that loses an Elephant at ply 8, a false reason in i06-c15, Red's recapture shown as the learner's move in i06l5-02, no text said that every reply allows the mate. Attempt 2 (2403aa0) changes requested: a wrong option of i06l2-06 was a forced mate in four. Attempt 3 (cf96fcf): approve, new i06-c04 and i06l2-06 option checked, no slower mate among 172 rejected first moves; confirmed at 025291d for the last two i06-c04 texts."
+        }
+      ]
+    },
+    {
+      "id": "i06-c12",
+      "version": 1,
+      "contentHash": "5ed32c2321f51e4b412d09d3f3ea5408e8fb327d9140fd4d17965dc3d0a2c6e2",
+      "author": "implementer-S3.6.b",
+      "checks": [
+        {
+          "name": "content validator + pool validator + release test + i06-patterns + pilot-i06 + pilot-i06-defence + pilot-i06-texts",
+          "tool": "npx vitest run src/content",
+          "result": "pass",
+          "at": "2026-12-23"
+        }
+      ],
+      "reviews": [
+        {
+          "role": "wording-reviewer",
+          "by": "codex-wording-reviewer-S3.6.b",
+          "at": "2026-12-23",
+          "verdict": "approve",
+          "scope": [
+            "en",
+            "vi"
+          ],
+          "notes": "Codex wording review, independent of the Codex copywriter. Attempt 1 (2e5af66) changes requested: Trough Horse defined too narrowly, a piece said to stand between the Generals one move too early, a capture called a check. Attempt 2 (2403aa0) changes requested: i06l1-07.f9e8 showed the escape one move too late, old test times, one coverage sentence. Attempt 3 (cf96fcf) changes requested: every learner text accepted, two document points. Attempt 4 (025291d): approve, whole unit."
+        },
+        {
+          "role": "content-reviewer",
+          "by": "content-reviewer-S3.6.b",
+          "at": "2026-12-23",
+          "verdict": "approve",
+          "scope": [
+            "chess",
+            "en",
+            "vi",
+            "assessment"
+          ],
+          "notes": "Attempt 1 (2e5af66) changes requested: i06l5-07 accepted a move that loses an Elephant at ply 8, a false reason in i06-c15, Red's recapture shown as the learner's move in i06l5-02, no text said that every reply allows the mate. Attempt 2 (2403aa0) changes requested: a wrong option of i06l2-06 was a forced mate in four. Attempt 3 (cf96fcf): approve, new i06-c04 and i06l2-06 option checked, no slower mate among 172 rejected first moves; confirmed at 025291d for the last two i06-c04 texts."
+        }
+      ]
+    },
+    {
+      "id": "i06-c13",
+      "version": 1,
+      "contentHash": "692ccd10eaab745e0f0c9137a7042b508c79071b5b2b040731b7f5320adb0aeb",
+      "author": "implementer-S3.6.b",
+      "checks": [
+        {
+          "name": "content validator + pool validator + release test + i06-patterns + pilot-i06 + pilot-i06-defence + pilot-i06-texts",
+          "tool": "npx vitest run src/content",
+          "result": "pass",
+          "at": "2026-12-23"
+        }
+      ],
+      "reviews": [
+        {
+          "role": "wording-reviewer",
+          "by": "codex-wording-reviewer-S3.6.b",
+          "at": "2026-12-23",
+          "verdict": "approve",
+          "scope": [
+            "en",
+            "vi"
+          ],
+          "notes": "Codex wording review, independent of the Codex copywriter. Attempt 1 (2e5af66) changes requested: Trough Horse defined too narrowly, a piece said to stand between the Generals one move too early, a capture called a check. Attempt 2 (2403aa0) changes requested: i06l1-07.f9e8 showed the escape one move too late, old test times, one coverage sentence. Attempt 3 (cf96fcf) changes requested: every learner text accepted, two document points. Attempt 4 (025291d): approve, whole unit."
+        },
+        {
+          "role": "content-reviewer",
+          "by": "content-reviewer-S3.6.b",
+          "at": "2026-12-23",
+          "verdict": "approve",
+          "scope": [
+            "chess",
+            "en",
+            "vi",
+            "assessment"
+          ],
+          "notes": "Attempt 1 (2e5af66) changes requested: i06l5-07 accepted a move that loses an Elephant at ply 8, a false reason in i06-c15, Red's recapture shown as the learner's move in i06l5-02, no text said that every reply allows the mate. Attempt 2 (2403aa0) changes requested: a wrong option of i06l2-06 was a forced mate in four. Attempt 3 (cf96fcf): approve, new i06-c04 and i06l2-06 option checked, no slower mate among 172 rejected first moves; confirmed at 025291d for the last two i06-c04 texts."
+        }
+      ]
+    },
+    {
+      "id": "i06-c14",
+      "version": 1,
+      "contentHash": "d095d93be0e8a525d082681fbed1fe09714fd653d9985817e1b6709de5a28139",
+      "author": "implementer-S3.6.b",
+      "checks": [
+        {
+          "name": "content validator + pool validator + release test + i06-patterns + pilot-i06 + pilot-i06-defence + pilot-i06-texts",
+          "tool": "npx vitest run src/content",
+          "result": "pass",
+          "at": "2026-12-23"
+        }
+      ],
+      "reviews": [
+        {
+          "role": "wording-reviewer",
+          "by": "codex-wording-reviewer-S3.6.b",
+          "at": "2026-12-23",
+          "verdict": "approve",
+          "scope": [
+            "en",
+            "vi"
+          ],
+          "notes": "Codex wording review, independent of the Codex copywriter. Attempt 1 (2e5af66) changes requested: Trough Horse defined too narrowly, a piece said to stand between the Generals one move too early, a capture called a check. Attempt 2 (2403aa0) changes requested: i06l1-07.f9e8 showed the escape one move too late, old test times, one coverage sentence. Attempt 3 (cf96fcf) changes requested: every learner text accepted, two document points. Attempt 4 (025291d): approve, whole unit."
+        },
+        {
+          "role": "content-reviewer",
+          "by": "content-reviewer-S3.6.b",
+          "at": "2026-12-23",
+          "verdict": "approve",
+          "scope": [
+            "chess",
+            "en",
+            "vi",
+            "assessment"
+          ],
+          "notes": "Attempt 1 (2e5af66) changes requested: i06l5-07 accepted a move that loses an Elephant at ply 8, a false reason in i06-c15, Red's recapture shown as the learner's move in i06l5-02, no text said that every reply allows the mate. Attempt 2 (2403aa0) changes requested: a wrong option of i06l2-06 was a forced mate in four. Attempt 3 (cf96fcf): approve, new i06-c04 and i06l2-06 option checked, no slower mate among 172 rejected first moves; confirmed at 025291d for the last two i06-c04 texts."
+        }
+      ]
+    },
+    {
+      "id": "i06-c15",
+      "version": 1,
+      "contentHash": "50b3552e7c950e558234b693bd9fd80759242e9f0f27c61df96e8fcb1317aa8e",
+      "author": "implementer-S3.6.b",
+      "checks": [
+        {
+          "name": "content validator + pool validator + release test + i06-patterns + pilot-i06 + pilot-i06-defence + pilot-i06-texts",
+          "tool": "npx vitest run src/content",
+          "result": "pass",
+          "at": "2026-12-23"
+        }
+      ],
+      "reviews": [
+        {
+          "role": "wording-reviewer",
+          "by": "codex-wording-reviewer-S3.6.b",
+          "at": "2026-12-23",
+          "verdict": "approve",
+          "scope": [
+            "en",
+            "vi"
+          ],
+          "notes": "Codex wording review, independent of the Codex copywriter. Attempt 1 (2e5af66) changes requested: Trough Horse defined too narrowly, a piece said to stand between the Generals one move too early, a capture called a check. Attempt 2 (2403aa0) changes requested: i06l1-07.f9e8 showed the escape one move too late, old test times, one coverage sentence. Attempt 3 (cf96fcf) changes requested: every learner text accepted, two document points. Attempt 4 (025291d): approve, whole unit."
+        },
+        {
+          "role": "content-reviewer",
+          "by": "content-reviewer-S3.6.b",
+          "at": "2026-12-23",
+          "verdict": "approve",
+          "scope": [
+            "chess",
+            "en",
+            "vi",
+            "assessment"
+          ],
+          "notes": "Attempt 1 (2e5af66) changes requested: i06l5-07 accepted a move that loses an Elephant at ply 8, a false reason in i06-c15, Red's recapture shown as the learner's move in i06l5-02, no text said that every reply allows the mate. Attempt 2 (2403aa0) changes requested: a wrong option of i06l2-06 was a forced mate in four. Attempt 3 (cf96fcf): approve, new i06-c04 and i06l2-06 option checked, no slower mate among 172 rejected first moves; confirmed at 025291d for the last two i06-c04 texts."
+        }
+      ]
+    },
+    {
+      "id": "i06-c16",
+      "version": 1,
+      "contentHash": "0b2ed96d654cdb780499036b787db1c2f35e73e35539e75e821aba8488dc25a9",
+      "author": "implementer-S3.6.b",
+      "checks": [
+        {
+          "name": "content validator + pool validator + release test + i06-patterns + pilot-i06 + pilot-i06-defence + pilot-i06-texts",
+          "tool": "npx vitest run src/content",
+          "result": "pass",
+          "at": "2026-12-23"
+        }
+      ],
+      "reviews": [
+        {
+          "role": "wording-reviewer",
+          "by": "codex-wording-reviewer-S3.6.b",
+          "at": "2026-12-23",
+          "verdict": "approve",
+          "scope": [
+            "en",
+            "vi"
+          ],
+          "notes": "Codex wording review, independent of the Codex copywriter. Attempt 1 (2e5af66) changes requested: Trough Horse defined too narrowly, a piece said to stand between the Generals one move too early, a capture called a check. Attempt 2 (2403aa0) changes requested: i06l1-07.f9e8 showed the escape one move too late, old test times, one coverage sentence. Attempt 3 (cf96fcf) changes requested: every learner text accepted, two document points. Attempt 4 (025291d): approve, whole unit."
+        },
+        {
+          "role": "content-reviewer",
+          "by": "content-reviewer-S3.6.b",
+          "at": "2026-12-23",
+          "verdict": "approve",
+          "scope": [
+            "chess",
+            "en",
+            "vi",
+            "assessment"
+          ],
+          "notes": "Attempt 1 (2e5af66) changes requested: i06l5-07 accepted a move that loses an Elephant at ply 8, a false reason in i06-c15, Red's recapture shown as the learner's move in i06l5-02, no text said that every reply allows the mate. Attempt 2 (2403aa0) changes requested: a wrong option of i06l2-06 was a forced mate in four. Attempt 3 (cf96fcf): approve, new i06-c04 and i06l2-06 option checked, no slower mate among 172 rejected first moves; confirmed at 025291d for the last two i06-c04 texts."
+        }
+      ]
+    }
+  ]
+}

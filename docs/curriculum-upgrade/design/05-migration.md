@@ -81,7 +81,7 @@ included (01-audit.md convention). New ids are those of 02-curriculum.md §3.3 (
 | `TXT` | Colour-specific or outdated wording ("Red sits at the bottom", "Red's side") must become neutral or name both sides | per item |
 | `POS` | **Unreachable Soldier** (a Soldier that could never stand there in a game: before its river on an odd file, or behind its start rank; or two own Soldiers on one file before the river, added by D5). Accepted by the engine, but an illegal placement under 07-sourcing.md §4.1 (the puzzle verifier's reachable-point rule); 13 positions (§9 command 3). Reposition or remove the Soldier and re-verify | per item |
 | `HINT` | Has per-move `hints`; map them onto the hint ladder (02 §5.2: idea → piece → move) and record their use (03 §3.1) | per item |
-| `NAME` | Uses the name "Palcorner Horse"; rename to the glossary name (02 §4, Ngọa tào Horse) | per item |
+| `NAME` | Uses the name "Palcorner Horse"; rename to the glossary name (02 §4, Trough Horse) | per item |
 | `MSG` | Claims competence ("Master level!", "Masters find it…"); rewrite: no learner label from completion (03 §9) | per item |
 | `VAR` | Planned use needs the "varied defence" capability (02 e01, Needs architecture confirmation) | per item |
 | `MOTIF` | The stored explanation or prompt misdescribes the motif (e.g. claims a quiet move where the main line has none); rewrite the text to what the line actually does | per item |

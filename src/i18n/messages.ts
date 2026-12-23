@@ -354,12 +354,12 @@ export const messages = {
   'combination.hint': { en: 'Show a hint', vi: 'Xem gợi ý' },
   'combination.hintPiece': { en: 'Move the marked piece.', vi: 'Hãy đi quân được đánh dấu.' },
   'combination.wrong.mate': {
-    en: 'That move lets Black escape. There is a forced mate: look for checks first.',
-    vi: 'Nước đó để Đen thoát. Có một đòn chiếu bí bắt buộc: hãy tìm các nước chiếu trước.',
+    en: 'That move doesn’t guarantee checkmate within the required number of moves. Try again.',
+    vi: 'Nước này không đảm bảo chiếu bí trong số nước yêu cầu trước mọi cách đáp. Hãy thử lại.',
   },
   'combination.wrong.mate.neutral': {
-    en: 'That move lets the opponent’s General escape. There is a forced mate: look for checks first.',
-    vi: 'Nước đó để Tướng đối phương thoát. Có một đòn chiếu bí bắt buộc: hãy tìm các nước chiếu trước.',
+    en: 'That move doesn’t guarantee checkmate within the required number of moves. Try again.',
+    vi: 'Nước này không đảm bảo chiếu bí trong số nước yêu cầu trước mọi cách đáp. Hãy thử lại.',
   },
   'combination.wrong.material': {
     en: 'That doesn’t win material against the opponent’s best defence.',
@@ -9013,6 +9013,589 @@ export const messages = {
     vi: 'Phòng thủ trước các thế chiếu bí bằng Pháo',
   },
   // ---------- end i05 ----------
+
+  // ---------- i06 (S3.6.b) ----------
+  'i06-c01.b6c8': {
+    en: 'H8+7 gives check, but the General escapes with K5=6.',
+    vi: 'M8.7 chiếu, nhưng Tướng đối phương thoát bằng Tg5-6.',
+  },
+  'i06-c01.e1f1': {
+    en: 'K5=4 threatens mate with H8+7, but C8=6 blocks your General’s file and gives the enemy General an exit.',
+    vi: 'Tg5-4 dọa chiếu bí bằng M8.7, nhưng P8-6 chắn lộ của Tướng bạn, mở lối thoát cho Tướng đối phương.',
+  },
+  'i06-c01.g8e8': {
+    en: 'R3=5 gives check, but A4+5 takes your Chariot.',
+    vi: 'X3-5 chiếu, nhưng đối phương bắt Xe của bạn bằng S4.5.',
+  },
+  'i06-c01.ok': {
+    en: 'The quiet R3=4 closes the last exit. Whatever your opponent plays, even P7+1, H8+7 mates.',
+    vi: 'Nước êm X3-4 khóa lối thoát cuối cùng. Dù đối phương đáp thế nào, kể cả B7.1, M8.7 vẫn chiếu bí.',
+  },
+  'i06-c02.tempt': {
+    en: 'H8+6 gives check, but the General escapes with K5=4.',
+    vi: 'M8.6 chiếu, nhưng Tướng đối phương thoát bằng Tg5-4.',
+  },
+  'i06-c02.x': {
+    en: 'After H8+7 and the reply K5=4, your Chariot mates with R1=6. Your Horse covers the only side exit while your Chariot controls the file.',
+    vi: 'Sau M8.7, nếu đối phương đáp Tg5-4 thì Xe chiếu bí bằng X1-6. Mã khóa lối ngang duy nhất, còn Xe khống chế đường dọc.',
+  },
+  'i06-c03.tempt': {
+    en: 'After R4+8, your opponent gives mate at once with H4+3.',
+    vi: 'Sau X4.8, đối phương chiếu bí ngay bằng M4.3.',
+  },
+  'i06-c04.tempt': {
+    en: 'R7+3 checks, but R1=3 takes your Chariot along the rank. You can win the Chariot back, but you lose the mate in two.',
+    vi: 'X7.3 chiếu, nhưng Xe đối phương đi ngang X1-3 bắt Xe của bạn. Bạn có thể bắt lại Xe nhưng không còn cách chiếu bí trong hai nước.',
+  },
+  'i06-c04.x': {
+    en: 'R3+1 checks. After K5-1, your other Chariot mates along the back rank with R7+4. After K5+1, it mates with R7+2. Your first Chariot keeps the General from returning to the middle rank of the palace.',
+    vi: 'X3.1 chiếu. Nếu Tướng lùi Tg5/1, Xe kia chiếu bí trên hàng cuối bằng X7.4. Nếu Tướng tiến Tg5.1, Xe kia chiếu bí bằng X7.2. Xe thứ nhất không cho Tướng trở về chỗ cũ.',
+  },
+  'i06-c05.tempt': {
+    en: 'After K5=4, your opponent gives mate at once with R2+1.',
+    vi: 'Sau Tg5-4, đối phương chiếu bí ngay bằng X2.1.',
+  },
+  'i06-c06.b6b1': {
+    en: 'R8-5 blocks, but R1=2 takes your Chariot with check.',
+    vi: 'X8/5 chặn được đường chiếu, nhưng X1-2 bắt Xe của bạn và chiếu tiếp.',
+  },
+  'i06-c06.f1f0': {
+    en: 'After K4-1, your opponent gives mate at once with R3=4.',
+    vi: 'Sau Tg4/1, đối phương chiếu bí ngay bằng X3-4.',
+  },
+  'i06-c06.ok': {
+    en: 'A6+5 blocks the Chariot’s check with a protected Advisor. After R1=5, your General can take the Chariot with K4=5.',
+    vi: 'S6.5 đưa Sĩ có quân bảo vệ vào chắn đường chiếu của Xe. Sau X1-5, Tướng bạn bắt Xe bằng Tg4-5.',
+  },
+  'i06-c07.tempt': {
+    en: 'H6+5 gives check, but the General escapes with K4=5.',
+    vi: 'M6.5 chiếu, nhưng Tướng đối phương thoát bằng Tg4-5.',
+  },
+  'i06-c07.x': {
+    en: 'After H6+7 and the reply K4=5, your Chariot mates with R1=5. Your Horse covers one side and an enemy Chariot blocks the other.',
+    vi: 'Sau M6.7, nếu đối phương đáp Tg4-5 thì Xe chiếu bí bằng X1-5. Mã khóa một bên, Xe đối phương chắn bên kia.',
+  },
+  'i06-c08.tempt': {
+    en: 'H2-3 gives check, but the General escapes with K5-1.',
+    vi: 'M2/3 chiếu, nhưng Tướng đối phương thoát bằng Tg5/1.',
+  },
+  'i06-c08.x': {
+    en: 'H2-4 uncovers your Chariot’s check across the rank and gives mate. Your Horse covers the retreat and an enemy Elephant blocks the way forward.',
+    vi: 'M2/4 mở đường cho Xe chiếu ngang, tạo thế chiếu bí. Mã khóa đường lùi và Tượng đối phương chắn lối tiến.',
+  },
+  'i06-c09.tempt': {
+    en: 'R4=5 attacks the Horse, but it moves away with H5+4 and gives mate.',
+    vi: 'X4-5 đuổi Mã, nhưng Mã vừa thoát vừa chiếu bí bằng M5.4.',
+  },
+  'i06-c10.tempt': {
+    en: 'R5+4 gives check, but the General escapes with K4+1.',
+    vi: 'X5.4 chiếu, nhưng Tướng đối phương thoát bằng Tg4.1.',
+  },
+  'i06-c10.x': {
+    en: 'R5=6 checks and opens the central file for your General. After R1=4 blocks, R6+2 mates along the file. A sideways step would face your General.',
+    vi: 'X5-6 vừa chiếu vừa mở lộ giữa cho Tướng bạn. Sau khi đối phương chặn bằng X1-4, X6.2 chiếu bí theo đường dọc. Đi ngang thì hai Tướng sẽ đối mặt.',
+  },
+  'i06-c11.tempt': {
+    en: 'After R6=8, your opponent gives mate at once with R5=6.',
+    vi: 'Sau X6-8, đối phương chiếu bí ngay bằng X5-6.',
+  },
+  'i06-c12.e8d8': {
+    en: 'After K5=4, your opponent gives mate at once with R6+1.',
+    vi: 'Sau Tg5-4, đối phương chiếu bí ngay bằng X6.1.',
+  },
+  'i06-c12.e8e9': {
+    en: 'After K5-1 your General escapes the check, but R6=4 takes your Chariot.',
+    vi: 'Tg5/1 giúp Tướng thoát chiếu nhưng X6-4 bắt mất Xe của bạn.',
+  },
+  'i06-c12.e8f8': {
+    en: 'After K5=6, your opponent gives mate at once with R6=4.',
+    vi: 'Sau Tg5-6, đối phương chiếu bí ngay bằng X6-4.',
+  },
+  'i06-c12.ok': {
+    en: 'R6-1 brings your Chariot back to block the Horse’s leg, ending the check.',
+    vi: 'X6/1 kéo Xe về cản chân Mã, giải được nước chiếu.',
+  },
+  'i06-c13.tempt': {
+    en: 'After K5+1, R2+7 checks. If you play K5-1, H8+7 mates.',
+    vi: 'Sau Tg5.1, đối phương chiếu X2.7. Nếu bạn đi Tg5/1, đối phương chiếu bí bằng M8.7.',
+  },
+  'i06-c14.tempt': {
+    en: 'After K4+1, R3=6 checks. If you play R7=4, R6+1 mates.',
+    vi: 'Sau Tg4.1, đối phương chiếu X3-6. Nếu bạn đi X7-4, đối phương chiếu bí bằng X6.1.',
+  },
+  'i06-c15.tempt': {
+    en: 'After R9=6, R4=6 checks. If you play R6=4, R6+5 mates.',
+    vi: 'Sau X9-6, đối phương chiếu X4-6. Nếu bạn đi X6-4, đối phương chiếu bí bằng X6.5.',
+  },
+  'i06-c16.tempt': {
+    en: 'After K4=5, H8-7 checks. If you play E5-3, R9=7 mates.',
+    vi: 'Sau Tg4-5, đối phương chiếu M8/7. Nếu bạn đi T5/3, đối phương chiếu bí bằng X9-7.',
+  },
+  'i06-p01.tempt': {
+    en: 'R8=4 gives check, but R9=6 takes your Chariot.',
+    vi: 'X8-4 chiếu, nhưng đối phương bắt Xe của bạn bằng X9-6.',
+  },
+  'i06-p01.x': {
+    en: 'R8=1 takes the enemy Chariot. After P1=2, R1=4 mates along the file. Your General bars the only sideways step onto the central file.',
+    vi: 'X8-1 bắt Xe đối phương. Sau B1-2, X1-4 chiếu bí theo đường dọc. Tướng bạn khóa lối ngang duy nhất dẫn vào lộ giữa.',
+  },
+  'i06-p02.tempt': {
+    en: 'R8+3 gives check, but the General escapes with K4+1.',
+    vi: 'X8.3 chiếu, nhưng Tướng đối phương thoát bằng Tg4.1.',
+  },
+  'i06-p02.x': {
+    en: 'R8=6 checks. After the block R8=4, R6+1 gives mate along the file. Your General keeps the enemy General off the central file.',
+    vi: 'X8-6 chiếu. Sau khi đối phương đưa Xe ra chắn bằng X8-4, X6.1 chiếu bí theo đường dọc. Tướng bạn khóa lối sang lộ giữa.',
+  },
+  'i06.desc': {
+    en: 'Learn four ways to give mate. Stop each attack one move early without losing material.',
+    vi: 'Học bốn cách chiếu bí. Hãy ngăn từng đòn tấn công trước một nước mà không bị thiệt quân.',
+  },
+  'i06.fb.general.error': {
+    en: 'Look again at the file. Would any piece still stand between the two Generals?',
+    vi: 'Hãy nhìn lại đường dọc đó. Liệu còn quân nào đứng giữa hai Tướng không?',
+  },
+  'i06.fb.general.key': {
+    en: 'A step onto that file would leave the two Generals facing each other.',
+    vi: 'Nếu bước vào đường dọc đó thì hai Tướng sẽ đối mặt.',
+  },
+  'i06.fb.general.purpose': {
+    en: 'Your General cuts off an escape along an open file.',
+    vi: 'Tướng của bạn khóa một lối thoát nhờ đường dọc trống.',
+  },
+  'i06.fb.pair.error': {
+    en: 'A check can leave an escape. Look at the next rank and the next file too.',
+    vi: 'Một nước chiếu vẫn có thể để hở lối thoát. Hãy xét cả hàng ngang và đường dọc kế bên.',
+  },
+  'i06.fb.pair.key': {
+    en: 'The General cannot step off the line of check, and no piece can block the check.',
+    vi: 'Tướng không thể bước ra khỏi đường chiếu, cũng không có quân nào chặn được nước chiếu.',
+  },
+  'i06.fb.pair.purpose': {
+    en: 'One Chariot checks. The other cuts off an escape.',
+    vi: 'Một Xe chiếu. Xe kia khóa một lối thoát.',
+  },
+  'i06.fb.stop.error': {
+    en: 'After your move, can your opponent still give mate or win material?',
+    vi: 'Sau nước đi của bạn, đối phương còn có thể chiếu bí hoặc thắng quân không?',
+  },
+  'i06.fb.stop.key': {
+    en: 'Your opponent cannot force mate within two moves, and you suffer no immediate loss of material.',
+    vi: 'Đối phương không thể ép chiếu bí trong hai nước tới. Bạn cũng không bị thiệt quân ngay sau nước này.',
+  },
+  'i06.fb.stop.purpose': {
+    en: 'You prevent the threatened mate.',
+    vi: 'Bạn hóa giải được đòn dọa chiếu bí.',
+  },
+  'i06.fb.team.error': {
+    en: 'Look at both pieces. Which one can check, and where can the General go next?',
+    vi: 'Hãy xét cả hai quân. Quân nào có thể chiếu và sau đó Tướng có thể đi đâu?',
+  },
+  'i06.fb.team.key': {
+    en: 'The General has no escape. Your opponent cannot take the piece giving check.',
+    vi: 'Tướng không còn lối thoát. Đối phương không thể bắt quân đang chiếu.',
+  },
+  'i06.fb.team.purpose': {
+    en: 'Your Chariot and Horse work together to trap the General.',
+    vi: 'Xe và Mã của bạn phối hợp vây Tướng.',
+  },
+  'i06.fb.trough.error': {
+    en: 'Check the Horse’s leg and each escape point before you count on mate.',
+    vi: 'Trước khi kết luận là chiếu bí, hãy xem chân Mã và từng lối thoát của Tướng.',
+  },
+  'i06.fb.trough.key': {
+    en: 'Your opponent cannot block the Horse’s leg or move the General to safety.',
+    vi: 'Đối phương không thể cản chân Mã hay đưa Tướng đến chỗ an toàn.',
+  },
+  'i06.fb.trough.purpose': {
+    en: 'Your Horse checks from beside the palace. Its leg is clear.',
+    vi: 'Mã của bạn chiếu từ bên cạnh cung. Chân Mã không bị cản.',
+  },
+  'i06.h.general': {
+    en: 'Which step would leave the two Generals facing each other on an open file?',
+    vi: 'Bước đi nào sẽ khiến hai Tướng đối mặt trên một đường dọc trống?',
+  },
+  'i06.h.pair': {
+    en: 'If one Chariot checks, which escape can the other cut off?',
+    vi: 'Nếu một Xe chiếu, Xe kia có thể khóa lối thoát nào?',
+  },
+  'i06.h.quiet': {
+    en: 'Can you set up mate without giving check or taking a piece?',
+    vi: 'Bạn có thể chuẩn bị đòn chiếu bí mà không chiếu hay bắt quân không?',
+  },
+  'i06.h.team': {
+    en: 'Which points does the Horse cover? Now look along the Chariot’s lines.',
+    vi: 'Mã khống chế những điểm nào? Hãy nhìn tiếp các đường ngang và dọc của Xe.',
+  },
+  'i06.p.answer': {
+    en: 'You are in check. Find a safe reply.',
+    vi: 'Bạn đang bị chiếu. Hãy tìm cách đỡ an toàn.',
+  },
+  'i06.p.chariot.mate2': {
+    en: 'Find a way for your Chariot to give mate in two moves.',
+    vi: 'Tìm cách dùng Xe chiếu bí trong hai nước.',
+  },
+  'i06.p.general.mate1': {
+    en: 'Mate in one move with help from your General.',
+    vi: 'Chiếu bí trong một nước với sự hỗ trợ của Tướng bạn.',
+  },
+  'i06.p.general.mate2': {
+    en: 'Mate in two moves with help from your General.',
+    vi: 'Chiếu bí trong hai nước với sự hỗ trợ của Tướng bạn.',
+  },
+  'i06.p.pair.mate2': {
+    en: 'Use your two Chariots to mate in two moves.',
+    vi: 'Dùng hai Xe để chiếu bí trong hai nước.',
+  },
+  'i06.p.side.mate1': {
+    en: 'Mate in one move. The Horse will check from beside the palace.',
+    vi: 'Hãy chiếu bí trong một nước. Mã sẽ chiếu từ bên cạnh cung.',
+  },
+  'i06.p.stop.general': {
+    en: 'The enemy General cuts off an escape. Stop the mate one move early.',
+    vi: 'Tướng đối phương khóa một lối thoát. Hãy ngăn chiếu bí trước một nước.',
+  },
+  'i06.p.stop.pair': {
+    en: 'Your opponent threatens mate with two Chariots. Stop it one move early.',
+    vi: 'Đối phương dọa chiếu bí bằng hai Xe. Hãy ngăn trước một nước.',
+  },
+  'i06.p.stop.team': {
+    en: 'Your opponent threatens mate with a Chariot and a Horse. Stop it one move early.',
+    vi: 'Đối phương dọa chiếu bí bằng thế Xe Mã phối hợp. Hãy ngăn trước một nước.',
+  },
+  'i06.p.stop.trough': {
+    en: 'Your opponent threatens mate with the Trough Horse pattern. Stop it one move early.',
+    vi: 'Đối phương dọa chiếu bí bằng thế Ngọa tào mã. Hãy ngăn trước một nước.',
+  },
+  'i06.p.team.mate1': {
+    en: 'Use your Chariot and Horse together to mate in one move.',
+    vi: 'Phối hợp Xe và Mã để chiếu bí trong một nước.',
+  },
+  'i06.p.team.mate2': {
+    en: 'Use your Chariot and Horse together to mate in two moves.',
+    vi: 'Phối hợp Xe và Mã để chiếu bí trong hai nước.',
+  },
+  'i06.p.trough.mate1': {
+    en: 'Use the Trough Horse pattern to mate in one move.',
+    vi: 'Dùng thế Ngọa tào mã để chiếu bí trong một nước.',
+  },
+  'i06.p.trough.mate2': {
+    en: 'Use the Trough Horse pattern to mate in two moves.',
+    vi: 'Dùng thế Ngọa tào mã để chiếu bí trong hai nước.',
+  },
+  'i06.r.back': {
+    en: 'This move still allows the check. When it comes, the piece you just moved can block it.',
+    vi: 'Đối phương vẫn có thể chiếu. Khi đó, chính quân bạn vừa đi có thể vào chắn đường chiếu.',
+  },
+  'i06.r.exchange': {
+    en: 'You take an attacker. Your opponent recaptures on the same point for an even exchange.',
+    vi: 'Bạn bắt một quân tấn công. Đối phương bắt lại ngay tại đó, hai bên đổi ngang.',
+  },
+  'i06.r.file': {
+    en: 'Your General can now step onto the opposing General’s file. Your piece will stand between them.',
+    vi: 'Giờ Tướng bạn có thể bước sang lộ của Tướng đối phương. Khi đó, quân bạn sẽ chắn giữa hai Tướng.',
+  },
+  'i06.r.leg': {
+    en: 'Your piece blocks the Horse’s leg, so the Horse cannot give the threatened check.',
+    vi: 'Quân của bạn cản chân Mã nên Mã không thể chiếu như dự tính.',
+  },
+  'i06.r.loses': {
+    en: 'Your opponent can win material after this move.',
+    vi: 'Đi nước này, bạn sẽ bị thiệt quân nếu đối phương tận dụng cơ hội.',
+  },
+  'i06.r.step': {
+    en: 'Moving your General helps here. When the check comes, your General still has a way out.',
+    vi: 'Ở thế này, đi Tướng là cách đỡ tốt. Khi đối phương chiếu, Tướng bạn vẫn còn đường thoát.',
+  },
+  'i06.r.trade': {
+    en: 'You take the attacking Chariot. Your opponent takes one of yours elsewhere, so the trade is even.',
+    vi: 'Bạn bắt Xe đang tấn công. Đối phương bắt một Xe của bạn ở chỗ khác, hai bên đổi ngang.',
+  },
+  'i06.title': {
+    en: 'Horse and Chariot mates and how to stop them',
+    vi: 'Các thế chiếu bí bằng Mã, Xe và cách hóa giải',
+  },
+  'i06l1-01.text': {
+    en: 'In this Trough Horse mate, your Horse checks from beside the palace, one rank in front of the back rank. Its leg, the point next to it towards the palace, must be clear for the check. Your Soldier covers the forward step and one side. On the other side the Generals would face each other.',
+    vi: 'Trong thế Ngọa tào mã này, Mã của bạn chiếu từ bên cạnh cung, cách hàng cuối một hàng. Chân Mã là điểm sát Mã về phía cung. Điểm đó phải trống thì Mã mới chiếu được. Tốt khóa lối tiến và một bên. Nếu sang bên kia thì hai Tướng sẽ đối mặt.',
+  },
+  'i06l1-02.text': {
+    en: 'Check at once with H9+7 and the General escapes with K5=6. A quiet move works here only if no reply can prevent mate. Play R3=4 first. Your Chariot gives no check and takes nothing, but closes the only open exit. Black’s Advisors block the other two. Whatever Black plays, even E5+7, H9+7 gives mate.',
+    vi: 'Nếu chiếu ngay bằng M9.7, Tướng sẽ thoát bằng Tg5-6. Ở đây, nước êm chỉ hiệu quả khi đối phương hết cách đỡ đòn chiếu bí. Hãy đi X3-4 trước. Xe không chiếu, không bắt quân nhưng khóa lối thoát duy nhất còn trống. Hai Sĩ đen chắn hai lối còn lại. Dù Đen đáp thế nào, kể cả T5.7, M9.7 vẫn chiếu bí.',
+  },
+  'i06l1-03.x': {
+    en: 'H4+3 gives mate. Your Horse checks from beside the palace. Your Chariot covers the forward step and one side. On the other side the Generals would face each other.',
+    vi: 'M4.3 chiếu bí. Mã chiếu từ bên cạnh cung. Xe khóa lối tiến và một bên. Nếu sang bên kia thì hai Tướng sẽ đối mặt.',
+  },
+  'i06l1-04.x': {
+    en: 'R6=4 moves your Chariot off the Horse’s leg. The Horse gives discovered check, and it’s mate. Your Chariot covers the forward step and one side, your General the other.',
+    vi: 'X6-4 dời Xe khỏi chân Mã. Mã chiếu mở, Tướng hết đường thoát vì Xe khóa lối tiến và một bên, còn Tướng bạn khóa bên kia.',
+  },
+  'i06l1-05.tempt': {
+    en: 'P5=6 gives check, but the General escapes with K4=5.',
+    vi: 'B5-6 chiếu, nhưng Tướng đối phương thoát bằng Tg4-5.',
+  },
+  'i06l1-05.x': {
+    en: 'H8-7 mates from one rank lower than the Trough Horse point. Your Horse checks the General in the palace corner and your Soldier covers both exits.',
+    vi: 'M8/7 chiếu bí từ vị trí thấp hơn điểm Ngọa tào mã một hàng. Mã chiếu Tướng ở góc cung, còn Tốt khóa cả hai lối thoát.',
+  },
+  'i06l1-06.tempt': {
+    en: 'H1-3 gives no check. Your Chariot blocks the Horse’s leg and K5=4 lets the General escape.',
+    vi: 'M1/3 không chiếu vì Xe bạn cản chân Mã. Tướng thoát bằng Tg5-4.',
+  },
+  'i06l1-06.x': {
+    en: 'R4=6 clears the Horse’s leg and opens a file for your General. After P8=7, H1-3 mates. Your Chariot covers the forward step and one side, your General the other.',
+    vi: 'X4-6 giải phóng chân Mã và mở đường dọc cho Tướng bạn. Sau B8-7, M1/3 chiếu bí. Xe khóa lối tiến và một bên, Tướng bạn khóa bên kia.',
+  },
+  'i06l1-07.a0c1': {
+    en: 'H1-3 gives check, but the General escapes with K5=6.',
+    vi: 'M1/3 chiếu, nhưng Tướng đối phương thoát bằng Tg5-6.',
+  },
+  'i06l1-07.f9e8': {
+    en: 'A6+5 leaves your other Advisor blocking your General’s file. The enemy General can escape at once with K5=6.',
+    vi: 'Sau S6.5, Sĩ kia vẫn chắn lộ của Tướng bạn. Tướng đối phương có thể thoát ngay bằng Tg5-6.',
+  },
+  'i06l1-07.f1f0': {
+    en: 'R6+1 gives check, but K5=4 takes your Chariot.',
+    vi: 'X6.1 chiếu, nhưng đối phương bắt Xe của bạn bằng Tg5-4.',
+  },
+  'i06l1-07.ok': {
+    en: 'The quiet A4-5 opens your General’s file to close a side exit. H1-3 mates after every reply, including A4+5.',
+    vi: 'Nước êm S4/5 mở lộ cho Tướng bạn khóa một lối ngang. M1/3 chiếu bí sau mọi nước đáp, kể cả S4.5.',
+  },
+  'i06l1-08.tempt': {
+    en: 'H6+4 gives check, but the General escapes with K5=4.',
+    vi: 'M6.4 chiếu, nhưng Tướng đối phương thoát bằng Tg5-4.',
+  },
+  'i06l1-08.x': {
+    en: 'After H6+7 and the reply K5=4, your Chariot mates with R2=6. Your Horse covers the only side exit while your Chariot controls the file.',
+    vi: 'Sau M6.7, nếu đối phương đáp Tg5-4 thì Xe chiếu bí bằng X2-6. Mã khóa lối ngang duy nhất, còn Xe khống chế đường dọc.',
+  },
+  'i06l1.title': {
+    en: 'Trough Horse',
+    vi: 'Ngọa tào mã',
+  },
+  'i06l2-01.text': {
+    en: 'In this Two Chariots mate, one Chariot checks along the back rank and covers both sideways steps. The other Chariot covers the next rank, so the General cannot step forward.',
+    vi: 'Trong thế Song xa này, một Xe chiếu dọc theo hàng cuối và khóa cả hai lối ngang. Xe kia khống chế hàng kế bên nên Tướng không thể tiến lên. Hai Xe phối hợp chiếu bí.',
+  },
+  'i06l2-02.x': {
+    en: 'R3+3 forces K5-1 because your other Chariot already covers the forward step. R7+2 mates along the back rank while the first Chariot bars the way forward.',
+    vi: 'X3.3 buộc Tướng đi Tg5/1 vì Xe kia đã khóa lối tiến. X7.2 chiếu bí trên hàng cuối, còn Xe thứ nhất chặn đường tiến của Tướng.',
+  },
+  'i06l2-03.x': {
+    en: 'After R1+1 and the retreat K5-1, R2+3 mates along the back rank. Your first Chariot keeps the General from stepping forward again.',
+    vi: 'Sau X1.1, nếu Tướng lùi Tg5/1 thì X2.3 chiếu bí trên hàng cuối. Xe thứ nhất không cho Tướng tiến trở lại.',
+  },
+  'i06l2-04.tempt': {
+    en: '+R=3 wins the Horse, but after K5+1 you cannot mate on your next move.',
+    vi: 'Xt-3 bắt được Mã, nhưng sau Tg5.1 bạn không thể chiếu bí ngay nước sau.',
+  },
+  'i06l2-04.x': {
+    en: 'The rear Chariot quietly closes the forward exit with -R+1. After P3+1, the front Chariot gives mate along the back rank with +R=3.',
+    vi: 'Xe sau đi nước êm Xs.1 để khóa lối tiến. Sau B3.1, Xe trước đi Xt-3 chiếu bí trên hàng cuối.',
+  },
+  'i06l2-05.tempt': {
+    en: 'R9-1 gives check, but E3+1 takes your Chariot.',
+    vi: 'X9/1 chiếu, nhưng đối phương bắt Xe của bạn bằng T3.1.',
+  },
+  'i06l2-05.x': {
+    en: 'R9=4 cuts off one side. After P1+1, R7=5 gives mate along the central file. The checking Chariot covers the retreat and your General cuts off the other side.',
+    vi: 'X9-4 khóa một lối ngang. Sau B1.1, X7-5 chiếu bí trên lộ giữa. Xe chiếu chặn đường lùi, còn Tướng bạn khóa lối ngang kia.',
+  },
+  'i06l2-06.f1d1': {
+    en: 'R6=4 gives check, but K6+1 takes your Chariot.',
+    vi: 'X6-4 chiếu, nhưng đối phương bắt Xe của bạn bằng Tg6.1.',
+  },
+  'i06l2-06.f1f2': {
+    en: 'R6-1 pulls your Chariot off the rank next to the back rank. The enemy General can now escape with K6+1.',
+    vi: 'X6/1 kéo Xe về, bỏ trống hàng sát hàng cuối của đối phương. Tướng đối phương có thể tiến Tg6.1 để thoát.',
+  },
+  'i06l2-06.i8d8': {
+    en: 'R9=4 gives check, but the enemy Chariot blocks it with R7=6.',
+    vi: 'X9-4 chiếu, nhưng Xe đối phương đi X7-6 chặn đường chiếu.',
+  },
+  'i06l2-06.ok': {
+    en: 'The quiet R9+8 reaches the back rank. Your other Chariot covers the next rank. R9=6 mates after any reply, including K6=5.',
+    vi: 'Nước êm X9.8 đưa Xe xuống hàng cuối. Xe kia giữ hàng kế bên. X9-6 chiếu bí sau mọi nước đáp, kể cả Tg6-5.',
+  },
+  'i06l2-07.tempt': {
+    en: 'R8+4 gives check, but the General escapes with K5+1.',
+    vi: 'X8.4 chiếu, nhưng Tướng đối phương thoát bằng Tg5.1.',
+  },
+  'i06l2-07.x': {
+    en: 'After R6=5 and the reply K5=4, your Chariot mates with R8=6. Your first Chariot cuts off the side exit and an enemy Advisor blocks the retreat.',
+    vi: 'Sau X6-5, nếu đối phương đáp Tg5-4 thì Xe chiếu bí bằng X8-6. Xe thứ nhất khóa lối ngang, Sĩ đối phương chắn đường lùi.',
+  },
+  'i06l2.title': {
+    en: 'Two Chariots',
+    vi: 'Song xa',
+  },
+  'i06l3-01.text': {
+    en: 'In this Chariot and Horse mate, the Chariot checks along a file. The General cannot go forward or back. Your Horse covers the only sideways exit. In other positions the Horse can give the final check.',
+    vi: 'Trong thế Xe Mã phối hợp này, Xe chiếu theo đường dọc khiến Tướng không thể tiến hay lùi. Mã khóa lối ngang duy nhất. Ở thế khác, chính Mã có thể chiếu bí.',
+  },
+  'i06l3-02.x': {
+    en: 'H1-3 gives mate. Your Horse checks the General in the palace corner, and your Chariot covers both the forward and sideways exits.',
+    vi: 'M1/3 chiếu bí. Mã chiếu Tướng ở góc cung, còn Xe của bạn khóa cả lối tiến lẫn lối ngang.',
+  },
+  'i06l3-03.x': {
+    en: 'H9+7 brings your Horse closer. After P8+1, H7+5 mates. Your Chariot covers the retreat and the side exit. An enemy Advisor blocks the way forward.',
+    vi: 'M9.7 đưa Mã lại gần cung. Sau B8.1, M7.5 chiếu bí. Xe của bạn khóa đường lùi và lối ngang. Sĩ đối phương chắn lối tiến.',
+  },
+  'i06l3-04.tempt': {
+    en: 'After R6-1 the Advisor blocks with A6-5, saving the General.',
+    vi: 'Sau X6/1, Sĩ chặn đường chiếu bằng S6/5, cứu được Tướng.',
+  },
+  'i06l3-04.x': {
+    en: 'H3-2 drives the General to the centre with K6=5. R6-1 mates across the rank. Your General protects the Chariot, and the enemy Elephant and Chariot block the forward and backward steps.',
+    vi: 'M3/2 buộc Tướng vào giữa cung bằng Tg6-5. X6/1 chiếu bí theo hàng ngang. Tướng bạn bảo vệ Xe, còn Tượng và Xe đối phương chắn lối tiến và đường lùi.',
+  },
+  'i06l3-05.tempt': {
+    en: 'R1+3 gives check, but the General escapes with K6+1.',
+    vi: 'X1.3 chiếu, nhưng Tướng đối phương thoát bằng Tg6.1.',
+  },
+  'i06l3-05.x': {
+    en: 'After H4+3 and the reply K6=5, your Chariot mates with R1+3. Your Horse covers the forward step and one side. An enemy Advisor blocks the other.',
+    vi: 'Sau M4.3, nếu đối phương đáp Tg6-5 thì Xe chiếu bí bằng X1.3. Mã khóa lối tiến và một bên. Sĩ đối phương chắn bên kia.',
+  },
+  'i06l3-06.tempt': {
+    en: 'R3=4 gives check, but the General escapes with K6=5.',
+    vi: 'X3-4 chiếu, nhưng Tướng đối phương thoát bằng Tg6-5.',
+  },
+  'i06l3-06.x': {
+    en: 'After H7+6 and the reply E7+5, your Chariot mates with R3=4. Your Horse covers the only side exit while your Chariot controls the file.',
+    vi: 'Sau M7.6, nếu đối phương đáp T7.5 thì Xe chiếu bí bằng X3-4. Mã khóa lối ngang duy nhất, còn Xe khống chế đường dọc.',
+  },
+  'i06l3-07.tempt': {
+    en: 'R3=5 wins a Cannon, but K5=4 lets the General escape.',
+    vi: 'X3-5 bắt được Pháo nhưng Tướng thoát bằng Tg5-4.',
+  },
+  'i06l3-07.x': {
+    en: 'After H6+7 and the reply K5=6, your Chariot mates with R3=4. Your Horse covers the only side exit while your Chariot controls the file.',
+    vi: 'Sau M6.7, nếu đối phương đáp Tg5-6 thì Xe chiếu bí bằng X3-4. Mã khóa lối ngang duy nhất, còn Xe khống chế đường dọc.',
+  },
+  'i06l3.title': {
+    en: 'Chariot and Horse',
+    vi: 'Xe Mã phối hợp',
+  },
+  'i06l4-01.text': {
+    en: 'The General joins the attack from its own palace. Your Chariot checks along a file and covers both the forward step and the retreat. A sideways step would leave the two Generals facing each other. That makes it mate.',
+    vi: 'Tướng trợ chiến ngay từ cung nhà. Xe của bạn chiếu theo đường dọc, khóa cả lối tiến và đường lùi. Nếu đi ngang thì hai Tướng sẽ đối mặt. Vậy là chiếu bí.',
+  },
+  'i06l4-02.x': {
+    en: 'R1=6 mates along the file. Your Chariot covers the forward step, an enemy Advisor blocks the retreat and a sideways step would face your General.',
+    vi: 'X1-6 chiếu bí theo đường dọc. Xe khóa lối tiến, Sĩ đối phương chắn đường lùi. Nếu đi ngang, Tướng đối phương sẽ đối mặt với Tướng bạn.',
+  },
+  'i06l4-03.x': {
+    en: 'R7=4 gives mate. Your Chariot checks along the file and covers the retreat. A step towards the centre would leave the Generals facing each other.',
+    vi: 'X7-4 chiếu bí. Xe chiếu theo đường dọc và khóa đường lùi. Nếu Tướng bước vào lộ giữa thì hai Tướng sẽ đối mặt.',
+  },
+  'i06l4-04.tempt': {
+    en: 'R9+2 gives check, but the General escapes with K5+1.',
+    vi: 'X9.2 chiếu, nhưng Tướng đối phương thoát bằng Tg5.1.',
+  },
+  'i06l4-04.x': {
+    en: 'R9=5 mates on the central file. Your Chariot covers both forward and backward steps. Your Horse covers one side and your General cuts off the other.',
+    vi: 'X9-5 chiếu bí trên lộ giữa. Xe khóa cả lối tiến và đường lùi. Mã giữ một bên, còn Tướng bạn khóa bên kia.',
+  },
+  'i06l4-05.tempt': {
+    en: 'R5=4 gives check, but K6+1 takes your Chariot.',
+    vi: 'X5-4 chiếu, nhưng đối phương bắt Xe của bạn bằng Tg6.1.',
+  },
+  'i06l4-05.x': {
+    en: 'R5=6 takes the Advisor and opens the central file for your General. After K6-1, R6=4 mates along the file. The enemy General cannot step towards the centre.',
+    vi: 'X5-6 bắt Sĩ và mở lộ giữa cho Tướng bạn. Sau Tg6/1, X6-4 chiếu bí theo đường dọc. Tướng đối phương không thể bước sang lộ giữa.',
+  },
+  'i06l4-06.tempt': {
+    en: 'R8=4 gives check, but the General escapes with K6=5.',
+    vi: 'X8-4 chiếu, nhưng Tướng đối phương thoát bằng Tg6-5.',
+  },
+  'i06l4-06.x': {
+    en: 'Your General quietly takes the central file with K6=5. After Black retreats with K6-1, R8=4 mates along the file. A sideways step would face your General.',
+    vi: 'Tướng bạn đi nước êm Tg6-5 để giữ lộ giữa. Sau khi Tướng đen lùi Tg6/1, X8-4 chiếu bí theo đường dọc. Nếu đi ngang thì hai Tướng sẽ đối mặt.',
+  },
+  'i06l4-07.tempt': {
+    en: 'H8+7 gives check, but the General escapes with K5=4.',
+    vi: 'M8.7 chiếu, nhưng Tướng đối phương thoát bằng Tg5-4.',
+  },
+  'i06l4-07.x': {
+    en: 'K5=6 lets your General close one side. After H7+6, H8+7 gives a Trough Horse mate. Your Chariot covers the forward step and an enemy Advisor blocks the other side.',
+    vi: 'Tg5-6 đưa Tướng bạn sang khóa một bên. Sau M7.6, M8.7 chiếu bí bằng thế Ngọa tào mã. Xe khóa lối tiến, Sĩ đối phương chắn bên kia.',
+  },
+  'i06l4-08.tempt': {
+    en: 'After C6=5 the enemy Cannon takes yours with C8=5.',
+    vi: 'Sau P6-5, Pháo đối phương bắt Pháo của bạn bằng P8-5.',
+  },
+  'i06l4-08.x': {
+    en: 'After C2=5 and E5+7, C6=5 gives a Double Cannon mate. The rear Cannon covers the forward step. An enemy Chariot blocks one side and your General closes the other.',
+    vi: 'Sau P2-5 và T5.7, P6-5 chiếu bí bằng thế Trùng pháo. Pháo sau khóa lối tiến. Xe đối phương chắn một bên, Tướng bạn khóa bên kia.',
+  },
+  'i06l4.title': {
+    en: 'The General joins the attack',
+    vi: 'Tướng trợ chiến',
+  },
+  'i06l5-01.text': {
+    en: 'Red threatens mate with H1-3. The Horse’s leg is the first point it passes through, one step straight from where it stands. C7=8 puts your Cannon on that point. With its leg blocked, the Horse cannot make the move.',
+    vi: 'Đỏ dọa chiếu bí bằng M1/3. Chân Mã là điểm đầu tiên Mã đi qua, cách chỗ Mã đứng một bước theo đường ngang hoặc dọc. P7-8 đưa Pháo của bạn đến đúng điểm đó. Bị cản chân, Mã không đi được nước này.',
+  },
+  'i06l5-02.text': {
+    en: 'Red threatens mate with R9+2. Moving your General doesn’t help. After K4=5, R9+2 still mates. R1=3 puts your Chariot on the line of the coming check. If Red plays R9+2, R3=1 takes the Chariot. You can also take with R1+2. Red recaptures with H7+9 for an even trade.',
+    vi: 'Đỏ dọa chiếu bí bằng X9.2. Đi Tướng không giúp ích gì. Sau Tg4-5, Đỏ vẫn chiếu bí bằng X9.2. X1-3 đưa Xe ra đón đường chiếu. Nếu Đỏ đi X9.2, bạn bắt Xe bằng X3-1. Bạn cũng có thể bắt Xe bằng X1.2. Đỏ bắt lại bằng M7.9, hai bên đổi ngang.',
+  },
+  'i06l5-03.x': {
+    en: 'Red threatens mate with H9+7. A5+4 blocks the file of Red’s General, so K5=4 answers the check. A5+6 or A5-4 frees the centre for K5+1 instead.',
+    vi: 'Đỏ dọa chiếu bí bằng M9.7. S5.4 đưa Sĩ ra chắn lộ của Tướng đỏ nên khi Mã chiếu, bạn có thể đi Tg5-4. S5.6 hoặc S5/4 cũng được vì để trống giữa cung cho Tướng tiến Tg5.1.',
+  },
+  'i06l5-04.x': {
+    en: 'Red threatens mate with -R=6. R3+1 prepares to block that check with R3=4. Moving your General works too. After K4-1, you can answer -R=6 with K4=5.',
+    vi: 'Đỏ dọa chiếu bí bằng Xs-6. X3.1 chuẩn bị chặn đường chiếu bằng X3-4. Ở đây đi Tướng cũng được. Sau Tg4/1, nếu Xe chiếu Xs-6 thì Tướng thoát bằng Tg4-5.',
+  },
+  'i06l5-05.e9d9': {
+    en: 'After K5=4, your opponent checks twice with R8+2 and R8-1, then takes your Chariot with R8=1.',
+    vi: 'Sau Tg5-4, đối phương chiếu hai lần bằng X8.2 và X8/1 rồi bắt Xe của bạn bằng X8-1.',
+  },
+  'i06l5-05.e9e8': {
+    en: 'After K5+1, your opponent gives mate at once with R8+1.',
+    vi: 'Sau Tg5.1, đối phương chiếu bí ngay bằng X8.1.',
+  },
+  'i06l5-05.e9f9': {
+    en: 'After K5=6, your opponent checks twice with R8+2 and R8-1, then takes your Chariot with R8=1.',
+    vi: 'Sau Tg5-6, đối phương chiếu hai lần bằng X8.2 và X8/1 rồi bắt Xe của bạn bằng X8-1.',
+  },
+  'i06l5-05.ok': {
+    en: 'R9=4 puts your Chariot on the Horse’s leg. That stops the check without moving your General.',
+    vi: 'X9-4 đưa Xe vào cản chân Mã. Bạn đỡ được nước chiếu mà không cần đi Tướng.',
+  },
+  'i06l5-06.tempt': {
+    en: 'After K4+1, your opponent gives mate at once with R1=6.',
+    vi: 'Sau Tg4.1, đối phương chiếu bí ngay bằng X1-6.',
+  },
+  'i06l5-06.x': {
+    en: 'Red threatens R1=6 mate. The Horse covers the side exit. A6-5 brings your Advisor back so it can block the Chariot’s check R1=6 with A5+4.',
+    vi: 'Đỏ dọa chiếu bí bằng X1-6. Mã đã khóa lối ngang. S6/5 đưa Sĩ về để khi Xe chiếu X1-6, Sĩ có thể chặn bằng S5.4.',
+  },
+  'i06l5-07.tempt': {
+    en: 'After K4+1, your opponent gives mate at once with R2=6.',
+    vi: 'Sau Tg4.1, đối phương chiếu bí ngay bằng X2-6.',
+  },
+  'i06l5-08.tempt': {
+    en: 'After K5=4, your opponent gives mate at once with R9+4.',
+    vi: 'Sau Tg5-4, đối phương chiếu bí ngay bằng X9.4.',
+  },
+  'i06l5-09.tempt': {
+    en: 'After K5=6, your opponent gives mate at once with H4+5.',
+    vi: 'Sau Tg5-6, đối phương chiếu bí ngay bằng M4.5.',
+  },
+  'i06l5-10.tempt': {
+    en: 'After R9+9, R6+2 checks. If you play K5+1, R2+2 mates.',
+    vi: 'Sau X9.9, đối phương chiếu X6.2. Nếu bạn đi Tg5.1, đối phương chiếu bí bằng X2.2.',
+  },
+  'i06l5.title': {
+    en: 'Stop mate one move early',
+    vi: 'Ngăn chiếu bí trước một nước',
+  },
+  // ---------- end i06 ----------
 } satisfies Record<string, Entry>;
 
 export type MessageKey = keyof typeof messages;

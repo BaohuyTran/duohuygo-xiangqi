@@ -165,7 +165,7 @@ Tượng/Elephant, Xe/Chariot, Mã/Horse, Pháo/Cannon, Tốt/Soldier.
 | Tiên nhân chỉ lộ | 仙人指路 | Soldier opening ("Immortal points the way") | Red's third- or seventh-file Soldier one step (e.g. `g3-g4`) |
 | Phi tượng | 飞相 | Elephant opening | An Elephant to the central point (e.g. `c0-e2`) |
 | Khởi mã | 起马 | Horse opening | A Horse first (e.g. `h0-g2`) |
-| Ngọa tào mã | 卧槽马 | Ngọa tào Horse (English name to be confirmed; **not** "palace corner") | A Horse on the point beside the enemy palace from which it checks the General; the current UI title "Palcorner Horse" (`u8l1.title`) must be renamed when `u8l1` is migrated |
+| Ngọa tào mã | 卧槽马 | Trough Horse (D19; **not** "palace corner") | A Horse one rank in front of the enemy back rank, just beside the palace, helps give mate: it checks the General or covers an escape; the current UI title "Palcorner Horse" (`u8l1.title`) must be renamed when `u8l1` is migrated |
 | Trùng pháo | 重炮 | Double Cannon | Two Cannons on one line, the front one screening the back one |
 | Muộn cung | 闷宫 | Smothered General | Cannon mate where the General's own pieces block it in |
 | Mã hậu pháo | 马后炮 | Horse-behind-Cannon | The Horse stands on the line between the Cannon and the enemy General, serving as the Cannon's screen, and covers the General's flight points |
@@ -691,12 +691,12 @@ mates in 1–2 moves; from the defending side, see the pattern one move early an
 | Baseline topics | 15 (split) | Colour · perspective | Both · attack and defence |
 | Reuses | `u8l1`–`u8l4` | Practical task | — |
 
-**Outcomes.** Deliver the Ngọa tào Horse, Two-Chariot, Chariot-and-Horse and General-assisted mates; from the
+**Outcomes.** Deliver the Trough Horse, Two-Chariot, Chariot-and-Horse and General-assisted mates; from the
 defending side stop the pattern one move early without losing material elsewhere.
 
 | Lesson | Title | Objective |
 | --- | --- | --- |
-| i06l1 | The Ngọa tào Horse | Pattern and setup |
+| i06l1 | Trough Horse | Pattern and setup |
 | i06l2 | Two Chariots | Pattern and setup |
 | i06l3 | Chariot and Horse | Pattern and setup |
 | i06l4 | The General joins the attack | Facing-Generals support |
