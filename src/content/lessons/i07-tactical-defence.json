@@ -556,7 +556,7 @@
             "keyReply": "i06.fb.stop.key",
             "commonError": "i06.fb.stop.error",
             "temptingAlternative": {
-              "move": "a9-a8",
+              "move": "a9-a4",
               "text": "i07l1-08.tempt"
             }
           },
@@ -1878,7 +1878,7 @@
             "keyReply": "i07.fb.counter.key",
             "commonError": "i07.fb.counter.error",
             "temptingAlternative": {
-              "move": "a1-a2",
+              "move": "a1-b1",
               "text": "i07l3-06.tempt"
             }
           },
@@ -2103,7 +2103,7 @@
             "keyReply": "i06.fb.stop.key",
             "commonError": "i06.fb.stop.error",
             "temptingAlternative": {
-              "move": "d7-d6",
+              "move": "c9-b9",
               "text": "i07l3-08.tempt"
             }
           },

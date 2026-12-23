@@ -2,9 +2,9 @@
 // Writes no file: `npx tsx scripts/generate-i07.ts plan` prints the item rows of docs/curriculum-upgrade/i07-plan.md, checks that the
 // plan contains them, and runs the content validators on the drafts; `npx tsx scripts/build-i07.ts` writes the two content files.
 import { readFileSync } from 'node:fs';
-import { hasForcedWin, legalMoves, makeMove, toFen, type Move, type Position } from '../src/engine';
+import { hasForcedWin, isGeneralAttacked, legalMoves, makeMove, toFen, type Move, type Position } from '../src/engine';
 import { positionOf } from '../src/lessons/answers';
-import { bal, flip, gives, key, mv } from '../src/content/i04-patterns';
+import { bal, flip, gain, gives, key, mv } from '../src/content/i04-patterns';
 import { escapes, GENERATOR_VERSION as I06_VERSION, holds, isQuiet, matesIn1, rowsOf, type Method, type Row } from '../src/content/i06-patterns';
 import {
   counterOf, factOf, factsOf, fasterOf, GENERATOR_VERSION, isLate, isSlow, isWrongTrade, sample, settles, threatOf, wayOf, type Defence, type Fact, type Threat, type Way,
@@ -86,7 +86,7 @@ const LESSONS: Record<string, Item[]> = {
     { id: 'i07l1-05', kind: 'card', from: 'u11l3#0' },
     { id: 'i07l1-06', kind: 'defend', from: 'u11l3#1', edit: { f3: null, h8: 'N', c0: null, g4: 'B' }, assist: 'G1', prompt: 'two', depth: 2, solution: 'd2-e1', fb: 'stop', tempt: 'f0-e1' },
     { id: 'i07l1-07', kind: 'decision', from: 'i06:356:mix:def:black', assist: 'G1', prompt: 'two', fb: 'stop', hint: 'two', solution: 'd0-e1', tempt: 'd5-f5' },
-    { id: 'i07l1-08', kind: 'decision', from: 'i06:6571:mix:def', assist: 'G0', fb: 'stop', tempt: 'a9-a8' },
+    { id: 'i07l1-08', kind: 'decision', from: 'i06:6571:mix:def', assist: 'G0', fb: 'stop', tempt: 'a9-a4' },
     { id: 'i07l1-09', kind: 'decision', from: 'i06:75:mix:def', assist: 'G0', fb: 'stop', tempt: 'c8-b8' },
   ],
   i07l2: [
@@ -105,9 +105,9 @@ const LESSONS: Record<string, Item[]> = {
     { id: 'i07l3-03', kind: 'decision', from: 'fork:2927:rhlean:black', assist: 'G2', prompt: 'counter', hint: 'counter', solution: 'b2-d2' },
     { id: 'i07l3-04', kind: 'card', from: 'arena:7126:duel:black', misconceptions: [M2] },
     { id: 'i07l3-05', kind: 'race', from: 'arena:1345163:lean:black', assist: 'G1', prompt: 'race', hint: 'race', fb: 'race', tempt: 'h1-f1' },
-    { id: 'i07l3-06', kind: 'decision', from: 'i06:3859:mix:def:black', assist: 'G1', prompt: 'time', fb: 'counter', hint: 'time', solution: 'a1-a8', tempt: 'a1-a2' },
+    { id: 'i07l3-06', kind: 'decision', from: 'i06:3859:mix:def:black', assist: 'G1', prompt: 'time', fb: 'counter', hint: 'time', solution: 'a1-a8', tempt: 'a1-b1' },
     { id: 'i07l3-07', kind: 'pick', from: 'i06:13620:mix:def', assist: 'G0', right: 'd5-c5', wrong: { 'd5-d0': M2, 'i8-f8': M2, 'e8-f9': M1 } },
-    { id: 'i07l3-08', kind: 'decision', from: 'i06:11048:mix:def', assist: 'G0', fb: 'stop', tempt: 'd7-d6' },
+    { id: 'i07l3-08', kind: 'decision', from: 'i06:11048:mix:def', assist: 'G0', fb: 'stop', tempt: 'c9-b9' },
   ],
   i07l4: [
     { id: 'i07l4-01', kind: 'card', from: 'i06:2097:mix:def', misconceptions: [M1] },
@@ -371,7 +371,7 @@ function treeItem(it: Item, p: Position, size: string, meta: Meta, need: (ok: un
       return { move: r.move, class: r.cls, source: 'authored', reason, ...(tag ? { misconception: tag } : {}) };
     });
     const pass = table.filter((r) => r.class !== 'error').length;
-    facts.push(`${path.length ? `after ${path.join(' ')}: ` : ''}${t ? threatText(q, t) : 'in check'}; holds ${ok.map((k) => plus(q, k)).join(', ')}${play && last ? `; counter-threat ${Object.keys(n).join(', ')}` : ''}; ${rows.length} legal${play ? `, ${pass} pass the guard` : ''}`);
+    facts.push(`${path.length ? `after ${path.join(' ')}: ` : ''}${attackText(q, t)}; holds ${ok.map((k) => plus(q, k)).join(', ')}${play && last ? `; counter-threat ${Object.keys(n).join(', ')}` : ''}; ${rows.length} legal${play ? `, ${pass} pass the guard` : ''}`);
     return {
       kind: 'learner', table, ...(play && last ? { objective: COUNTERPLAY } : {}), ...(Object.keys(n).length === 1 ? { alternatives: false } : {}),
       ...(play || !it.hint ? {} : { hints: { idea: `i07.h.${it.hint}`, move: Object.keys(n)[0] } }),
@@ -405,6 +405,13 @@ function threatText(p: Position, t: Threat): string {
   if (t.kind === 'mate1') return `threat ${t.moves.join(', ')}#`;
   if (t.kind === 'mate2') return `threat ${plus(o, t.moves[0])} and mate in two`;
   return `threat ${t.kind === 'fork' ? 'fork ' : ''}${t.moves.map((k) => plus(o, k)).join(' ')} (${t.targets.join(' ')})`;
+}
+/** The same at a node of a tree: the learner may be in check, or a move that takes nothing yet (a discovered check) may win material. */
+function attackText(q: Position, t: Threat | null): string {
+  if (t) return threatText(q, t);
+  if (isGeneralAttacked(q.board, q.turn)) return 'in check';
+  const o = flip(q);
+  return `threat ${legalMoves(o).filter((m) => gain(o, m) >= 2).map((m) => plus(o, key(m))).join(', ')}`;
 }
 /** What a wrong move allows. */
 export function punished(p: Position, r: Fact): string {

@@ -1,4 +1,4 @@
-// TEST-ONLY helpers shared by the i07 tests (unit i07, S3.6.c): pilot-i07, pilot-i07-defence, pilot-i07-line and pilot-i07-texts.
+// TEST-ONLY helpers shared by the i07 tests (unit i07, S3.6.c): pilot-i07, pilot-i07-defence, pilot-i07-task and pilot-i07-texts.
 import { expect } from 'vitest';
 import { forcedWinMoves, hasForcedWin, isGeneralAttacked, legalMoves, makeMove, type Position } from '../engine';
 import { poolFiles } from './pools';
