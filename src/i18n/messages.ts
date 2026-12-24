@@ -6527,6 +6527,1024 @@ export const messages = {
     vi: 'Sau P5.4, Đen có thể đi M3.5 ăn lại Pháo, khiến bạn mất Pháo đổi lấy Tốt.',
   },
 
+  // ---------- New course: i09 "Screen Horses as Black" (S3.7.b; lessons, task i09-g1 and check pool i09-check) ----------
+  'i09.title': {
+    en: 'TODO i09.title',
+    vi: 'TODO i09.title',
+  },
+  'i09.desc': {
+    en: 'TODO i09.desc',
+    vi: 'TODO i09.desc',
+  },
+  'i09l1.title': {
+    en: 'TODO i09l1.title',
+    vi: 'TODO i09l1.title',
+  },
+  'i09l1-01.text': {
+    en: 'TODO i09l1-01.text',
+    vi: 'TODO i09l1-01.text',
+  },
+  'i09l1-02.text': {
+    en: 'TODO i09l1-02.text',
+    vi: 'TODO i09l1-02.text',
+  },
+  'i09l1-03.p': {
+    en: 'TODO i09l1-03.p',
+    vi: 'TODO i09l1-03.p',
+  },
+  'i09l1-03.x': {
+    en: 'TODO i09l1-03.x',
+    vi: 'TODO i09l1-03.x',
+  },
+  'i09l1-04.p': {
+    en: 'TODO i09l1-04.p',
+    vi: 'TODO i09l1-04.p',
+  },
+  'i09l1-04.a.t': {
+    en: 'TODO i09l1-04.a.t',
+    vi: 'TODO i09l1-04.a.t',
+  },
+  'i09l1-04.a': {
+    en: 'TODO i09l1-04.a',
+    vi: 'TODO i09l1-04.a',
+  },
+  'i09l1-04.b.t': {
+    en: 'TODO i09l1-04.b.t',
+    vi: 'TODO i09l1-04.b.t',
+  },
+  'i09l1-04.b': {
+    en: 'TODO i09l1-04.b',
+    vi: 'TODO i09l1-04.b',
+  },
+  'i09l1-04.c.t': {
+    en: 'TODO i09l1-04.c.t',
+    vi: 'TODO i09l1-04.c.t',
+  },
+  'i09l1-04.c': {
+    en: 'TODO i09l1-04.c',
+    vi: 'TODO i09l1-04.c',
+  },
+  'i09l1-05.p': {
+    en: 'TODO i09l1-05.p',
+    vi: 'TODO i09l1-05.p',
+  },
+  'i09.r.hangs': {
+    en: 'TODO i09.r.hangs',
+    vi: 'TODO i09.r.hangs',
+  },
+  'i09.r.edge': {
+    en: 'TODO i09.r.edge',
+    vi: 'TODO i09.r.edge',
+  },
+  'i09.r.horse': {
+    en: 'TODO i09.r.horse',
+    vi: 'TODO i09.r.horse',
+  },
+  'i09l1-05.hint': {
+    en: 'TODO i09l1-05.hint',
+    vi: 'TODO i09l1-05.hint',
+  },
+  'i09l1-05.purpose': {
+    en: 'TODO i09l1-05.purpose',
+    vi: 'TODO i09l1-05.purpose',
+  },
+  'i09l1-05.key': {
+    en: 'TODO i09l1-05.key',
+    vi: 'TODO i09l1-05.key',
+  },
+  'i09l1-05.error': {
+    en: 'TODO i09l1-05.error',
+    vi: 'TODO i09l1-05.error',
+  },
+  'i09l1-05.tempt': {
+    en: 'TODO i09l1-05.tempt',
+    vi: 'TODO i09l1-05.tempt',
+  },
+  'i09l1-06.p': {
+    en: 'TODO i09l1-06.p',
+    vi: 'TODO i09l1-06.p',
+  },
+  'i09.r.trade': {
+    en: 'TODO i09.r.trade',
+    vi: 'TODO i09.r.trade',
+  },
+  'i09l1-06.hint': {
+    en: 'TODO i09l1-06.hint',
+    vi: 'TODO i09l1-06.hint',
+  },
+  'i09l1-06.purpose': {
+    en: 'TODO i09l1-06.purpose',
+    vi: 'TODO i09l1-06.purpose',
+  },
+  'i09l1-06.key': {
+    en: 'TODO i09l1-06.key',
+    vi: 'TODO i09l1-06.key',
+  },
+  'i09l1-06.error': {
+    en: 'TODO i09l1-06.error',
+    vi: 'TODO i09l1-06.error',
+  },
+  'i09l1-06.tempt': {
+    en: 'TODO i09l1-06.tempt',
+    vi: 'TODO i09l1-06.tempt',
+  },
+  'i09l1-07.p': {
+    en: 'TODO i09l1-07.p',
+    vi: 'TODO i09l1-07.p',
+  },
+  'i09l1-07.a': {
+    en: 'TODO i09l1-07.a',
+    vi: 'TODO i09l1-07.a',
+  },
+  'i09l1-07.b': {
+    en: 'TODO i09l1-07.b',
+    vi: 'TODO i09l1-07.b',
+  },
+  'i09l1-07.c': {
+    en: 'TODO i09l1-07.c',
+    vi: 'TODO i09l1-07.c',
+  },
+  'i09l2.title': {
+    en: 'TODO i09l2.title',
+    vi: 'TODO i09l2.title',
+  },
+  'i09l2-01.text': {
+    en: 'TODO i09l2-01.text',
+    vi: 'TODO i09l2-01.text',
+  },
+  'i09l2-02.text': {
+    en: 'TODO i09l2-02.text',
+    vi: 'TODO i09l2-02.text',
+  },
+  'i09l2-03.p': {
+    en: 'TODO i09l2-03.p',
+    vi: 'TODO i09l2-03.p',
+  },
+  'i09.r.chariot': {
+    en: 'TODO i09.r.chariot',
+    vi: 'TODO i09.r.chariot',
+  },
+  'i09l2-03.hint': {
+    en: 'TODO i09l2-03.hint',
+    vi: 'TODO i09l2-03.hint',
+  },
+  'i09l2-03.c3c4': {
+    en: 'TODO i09l2-03.c3c4',
+    vi: 'TODO i09l2-03.c3c4',
+  },
+  'i09.r.step': {
+    en: 'TODO i09.r.step',
+    vi: 'TODO i09.r.step',
+  },
+  'i09l2-03.hint2': {
+    en: 'TODO i09l2-03.hint2',
+    vi: 'TODO i09l2-03.hint2',
+  },
+  'i09l2-03.done': {
+    en: 'TODO i09l2-03.done',
+    vi: 'TODO i09l2-03.done',
+  },
+  'i09l2-03.g3g4': {
+    en: 'TODO i09l2-03.g3g4',
+    vi: 'TODO i09l2-03.g3g4',
+  },
+  'i09l2-03.early': {
+    en: 'TODO i09l2-03.early',
+    vi: 'TODO i09l2-03.early',
+  },
+  'i09l2-03.purpose': {
+    en: 'TODO i09l2-03.purpose',
+    vi: 'TODO i09l2-03.purpose',
+  },
+  'i09l2-03.key': {
+    en: 'TODO i09l2-03.key',
+    vi: 'TODO i09l2-03.key',
+  },
+  'i09l2-03.error': {
+    en: 'TODO i09l2-03.error',
+    vi: 'TODO i09l2-03.error',
+  },
+  'i09l2-03.tempt': {
+    en: 'TODO i09l2-03.tempt',
+    vi: 'TODO i09l2-03.tempt',
+  },
+  'i09l2-04.p': {
+    en: 'TODO i09l2-04.p',
+    vi: 'TODO i09l2-04.p',
+  },
+  'i09.r.elephant': {
+    en: 'TODO i09.r.elephant',
+    vi: 'TODO i09.r.elephant',
+  },
+  'i09l2-04.hint': {
+    en: 'TODO i09l2-04.hint',
+    vi: 'TODO i09l2-04.hint',
+  },
+  'i09l2-04.a1d1': {
+    en: 'TODO i09l2-04.a1d1',
+    vi: 'TODO i09l2-04.a1d1',
+  },
+  'i09l2-04.hint2': {
+    en: 'TODO i09l2-04.hint2',
+    vi: 'TODO i09l2-04.hint2',
+  },
+  'i09.done.other': {
+    en: 'TODO i09.done.other',
+    vi: 'TODO i09.done.other',
+  },
+  'i09l2-04.done': {
+    en: 'TODO i09l2-04.done',
+    vi: 'TODO i09l2-04.done',
+  },
+  'i09l2-04.a1f1': {
+    en: 'TODO i09l2-04.a1f1',
+    vi: 'TODO i09l2-04.a1f1',
+  },
+  'i09l2-04.early': {
+    en: 'TODO i09l2-04.early',
+    vi: 'TODO i09l2-04.early',
+  },
+  'i09l2-04.purpose': {
+    en: 'TODO i09l2-04.purpose',
+    vi: 'TODO i09l2-04.purpose',
+  },
+  'i09l2-04.key': {
+    en: 'TODO i09l2-04.key',
+    vi: 'TODO i09l2-04.key',
+  },
+  'i09l2-04.error': {
+    en: 'TODO i09l2-04.error',
+    vi: 'TODO i09l2-04.error',
+  },
+  'i09l2-04.tempt': {
+    en: 'TODO i09l2-04.tempt',
+    vi: 'TODO i09l2-04.tempt',
+  },
+  'i09l2-05.p': {
+    en: 'TODO i09l2-05.p',
+    vi: 'TODO i09l2-05.p',
+  },
+  'i09.r.later': {
+    en: 'TODO i09.r.later',
+    vi: 'TODO i09.r.later',
+  },
+  'i09l2-05.hint': {
+    en: 'TODO i09l2-05.hint',
+    vi: 'TODO i09l2-05.hint',
+  },
+  'i09l2-05.purpose': {
+    en: 'TODO i09l2-05.purpose',
+    vi: 'TODO i09l2-05.purpose',
+  },
+  'i09l2-05.key': {
+    en: 'TODO i09l2-05.key',
+    vi: 'TODO i09l2-05.key',
+  },
+  'i09l2-05.error': {
+    en: 'TODO i09l2-05.error',
+    vi: 'TODO i09l2-05.error',
+  },
+  'i09l2-05.tempt': {
+    en: 'TODO i09l2-05.tempt',
+    vi: 'TODO i09l2-05.tempt',
+  },
+  'i09l2-06.p': {
+    en: 'TODO i09l2-06.p',
+    vi: 'TODO i09l2-06.p',
+  },
+  'i09.r.quiet': {
+    en: 'TODO i09.r.quiet',
+    vi: 'TODO i09.r.quiet',
+  },
+  'i09.r.block': {
+    en: 'TODO i09.r.block',
+    vi: 'TODO i09.r.block',
+  },
+  'i09l2-06.hint': {
+    en: 'TODO i09l2-06.hint',
+    vi: 'TODO i09l2-06.hint',
+  },
+  'i09l2-06.purpose': {
+    en: 'TODO i09l2-06.purpose',
+    vi: 'TODO i09l2-06.purpose',
+  },
+  'i09l2-06.key': {
+    en: 'TODO i09l2-06.key',
+    vi: 'TODO i09l2-06.key',
+  },
+  'i09l2-06.error': {
+    en: 'TODO i09l2-06.error',
+    vi: 'TODO i09l2-06.error',
+  },
+  'i09l2-06.tempt': {
+    en: 'TODO i09l2-06.tempt',
+    vi: 'TODO i09l2-06.tempt',
+  },
+  'i09.p.chariot': {
+    en: 'TODO i09.p.chariot',
+    vi: 'TODO i09.p.chariot',
+  },
+  'i09l2-07.hint': {
+    en: 'TODO i09l2-07.hint',
+    vi: 'TODO i09l2-07.hint',
+  },
+  'i09l2-07.purpose': {
+    en: 'TODO i09l2-07.purpose',
+    vi: 'TODO i09l2-07.purpose',
+  },
+  'i09l2-07.key': {
+    en: 'TODO i09l2-07.key',
+    vi: 'TODO i09l2-07.key',
+  },
+  'i09l2-07.error': {
+    en: 'TODO i09l2-07.error',
+    vi: 'TODO i09l2-07.error',
+  },
+  'i09l2-07.tempt': {
+    en: 'TODO i09l2-07.tempt',
+    vi: 'TODO i09l2-07.tempt',
+  },
+  'i09l3.title': {
+    en: 'TODO i09l3.title',
+    vi: 'TODO i09l3.title',
+  },
+  'i09l3-01.text': {
+    en: 'TODO i09l3-01.text',
+    vi: 'TODO i09l3-01.text',
+  },
+  'i09l3-02.text': {
+    en: 'TODO i09l3-02.text',
+    vi: 'TODO i09l3-02.text',
+  },
+  'i09l3-03.p': {
+    en: 'TODO i09l3-03.p',
+    vi: 'TODO i09l3-03.p',
+  },
+  'i09l3-03.a': {
+    en: 'TODO i09l3-03.a',
+    vi: 'TODO i09l3-03.a',
+  },
+  'i09l3-03.b': {
+    en: 'TODO i09l3-03.b',
+    vi: 'TODO i09l3-03.b',
+  },
+  'i09l3-03.c': {
+    en: 'TODO i09l3-03.c',
+    vi: 'TODO i09l3-03.c',
+  },
+  'i09l3-04.p': {
+    en: 'TODO i09l3-04.p',
+    vi: 'TODO i09l3-04.p',
+  },
+  'i09.r.jump': {
+    en: 'TODO i09.r.jump',
+    vi: 'TODO i09.r.jump',
+  },
+  'i09l3-04.hint': {
+    en: 'TODO i09l3-04.hint',
+    vi: 'TODO i09l3-04.hint',
+  },
+  'i09l3-04.h0h5': {
+    en: 'TODO i09l3-04.h0h5',
+    vi: 'TODO i09l3-04.h0h5',
+  },
+  'i09.r.loses': {
+    en: 'TODO i09.r.loses',
+    vi: 'TODO i09.r.loses',
+  },
+  'i09l3-04.hint2': {
+    en: 'TODO i09l3-04.hint2',
+    vi: 'TODO i09l3-04.hint2',
+  },
+  'i09l3-04.done': {
+    en: 'TODO i09l3-04.done',
+    vi: 'TODO i09l3-04.done',
+  },
+  'i09l3-04.h0h6': {
+    en: 'TODO i09l3-04.h0h6',
+    vi: 'TODO i09l3-04.h0h6',
+  },
+  'i09l3-04.purpose': {
+    en: 'TODO i09l3-04.purpose',
+    vi: 'TODO i09l3-04.purpose',
+  },
+  'i09l3-04.key': {
+    en: 'TODO i09l3-04.key',
+    vi: 'TODO i09l3-04.key',
+  },
+  'i09l3-04.error': {
+    en: 'TODO i09l3-04.error',
+    vi: 'TODO i09l3-04.error',
+  },
+  'i09l3-04.tempt': {
+    en: 'TODO i09l3-04.tempt',
+    vi: 'TODO i09l3-04.tempt',
+  },
+  'i09l3-05.p': {
+    en: 'TODO i09l3-05.p',
+    vi: 'TODO i09l3-05.p',
+  },
+  'i09.r.offer': {
+    en: 'TODO i09.r.offer',
+    vi: 'TODO i09.r.offer',
+  },
+  'i09l3-05.hint': {
+    en: 'TODO i09l3-05.hint',
+    vi: 'TODO i09l3-05.hint',
+  },
+  'i09l3-05.purpose': {
+    en: 'TODO i09l3-05.purpose',
+    vi: 'TODO i09l3-05.purpose',
+  },
+  'i09l3-05.key': {
+    en: 'TODO i09l3-05.key',
+    vi: 'TODO i09l3-05.key',
+  },
+  'i09l3-05.error': {
+    en: 'TODO i09l3-05.error',
+    vi: 'TODO i09l3-05.error',
+  },
+  'i09l3-05.tempt': {
+    en: 'TODO i09l3-05.tempt',
+    vi: 'TODO i09l3-05.tempt',
+  },
+  'i09l3-06.p': {
+    en: 'TODO i09l3-06.p',
+    vi: 'TODO i09l3-06.p',
+  },
+  'i09l3-06.hint': {
+    en: 'TODO i09l3-06.hint',
+    vi: 'TODO i09l3-06.hint',
+  },
+  'i09l3-06.purpose': {
+    en: 'TODO i09l3-06.purpose',
+    vi: 'TODO i09l3-06.purpose',
+  },
+  'i09l3-06.key': {
+    en: 'TODO i09l3-06.key',
+    vi: 'TODO i09l3-06.key',
+  },
+  'i09l3-06.error': {
+    en: 'TODO i09l3-06.error',
+    vi: 'TODO i09l3-06.error',
+  },
+  'i09l3-06.tempt': {
+    en: 'TODO i09l3-06.tempt',
+    vi: 'TODO i09l3-06.tempt',
+  },
+  'i09.p.counter': {
+    en: 'TODO i09.p.counter',
+    vi: 'TODO i09.p.counter',
+  },
+  'i09l3-07.hint': {
+    en: 'TODO i09l3-07.hint',
+    vi: 'TODO i09l3-07.hint',
+  },
+  'i09l3-07.purpose': {
+    en: 'TODO i09l3-07.purpose',
+    vi: 'TODO i09l3-07.purpose',
+  },
+  'i09l3-07.key': {
+    en: 'TODO i09l3-07.key',
+    vi: 'TODO i09l3-07.key',
+  },
+  'i09l3-07.error': {
+    en: 'TODO i09l3-07.error',
+    vi: 'TODO i09l3-07.error',
+  },
+  'i09l3-07.tempt': {
+    en: 'TODO i09l3-07.tempt',
+    vi: 'TODO i09l3-07.tempt',
+  },
+  'i09l4.title': {
+    en: 'TODO i09l4.title',
+    vi: 'TODO i09l4.title',
+  },
+  'i09l4-01.text': {
+    en: 'TODO i09l4-01.text',
+    vi: 'TODO i09l4-01.text',
+  },
+  'i09l4-02.text': {
+    en: 'TODO i09l4-02.text',
+    vi: 'TODO i09l4-02.text',
+  },
+  'i09l4-03.p': {
+    en: 'TODO i09l4-03.p',
+    vi: 'TODO i09l4-03.p',
+  },
+  'i09l4-03.hint': {
+    en: 'TODO i09l4-03.hint',
+    vi: 'TODO i09l4-03.hint',
+  },
+  'i09l4-03.i1d1': {
+    en: 'TODO i09l4-03.i1d1',
+    vi: 'TODO i09l4-03.i1d1',
+  },
+  'i09l4-03.hint2': {
+    en: 'TODO i09l4-03.hint2',
+    vi: 'TODO i09l4-03.hint2',
+  },
+  'i09l4-03.done': {
+    en: 'TODO i09l4-03.done',
+    vi: 'TODO i09l4-03.done',
+  },
+  'i09l4-03.i1f1': {
+    en: 'TODO i09l4-03.i1f1',
+    vi: 'TODO i09l4-03.i1f1',
+  },
+  'i09l4-03.purpose': {
+    en: 'TODO i09l4-03.purpose',
+    vi: 'TODO i09l4-03.purpose',
+  },
+  'i09l4-03.key': {
+    en: 'TODO i09l4-03.key',
+    vi: 'TODO i09l4-03.key',
+  },
+  'i09l4-03.error': {
+    en: 'TODO i09l4-03.error',
+    vi: 'TODO i09l4-03.error',
+  },
+  'i09l4-03.tempt': {
+    en: 'TODO i09l4-03.tempt',
+    vi: 'TODO i09l4-03.tempt',
+  },
+  'i09l4-04.p': {
+    en: 'TODO i09l4-04.p',
+    vi: 'TODO i09l4-04.p',
+  },
+  'i09l4-04.r.b9a7': {
+    en: 'TODO i09l4-04.r.b9a7',
+    vi: 'TODO i09l4-04.r.b9a7',
+  },
+  'i09l4-04.hint': {
+    en: 'TODO i09l4-04.hint',
+    vi: 'TODO i09l4-04.hint',
+  },
+  'i09l4-04.purpose': {
+    en: 'TODO i09l4-04.purpose',
+    vi: 'TODO i09l4-04.purpose',
+  },
+  'i09l4-04.key': {
+    en: 'TODO i09l4-04.key',
+    vi: 'TODO i09l4-04.key',
+  },
+  'i09l4-04.error': {
+    en: 'TODO i09l4-04.error',
+    vi: 'TODO i09l4-04.error',
+  },
+  'i09l4-04.tempt': {
+    en: 'TODO i09l4-04.tempt',
+    vi: 'TODO i09l4-04.tempt',
+  },
+  'i09l4-05.p': {
+    en: 'TODO i09l4-05.p',
+    vi: 'TODO i09l4-05.p',
+  },
+  'i09l4-05.hint': {
+    en: 'TODO i09l4-05.hint',
+    vi: 'TODO i09l4-05.hint',
+  },
+  'i09l4-05.purpose': {
+    en: 'TODO i09l4-05.purpose',
+    vi: 'TODO i09l4-05.purpose',
+  },
+  'i09l4-05.key': {
+    en: 'TODO i09l4-05.key',
+    vi: 'TODO i09l4-05.key',
+  },
+  'i09l4-05.error': {
+    en: 'TODO i09l4-05.error',
+    vi: 'TODO i09l4-05.error',
+  },
+  'i09l4-05.tempt': {
+    en: 'TODO i09l4-05.tempt',
+    vi: 'TODO i09l4-05.tempt',
+  },
+  'i09l4-06.p': {
+    en: 'TODO i09l4-06.p',
+    vi: 'TODO i09l4-06.p',
+  },
+  'i09l4-06.hint': {
+    en: 'TODO i09l4-06.hint',
+    vi: 'TODO i09l4-06.hint',
+  },
+  'i09l4-06.h0g2': {
+    en: 'TODO i09l4-06.h0g2',
+    vi: 'TODO i09l4-06.h0g2',
+  },
+  'i09l4-06.hint2': {
+    en: 'TODO i09l4-06.hint2',
+    vi: 'TODO i09l4-06.hint2',
+  },
+  'i09l4-06.done': {
+    en: 'TODO i09l4-06.done',
+    vi: 'TODO i09l4-06.done',
+  },
+  'i09l4-06.b0c2': {
+    en: 'TODO i09l4-06.b0c2',
+    vi: 'TODO i09l4-06.b0c2',
+  },
+  'i09l4-06.purpose': {
+    en: 'TODO i09l4-06.purpose',
+    vi: 'TODO i09l4-06.purpose',
+  },
+  'i09l4-06.key': {
+    en: 'TODO i09l4-06.key',
+    vi: 'TODO i09l4-06.key',
+  },
+  'i09l4-06.error': {
+    en: 'TODO i09l4-06.error',
+    vi: 'TODO i09l4-06.error',
+  },
+  'i09l4-06.tempt': {
+    en: 'TODO i09l4-06.tempt',
+    vi: 'TODO i09l4-06.tempt',
+  },
+  'i09-g1.p': {
+    en: 'TODO i09-g1.p',
+    vi: 'TODO i09-g1.p',
+  },
+  'i09.r.plan.h7h3': {
+    en: 'TODO i09.r.plan.h7h3',
+    vi: 'TODO i09.r.plan.h7h3',
+  },
+  'i09.r.plan.c6c5': {
+    en: 'TODO i09.r.plan.c6c5',
+    vi: 'TODO i09.r.plan.c6c5',
+  },
+  'i09.r.plan.g6g5': {
+    en: 'TODO i09.r.plan.g6g5',
+    vi: 'TODO i09.r.plan.g6g5',
+  },
+  'i09.r.plan.h7i7': {
+    en: 'TODO i09.r.plan.h7i7',
+    vi: 'TODO i09.r.plan.h7i7',
+  },
+  'i09.r.plan.c9e7': {
+    en: 'TODO i09.r.plan.c9e7',
+    vi: 'TODO i09.r.plan.c9e7',
+  },
+  'i09.r.plan.g9e7': {
+    en: 'TODO i09.r.plan.g9e7',
+    vi: 'TODO i09.r.plan.g9e7',
+  },
+  'i09.r.plan.g7f5': {
+    en: 'TODO i09.r.plan.g7f5',
+    vi: 'TODO i09.r.plan.g7f5',
+  },
+  'i09.r.plan.c7d5': {
+    en: 'TODO i09.r.plan.c7d5',
+    vi: 'TODO i09.r.plan.c7d5',
+  },
+  'i09-c01.p': {
+    en: 'TODO i09-c01.p',
+    vi: 'TODO i09-c01.p',
+  },
+  'i09-c01.a.t': {
+    en: 'TODO i09-c01.a.t',
+    vi: 'TODO i09-c01.a.t',
+  },
+  'i09-c01.a': {
+    en: 'TODO i09-c01.a',
+    vi: 'TODO i09-c01.a',
+  },
+  'i09-c01.b.t': {
+    en: 'TODO i09-c01.b.t',
+    vi: 'TODO i09-c01.b.t',
+  },
+  'i09-c01.b': {
+    en: 'TODO i09-c01.b',
+    vi: 'TODO i09-c01.b',
+  },
+  'i09-c01.c.t': {
+    en: 'TODO i09-c01.c.t',
+    vi: 'TODO i09-c01.c.t',
+  },
+  'i09-c01.c': {
+    en: 'TODO i09-c01.c',
+    vi: 'TODO i09-c01.c',
+  },
+  'i09.p.horse': {
+    en: 'TODO i09.p.horse',
+    vi: 'TODO i09.p.horse',
+  },
+  'i09-c02.purpose': {
+    en: 'TODO i09-c02.purpose',
+    vi: 'TODO i09-c02.purpose',
+  },
+  'i09-c02.key': {
+    en: 'TODO i09-c02.key',
+    vi: 'TODO i09-c02.key',
+  },
+  'i09-c02.error': {
+    en: 'TODO i09-c02.error',
+    vi: 'TODO i09-c02.error',
+  },
+  'i09-c02.tempt': {
+    en: 'TODO i09-c02.tempt',
+    vi: 'TODO i09-c02.tempt',
+  },
+  'i09-c03.p': {
+    en: 'TODO i09-c03.p',
+    vi: 'TODO i09-c03.p',
+  },
+  'i09-c03.x': {
+    en: 'TODO i09-c03.x',
+    vi: 'TODO i09-c03.x',
+  },
+  'i09.p.best': {
+    en: 'TODO i09.p.best',
+    vi: 'TODO i09.p.best',
+  },
+  'i09.r.take': {
+    en: 'TODO i09.r.take',
+    vi: 'TODO i09.r.take',
+  },
+  'i09-c04.purpose': {
+    en: 'TODO i09-c04.purpose',
+    vi: 'TODO i09-c04.purpose',
+  },
+  'i09-c04.key': {
+    en: 'TODO i09-c04.key',
+    vi: 'TODO i09-c04.key',
+  },
+  'i09-c04.error': {
+    en: 'TODO i09-c04.error',
+    vi: 'TODO i09-c04.error',
+  },
+  'i09-c04.tempt': {
+    en: 'TODO i09-c04.tempt',
+    vi: 'TODO i09-c04.tempt',
+  },
+  'i09-c05.p': {
+    en: 'TODO i09-c05.p',
+    vi: 'TODO i09-c05.p',
+  },
+  'i09-c05.i0i1': {
+    en: 'TODO i09-c05.i0i1',
+    vi: 'TODO i09-c05.i0i1',
+  },
+  'i09-c05.done': {
+    en: 'TODO i09-c05.done',
+    vi: 'TODO i09-c05.done',
+  },
+  'i09-c05.h0g2': {
+    en: 'TODO i09-c05.h0g2',
+    vi: 'TODO i09-c05.h0g2',
+  },
+  'i09-c05.purpose': {
+    en: 'TODO i09-c05.purpose',
+    vi: 'TODO i09-c05.purpose',
+  },
+  'i09-c05.key': {
+    en: 'TODO i09-c05.key',
+    vi: 'TODO i09-c05.key',
+  },
+  'i09-c05.error': {
+    en: 'TODO i09-c05.error',
+    vi: 'TODO i09-c05.error',
+  },
+  'i09-c05.tempt': {
+    en: 'TODO i09-c05.tempt',
+    vi: 'TODO i09-c05.tempt',
+  },
+  'i09.p.step': {
+    en: 'TODO i09.p.step',
+    vi: 'TODO i09.p.step',
+  },
+  'i09-c06.purpose': {
+    en: 'TODO i09-c06.purpose',
+    vi: 'TODO i09-c06.purpose',
+  },
+  'i09-c06.key': {
+    en: 'TODO i09-c06.key',
+    vi: 'TODO i09-c06.key',
+  },
+  'i09-c06.error': {
+    en: 'TODO i09-c06.error',
+    vi: 'TODO i09-c06.error',
+  },
+  'i09-c06.tempt': {
+    en: 'TODO i09-c06.tempt',
+    vi: 'TODO i09-c06.tempt',
+  },
+  'i09-c07.purpose': {
+    en: 'TODO i09-c07.purpose',
+    vi: 'TODO i09-c07.purpose',
+  },
+  'i09-c07.key': {
+    en: 'TODO i09-c07.key',
+    vi: 'TODO i09-c07.key',
+  },
+  'i09-c07.error': {
+    en: 'TODO i09-c07.error',
+    vi: 'TODO i09-c07.error',
+  },
+  'i09-c07.tempt': {
+    en: 'TODO i09-c07.tempt',
+    vi: 'TODO i09-c07.tempt',
+  },
+  'i09.p.elephant': {
+    en: 'TODO i09.p.elephant',
+    vi: 'TODO i09.p.elephant',
+  },
+  'i09-c08.purpose': {
+    en: 'TODO i09-c08.purpose',
+    vi: 'TODO i09-c08.purpose',
+  },
+  'i09-c08.key': {
+    en: 'TODO i09-c08.key',
+    vi: 'TODO i09-c08.key',
+  },
+  'i09-c08.error': {
+    en: 'TODO i09-c08.error',
+    vi: 'TODO i09-c08.error',
+  },
+  'i09-c08.tempt': {
+    en: 'TODO i09-c08.tempt',
+    vi: 'TODO i09-c08.tempt',
+  },
+  'i09-c09.p': {
+    en: 'TODO i09-c09.p',
+    vi: 'TODO i09-c09.p',
+  },
+  'i09-c09.h0h6': {
+    en: 'TODO i09-c09.h0h6',
+    vi: 'TODO i09-c09.h0h6',
+  },
+  'i09-c09.done': {
+    en: 'TODO i09-c09.done',
+    vi: 'TODO i09-c09.done',
+  },
+  'i09-c09.c3c4': {
+    en: 'TODO i09-c09.c3c4',
+    vi: 'TODO i09-c09.c3c4',
+  },
+  'i09-c09.purpose': {
+    en: 'TODO i09-c09.purpose',
+    vi: 'TODO i09-c09.purpose',
+  },
+  'i09-c09.key': {
+    en: 'TODO i09-c09.key',
+    vi: 'TODO i09-c09.key',
+  },
+  'i09-c09.error': {
+    en: 'TODO i09-c09.error',
+    vi: 'TODO i09-c09.error',
+  },
+  'i09-c09.tempt': {
+    en: 'TODO i09-c09.tempt',
+    vi: 'TODO i09-c09.tempt',
+  },
+  'i09.p.file': {
+    en: 'TODO i09.p.file',
+    vi: 'TODO i09.p.file',
+  },
+  'i09.r.file': {
+    en: 'TODO i09.r.file',
+    vi: 'TODO i09.r.file',
+  },
+  'i09-c10.purpose': {
+    en: 'TODO i09-c10.purpose',
+    vi: 'TODO i09-c10.purpose',
+  },
+  'i09-c10.key': {
+    en: 'TODO i09-c10.key',
+    vi: 'TODO i09-c10.key',
+  },
+  'i09-c10.error': {
+    en: 'TODO i09-c10.error',
+    vi: 'TODO i09-c10.error',
+  },
+  'i09-c10.tempt': {
+    en: 'TODO i09-c10.tempt',
+    vi: 'TODO i09-c10.tempt',
+  },
+  'i09.p.safe': {
+    en: 'TODO i09.p.safe',
+    vi: 'TODO i09.p.safe',
+  },
+  'i09.r.safe': {
+    en: 'TODO i09.r.safe',
+    vi: 'TODO i09.r.safe',
+  },
+  'i09-c11.purpose': {
+    en: 'TODO i09-c11.purpose',
+    vi: 'TODO i09-c11.purpose',
+  },
+  'i09-c11.key': {
+    en: 'TODO i09-c11.key',
+    vi: 'TODO i09-c11.key',
+  },
+  'i09-c11.error': {
+    en: 'TODO i09-c11.error',
+    vi: 'TODO i09-c11.error',
+  },
+  'i09-c11.tempt': {
+    en: 'TODO i09-c11.tempt',
+    vi: 'TODO i09-c11.tempt',
+  },
+  'i09-c12.p': {
+    en: 'TODO i09-c12.p',
+    vi: 'TODO i09-c12.p',
+  },
+  'i09-c12.a': {
+    en: 'TODO i09-c12.a',
+    vi: 'TODO i09-c12.a',
+  },
+  'i09-c12.b': {
+    en: 'TODO i09-c12.b',
+    vi: 'TODO i09-c12.b',
+  },
+  'i09-c12.c': {
+    en: 'TODO i09-c12.c',
+    vi: 'TODO i09-c12.c',
+  },
+  'i09.p.block': {
+    en: 'TODO i09.p.block',
+    vi: 'TODO i09.p.block',
+  },
+  'i09-c13.purpose': {
+    en: 'TODO i09-c13.purpose',
+    vi: 'TODO i09-c13.purpose',
+  },
+  'i09-c13.key': {
+    en: 'TODO i09-c13.key',
+    vi: 'TODO i09-c13.key',
+  },
+  'i09-c13.error': {
+    en: 'TODO i09-c13.error',
+    vi: 'TODO i09-c13.error',
+  },
+  'i09-c13.tempt': {
+    en: 'TODO i09-c13.tempt',
+    vi: 'TODO i09-c13.tempt',
+  },
+  'i09-c14.p': {
+    en: 'TODO i09-c14.p',
+    vi: 'TODO i09-c14.p',
+  },
+  'i09-c14.i2f2': {
+    en: 'TODO i09-c14.i2f2',
+    vi: 'TODO i09-c14.i2f2',
+  },
+  'i09-c14.done': {
+    en: 'TODO i09-c14.done',
+    vi: 'TODO i09-c14.done',
+  },
+  'i09-c14.h0g2': {
+    en: 'TODO i09-c14.h0g2',
+    vi: 'TODO i09-c14.h0g2',
+  },
+  'i09-c14.purpose': {
+    en: 'TODO i09-c14.purpose',
+    vi: 'TODO i09-c14.purpose',
+  },
+  'i09-c14.key': {
+    en: 'TODO i09-c14.key',
+    vi: 'TODO i09-c14.key',
+  },
+  'i09-c14.error': {
+    en: 'TODO i09-c14.error',
+    vi: 'TODO i09-c14.error',
+  },
+  'i09-c14.tempt': {
+    en: 'TODO i09-c14.tempt',
+    vi: 'TODO i09-c14.tempt',
+  },
+  'i09-c15.purpose': {
+    en: 'TODO i09-c15.purpose',
+    vi: 'TODO i09-c15.purpose',
+  },
+  'i09-c15.key': {
+    en: 'TODO i09-c15.key',
+    vi: 'TODO i09-c15.key',
+  },
+  'i09-c15.error': {
+    en: 'TODO i09-c15.error',
+    vi: 'TODO i09-c15.error',
+  },
+  'i09-c15.tempt': {
+    en: 'TODO i09-c15.tempt',
+    vi: 'TODO i09-c15.tempt',
+  },
+  'i09-c16.p': {
+    en: 'TODO i09-c16.p',
+    vi: 'TODO i09-c16.p',
+  },
+  'i09-c16.a': {
+    en: 'TODO i09-c16.a',
+    vi: 'TODO i09-c16.a',
+  },
+  'i09-c16.b': {
+    en: 'TODO i09-c16.b',
+    vi: 'TODO i09-c16.b',
+  },
+  'i09-c16.c': {
+    en: 'TODO i09-c16.c',
+    vi: 'TODO i09-c16.c',
+  },
+
   // ---------- New course: a03 "Improving poorly placed pieces" + interleaved i01 / b08 check items (S2.16) ----------
   'a03.title': {
     en: 'Improving poorly placed pieces',
