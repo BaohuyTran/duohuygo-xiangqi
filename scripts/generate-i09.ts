@@ -4,12 +4,13 @@
 //   npx tsx scripts/generate-i09.ts one <id>      one card or choice as JSON on stdout; `judge <id> <path…>` one position of a decision or line (both used by i09-queue.ts)
 /* eslint-disable @typescript-eslint/no-explicit-any */
 import { keeps, play } from './i08-items';
-import { draft, ITEMS, judgeAt, positionsOf } from './i09-items';
+import { draft, ITEMS, judgeAt, positionsOf, replyProblems } from './i09-items';
 import { drafts, inQueue, remembered } from './i09-queue';
 
 const [cmd, ...ids] = process.argv.slice(2);
 if (cmd === 'one') console.log(JSON.stringify(draft(ITEMS.find((it) => it.id === ids[0])!)));
 else if (cmd === 'judge') console.log(JSON.stringify(judgeAt(ITEMS.find((it) => it.id === ids[0])!, ids.slice(1).join(' '))));
+else if (cmd === 'reply') console.log(JSON.stringify(replyProblems(ITEMS.find((it) => it.id === ids[0])!, ids.slice(1).join(' '))));
 else if (cmd === 'deep1') {
   const it = ITEMS.find((x) => x.id === ids[0])!;
   const p = ids.length > 2 || it.kind !== 'choice' ? positionsOf(it).get(ids.slice(2).join(' '))!.p : play(it.seq);

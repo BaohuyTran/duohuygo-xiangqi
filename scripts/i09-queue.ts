@@ -8,7 +8,8 @@ import { draft, ITEMS, positionsOf, type Draft, type Judged } from './i09-items'
 
 const WORKERS = 14;
 const DIR = 'ui-check-output/i09/cache';
-const RULES = readFileSync('scripts/i09-items.ts', 'utf8').split('// ---------- Drafts ----------')[1] + readFileSync('scripts/i09-items.ts', 'utf8').split('/* ITEMS */')[0];
+const SOURCE = readFileSync('scripts/i09-items.ts', 'utf8');
+export const RULES = SOURCE.split('// ---------- Drafts ----------')[1].split('// ---------- Items as JSON ----------')[0] + SOURCE.split('/* ITEMS */')[0];
 export type Timed = Draft & { seconds: number };
 /** Runs `work` on every element with at most WORKERS at a time. */
 export async function inQueue<T>(list: readonly T[], work: (x: T) => Promise<void>, workers = WORKERS): Promise<void> {
@@ -31,7 +32,7 @@ export async function remembered<T>(args: string[], id: string, fresh: boolean):
 }
 export async function drafts(ids: readonly string[], fresh = false): Promise<Map<string, Timed>> {
   mkdirSync(DIR, { recursive: true });
-  const judged = new Map<string, Record<string, Judged>>();
+  const judged = new Map<string, Record<string, Judged & { reply?: string[] }>>();
   const done = new Map<string, Timed>();
   const spent = new Map<string, number>();
   const item = (id: string) => ITEMS.find((it) => it.id === id)!;
@@ -45,7 +46,8 @@ export async function drafts(ids: readonly string[], fresh = false): Promise<Map
       return void done.set(id, { ...r.value, seconds: r.seconds });
     }
     const r = await remembered<Judged>(['judge', id, ...path.split(' ').filter(Boolean)], id, fresh);
-    judged.set(id, { ...judged.get(id), [path]: r.value });
+    const reply = path ? await remembered<string[]>(['reply', id, ...path.split(' ')], id, fresh) : undefined;
+    judged.set(id, { ...judged.get(id), [path]: { ...r.value, reply: reply?.value } });
     spent.set(id, (spent.get(id) ?? 0) + r.seconds);
   });
   return new Map(ids.map((id) => [id, done.get(id) ?? { ...draft(item(id), judged.get(id)), seconds: spent.get(id)! }]));

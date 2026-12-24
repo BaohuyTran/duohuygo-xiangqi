@@ -12,15 +12,16 @@ import { bal, guardOk, keeps, key, meets, mv, play } from './i08-items';
 /**
  * horse: a Horse leaves home toward the centre · horse-any: the edge counts too · chariot: a Chariot leaves its corner · dev: either ·
  * elephant: an Elephant to the centre · step: the Soldier in front of a Horse's point · jump: a Horse goes forward ·
- * safe: every move that keeps everything · others by piece: { attack: square }, { block: square }.
+ * safe: every move that keeps everything · others by piece: { attack: square }, { block: square },
+ * { counter: square } a Horse goes forward or that piece is attacked · { file: square } that Chariot moves along its file.
  */
-export type Goal = 'horse' | 'horse-any' | 'chariot' | 'dev' | 'elephant' | 'step' | 'jump' | 'safe' | { attack: string } | { block: string } | { take: string };
+export type Goal = 'horse' | 'horse-any' | 'chariot' | 'dev' | 'elephant' | 'step' | 'jump' | 'safe' | { attack: string } | { block: string } | { take: string } | { counter: string } | { file: string };
 const out = (measure: 'horses-out' | 'chariots-out'): Predicate => ({ kind: 'development', measure, increaseBy: 1 });
 const any = (of: Predicate[]): Predicate => (of.length === 1 ? of[0] : { kind: 'any', of });
 export function predicateOf(g: Goal, p: Position): Predicate {
   const on = (s: string, type: string) => p.board.some((x, i) => x?.type === type && x.color === 'black' && squareName(i) === s);
   const reach = (from: [string, string[]][], type: string) => any(from.filter(([s]) => on(s, type)).map(([piece, squares]) => ({ kind: 'reach', piece, squares })));
-  if (typeof g === 'object') return 'attack' in g ? { kind: 'attacks', target: g.attack } : 'block' in g ? { kind: 'restricts', target: g.block, reduceBy: 2 } : { kind: 'captured', piece: g.take };
+  if (typeof g === 'object') return 'counter' in g ? any([predicateOf('jump', p), { kind: 'attacks', target: g.counter }]) : 'file' in g ? { kind: 'reach', piece: g.file, squares: Array.from({ length: 10 }, (_, i) => `${g.file[0]}${i}`).filter((x) => x !== g.file) } : 'attack' in g ? { kind: 'attacks', target: g.attack } : 'block' in g ? { kind: 'restricts', target: g.block, reduceBy: 2 } : { kind: 'captured', piece: g.take };
   switch (g) {
     case 'horse': return reach([['b9', ['c7']], ['h9', ['g7']]], 'horse');
     case 'horse-any': return out('horses-out');
@@ -96,10 +97,10 @@ export const LESSONS: Record<string, Item[]> = {
     { id: 'i09l3-01', kind: 'card', seq: `${R} h0-h6 h7-i7`, highlight: ['h9', 'h6', 'i7'], misconceptions: [M1] },
     { id: 'i09l3-02', kind: 'card', seq: `${R} a0-a1 g7-f5`, highlight: ['f5', 'g5', 'd4', 'c7'], misconceptions: [M2] },
     { id: 'i09l3-03', kind: 'choice', seq: `${R} a0-a1 c9-e7 a1-d1`, assist: 'G2', strand: 'DE', options: [{ move: 'g7-f5' }, { move: 'h9-i9', tag: M1 }, { move: 'a9-b9', tag: M3 }] },
-    { id: 'i09l3-04', kind: 'line', seq: `${R} c3-c4`, assist: 'G2', strand: 'DE', goal: 'jump', tempt: 'g7-h5', tree: { 'g7-f5': { 'a0-a1': { goal: 'elephant', tree: { 'c9-e7': null } }, 'h0-h6': { goal: 'elephant', tree: { 'c9-e7': null } } } } },
-    { id: 'i09l3-05', kind: 'decision', seq: `${R} h0-h6 c9-e7 a0-a1`, assist: 'G1', strand: 'DE', goal: { attack: 'h6' }, tempt: 'd9-e8', tag: M1, hint: 'h7-i7' },
+    { id: 'i09l3-04', kind: 'line', seq: `${R} c3-c4`, assist: 'G2', strand: 'DE', goal: 'jump', tempt: 'g7-h5', tree: { 'g7-f5': { 'h0-h5': { goal: 'elephant', tree: { 'c9-e7': null } }, 'h0-h6': { goal: 'elephant', tree: { 'c9-e7': null } } } } },
+    { id: 'i09l3-05', kind: 'decision', seq: `${R} h0-h6 c9-e7 a0-a1`, assist: 'G1', strand: 'DE', goal: { attack: 'h6' }, tempt: 'a9-a8', hint: 'h7-i7' },
     { id: 'i09l3-06', kind: 'decision', seq: `${R} a0-a1 c6-c5 a1-f1`, assist: 'G1', strand: 'DE', goal: 'jump', tempt: 'g7-f5', hint: 'c7-d5' },
-    { id: 'i09l3-07', kind: 'decision', seq: `${R} h0-h6`, assist: 'G0', prompt: 'safe', strand: 'DE', goal: 'safe', own: ['g7-f5', 'h7-i7'], tempt: 'c9-e7', tag: M1, hint: 'h7-i7', critical: true },
+    { id: 'i09l3-07', kind: 'decision', seq: `${R} h0-h6`, assist: 'G0', prompt: 'counter', strand: 'DE', goal: { counter: 'h6' }, tempt: 'h9-i9', tag: M1, hint: 'h7-i7', critical: true },
   ],
   i09l4: [
     { id: 'i09l4-01', kind: 'card', seq: `${S} i0-h0 g6-g5 b2-c2 b9-a7`, highlight: ['a7', 'c2', 'c6'], misconceptions: [M3] },
@@ -112,14 +113,18 @@ export const LESSONS: Record<string, Item[]> = {
       id: 'i09-g1', kind: 'play', seq: 'h2-e2', goal: 'dev', tempt: 'a9-a8',
       sound: ['c6-c5', 'g6-g5', 'c9-e7', 'g9-e7', 'g7-f5', 'c7-d5', 'h7-i7', 'h7-h3'],
       lines: [
-        // the Chariot at once · Red pushes the other Soldier · Red lifts the Chariot; then the same three with the other Horse first
+        // each order of the first moves works against every reply; the Soldier step answers the Soldier that Red has pushed
+        'h9-g7 h0-g2 i9-h9 i0-h0 c9-e7 b0-c2 b9-c7 a0-a1 a9-a8 c3-c4 h7-h3',
         'h9-g7 h0-g2 i9-h9 i0-h0 g6-g5 b0-c2 b9-c7 c3-c4 c9-e7 a0-a1 g7-f5',
+        'h9-g7 h0-g2 i9-h9 g3-g4 c9-e7 b0-c2 b9-c7 a0-a1 a9-a8 i0-h0 h7-h3',
         'h9-g7 h0-g2 i9-h9 g3-g4 c6-c5 b0-c2 b9-c7 a0-a1 c9-e7 i0-h0 c7-d5',
-        'h9-g7 i0-i1 b9-c7 h0-g2 g6-g5 i1-d1 c9-e7 b0-c2 i9-h9 c3-c4 a9-a8',
-        'b9-c7 h0-g2 h9-g7 i0-h0 g6-g5 b0-c2 i9-h9 c3-c4 c9-e7 a0-a1 g7-f5',
+        'h9-g7 i0-i1 i9-h9 h0-g2 c9-e7 b0-c2 b9-c7 i1-d1 a9-a8 c3-c4 h7-h3',
+        'b9-c7 b0-c2 h9-g7 h0-g2 i9-h9 g3-g4 c9-e7 a0-a1 a9-a8 i0-h0 h7-h3',
         'b9-c7 b0-c2 h9-g7 h0-g2 i9-h9 g3-g4 c6-c5 a0-a1 c9-e7 i0-h0 c7-d5',
+        'b9-c7 c3-c4 h9-g7 b0-c2 i9-h9 h0-g2 c9-e7 a0-a1 a9-a8 i0-h0 h7-h3',
+        'b9-c7 c3-c4 h9-g7 b0-c2 i9-h9 h0-g2 g6-g5 i0-h0 c9-e7 a0-a1 g7-f5',
       ],
-      reference: [['h9-g7', 'i9-h9', 'g6-g5', 'b9-c7', 'c9-e7', 'g7-f5'], ['b9-c7', 'h9-g7', 'i9-h9', 'c6-c5', 'c9-e7', 'g6-g5']],
+      reference: [['h9-g7', 'i9-h9', 'c9-e7', 'b9-c7', 'a9-a8', 'h7-h3'], ['b9-c7', 'h9-g7', 'i9-h9', 'c9-e7', 'a9-a8', 'h7-h3']],
     },
   ],
 };
@@ -127,15 +132,15 @@ export const LESSONS: Record<string, Item[]> = {
 export const CHECKS: Item[] = [
   { id: 'i09-c01', kind: 'choice', seq: 'h2-e2 h9-g7 c3-c4 b9-c7 b0-c2', objective: 'i09l1', options: [{}, { tag: M1 }, { tag: M2 }] },
   { id: 'i09-c02', kind: 'decision', seq: 'h2-e2 h9-g7 b2-b4', objective: 'i09l1', prompt: 'horse', goal: 'horse-any', tempt: 'b9-a7' },
-  { id: 'i09-c03', kind: 'decision', seq: 'h2-e2 b9-a7 b0-c2', objective: 'i09l1', prompt: 'dev', goal: 'dev', tempt: 'i9-i8' },
+  { id: 'i09-c03', kind: 'select', seq: 'h2-e2 b9-c7 b0-c2 h7-f7 h0-g2 h9-g7 e2-e6', objective: 'i09l1', query: { kind: 'can-capture', target: 'e6' } },
   { id: 'i09-c04', kind: 'decision', seq: 'h2-e2 h9-g7 b0-c2 b9-a7 e2-e6', objective: 'i09l1', prompt: 'best', goal: { take: 'e6' }, tempt: 'i9-h9', tactic: true },
   { id: 'i09-c05', kind: 'line', seq: 'h2-e2 b9-c7 c3-c4', objective: 'i09l2', prompt: 'line', goal: 'horse', tempt: 'c6-c5', tree: { 'h9-g7': { 'b0-c2': { goal: 'chariot', tree: { 'i9-h9': null } }, 'h0-g2': { goal: 'step', tree: { 'g6-g5': null } } } } },
   { id: 'i09-c06', kind: 'decision', seq: 'h2-e2 b9-c7 g3-g4 h9-g7 h0-g2', objective: 'i09l2', prompt: 'step', goal: 'step', tempt: 'g6-g5' },
   { id: 'i09-c07', kind: 'decision', seq: `${R} h0-h4`, objective: 'i09l2', prompt: 'chariot', goal: 'chariot', tempt: 'a9-b9', critical: true },
   { id: 'i09-c08', kind: 'decision', seq: 'h2-e2 h9-g7 g3-g4', objective: 'i09l2', prompt: 'elephant', goal: 'elephant', tempt: 'g9-e7' },
-  { id: 'i09-c09', kind: 'line', seq: `${S} g3-g4 c6-c5 b0-c2 b9-c7 i0-h0`, objective: 'i09l3', prompt: 'line', strand: 'DE', goal: 'jump', tempt: 'c7-b5', tree: { 'c7-d5': { 'a0-a1': { goal: 'elephant', tree: { 'c9-e7': null } }, 'a0-b0': { goal: 'elephant', tree: { 'c9-e7': null } } } } },
-  { id: 'i09-c10', kind: 'decision', seq: `${R} h0-h6 h7-i7 h6-g6`, objective: 'i09l3', prompt: 'safe', strand: 'DE', goal: 'safe', tempt: 'g9-e7', tag: M1 },
-  { id: 'i09-c11', kind: 'decision', seq: `${R} h0-h6 g7-f5 a0-a1`, objective: 'i09l3', prompt: 'safe', strand: 'DE', goal: 'safe', tempt: 'd9-e8', tag: M1, critical: true },
+  { id: 'i09-c09', kind: 'line', seq: `${S} g3-g4 c6-c5 b0-c2 b9-c7 i0-h0`, objective: 'i09l3', prompt: 'line', strand: 'DE', goal: 'jump', tempt: 'c7-b5', tree: { 'c7-d5': { 'h0-h6': { goal: 'elephant', tree: { 'c9-e7': null } }, 'c3-c4': { goal: 'elephant', tree: { 'c9-e7': null } } } } },
+  { id: 'i09-c10', kind: 'decision', seq: `${R} h0-h6 h7-i7 h6-g6`, objective: 'i09l3', prompt: 'file', strand: 'DE', goal: { file: 'h9' }, tempt: 'h9-h2' },
+  { id: 'i09-c11', kind: 'decision', seq: `${R} h0-h6 g7-f5 h6-f6`, objective: 'i09l3', prompt: 'safe', strand: 'DE', goal: 'safe', tempt: 'd9-e8', tag: M1, critical: true },
   { id: 'i09-c12', kind: 'choice', seq: `${R} a0-a1 c9-e7 a1-f1`, objective: 'i09l3', strand: 'DE', options: [{ move: 'c6-c5' }, { move: 'g7-f5', tag: M3 }, { move: 'h9-i9', tag: M1 }] },
   { id: 'i09-c13', kind: 'decision', seq: `${S} i0-h0 g6-g5 b2-c2 b9-a7 b0-a2`, objective: 'i09l4', prompt: 'block', goal: { block: 'h0' }, tempt: 'h7-i7' },
   { id: 'i09-c14', kind: 'line', seq: 'h2-e2 h9-g7 i0-i2', objective: 'i09l4', prompt: 'line', goal: 'horse', tempt: 'a9-a8', tree: { 'b9-c7': { 'i2-f2': { goal: 'elephant', tree: { 'c9-e7': null } }, 'h0-g2': { goal: 'elephant', tree: { 'c9-e7': null } } } } },
@@ -152,7 +157,7 @@ export interface Judged { table: any[]; problems: string[] }
 /** The capture wins a point or more by the sixth ply. */
 const keepsGain = (p: Position, k: string) => !!p.board[mv(p, k).to] && !searchAtLeast(makeMove(p, mv(p, k)), -bal(p) - 1 + 1e-6, { depth: 5 }).value;
 /** Goals of counterplay: a move that only defends is safe or not, but not what was asked. */
-const active = (g: Goal) => g === 'jump' || (typeof g === 'object' && !('take' in g));
+const active = (g: Goal) => g === 'jump' || (typeof g === 'object' && !('take' in g) && !('file' in g));
 const passive = (p: Position, k: string) => ['advisor', 'general', 'elephant'].includes(p.board[mv(p, k).from]!.type) || Number(k[4]) > Number(k[1]);
 
 /** The class of a move and its reason `i09.r.<reason>` (rule: i09-plan.md §2). A loss at 4 or 6 plies that is won back by the eighth is none. */
@@ -169,7 +174,7 @@ function rowOf(it: Item, p: Position, k: string, goal: Goal): any {
   if (wanted || known || force || tempting) {
     const holds = (keeps(p, k, 4) && keeps(p, k, 6)) || keeps(p, k, 8);
     if (!holds) return row('error', lost(), tag);
-    if (wanted) return row('target', it.own?.includes(k) ? `${it.id}.r.${k.replace('-', '')}` : typeof goal === 'object' ? ('attack' in goal ? 'offer' : 'block' in goal ? 'block' : 'take') : goal === 'dev' ? (p.board[mv(p, k).from]!.type === 'horse' ? 'horse' : 'chariot') : REASON[goal]);
+    if (wanted) return row('target', it.own?.includes(k) ? `${it.id}.r.${k.replace('-', '')}` : typeof goal === 'object' ? ('counter' in goal ? (p.board[mv(p, k).from]!.type === 'horse' ? 'jump' : 'offer') : 'file' in goal ? 'file' : 'attack' in goal ? 'offer' : 'block' in goal ? 'block' : 'take') : goal === 'dev' ? (p.board[mv(p, k).from]!.type === 'horse' ? 'horse' : 'chariot') : REASON[goal]);
     if (known) return row('sound', `plan.${k.replace('-', '')}`);
     if (force && keepsGain(p, k)) return row('sound', 'wins');
     if (force) return row('dubious', 'trade');
@@ -213,9 +218,22 @@ export function positionsOf(it: Item): Map<string, { p: Position; goal: Goal }> 
 }
 export const judgeAt = (it: Item, path: string): Judged => { const { p, goal } = positionsOf(it).get(path)!; return judge(it, p, goal); };
 
-type Given = Record<string, Judged>;
+// ---------- Items as JSON ----------
+
+/** Problems of the Red reply that leads to the position at `path`: it must be sound and leave Black no Soldier to win. */
+export function replyProblems(it: Item, path: string): string[] {
+  const ks = path.split(' ');
+  const [k, r] = ks.slice(-2);
+  const p = positionsOf(it).get(ks.slice(0, -2).join(' '))!.p;
+  const q = makeMove(p, mv(p, k));
+  const next = makeMove(q, mv(q, r));
+  const free = legalMoves(next).map(key).filter((m) => keepsGain(next, m));
+  return [...(!guardOk(it.id, q, r) || !keeps(q, r, 4) ? [`${path}: Red's reply loses something`] : []), ...(free.length ? [`${path}: leaves ${free}`] : [])];
+}
+type Given = Record<string, Judged & { reply?: string[] }>;
 function nodeOf(it: Item, p: Position, goal: Goal, tree: Tree | undefined, path: string[], d: Draft, given: Given): any {
-  const { table, problems } = given[path.join(' ')];
+  const { table, problems, reply } = given[path.join(' ')];
+  d.problems.push(...(reply ?? []));
   const good = table.filter((r) => r.class === 'target' || r.class === 'sound').map((r) => r.move);
   const pass = table.filter((r) => r.class !== 'error').length;
   const at = path.length ? `after ${path.join(' ')}: ` : '';
@@ -240,10 +258,7 @@ function nodeOf(it: Item, p: Position, goal: Goal, tree: Tree | undefined, path:
       if (!replies) return [k, task ? { kind: 'leaf', goal: { kind: 'end' } } : { kind: 'leaf', goal: { kind: 'end' }, text: !last ? `${it.id}.early` : k in tree! ? `${it.id}.done` : 'i09.done.other' }];
       const q = makeMove(p, mv(p, k));
       return [k, { kind: 'opponent', replies: Object.entries(replies).map(([r, node]) => {
-        if (!guardOk(it.id, q, r) || !keeps(q, r, 4)) d.problems.push(`${at}${k} ${r}: Red's reply loses something`);
         const next = makeMove(q, mv(q, r));
-        const free = legalMoves(next).map(key).filter((m) => keepsGain(next, m));
-        if (free.length) d.problems.push(`${at}${k} ${r}: leaves ${free}`);
         return { move: r, ...(task ? {} : { text: `${it.id}.${r.replace('-', '')}` }), next: nodeOf(it, next, node.goal, node.tree, [...path, k, r], d, given) };
       }) }];
     })),

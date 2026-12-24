@@ -42,6 +42,8 @@ const ASK = {
   },
   offer: (p: Position, k: string) => legalMoves({ ...after(p, k), turn: 'black' }).some((m) => squareName(m.to) === 'h6'),
   take: (_: Position, k: string) => to(k) === 'e6',
+  /** The right Chariot goes along its file. */
+  file: (_: Position, k: string) => k.startsWith('h9-h'),
   safe: () => true,
 };
 type Ask = (p: Position, k: string) => boolean;
@@ -50,11 +52,11 @@ const either = (...a: Ask[]): Ask => (p, k) => a.some((f) => f(p, k));
 export const GOAL: Record<string, Ask> = {
   'i09l1-05': ASK.horse, 'i09l1-06': either(ASK.horse, ASK.edge, ASK.chariot),
   'i09l2-03': ASK.chariot, 'i09l2-03+': ASK.step, 'i09l2-04': ASK.elephant, 'i09l2-04+': ASK.chariot, 'i09l2-05': ASK.step, 'i09l2-06': ASK.block, 'i09l2-07': ASK.chariot,
-  'i09l3-04': ASK.jump, 'i09l3-04+': ASK.elephant, 'i09l3-05': ASK.offer, 'i09l3-06': ASK.jump, 'i09l3-07': ASK.safe,
+  'i09l3-04': ASK.jump, 'i09l3-04+': ASK.elephant, 'i09l3-05': ASK.offer, 'i09l3-06': ASK.jump, 'i09l3-07': either(ASK.jump, ASK.offer),
   'i09l4-03': ASK.horse, 'i09l4-03+': ASK.chariot, 'i09l4-04': either(ASK.horse, ASK.edge), 'i09l4-05': ASK.elephant, 'i09l4-06': ASK.horse, 'i09l4-06+': ASK.elephant,
-  'i09-c02': either(ASK.horse, ASK.edge), 'i09-c03': either(ASK.horse, ASK.edge, ASK.chariot), 'i09-c04': ASK.take,
+  'i09-c02': either(ASK.horse, ASK.edge), 'i09-c04': ASK.take,
   'i09-c05': ASK.horse, 'i09-c05+h9-g7 b0-c2': ASK.chariot, 'i09-c05+h9-g7 h0-g2': ASK.step, 'i09-c06': ASK.step, 'i09-c07': ASK.chariot, 'i09-c08': ASK.elephant,
-  'i09-c09': ASK.jump, 'i09-c09+': ASK.elephant, 'i09-c10': ASK.safe, 'i09-c11': ASK.safe, 'i09-c13': ASK.block, 'i09-c14': ASK.horse, 'i09-c14+': ASK.elephant, 'i09-c15': either(ASK.horse, ASK.edge),
+  'i09-c09': ASK.jump, 'i09-c09+': ASK.elephant, 'i09-c10': ASK.file, 'i09-c11': ASK.safe, 'i09-c13': ASK.block, 'i09-c14': ASK.horse, 'i09-c14+': ASK.elephant, 'i09-c15': either(ASK.horse, ASK.edge),
 };
 /** The known plans that the task accepts beside a developing Horse or Chariot. */
 export const PLANS = ['c6-c5', 'g6-g5', 'c9-e7', 'g9-e7', 'g7-f5', 'c7-d5', 'h7-i7', 'h7-h3'];
@@ -81,6 +83,7 @@ const CLAIM: Record<string, (s: Spot, k: string) => boolean> = {
   'i09.r.jump': ({ p }, k) => ASK.jump(p, k),
   'i09.r.block': ({ p }, k) => ASK.block(p, k),
   'i09.r.offer': ({ p }, k) => ASK.offer(p, k),
+  'i09.r.file': ({ p }, k) => ASK.file(p, k),
   'i09.r.take': ({ p }, k) => ASK.take(p, k) && gains(p, k, 6),
   'i09.r.safe': ({ p }, k) => keeps(p, k, 4),
   'i09.r.wins': ({ p }, k) => !!p.board[mv(p, k).to] && gains(p, k, 6),
