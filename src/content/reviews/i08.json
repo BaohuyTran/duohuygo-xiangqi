@@ -2,6 +2,606 @@
   "unit": "i08",
   "records": [
     {
+      "id": "i08l1-01",
+      "version": 1,
+      "contentHash": "c516f8309fe569fe9fe1d172fc2e94d5d67efccbab8dd9546fe4ce076ad9576b",
+      "author": "implementer-S3.7.a",
+      "checks": [
+        {
+          "name": "content validator + pool validator + release test + pilot-i08-unit + pilot-i08-lessons + pilot-i08-pool + pilot-i08-texts",
+          "tool": "npx vitest run src/content",
+          "result": "pass",
+          "at": "2026-12-24"
+        }
+      ],
+      "reviews": [
+        {
+          "role": "wording-reviewer",
+          "by": "codex-wording-reviewer-S3.7.a",
+          "at": "2026-12-24",
+          "verdict": "approve",
+          "scope": [
+            "en",
+            "vi"
+          ],
+          "notes": "Codex wording review, independent of the Codex copywriter. Attempt 1 changes requested (12 findings; eight applied, four kept with proof of the lines). Attempt 2: approve. After the content review replaced five check positions, attempt 3 changes requested: a Soldier on the river bank called far advanced (three texts), a common error of i08l4-06 that gave the answer away. Attempt 4: approve. The last text (i08-c01.d) was confirmed separately."
+        },
+        {
+          "role": "content-reviewer",
+          "by": "content-reviewer-S3.7.a",
+          "at": "2026-12-24",
+          "verdict": "approve",
+          "scope": [
+            "chess",
+            "en",
+            "vi",
+            "assessment"
+          ],
+          "notes": "Attempt 1 changes requested: moves refused although the material comes back by the eighth ply, line endings that did not fit every accepted move, sound moves of i08l2-05 refused, check lines whose prompt did not say what is graded, five check positions too close to lessons. Attempt 2: approve; all refused \"later\" rows and the replaced positions i08-c07, c11, c13, c14, c15 checked. The five weak rows of the pilot task i08-g1 (D21 no. 6) are to be fixed before S3.8."
+        }
+      ]
+    },
+    {
+      "id": "i08l1-02",
+      "version": 1,
+      "contentHash": "5fd63f34fc3d2ffd18f43a1a094cfe1a3336931d720f75a0d7215f6565520e8e",
+      "author": "implementer-S3.7.a",
+      "checks": [
+        {
+          "name": "content validator + pool validator + release test + pilot-i08-unit + pilot-i08-lessons + pilot-i08-pool + pilot-i08-texts",
+          "tool": "npx vitest run src/content",
+          "result": "pass",
+          "at": "2026-12-24"
+        }
+      ],
+      "reviews": [
+        {
+          "role": "wording-reviewer",
+          "by": "codex-wording-reviewer-S3.7.a",
+          "at": "2026-12-24",
+          "verdict": "approve",
+          "scope": [
+            "en",
+            "vi"
+          ],
+          "notes": "Codex wording review, independent of the Codex copywriter. Attempt 1 changes requested (12 findings; eight applied, four kept with proof of the lines). Attempt 2: approve. After the content review replaced five check positions, attempt 3 changes requested: a Soldier on the river bank called far advanced (three texts), a common error of i08l4-06 that gave the answer away. Attempt 4: approve. The last text (i08-c01.d) was confirmed separately."
+        },
+        {
+          "role": "content-reviewer",
+          "by": "content-reviewer-S3.7.a",
+          "at": "2026-12-24",
+          "verdict": "approve",
+          "scope": [
+            "chess",
+            "en",
+            "vi",
+            "assessment"
+          ],
+          "notes": "Attempt 1 changes requested: moves refused although the material comes back by the eighth ply, line endings that did not fit every accepted move, sound moves of i08l2-05 refused, check lines whose prompt did not say what is graded, five check positions too close to lessons. Attempt 2: approve; all refused \"later\" rows and the replaced positions i08-c07, c11, c13, c14, c15 checked. The five weak rows of the pilot task i08-g1 (D21 no. 6) are to be fixed before S3.8."
+        }
+      ]
+    },
+    {
+      "id": "i08l1-03",
+      "version": 1,
+      "contentHash": "e1cd3f138538936f77d5e03d2edfc3f7aa0807d4afbf81a14f535c1cb931abb3",
+      "author": "implementer-S3.7.a",
+      "checks": [
+        {
+          "name": "content validator + pool validator + release test + pilot-i08-unit + pilot-i08-lessons + pilot-i08-pool + pilot-i08-texts",
+          "tool": "npx vitest run src/content",
+          "result": "pass",
+          "at": "2026-12-24"
+        }
+      ],
+      "reviews": [
+        {
+          "role": "wording-reviewer",
+          "by": "codex-wording-reviewer-S3.7.a",
+          "at": "2026-12-24",
+          "verdict": "approve",
+          "scope": [
+            "en",
+            "vi"
+          ],
+          "notes": "Codex wording review, independent of the Codex copywriter. Attempt 1 changes requested (12 findings; eight applied, four kept with proof of the lines). Attempt 2: approve. After the content review replaced five check positions, attempt 3 changes requested: a Soldier on the river bank called far advanced (three texts), a common error of i08l4-06 that gave the answer away. Attempt 4: approve. The last text (i08-c01.d) was confirmed separately."
+        },
+        {
+          "role": "content-reviewer",
+          "by": "content-reviewer-S3.7.a",
+          "at": "2026-12-24",
+          "verdict": "approve",
+          "scope": [
+            "chess",
+            "en",
+            "vi",
+            "assessment"
+          ],
+          "notes": "Attempt 1 changes requested: moves refused although the material comes back by the eighth ply, line endings that did not fit every accepted move, sound moves of i08l2-05 refused, check lines whose prompt did not say what is graded, five check positions too close to lessons. Attempt 2: approve; all refused \"later\" rows and the replaced positions i08-c07, c11, c13, c14, c15 checked. The five weak rows of the pilot task i08-g1 (D21 no. 6) are to be fixed before S3.8."
+        }
+      ]
+    },
+    {
+      "id": "i08l1-04",
+      "version": 1,
+      "contentHash": "263db732595dcf6ea24050e93bfa83e07931a3e75abfc2fc77cab478454945b0",
+      "author": "implementer-S3.7.a",
+      "checks": [
+        {
+          "name": "content validator + pool validator + release test + pilot-i08-unit + pilot-i08-lessons + pilot-i08-pool + pilot-i08-texts",
+          "tool": "npx vitest run src/content",
+          "result": "pass",
+          "at": "2026-12-24"
+        }
+      ],
+      "reviews": [
+        {
+          "role": "wording-reviewer",
+          "by": "codex-wording-reviewer-S3.7.a",
+          "at": "2026-12-24",
+          "verdict": "approve",
+          "scope": [
+            "en",
+            "vi"
+          ],
+          "notes": "Codex wording review, independent of the Codex copywriter. Attempt 1 changes requested (12 findings; eight applied, four kept with proof of the lines). Attempt 2: approve. After the content review replaced five check positions, attempt 3 changes requested: a Soldier on the river bank called far advanced (three texts), a common error of i08l4-06 that gave the answer away. Attempt 4: approve. The last text (i08-c01.d) was confirmed separately."
+        },
+        {
+          "role": "content-reviewer",
+          "by": "content-reviewer-S3.7.a",
+          "at": "2026-12-24",
+          "verdict": "approve",
+          "scope": [
+            "chess",
+            "en",
+            "vi",
+            "assessment"
+          ],
+          "notes": "Attempt 1 changes requested: moves refused although the material comes back by the eighth ply, line endings that did not fit every accepted move, sound moves of i08l2-05 refused, check lines whose prompt did not say what is graded, five check positions too close to lessons. Attempt 2: approve; all refused \"later\" rows and the replaced positions i08-c07, c11, c13, c14, c15 checked. The five weak rows of the pilot task i08-g1 (D21 no. 6) are to be fixed before S3.8."
+        }
+      ]
+    },
+    {
+      "id": "i08l1-05",
+      "version": 1,
+      "contentHash": "8438cc2ef5ec1d0433fe6f1f82a456b9ab0cf04b672a6b0337a476959ab4ed7c",
+      "author": "implementer-S3.7.a",
+      "checks": [
+        {
+          "name": "content validator + pool validator + release test + pilot-i08-unit + pilot-i08-lessons + pilot-i08-pool + pilot-i08-texts",
+          "tool": "npx vitest run src/content",
+          "result": "pass",
+          "at": "2026-12-24"
+        }
+      ],
+      "reviews": [
+        {
+          "role": "wording-reviewer",
+          "by": "codex-wording-reviewer-S3.7.a",
+          "at": "2026-12-24",
+          "verdict": "approve",
+          "scope": [
+            "en",
+            "vi"
+          ],
+          "notes": "Codex wording review, independent of the Codex copywriter. Attempt 1 changes requested (12 findings; eight applied, four kept with proof of the lines). Attempt 2: approve. After the content review replaced five check positions, attempt 3 changes requested: a Soldier on the river bank called far advanced (three texts), a common error of i08l4-06 that gave the answer away. Attempt 4: approve. The last text (i08-c01.d) was confirmed separately."
+        },
+        {
+          "role": "content-reviewer",
+          "by": "content-reviewer-S3.7.a",
+          "at": "2026-12-24",
+          "verdict": "approve",
+          "scope": [
+            "chess",
+            "en",
+            "vi",
+            "assessment"
+          ],
+          "notes": "Attempt 1 changes requested: moves refused although the material comes back by the eighth ply, line endings that did not fit every accepted move, sound moves of i08l2-05 refused, check lines whose prompt did not say what is graded, five check positions too close to lessons. Attempt 2: approve; all refused \"later\" rows and the replaced positions i08-c07, c11, c13, c14, c15 checked. The five weak rows of the pilot task i08-g1 (D21 no. 6) are to be fixed before S3.8."
+        }
+      ]
+    },
+    {
+      "id": "i08l1-06",
+      "version": 1,
+      "contentHash": "e7cf01df39e59d58ab8528d5800cbc5a81545853f3fc7af2b4e241bfe3ece70b",
+      "author": "implementer-S3.7.a",
+      "checks": [
+        {
+          "name": "content validator + pool validator + release test + pilot-i08-unit + pilot-i08-lessons + pilot-i08-pool + pilot-i08-texts",
+          "tool": "npx vitest run src/content",
+          "result": "pass",
+          "at": "2026-12-24"
+        }
+      ],
+      "reviews": [
+        {
+          "role": "wording-reviewer",
+          "by": "codex-wording-reviewer-S3.7.a",
+          "at": "2026-12-24",
+          "verdict": "approve",
+          "scope": [
+            "en",
+            "vi"
+          ],
+          "notes": "Codex wording review, independent of the Codex copywriter. Attempt 1 changes requested (12 findings; eight applied, four kept with proof of the lines). Attempt 2: approve. After the content review replaced five check positions, attempt 3 changes requested: a Soldier on the river bank called far advanced (three texts), a common error of i08l4-06 that gave the answer away. Attempt 4: approve. The last text (i08-c01.d) was confirmed separately."
+        },
+        {
+          "role": "content-reviewer",
+          "by": "content-reviewer-S3.7.a",
+          "at": "2026-12-24",
+          "verdict": "approve",
+          "scope": [
+            "chess",
+            "en",
+            "vi",
+            "assessment"
+          ],
+          "notes": "Attempt 1 changes requested: moves refused although the material comes back by the eighth ply, line endings that did not fit every accepted move, sound moves of i08l2-05 refused, check lines whose prompt did not say what is graded, five check positions too close to lessons. Attempt 2: approve; all refused \"later\" rows and the replaced positions i08-c07, c11, c13, c14, c15 checked. The five weak rows of the pilot task i08-g1 (D21 no. 6) are to be fixed before S3.8."
+        }
+      ]
+    },
+    {
+      "id": "i08l1-07",
+      "version": 1,
+      "contentHash": "2a0251e831ce44eea00bd156b9fd2c87622edd68457b192fdfcf9a131b799e00",
+      "author": "implementer-S3.7.a",
+      "checks": [
+        {
+          "name": "content validator + pool validator + release test + pilot-i08-unit + pilot-i08-lessons + pilot-i08-pool + pilot-i08-texts",
+          "tool": "npx vitest run src/content",
+          "result": "pass",
+          "at": "2026-12-24"
+        }
+      ],
+      "reviews": [
+        {
+          "role": "wording-reviewer",
+          "by": "codex-wording-reviewer-S3.7.a",
+          "at": "2026-12-24",
+          "verdict": "approve",
+          "scope": [
+            "en",
+            "vi"
+          ],
+          "notes": "Codex wording review, independent of the Codex copywriter. Attempt 1 changes requested (12 findings; eight applied, four kept with proof of the lines). Attempt 2: approve. After the content review replaced five check positions, attempt 3 changes requested: a Soldier on the river bank called far advanced (three texts), a common error of i08l4-06 that gave the answer away. Attempt 4: approve. The last text (i08-c01.d) was confirmed separately."
+        },
+        {
+          "role": "content-reviewer",
+          "by": "content-reviewer-S3.7.a",
+          "at": "2026-12-24",
+          "verdict": "approve",
+          "scope": [
+            "chess",
+            "en",
+            "vi",
+            "assessment"
+          ],
+          "notes": "Attempt 1 changes requested: moves refused although the material comes back by the eighth ply, line endings that did not fit every accepted move, sound moves of i08l2-05 refused, check lines whose prompt did not say what is graded, five check positions too close to lessons. Attempt 2: approve; all refused \"later\" rows and the replaced positions i08-c07, c11, c13, c14, c15 checked. The five weak rows of the pilot task i08-g1 (D21 no. 6) are to be fixed before S3.8."
+        }
+      ]
+    },
+    {
+      "id": "i08l1-08",
+      "version": 1,
+      "contentHash": "2f66b634daf333f23cae69b51213af7a9dcdec919afc2473ef12fb2f5b12d2a4",
+      "author": "implementer-S3.7.a",
+      "checks": [
+        {
+          "name": "content validator + pool validator + release test + pilot-i08-unit + pilot-i08-lessons + pilot-i08-pool + pilot-i08-texts",
+          "tool": "npx vitest run src/content",
+          "result": "pass",
+          "at": "2026-12-24"
+        }
+      ],
+      "reviews": [
+        {
+          "role": "wording-reviewer",
+          "by": "codex-wording-reviewer-S3.7.a",
+          "at": "2026-12-24",
+          "verdict": "approve",
+          "scope": [
+            "en",
+            "vi"
+          ],
+          "notes": "Codex wording review, independent of the Codex copywriter. Attempt 1 changes requested (12 findings; eight applied, four kept with proof of the lines). Attempt 2: approve. After the content review replaced five check positions, attempt 3 changes requested: a Soldier on the river bank called far advanced (three texts), a common error of i08l4-06 that gave the answer away. Attempt 4: approve. The last text (i08-c01.d) was confirmed separately."
+        },
+        {
+          "role": "content-reviewer",
+          "by": "content-reviewer-S3.7.a",
+          "at": "2026-12-24",
+          "verdict": "approve",
+          "scope": [
+            "chess",
+            "en",
+            "vi",
+            "assessment"
+          ],
+          "notes": "Attempt 1 changes requested: moves refused although the material comes back by the eighth ply, line endings that did not fit every accepted move, sound moves of i08l2-05 refused, check lines whose prompt did not say what is graded, five check positions too close to lessons. Attempt 2: approve; all refused \"later\" rows and the replaced positions i08-c07, c11, c13, c14, c15 checked. The five weak rows of the pilot task i08-g1 (D21 no. 6) are to be fixed before S3.8."
+        }
+      ]
+    },
+    {
+      "id": "i08l2-01",
+      "version": 1,
+      "contentHash": "a990d4a825a7ec48a61a4151b882d1acd560aa8786def3d0f196d1f64fe5c52d",
+      "author": "implementer-S3.7.a",
+      "checks": [
+        {
+          "name": "content validator + pool validator + release test + pilot-i08-unit + pilot-i08-lessons + pilot-i08-pool + pilot-i08-texts",
+          "tool": "npx vitest run src/content",
+          "result": "pass",
+          "at": "2026-12-24"
+        }
+      ],
+      "reviews": [
+        {
+          "role": "wording-reviewer",
+          "by": "codex-wording-reviewer-S3.7.a",
+          "at": "2026-12-24",
+          "verdict": "approve",
+          "scope": [
+            "en",
+            "vi"
+          ],
+          "notes": "Codex wording review, independent of the Codex copywriter. Attempt 1 changes requested (12 findings; eight applied, four kept with proof of the lines). Attempt 2: approve. After the content review replaced five check positions, attempt 3 changes requested: a Soldier on the river bank called far advanced (three texts), a common error of i08l4-06 that gave the answer away. Attempt 4: approve. The last text (i08-c01.d) was confirmed separately."
+        },
+        {
+          "role": "content-reviewer",
+          "by": "content-reviewer-S3.7.a",
+          "at": "2026-12-24",
+          "verdict": "approve",
+          "scope": [
+            "chess",
+            "en",
+            "vi",
+            "assessment"
+          ],
+          "notes": "Attempt 1 changes requested: moves refused although the material comes back by the eighth ply, line endings that did not fit every accepted move, sound moves of i08l2-05 refused, check lines whose prompt did not say what is graded, five check positions too close to lessons. Attempt 2: approve; all refused \"later\" rows and the replaced positions i08-c07, c11, c13, c14, c15 checked. The five weak rows of the pilot task i08-g1 (D21 no. 6) are to be fixed before S3.8."
+        }
+      ]
+    },
+    {
+      "id": "i08l2-02",
+      "version": 1,
+      "contentHash": "3c55461dae20616cd3480fb969b50a572ac0cd54f9430efb77d0957cf30f74cf",
+      "author": "implementer-S3.7.a",
+      "checks": [
+        {
+          "name": "content validator + pool validator + release test + pilot-i08-unit + pilot-i08-lessons + pilot-i08-pool + pilot-i08-texts",
+          "tool": "npx vitest run src/content",
+          "result": "pass",
+          "at": "2026-12-24"
+        }
+      ],
+      "reviews": [
+        {
+          "role": "wording-reviewer",
+          "by": "codex-wording-reviewer-S3.7.a",
+          "at": "2026-12-24",
+          "verdict": "approve",
+          "scope": [
+            "en",
+            "vi"
+          ],
+          "notes": "Codex wording review, independent of the Codex copywriter. Attempt 1 changes requested (12 findings; eight applied, four kept with proof of the lines). Attempt 2: approve. After the content review replaced five check positions, attempt 3 changes requested: a Soldier on the river bank called far advanced (three texts), a common error of i08l4-06 that gave the answer away. Attempt 4: approve. The last text (i08-c01.d) was confirmed separately."
+        },
+        {
+          "role": "content-reviewer",
+          "by": "content-reviewer-S3.7.a",
+          "at": "2026-12-24",
+          "verdict": "approve",
+          "scope": [
+            "chess",
+            "en",
+            "vi",
+            "assessment"
+          ],
+          "notes": "Attempt 1 changes requested: moves refused although the material comes back by the eighth ply, line endings that did not fit every accepted move, sound moves of i08l2-05 refused, check lines whose prompt did not say what is graded, five check positions too close to lessons. Attempt 2: approve; all refused \"later\" rows and the replaced positions i08-c07, c11, c13, c14, c15 checked. The five weak rows of the pilot task i08-g1 (D21 no. 6) are to be fixed before S3.8."
+        }
+      ]
+    },
+    {
+      "id": "i08l2-03",
+      "version": 1,
+      "contentHash": "70bb4af47424b659ab49f98549e5cf8ac1c1298392eb6983669b6502c43ca531",
+      "author": "implementer-S3.7.a",
+      "checks": [
+        {
+          "name": "content validator + pool validator + release test + pilot-i08-unit + pilot-i08-lessons + pilot-i08-pool + pilot-i08-texts",
+          "tool": "npx vitest run src/content",
+          "result": "pass",
+          "at": "2026-12-24"
+        }
+      ],
+      "reviews": [
+        {
+          "role": "wording-reviewer",
+          "by": "codex-wording-reviewer-S3.7.a",
+          "at": "2026-12-24",
+          "verdict": "approve",
+          "scope": [
+            "en",
+            "vi"
+          ],
+          "notes": "Codex wording review, independent of the Codex copywriter. Attempt 1 changes requested (12 findings; eight applied, four kept with proof of the lines). Attempt 2: approve. After the content review replaced five check positions, attempt 3 changes requested: a Soldier on the river bank called far advanced (three texts), a common error of i08l4-06 that gave the answer away. Attempt 4: approve. The last text (i08-c01.d) was confirmed separately."
+        },
+        {
+          "role": "content-reviewer",
+          "by": "content-reviewer-S3.7.a",
+          "at": "2026-12-24",
+          "verdict": "approve",
+          "scope": [
+            "chess",
+            "en",
+            "vi",
+            "assessment"
+          ],
+          "notes": "Attempt 1 changes requested: moves refused although the material comes back by the eighth ply, line endings that did not fit every accepted move, sound moves of i08l2-05 refused, check lines whose prompt did not say what is graded, five check positions too close to lessons. Attempt 2: approve; all refused \"later\" rows and the replaced positions i08-c07, c11, c13, c14, c15 checked. The five weak rows of the pilot task i08-g1 (D21 no. 6) are to be fixed before S3.8."
+        }
+      ]
+    },
+    {
+      "id": "i08l2-04",
+      "version": 1,
+      "contentHash": "48572dc0870d4dd364763d698babc815ba542877ba3772974d82e04d260c2fea",
+      "author": "implementer-S3.7.a",
+      "checks": [
+        {
+          "name": "content validator + pool validator + release test + pilot-i08-unit + pilot-i08-lessons + pilot-i08-pool + pilot-i08-texts",
+          "tool": "npx vitest run src/content",
+          "result": "pass",
+          "at": "2026-12-24"
+        }
+      ],
+      "reviews": [
+        {
+          "role": "wording-reviewer",
+          "by": "codex-wording-reviewer-S3.7.a",
+          "at": "2026-12-24",
+          "verdict": "approve",
+          "scope": [
+            "en",
+            "vi"
+          ],
+          "notes": "Codex wording review, independent of the Codex copywriter. Attempt 1 changes requested (12 findings; eight applied, four kept with proof of the lines). Attempt 2: approve. After the content review replaced five check positions, attempt 3 changes requested: a Soldier on the river bank called far advanced (three texts), a common error of i08l4-06 that gave the answer away. Attempt 4: approve. The last text (i08-c01.d) was confirmed separately."
+        },
+        {
+          "role": "content-reviewer",
+          "by": "content-reviewer-S3.7.a",
+          "at": "2026-12-24",
+          "verdict": "approve",
+          "scope": [
+            "chess",
+            "en",
+            "vi",
+            "assessment"
+          ],
+          "notes": "Attempt 1 changes requested: moves refused although the material comes back by the eighth ply, line endings that did not fit every accepted move, sound moves of i08l2-05 refused, check lines whose prompt did not say what is graded, five check positions too close to lessons. Attempt 2: approve; all refused \"later\" rows and the replaced positions i08-c07, c11, c13, c14, c15 checked. The five weak rows of the pilot task i08-g1 (D21 no. 6) are to be fixed before S3.8."
+        }
+      ]
+    },
+    {
+      "id": "i08l2-05",
+      "version": 1,
+      "contentHash": "8b6a897ac42b5d9a638d4f8a395bbacf1fc3d27348f695b7f0bbd857b3f05573",
+      "author": "implementer-S3.7.a",
+      "checks": [
+        {
+          "name": "content validator + pool validator + release test + pilot-i08-unit + pilot-i08-lessons + pilot-i08-pool + pilot-i08-texts",
+          "tool": "npx vitest run src/content",
+          "result": "pass",
+          "at": "2026-12-24"
+        }
+      ],
+      "reviews": [
+        {
+          "role": "wording-reviewer",
+          "by": "codex-wording-reviewer-S3.7.a",
+          "at": "2026-12-24",
+          "verdict": "approve",
+          "scope": [
+            "en",
+            "vi"
+          ],
+          "notes": "Codex wording review, independent of the Codex copywriter. Attempt 1 changes requested (12 findings; eight applied, four kept with proof of the lines). Attempt 2: approve. After the content review replaced five check positions, attempt 3 changes requested: a Soldier on the river bank called far advanced (three texts), a common error of i08l4-06 that gave the answer away. Attempt 4: approve. The last text (i08-c01.d) was confirmed separately."
+        },
+        {
+          "role": "content-reviewer",
+          "by": "content-reviewer-S3.7.a",
+          "at": "2026-12-24",
+          "verdict": "approve",
+          "scope": [
+            "chess",
+            "en",
+            "vi",
+            "assessment"
+          ],
+          "notes": "Attempt 1 changes requested: moves refused although the material comes back by the eighth ply, line endings that did not fit every accepted move, sound moves of i08l2-05 refused, check lines whose prompt did not say what is graded, five check positions too close to lessons. Attempt 2: approve; all refused \"later\" rows and the replaced positions i08-c07, c11, c13, c14, c15 checked. The five weak rows of the pilot task i08-g1 (D21 no. 6) are to be fixed before S3.8."
+        }
+      ]
+    },
+    {
+      "id": "i08l2-06",
+      "version": 1,
+      "contentHash": "983d5f9456f3c4f678f7774ed94a1bf49b967df68a7c49e81dad861beec6e46e",
+      "author": "implementer-S3.7.a",
+      "checks": [
+        {
+          "name": "content validator + pool validator + release test + pilot-i08-unit + pilot-i08-lessons + pilot-i08-pool + pilot-i08-texts",
+          "tool": "npx vitest run src/content",
+          "result": "pass",
+          "at": "2026-12-24"
+        }
+      ],
+      "reviews": [
+        {
+          "role": "wording-reviewer",
+          "by": "codex-wording-reviewer-S3.7.a",
+          "at": "2026-12-24",
+          "verdict": "approve",
+          "scope": [
+            "en",
+            "vi"
+          ],
+          "notes": "Codex wording review, independent of the Codex copywriter. Attempt 1 changes requested (12 findings; eight applied, four kept with proof of the lines). Attempt 2: approve. After the content review replaced five check positions, attempt 3 changes requested: a Soldier on the river bank called far advanced (three texts), a common error of i08l4-06 that gave the answer away. Attempt 4: approve. The last text (i08-c01.d) was confirmed separately."
+        },
+        {
+          "role": "content-reviewer",
+          "by": "content-reviewer-S3.7.a",
+          "at": "2026-12-24",
+          "verdict": "approve",
+          "scope": [
+            "chess",
+            "en",
+            "vi",
+            "assessment"
+          ],
+          "notes": "Attempt 1 changes requested: moves refused although the material comes back by the eighth ply, line endings that did not fit every accepted move, sound moves of i08l2-05 refused, check lines whose prompt did not say what is graded, five check positions too close to lessons. Attempt 2: approve; all refused \"later\" rows and the replaced positions i08-c07, c11, c13, c14, c15 checked. The five weak rows of the pilot task i08-g1 (D21 no. 6) are to be fixed before S3.8."
+        }
+      ]
+    },
+    {
+      "id": "i08l2-07",
+      "version": 1,
+      "contentHash": "0a72c054ef2679f06250b67cabf4850f557d39fc20c9b4846f4857e633f3017e",
+      "author": "implementer-S3.7.a",
+      "checks": [
+        {
+          "name": "content validator + pool validator + release test + pilot-i08-unit + pilot-i08-lessons + pilot-i08-pool + pilot-i08-texts",
+          "tool": "npx vitest run src/content",
+          "result": "pass",
+          "at": "2026-12-24"
+        }
+      ],
+      "reviews": [
+        {
+          "role": "wording-reviewer",
+          "by": "codex-wording-reviewer-S3.7.a",
+          "at": "2026-12-24",
+          "verdict": "approve",
+          "scope": [
+            "en",
+            "vi"
+          ],
+          "notes": "Codex wording review, independent of the Codex copywriter. Attempt 1 changes requested (12 findings; eight applied, four kept with proof of the lines). Attempt 2: approve. After the content review replaced five check positions, attempt 3 changes requested: a Soldier on the river bank called far advanced (three texts), a common error of i08l4-06 that gave the answer away. Attempt 4: approve. The last text (i08-c01.d) was confirmed separately."
+        },
+        {
+          "role": "content-reviewer",
+          "by": "content-reviewer-S3.7.a",
+          "at": "2026-12-24",
+          "verdict": "approve",
+          "scope": [
+            "chess",
+            "en",
+            "vi",
+            "assessment"
+          ],
+          "notes": "Attempt 1 changes requested: moves refused although the material comes back by the eighth ply, line endings that did not fit every accepted move, sound moves of i08l2-05 refused, check lines whose prompt did not say what is graded, five check positions too close to lessons. Attempt 2: approve; all refused \"later\" rows and the replaced positions i08-c07, c11, c13, c14, c15 checked. The five weak rows of the pilot task i08-g1 (D21 no. 6) are to be fixed before S3.8."
+        }
+      ]
+    },
+    {
       "id": "i08l3-01",
       "version": 1,
       "contentHash": "287fe9d8353dd3b5553790b890801c40f5374b6eb4a53a6e03bc09730a5eff89",
@@ -270,6 +870,966 @@
             "vi"
           ],
           "notes": "Attempt 3: legality, complete tables, d2/d4 material walk of every line and the i08-g1 tree (0 problems), opening names and plans (ruling E), notation and en/vi; ruling D for item 3."
+        }
+      ]
+    },
+    {
+      "id": "i08l4-01",
+      "version": 1,
+      "contentHash": "ced325d673134db68e8d86e8e2c637077dafe1ab4393a0968697c5ed2f0f8239",
+      "author": "implementer-S3.7.a",
+      "checks": [
+        {
+          "name": "content validator + pool validator + release test + pilot-i08-unit + pilot-i08-lessons + pilot-i08-pool + pilot-i08-texts",
+          "tool": "npx vitest run src/content",
+          "result": "pass",
+          "at": "2026-12-24"
+        }
+      ],
+      "reviews": [
+        {
+          "role": "wording-reviewer",
+          "by": "codex-wording-reviewer-S3.7.a",
+          "at": "2026-12-24",
+          "verdict": "approve",
+          "scope": [
+            "en",
+            "vi"
+          ],
+          "notes": "Codex wording review, independent of the Codex copywriter. Attempt 1 changes requested (12 findings; eight applied, four kept with proof of the lines). Attempt 2: approve. After the content review replaced five check positions, attempt 3 changes requested: a Soldier on the river bank called far advanced (three texts), a common error of i08l4-06 that gave the answer away. Attempt 4: approve. The last text (i08-c01.d) was confirmed separately."
+        },
+        {
+          "role": "content-reviewer",
+          "by": "content-reviewer-S3.7.a",
+          "at": "2026-12-24",
+          "verdict": "approve",
+          "scope": [
+            "chess",
+            "en",
+            "vi",
+            "assessment"
+          ],
+          "notes": "Attempt 1 changes requested: moves refused although the material comes back by the eighth ply, line endings that did not fit every accepted move, sound moves of i08l2-05 refused, check lines whose prompt did not say what is graded, five check positions too close to lessons. Attempt 2: approve; all refused \"later\" rows and the replaced positions i08-c07, c11, c13, c14, c15 checked. The five weak rows of the pilot task i08-g1 (D21 no. 6) are to be fixed before S3.8."
+        }
+      ]
+    },
+    {
+      "id": "i08l4-02",
+      "version": 1,
+      "contentHash": "997dd5efffdfa913ccab8d2a3572cb64107695211c06d30505a07b2d17686085",
+      "author": "implementer-S3.7.a",
+      "checks": [
+        {
+          "name": "content validator + pool validator + release test + pilot-i08-unit + pilot-i08-lessons + pilot-i08-pool + pilot-i08-texts",
+          "tool": "npx vitest run src/content",
+          "result": "pass",
+          "at": "2026-12-24"
+        }
+      ],
+      "reviews": [
+        {
+          "role": "wording-reviewer",
+          "by": "codex-wording-reviewer-S3.7.a",
+          "at": "2026-12-24",
+          "verdict": "approve",
+          "scope": [
+            "en",
+            "vi"
+          ],
+          "notes": "Codex wording review, independent of the Codex copywriter. Attempt 1 changes requested (12 findings; eight applied, four kept with proof of the lines). Attempt 2: approve. After the content review replaced five check positions, attempt 3 changes requested: a Soldier on the river bank called far advanced (three texts), a common error of i08l4-06 that gave the answer away. Attempt 4: approve. The last text (i08-c01.d) was confirmed separately."
+        },
+        {
+          "role": "content-reviewer",
+          "by": "content-reviewer-S3.7.a",
+          "at": "2026-12-24",
+          "verdict": "approve",
+          "scope": [
+            "chess",
+            "en",
+            "vi",
+            "assessment"
+          ],
+          "notes": "Attempt 1 changes requested: moves refused although the material comes back by the eighth ply, line endings that did not fit every accepted move, sound moves of i08l2-05 refused, check lines whose prompt did not say what is graded, five check positions too close to lessons. Attempt 2: approve; all refused \"later\" rows and the replaced positions i08-c07, c11, c13, c14, c15 checked. The five weak rows of the pilot task i08-g1 (D21 no. 6) are to be fixed before S3.8."
+        }
+      ]
+    },
+    {
+      "id": "i08l4-03",
+      "version": 1,
+      "contentHash": "447fdfdb6e7e43e9b4d48539ab7badca2fc66be9b7bb6b125cff028a20c342db",
+      "author": "implementer-S3.7.a",
+      "checks": [
+        {
+          "name": "content validator + pool validator + release test + pilot-i08-unit + pilot-i08-lessons + pilot-i08-pool + pilot-i08-texts",
+          "tool": "npx vitest run src/content",
+          "result": "pass",
+          "at": "2026-12-24"
+        }
+      ],
+      "reviews": [
+        {
+          "role": "wording-reviewer",
+          "by": "codex-wording-reviewer-S3.7.a",
+          "at": "2026-12-24",
+          "verdict": "approve",
+          "scope": [
+            "en",
+            "vi"
+          ],
+          "notes": "Codex wording review, independent of the Codex copywriter. Attempt 1 changes requested (12 findings; eight applied, four kept with proof of the lines). Attempt 2: approve. After the content review replaced five check positions, attempt 3 changes requested: a Soldier on the river bank called far advanced (three texts), a common error of i08l4-06 that gave the answer away. Attempt 4: approve. The last text (i08-c01.d) was confirmed separately."
+        },
+        {
+          "role": "content-reviewer",
+          "by": "content-reviewer-S3.7.a",
+          "at": "2026-12-24",
+          "verdict": "approve",
+          "scope": [
+            "chess",
+            "en",
+            "vi",
+            "assessment"
+          ],
+          "notes": "Attempt 1 changes requested: moves refused although the material comes back by the eighth ply, line endings that did not fit every accepted move, sound moves of i08l2-05 refused, check lines whose prompt did not say what is graded, five check positions too close to lessons. Attempt 2: approve; all refused \"later\" rows and the replaced positions i08-c07, c11, c13, c14, c15 checked. The five weak rows of the pilot task i08-g1 (D21 no. 6) are to be fixed before S3.8."
+        }
+      ]
+    },
+    {
+      "id": "i08l4-04",
+      "version": 1,
+      "contentHash": "b302a5191ba80c8bd4aa30245558911f5f8dc61a7d6baf812e0e069407de3750",
+      "author": "implementer-S3.7.a",
+      "checks": [
+        {
+          "name": "content validator + pool validator + release test + pilot-i08-unit + pilot-i08-lessons + pilot-i08-pool + pilot-i08-texts",
+          "tool": "npx vitest run src/content",
+          "result": "pass",
+          "at": "2026-12-24"
+        }
+      ],
+      "reviews": [
+        {
+          "role": "wording-reviewer",
+          "by": "codex-wording-reviewer-S3.7.a",
+          "at": "2026-12-24",
+          "verdict": "approve",
+          "scope": [
+            "en",
+            "vi"
+          ],
+          "notes": "Codex wording review, independent of the Codex copywriter. Attempt 1 changes requested (12 findings; eight applied, four kept with proof of the lines). Attempt 2: approve. After the content review replaced five check positions, attempt 3 changes requested: a Soldier on the river bank called far advanced (three texts), a common error of i08l4-06 that gave the answer away. Attempt 4: approve. The last text (i08-c01.d) was confirmed separately."
+        },
+        {
+          "role": "content-reviewer",
+          "by": "content-reviewer-S3.7.a",
+          "at": "2026-12-24",
+          "verdict": "approve",
+          "scope": [
+            "chess",
+            "en",
+            "vi",
+            "assessment"
+          ],
+          "notes": "Attempt 1 changes requested: moves refused although the material comes back by the eighth ply, line endings that did not fit every accepted move, sound moves of i08l2-05 refused, check lines whose prompt did not say what is graded, five check positions too close to lessons. Attempt 2: approve; all refused \"later\" rows and the replaced positions i08-c07, c11, c13, c14, c15 checked. The five weak rows of the pilot task i08-g1 (D21 no. 6) are to be fixed before S3.8."
+        }
+      ]
+    },
+    {
+      "id": "i08l4-05",
+      "version": 1,
+      "contentHash": "791ac47cd3e295cd6ff7baa1fd08f06bffdc5b6a8ef918b5fa69660ffc2a755f",
+      "author": "implementer-S3.7.a",
+      "checks": [
+        {
+          "name": "content validator + pool validator + release test + pilot-i08-unit + pilot-i08-lessons + pilot-i08-pool + pilot-i08-texts",
+          "tool": "npx vitest run src/content",
+          "result": "pass",
+          "at": "2026-12-24"
+        }
+      ],
+      "reviews": [
+        {
+          "role": "wording-reviewer",
+          "by": "codex-wording-reviewer-S3.7.a",
+          "at": "2026-12-24",
+          "verdict": "approve",
+          "scope": [
+            "en",
+            "vi"
+          ],
+          "notes": "Codex wording review, independent of the Codex copywriter. Attempt 1 changes requested (12 findings; eight applied, four kept with proof of the lines). Attempt 2: approve. After the content review replaced five check positions, attempt 3 changes requested: a Soldier on the river bank called far advanced (three texts), a common error of i08l4-06 that gave the answer away. Attempt 4: approve. The last text (i08-c01.d) was confirmed separately."
+        },
+        {
+          "role": "content-reviewer",
+          "by": "content-reviewer-S3.7.a",
+          "at": "2026-12-24",
+          "verdict": "approve",
+          "scope": [
+            "chess",
+            "en",
+            "vi",
+            "assessment"
+          ],
+          "notes": "Attempt 1 changes requested: moves refused although the material comes back by the eighth ply, line endings that did not fit every accepted move, sound moves of i08l2-05 refused, check lines whose prompt did not say what is graded, five check positions too close to lessons. Attempt 2: approve; all refused \"later\" rows and the replaced positions i08-c07, c11, c13, c14, c15 checked. The five weak rows of the pilot task i08-g1 (D21 no. 6) are to be fixed before S3.8."
+        }
+      ]
+    },
+    {
+      "id": "i08l4-06",
+      "version": 1,
+      "contentHash": "a71e1531df125ac5b5f8ae389c63317e035027d4ee17ce51a58f61070c9f9bbb",
+      "author": "implementer-S3.7.a",
+      "checks": [
+        {
+          "name": "content validator + pool validator + release test + pilot-i08-unit + pilot-i08-lessons + pilot-i08-pool + pilot-i08-texts",
+          "tool": "npx vitest run src/content",
+          "result": "pass",
+          "at": "2026-12-24"
+        }
+      ],
+      "reviews": [
+        {
+          "role": "wording-reviewer",
+          "by": "codex-wording-reviewer-S3.7.a",
+          "at": "2026-12-24",
+          "verdict": "approve",
+          "scope": [
+            "en",
+            "vi"
+          ],
+          "notes": "Codex wording review, independent of the Codex copywriter. Attempt 1 changes requested (12 findings; eight applied, four kept with proof of the lines). Attempt 2: approve. After the content review replaced five check positions, attempt 3 changes requested: a Soldier on the river bank called far advanced (three texts), a common error of i08l4-06 that gave the answer away. Attempt 4: approve. The last text (i08-c01.d) was confirmed separately."
+        },
+        {
+          "role": "content-reviewer",
+          "by": "content-reviewer-S3.7.a",
+          "at": "2026-12-24",
+          "verdict": "approve",
+          "scope": [
+            "chess",
+            "en",
+            "vi",
+            "assessment"
+          ],
+          "notes": "Attempt 1 changes requested: moves refused although the material comes back by the eighth ply, line endings that did not fit every accepted move, sound moves of i08l2-05 refused, check lines whose prompt did not say what is graded, five check positions too close to lessons. Attempt 2: approve; all refused \"later\" rows and the replaced positions i08-c07, c11, c13, c14, c15 checked. The five weak rows of the pilot task i08-g1 (D21 no. 6) are to be fixed before S3.8."
+        }
+      ]
+    },
+    {
+      "id": "i08l4-07",
+      "version": 1,
+      "contentHash": "204ce923406c7f5ac8885abc62194ecbf758c99bd1a3063e126f378907ba2777",
+      "author": "implementer-S3.7.a",
+      "checks": [
+        {
+          "name": "content validator + pool validator + release test + pilot-i08-unit + pilot-i08-lessons + pilot-i08-pool + pilot-i08-texts",
+          "tool": "npx vitest run src/content",
+          "result": "pass",
+          "at": "2026-12-24"
+        }
+      ],
+      "reviews": [
+        {
+          "role": "wording-reviewer",
+          "by": "codex-wording-reviewer-S3.7.a",
+          "at": "2026-12-24",
+          "verdict": "approve",
+          "scope": [
+            "en",
+            "vi"
+          ],
+          "notes": "Codex wording review, independent of the Codex copywriter. Attempt 1 changes requested (12 findings; eight applied, four kept with proof of the lines). Attempt 2: approve. After the content review replaced five check positions, attempt 3 changes requested: a Soldier on the river bank called far advanced (three texts), a common error of i08l4-06 that gave the answer away. Attempt 4: approve. The last text (i08-c01.d) was confirmed separately."
+        },
+        {
+          "role": "content-reviewer",
+          "by": "content-reviewer-S3.7.a",
+          "at": "2026-12-24",
+          "verdict": "approve",
+          "scope": [
+            "chess",
+            "en",
+            "vi",
+            "assessment"
+          ],
+          "notes": "Attempt 1 changes requested: moves refused although the material comes back by the eighth ply, line endings that did not fit every accepted move, sound moves of i08l2-05 refused, check lines whose prompt did not say what is graded, five check positions too close to lessons. Attempt 2: approve; all refused \"later\" rows and the replaced positions i08-c07, c11, c13, c14, c15 checked. The five weak rows of the pilot task i08-g1 (D21 no. 6) are to be fixed before S3.8."
+        }
+      ]
+    },
+    {
+      "id": "i08l4-08",
+      "version": 1,
+      "contentHash": "53761fe8fb981d5476bd2ad8aab0e2b802a49829a121f0a0b3369521520554ad",
+      "author": "implementer-S3.7.a",
+      "checks": [
+        {
+          "name": "content validator + pool validator + release test + pilot-i08-unit + pilot-i08-lessons + pilot-i08-pool + pilot-i08-texts",
+          "tool": "npx vitest run src/content",
+          "result": "pass",
+          "at": "2026-12-24"
+        }
+      ],
+      "reviews": [
+        {
+          "role": "wording-reviewer",
+          "by": "codex-wording-reviewer-S3.7.a",
+          "at": "2026-12-24",
+          "verdict": "approve",
+          "scope": [
+            "en",
+            "vi"
+          ],
+          "notes": "Codex wording review, independent of the Codex copywriter. Attempt 1 changes requested (12 findings; eight applied, four kept with proof of the lines). Attempt 2: approve. After the content review replaced five check positions, attempt 3 changes requested: a Soldier on the river bank called far advanced (three texts), a common error of i08l4-06 that gave the answer away. Attempt 4: approve. The last text (i08-c01.d) was confirmed separately."
+        },
+        {
+          "role": "content-reviewer",
+          "by": "content-reviewer-S3.7.a",
+          "at": "2026-12-24",
+          "verdict": "approve",
+          "scope": [
+            "chess",
+            "en",
+            "vi",
+            "assessment"
+          ],
+          "notes": "Attempt 1 changes requested: moves refused although the material comes back by the eighth ply, line endings that did not fit every accepted move, sound moves of i08l2-05 refused, check lines whose prompt did not say what is graded, five check positions too close to lessons. Attempt 2: approve; all refused \"later\" rows and the replaced positions i08-c07, c11, c13, c14, c15 checked. The five weak rows of the pilot task i08-g1 (D21 no. 6) are to be fixed before S3.8."
+        }
+      ]
+    },
+    {
+      "id": "i08-c01",
+      "version": 1,
+      "contentHash": "89d146f8f0f5bfade75e186a92f49bb1574e3760845d70fe6e55e74823d3e1e4",
+      "author": "implementer-S3.7.a",
+      "checks": [
+        {
+          "name": "content validator + pool validator + release test + pilot-i08-unit + pilot-i08-lessons + pilot-i08-pool + pilot-i08-texts",
+          "tool": "npx vitest run src/content",
+          "result": "pass",
+          "at": "2026-12-24"
+        }
+      ],
+      "reviews": [
+        {
+          "role": "wording-reviewer",
+          "by": "codex-wording-reviewer-S3.7.a",
+          "at": "2026-12-24",
+          "verdict": "approve",
+          "scope": [
+            "en",
+            "vi"
+          ],
+          "notes": "Codex wording review, independent of the Codex copywriter. Attempt 1 changes requested (12 findings; eight applied, four kept with proof of the lines). Attempt 2: approve. After the content review replaced five check positions, attempt 3 changes requested: a Soldier on the river bank called far advanced (three texts), a common error of i08l4-06 that gave the answer away. Attempt 4: approve. The last text (i08-c01.d) was confirmed separately."
+        },
+        {
+          "role": "content-reviewer",
+          "by": "content-reviewer-S3.7.a",
+          "at": "2026-12-24",
+          "verdict": "approve",
+          "scope": [
+            "chess",
+            "en",
+            "vi",
+            "assessment"
+          ],
+          "notes": "Attempt 1 changes requested: moves refused although the material comes back by the eighth ply, line endings that did not fit every accepted move, sound moves of i08l2-05 refused, check lines whose prompt did not say what is graded, five check positions too close to lessons. Attempt 2: approve; all refused \"later\" rows and the replaced positions i08-c07, c11, c13, c14, c15 checked. The five weak rows of the pilot task i08-g1 (D21 no. 6) are to be fixed before S3.8."
+        }
+      ]
+    },
+    {
+      "id": "i08-c02",
+      "version": 1,
+      "contentHash": "919d7e3904ad738b1e091e0d9c97c8acd5d4f178d55fac6d4358118fe6d6e1ee",
+      "author": "implementer-S3.7.a",
+      "checks": [
+        {
+          "name": "content validator + pool validator + release test + pilot-i08-unit + pilot-i08-lessons + pilot-i08-pool + pilot-i08-texts",
+          "tool": "npx vitest run src/content",
+          "result": "pass",
+          "at": "2026-12-24"
+        }
+      ],
+      "reviews": [
+        {
+          "role": "wording-reviewer",
+          "by": "codex-wording-reviewer-S3.7.a",
+          "at": "2026-12-24",
+          "verdict": "approve",
+          "scope": [
+            "en",
+            "vi"
+          ],
+          "notes": "Codex wording review, independent of the Codex copywriter. Attempt 1 changes requested (12 findings; eight applied, four kept with proof of the lines). Attempt 2: approve. After the content review replaced five check positions, attempt 3 changes requested: a Soldier on the river bank called far advanced (three texts), a common error of i08l4-06 that gave the answer away. Attempt 4: approve. The last text (i08-c01.d) was confirmed separately."
+        },
+        {
+          "role": "content-reviewer",
+          "by": "content-reviewer-S3.7.a",
+          "at": "2026-12-24",
+          "verdict": "approve",
+          "scope": [
+            "chess",
+            "en",
+            "vi",
+            "assessment"
+          ],
+          "notes": "Attempt 1 changes requested: moves refused although the material comes back by the eighth ply, line endings that did not fit every accepted move, sound moves of i08l2-05 refused, check lines whose prompt did not say what is graded, five check positions too close to lessons. Attempt 2: approve; all refused \"later\" rows and the replaced positions i08-c07, c11, c13, c14, c15 checked. The five weak rows of the pilot task i08-g1 (D21 no. 6) are to be fixed before S3.8."
+        }
+      ]
+    },
+    {
+      "id": "i08-c03",
+      "version": 1,
+      "contentHash": "c3cd5dd74559a31a3f955adf03e2f7f306cc0839d9caea08c151b5a4ef3a12d3",
+      "author": "implementer-S3.7.a",
+      "checks": [
+        {
+          "name": "content validator + pool validator + release test + pilot-i08-unit + pilot-i08-lessons + pilot-i08-pool + pilot-i08-texts",
+          "tool": "npx vitest run src/content",
+          "result": "pass",
+          "at": "2026-12-24"
+        }
+      ],
+      "reviews": [
+        {
+          "role": "wording-reviewer",
+          "by": "codex-wording-reviewer-S3.7.a",
+          "at": "2026-12-24",
+          "verdict": "approve",
+          "scope": [
+            "en",
+            "vi"
+          ],
+          "notes": "Codex wording review, independent of the Codex copywriter. Attempt 1 changes requested (12 findings; eight applied, four kept with proof of the lines). Attempt 2: approve. After the content review replaced five check positions, attempt 3 changes requested: a Soldier on the river bank called far advanced (three texts), a common error of i08l4-06 that gave the answer away. Attempt 4: approve. The last text (i08-c01.d) was confirmed separately."
+        },
+        {
+          "role": "content-reviewer",
+          "by": "content-reviewer-S3.7.a",
+          "at": "2026-12-24",
+          "verdict": "approve",
+          "scope": [
+            "chess",
+            "en",
+            "vi",
+            "assessment"
+          ],
+          "notes": "Attempt 1 changes requested: moves refused although the material comes back by the eighth ply, line endings that did not fit every accepted move, sound moves of i08l2-05 refused, check lines whose prompt did not say what is graded, five check positions too close to lessons. Attempt 2: approve; all refused \"later\" rows and the replaced positions i08-c07, c11, c13, c14, c15 checked. The five weak rows of the pilot task i08-g1 (D21 no. 6) are to be fixed before S3.8."
+        }
+      ]
+    },
+    {
+      "id": "i08-c04",
+      "version": 1,
+      "contentHash": "77508f4aad85e6a679bc6c888cb14b3d6e98584ef64d1fbc0894bca6bca9a121",
+      "author": "implementer-S3.7.a",
+      "checks": [
+        {
+          "name": "content validator + pool validator + release test + pilot-i08-unit + pilot-i08-lessons + pilot-i08-pool + pilot-i08-texts",
+          "tool": "npx vitest run src/content",
+          "result": "pass",
+          "at": "2026-12-24"
+        }
+      ],
+      "reviews": [
+        {
+          "role": "wording-reviewer",
+          "by": "codex-wording-reviewer-S3.7.a",
+          "at": "2026-12-24",
+          "verdict": "approve",
+          "scope": [
+            "en",
+            "vi"
+          ],
+          "notes": "Codex wording review, independent of the Codex copywriter. Attempt 1 changes requested (12 findings; eight applied, four kept with proof of the lines). Attempt 2: approve. After the content review replaced five check positions, attempt 3 changes requested: a Soldier on the river bank called far advanced (three texts), a common error of i08l4-06 that gave the answer away. Attempt 4: approve. The last text (i08-c01.d) was confirmed separately."
+        },
+        {
+          "role": "content-reviewer",
+          "by": "content-reviewer-S3.7.a",
+          "at": "2026-12-24",
+          "verdict": "approve",
+          "scope": [
+            "chess",
+            "en",
+            "vi",
+            "assessment"
+          ],
+          "notes": "Attempt 1 changes requested: moves refused although the material comes back by the eighth ply, line endings that did not fit every accepted move, sound moves of i08l2-05 refused, check lines whose prompt did not say what is graded, five check positions too close to lessons. Attempt 2: approve; all refused \"later\" rows and the replaced positions i08-c07, c11, c13, c14, c15 checked. The five weak rows of the pilot task i08-g1 (D21 no. 6) are to be fixed before S3.8."
+        }
+      ]
+    },
+    {
+      "id": "i08-c05",
+      "version": 1,
+      "contentHash": "eef050f5bbb06d363080d38a01d14f6b70bb6d2a0927d8789fb473bc3f25047c",
+      "author": "implementer-S3.7.a",
+      "checks": [
+        {
+          "name": "content validator + pool validator + release test + pilot-i08-unit + pilot-i08-lessons + pilot-i08-pool + pilot-i08-texts",
+          "tool": "npx vitest run src/content",
+          "result": "pass",
+          "at": "2026-12-24"
+        }
+      ],
+      "reviews": [
+        {
+          "role": "wording-reviewer",
+          "by": "codex-wording-reviewer-S3.7.a",
+          "at": "2026-12-24",
+          "verdict": "approve",
+          "scope": [
+            "en",
+            "vi"
+          ],
+          "notes": "Codex wording review, independent of the Codex copywriter. Attempt 1 changes requested (12 findings; eight applied, four kept with proof of the lines). Attempt 2: approve. After the content review replaced five check positions, attempt 3 changes requested: a Soldier on the river bank called far advanced (three texts), a common error of i08l4-06 that gave the answer away. Attempt 4: approve. The last text (i08-c01.d) was confirmed separately."
+        },
+        {
+          "role": "content-reviewer",
+          "by": "content-reviewer-S3.7.a",
+          "at": "2026-12-24",
+          "verdict": "approve",
+          "scope": [
+            "chess",
+            "en",
+            "vi",
+            "assessment"
+          ],
+          "notes": "Attempt 1 changes requested: moves refused although the material comes back by the eighth ply, line endings that did not fit every accepted move, sound moves of i08l2-05 refused, check lines whose prompt did not say what is graded, five check positions too close to lessons. Attempt 2: approve; all refused \"later\" rows and the replaced positions i08-c07, c11, c13, c14, c15 checked. The five weak rows of the pilot task i08-g1 (D21 no. 6) are to be fixed before S3.8."
+        }
+      ]
+    },
+    {
+      "id": "i08-c06",
+      "version": 1,
+      "contentHash": "75191f935d4044add7cfc0f166e1fa41d0e091c4191d97c3ab84947cc480ac21",
+      "author": "implementer-S3.7.a",
+      "checks": [
+        {
+          "name": "content validator + pool validator + release test + pilot-i08-unit + pilot-i08-lessons + pilot-i08-pool + pilot-i08-texts",
+          "tool": "npx vitest run src/content",
+          "result": "pass",
+          "at": "2026-12-24"
+        }
+      ],
+      "reviews": [
+        {
+          "role": "wording-reviewer",
+          "by": "codex-wording-reviewer-S3.7.a",
+          "at": "2026-12-24",
+          "verdict": "approve",
+          "scope": [
+            "en",
+            "vi"
+          ],
+          "notes": "Codex wording review, independent of the Codex copywriter. Attempt 1 changes requested (12 findings; eight applied, four kept with proof of the lines). Attempt 2: approve. After the content review replaced five check positions, attempt 3 changes requested: a Soldier on the river bank called far advanced (three texts), a common error of i08l4-06 that gave the answer away. Attempt 4: approve. The last text (i08-c01.d) was confirmed separately."
+        },
+        {
+          "role": "content-reviewer",
+          "by": "content-reviewer-S3.7.a",
+          "at": "2026-12-24",
+          "verdict": "approve",
+          "scope": [
+            "chess",
+            "en",
+            "vi",
+            "assessment"
+          ],
+          "notes": "Attempt 1 changes requested: moves refused although the material comes back by the eighth ply, line endings that did not fit every accepted move, sound moves of i08l2-05 refused, check lines whose prompt did not say what is graded, five check positions too close to lessons. Attempt 2: approve; all refused \"later\" rows and the replaced positions i08-c07, c11, c13, c14, c15 checked. The five weak rows of the pilot task i08-g1 (D21 no. 6) are to be fixed before S3.8."
+        }
+      ]
+    },
+    {
+      "id": "i08-c07",
+      "version": 1,
+      "contentHash": "4602fcb83924c2fae7ce40359cc5499c74adeafea70c511d24cd59fb04ec0ada",
+      "author": "implementer-S3.7.a",
+      "checks": [
+        {
+          "name": "content validator + pool validator + release test + pilot-i08-unit + pilot-i08-lessons + pilot-i08-pool + pilot-i08-texts",
+          "tool": "npx vitest run src/content",
+          "result": "pass",
+          "at": "2026-12-24"
+        }
+      ],
+      "reviews": [
+        {
+          "role": "wording-reviewer",
+          "by": "codex-wording-reviewer-S3.7.a",
+          "at": "2026-12-24",
+          "verdict": "approve",
+          "scope": [
+            "en",
+            "vi"
+          ],
+          "notes": "Codex wording review, independent of the Codex copywriter. Attempt 1 changes requested (12 findings; eight applied, four kept with proof of the lines). Attempt 2: approve. After the content review replaced five check positions, attempt 3 changes requested: a Soldier on the river bank called far advanced (three texts), a common error of i08l4-06 that gave the answer away. Attempt 4: approve. The last text (i08-c01.d) was confirmed separately."
+        },
+        {
+          "role": "content-reviewer",
+          "by": "content-reviewer-S3.7.a",
+          "at": "2026-12-24",
+          "verdict": "approve",
+          "scope": [
+            "chess",
+            "en",
+            "vi",
+            "assessment"
+          ],
+          "notes": "Attempt 1 changes requested: moves refused although the material comes back by the eighth ply, line endings that did not fit every accepted move, sound moves of i08l2-05 refused, check lines whose prompt did not say what is graded, five check positions too close to lessons. Attempt 2: approve; all refused \"later\" rows and the replaced positions i08-c07, c11, c13, c14, c15 checked. The five weak rows of the pilot task i08-g1 (D21 no. 6) are to be fixed before S3.8."
+        }
+      ]
+    },
+    {
+      "id": "i08-c08",
+      "version": 1,
+      "contentHash": "0b6a636d0e87c16fe127a65053520af7e47eea27877ae08cabfe8d7b58f02850",
+      "author": "implementer-S3.7.a",
+      "checks": [
+        {
+          "name": "content validator + pool validator + release test + pilot-i08-unit + pilot-i08-lessons + pilot-i08-pool + pilot-i08-texts",
+          "tool": "npx vitest run src/content",
+          "result": "pass",
+          "at": "2026-12-24"
+        }
+      ],
+      "reviews": [
+        {
+          "role": "wording-reviewer",
+          "by": "codex-wording-reviewer-S3.7.a",
+          "at": "2026-12-24",
+          "verdict": "approve",
+          "scope": [
+            "en",
+            "vi"
+          ],
+          "notes": "Codex wording review, independent of the Codex copywriter. Attempt 1 changes requested (12 findings; eight applied, four kept with proof of the lines). Attempt 2: approve. After the content review replaced five check positions, attempt 3 changes requested: a Soldier on the river bank called far advanced (three texts), a common error of i08l4-06 that gave the answer away. Attempt 4: approve. The last text (i08-c01.d) was confirmed separately."
+        },
+        {
+          "role": "content-reviewer",
+          "by": "content-reviewer-S3.7.a",
+          "at": "2026-12-24",
+          "verdict": "approve",
+          "scope": [
+            "chess",
+            "en",
+            "vi",
+            "assessment"
+          ],
+          "notes": "Attempt 1 changes requested: moves refused although the material comes back by the eighth ply, line endings that did not fit every accepted move, sound moves of i08l2-05 refused, check lines whose prompt did not say what is graded, five check positions too close to lessons. Attempt 2: approve; all refused \"later\" rows and the replaced positions i08-c07, c11, c13, c14, c15 checked. The five weak rows of the pilot task i08-g1 (D21 no. 6) are to be fixed before S3.8."
+        }
+      ]
+    },
+    {
+      "id": "i08-c09",
+      "version": 1,
+      "contentHash": "2de6336b7bb05c0ae7f4a958848dba7c40bba8f8a704dc6b9f7646fe6d4f7429",
+      "author": "implementer-S3.7.a",
+      "checks": [
+        {
+          "name": "content validator + pool validator + release test + pilot-i08-unit + pilot-i08-lessons + pilot-i08-pool + pilot-i08-texts",
+          "tool": "npx vitest run src/content",
+          "result": "pass",
+          "at": "2026-12-24"
+        }
+      ],
+      "reviews": [
+        {
+          "role": "wording-reviewer",
+          "by": "codex-wording-reviewer-S3.7.a",
+          "at": "2026-12-24",
+          "verdict": "approve",
+          "scope": [
+            "en",
+            "vi"
+          ],
+          "notes": "Codex wording review, independent of the Codex copywriter. Attempt 1 changes requested (12 findings; eight applied, four kept with proof of the lines). Attempt 2: approve. After the content review replaced five check positions, attempt 3 changes requested: a Soldier on the river bank called far advanced (three texts), a common error of i08l4-06 that gave the answer away. Attempt 4: approve. The last text (i08-c01.d) was confirmed separately."
+        },
+        {
+          "role": "content-reviewer",
+          "by": "content-reviewer-S3.7.a",
+          "at": "2026-12-24",
+          "verdict": "approve",
+          "scope": [
+            "chess",
+            "en",
+            "vi",
+            "assessment"
+          ],
+          "notes": "Attempt 1 changes requested: moves refused although the material comes back by the eighth ply, line endings that did not fit every accepted move, sound moves of i08l2-05 refused, check lines whose prompt did not say what is graded, five check positions too close to lessons. Attempt 2: approve; all refused \"later\" rows and the replaced positions i08-c07, c11, c13, c14, c15 checked. The five weak rows of the pilot task i08-g1 (D21 no. 6) are to be fixed before S3.8."
+        }
+      ]
+    },
+    {
+      "id": "i08-c10",
+      "version": 1,
+      "contentHash": "429d34933c25ce974f760101a8c3064ece4a084f20f1734991ad463df2e349c0",
+      "author": "implementer-S3.7.a",
+      "checks": [
+        {
+          "name": "content validator + pool validator + release test + pilot-i08-unit + pilot-i08-lessons + pilot-i08-pool + pilot-i08-texts",
+          "tool": "npx vitest run src/content",
+          "result": "pass",
+          "at": "2026-12-24"
+        }
+      ],
+      "reviews": [
+        {
+          "role": "wording-reviewer",
+          "by": "codex-wording-reviewer-S3.7.a",
+          "at": "2026-12-24",
+          "verdict": "approve",
+          "scope": [
+            "en",
+            "vi"
+          ],
+          "notes": "Codex wording review, independent of the Codex copywriter. Attempt 1 changes requested (12 findings; eight applied, four kept with proof of the lines). Attempt 2: approve. After the content review replaced five check positions, attempt 3 changes requested: a Soldier on the river bank called far advanced (three texts), a common error of i08l4-06 that gave the answer away. Attempt 4: approve. The last text (i08-c01.d) was confirmed separately."
+        },
+        {
+          "role": "content-reviewer",
+          "by": "content-reviewer-S3.7.a",
+          "at": "2026-12-24",
+          "verdict": "approve",
+          "scope": [
+            "chess",
+            "en",
+            "vi",
+            "assessment"
+          ],
+          "notes": "Attempt 1 changes requested: moves refused although the material comes back by the eighth ply, line endings that did not fit every accepted move, sound moves of i08l2-05 refused, check lines whose prompt did not say what is graded, five check positions too close to lessons. Attempt 2: approve; all refused \"later\" rows and the replaced positions i08-c07, c11, c13, c14, c15 checked. The five weak rows of the pilot task i08-g1 (D21 no. 6) are to be fixed before S3.8."
+        }
+      ]
+    },
+    {
+      "id": "i08-c11",
+      "version": 1,
+      "contentHash": "db8431b495acb55b61ad9329c98cbc48bee13a3b1617a0de7b22bff0576ba104",
+      "author": "implementer-S3.7.a",
+      "checks": [
+        {
+          "name": "content validator + pool validator + release test + pilot-i08-unit + pilot-i08-lessons + pilot-i08-pool + pilot-i08-texts",
+          "tool": "npx vitest run src/content",
+          "result": "pass",
+          "at": "2026-12-24"
+        }
+      ],
+      "reviews": [
+        {
+          "role": "wording-reviewer",
+          "by": "codex-wording-reviewer-S3.7.a",
+          "at": "2026-12-24",
+          "verdict": "approve",
+          "scope": [
+            "en",
+            "vi"
+          ],
+          "notes": "Codex wording review, independent of the Codex copywriter. Attempt 1 changes requested (12 findings; eight applied, four kept with proof of the lines). Attempt 2: approve. After the content review replaced five check positions, attempt 3 changes requested: a Soldier on the river bank called far advanced (three texts), a common error of i08l4-06 that gave the answer away. Attempt 4: approve. The last text (i08-c01.d) was confirmed separately."
+        },
+        {
+          "role": "content-reviewer",
+          "by": "content-reviewer-S3.7.a",
+          "at": "2026-12-24",
+          "verdict": "approve",
+          "scope": [
+            "chess",
+            "en",
+            "vi",
+            "assessment"
+          ],
+          "notes": "Attempt 1 changes requested: moves refused although the material comes back by the eighth ply, line endings that did not fit every accepted move, sound moves of i08l2-05 refused, check lines whose prompt did not say what is graded, five check positions too close to lessons. Attempt 2: approve; all refused \"later\" rows and the replaced positions i08-c07, c11, c13, c14, c15 checked. The five weak rows of the pilot task i08-g1 (D21 no. 6) are to be fixed before S3.8."
+        }
+      ]
+    },
+    {
+      "id": "i08-c12",
+      "version": 1,
+      "contentHash": "ecfa1ea391d9fa2eb9c7984ebc1b77fdbdd1739f9bccde7d4c805d8770eb83ba",
+      "author": "implementer-S3.7.a",
+      "checks": [
+        {
+          "name": "content validator + pool validator + release test + pilot-i08-unit + pilot-i08-lessons + pilot-i08-pool + pilot-i08-texts",
+          "tool": "npx vitest run src/content",
+          "result": "pass",
+          "at": "2026-12-24"
+        }
+      ],
+      "reviews": [
+        {
+          "role": "wording-reviewer",
+          "by": "codex-wording-reviewer-S3.7.a",
+          "at": "2026-12-24",
+          "verdict": "approve",
+          "scope": [
+            "en",
+            "vi"
+          ],
+          "notes": "Codex wording review, independent of the Codex copywriter. Attempt 1 changes requested (12 findings; eight applied, four kept with proof of the lines). Attempt 2: approve. After the content review replaced five check positions, attempt 3 changes requested: a Soldier on the river bank called far advanced (three texts), a common error of i08l4-06 that gave the answer away. Attempt 4: approve. The last text (i08-c01.d) was confirmed separately."
+        },
+        {
+          "role": "content-reviewer",
+          "by": "content-reviewer-S3.7.a",
+          "at": "2026-12-24",
+          "verdict": "approve",
+          "scope": [
+            "chess",
+            "en",
+            "vi",
+            "assessment"
+          ],
+          "notes": "Attempt 1 changes requested: moves refused although the material comes back by the eighth ply, line endings that did not fit every accepted move, sound moves of i08l2-05 refused, check lines whose prompt did not say what is graded, five check positions too close to lessons. Attempt 2: approve; all refused \"later\" rows and the replaced positions i08-c07, c11, c13, c14, c15 checked. The five weak rows of the pilot task i08-g1 (D21 no. 6) are to be fixed before S3.8."
+        }
+      ]
+    },
+    {
+      "id": "i08-c13",
+      "version": 1,
+      "contentHash": "bc989fde3c118ca57278543956cbfb3a6ff33fe46bfa135e2db5ab159f707917",
+      "author": "implementer-S3.7.a",
+      "checks": [
+        {
+          "name": "content validator + pool validator + release test + pilot-i08-unit + pilot-i08-lessons + pilot-i08-pool + pilot-i08-texts",
+          "tool": "npx vitest run src/content",
+          "result": "pass",
+          "at": "2026-12-24"
+        }
+      ],
+      "reviews": [
+        {
+          "role": "wording-reviewer",
+          "by": "codex-wording-reviewer-S3.7.a",
+          "at": "2026-12-24",
+          "verdict": "approve",
+          "scope": [
+            "en",
+            "vi"
+          ],
+          "notes": "Codex wording review, independent of the Codex copywriter. Attempt 1 changes requested (12 findings; eight applied, four kept with proof of the lines). Attempt 2: approve. After the content review replaced five check positions, attempt 3 changes requested: a Soldier on the river bank called far advanced (three texts), a common error of i08l4-06 that gave the answer away. Attempt 4: approve. The last text (i08-c01.d) was confirmed separately."
+        },
+        {
+          "role": "content-reviewer",
+          "by": "content-reviewer-S3.7.a",
+          "at": "2026-12-24",
+          "verdict": "approve",
+          "scope": [
+            "chess",
+            "en",
+            "vi",
+            "assessment"
+          ],
+          "notes": "Attempt 1 changes requested: moves refused although the material comes back by the eighth ply, line endings that did not fit every accepted move, sound moves of i08l2-05 refused, check lines whose prompt did not say what is graded, five check positions too close to lessons. Attempt 2: approve; all refused \"later\" rows and the replaced positions i08-c07, c11, c13, c14, c15 checked. The five weak rows of the pilot task i08-g1 (D21 no. 6) are to be fixed before S3.8."
+        }
+      ]
+    },
+    {
+      "id": "i08-c14",
+      "version": 1,
+      "contentHash": "2521d48da19123b3a54afa1f68d5f1b9de93387c5e05abdbd821c7ea714d38c2",
+      "author": "implementer-S3.7.a",
+      "checks": [
+        {
+          "name": "content validator + pool validator + release test + pilot-i08-unit + pilot-i08-lessons + pilot-i08-pool + pilot-i08-texts",
+          "tool": "npx vitest run src/content",
+          "result": "pass",
+          "at": "2026-12-24"
+        }
+      ],
+      "reviews": [
+        {
+          "role": "wording-reviewer",
+          "by": "codex-wording-reviewer-S3.7.a",
+          "at": "2026-12-24",
+          "verdict": "approve",
+          "scope": [
+            "en",
+            "vi"
+          ],
+          "notes": "Codex wording review, independent of the Codex copywriter. Attempt 1 changes requested (12 findings; eight applied, four kept with proof of the lines). Attempt 2: approve. After the content review replaced five check positions, attempt 3 changes requested: a Soldier on the river bank called far advanced (three texts), a common error of i08l4-06 that gave the answer away. Attempt 4: approve. The last text (i08-c01.d) was confirmed separately."
+        },
+        {
+          "role": "content-reviewer",
+          "by": "content-reviewer-S3.7.a",
+          "at": "2026-12-24",
+          "verdict": "approve",
+          "scope": [
+            "chess",
+            "en",
+            "vi",
+            "assessment"
+          ],
+          "notes": "Attempt 1 changes requested: moves refused although the material comes back by the eighth ply, line endings that did not fit every accepted move, sound moves of i08l2-05 refused, check lines whose prompt did not say what is graded, five check positions too close to lessons. Attempt 2: approve; all refused \"later\" rows and the replaced positions i08-c07, c11, c13, c14, c15 checked. The five weak rows of the pilot task i08-g1 (D21 no. 6) are to be fixed before S3.8."
+        }
+      ]
+    },
+    {
+      "id": "i08-c15",
+      "version": 1,
+      "contentHash": "2efc1bbc6c9b77bff01838593ae1bad2d2a7bbdb8d1e496addf6d3e5bec21bf2",
+      "author": "implementer-S3.7.a",
+      "checks": [
+        {
+          "name": "content validator + pool validator + release test + pilot-i08-unit + pilot-i08-lessons + pilot-i08-pool + pilot-i08-texts",
+          "tool": "npx vitest run src/content",
+          "result": "pass",
+          "at": "2026-12-24"
+        }
+      ],
+      "reviews": [
+        {
+          "role": "wording-reviewer",
+          "by": "codex-wording-reviewer-S3.7.a",
+          "at": "2026-12-24",
+          "verdict": "approve",
+          "scope": [
+            "en",
+            "vi"
+          ],
+          "notes": "Codex wording review, independent of the Codex copywriter. Attempt 1 changes requested (12 findings; eight applied, four kept with proof of the lines). Attempt 2: approve. After the content review replaced five check positions, attempt 3 changes requested: a Soldier on the river bank called far advanced (three texts), a common error of i08l4-06 that gave the answer away. Attempt 4: approve. The last text (i08-c01.d) was confirmed separately."
+        },
+        {
+          "role": "content-reviewer",
+          "by": "content-reviewer-S3.7.a",
+          "at": "2026-12-24",
+          "verdict": "approve",
+          "scope": [
+            "chess",
+            "en",
+            "vi",
+            "assessment"
+          ],
+          "notes": "Attempt 1 changes requested: moves refused although the material comes back by the eighth ply, line endings that did not fit every accepted move, sound moves of i08l2-05 refused, check lines whose prompt did not say what is graded, five check positions too close to lessons. Attempt 2: approve; all refused \"later\" rows and the replaced positions i08-c07, c11, c13, c14, c15 checked. The five weak rows of the pilot task i08-g1 (D21 no. 6) are to be fixed before S3.8."
+        }
+      ]
+    },
+    {
+      "id": "i08-c16",
+      "version": 1,
+      "contentHash": "acec70e12711915220c1e28c8d7c2fde4d021a8f805408575bc5b911b1d78e1c",
+      "author": "implementer-S3.7.a",
+      "checks": [
+        {
+          "name": "content validator + pool validator + release test + pilot-i08-unit + pilot-i08-lessons + pilot-i08-pool + pilot-i08-texts",
+          "tool": "npx vitest run src/content",
+          "result": "pass",
+          "at": "2026-12-24"
+        }
+      ],
+      "reviews": [
+        {
+          "role": "wording-reviewer",
+          "by": "codex-wording-reviewer-S3.7.a",
+          "at": "2026-12-24",
+          "verdict": "approve",
+          "scope": [
+            "en",
+            "vi"
+          ],
+          "notes": "Codex wording review, independent of the Codex copywriter. Attempt 1 changes requested (12 findings; eight applied, four kept with proof of the lines). Attempt 2: approve. After the content review replaced five check positions, attempt 3 changes requested: a Soldier on the river bank called far advanced (three texts), a common error of i08l4-06 that gave the answer away. Attempt 4: approve. The last text (i08-c01.d) was confirmed separately."
+        },
+        {
+          "role": "content-reviewer",
+          "by": "content-reviewer-S3.7.a",
+          "at": "2026-12-24",
+          "verdict": "approve",
+          "scope": [
+            "chess",
+            "en",
+            "vi",
+            "assessment"
+          ],
+          "notes": "Attempt 1 changes requested: moves refused although the material comes back by the eighth ply, line endings that did not fit every accepted move, sound moves of i08l2-05 refused, check lines whose prompt did not say what is graded, five check positions too close to lessons. Attempt 2: approve; all refused \"later\" rows and the replaced positions i08-c07, c11, c13, c14, c15 checked. The five weak rows of the pilot task i08-g1 (D21 no. 6) are to be fixed before S3.8."
         }
       ]
     }

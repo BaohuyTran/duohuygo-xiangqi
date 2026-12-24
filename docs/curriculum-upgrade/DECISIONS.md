@@ -293,3 +293,19 @@ The implementer decided these points while building the unit. The independent co
 10. **Ten plies.** The rule of `i06` looks six plies ahead and checks the verdicts at eight. The content review found accepted defences of `i07` that lose material at nine or ten plies, although their feedback says that nothing is lost.
    So the 90 accepted moves listed in i07-plan.md §7 are also searched ten plies deep: a move may lose one Soldier at most, and nothing where a text says so. (The three faster attacks are proved to the mate, and two cards show old positions that are lost.) Four positions were replaced. The check is a command (`scripts/generate-i07.ts deep`), not a test,
    because it takes about 18 minutes of CPU.
+
+## D21 — 2026-12-24 — Unit i08: graded prompts, plan moves, 8 plies, the pilot task (S3.7.a)
+
+The implementer decided these points while building the unit. The independent content review checks the result. The item tables are in `i08-plan.md`.
+
+1. **The prompt says what is graded.** Most opening positions have many safe moves. A prompt such as "play a good move" would mark safe Elephant or Cannon moves wrong without a reason. So the G0 and check prompts name the kind of move
+   (bring out a Horse or a Chariot; give a Horse more room; give the Chariot of the second rank more room). They name no danger and no single move. This departs from 03 §4.2 rule 1 (a neutral check prompt), and the lines of the check pool use the same prompt. The test `missing` proves the other side: every safe move that does
+   what the prompt asks, and every known plan (no. 2) that holds, is accepted. Only a Horse on the edge is not, and its reason says why. At most a third of the moves that are no errors are accepted (in `i08l4-08`, where any safe move is right, a third of the legal moves).
+2. **Known plans.** D14 accepts C8=7 and R2+6 as `sound`. i08 adds R2+4 and the Soldier steps P7+1 and P3+1 where the prompt allows other plans and they keep the balance.
+3. **"C5+4" is right in four items.** 02 asks when the early capture is *not* worth it. A learner who only ever sees it refused would learn a rule, not the reason. So `i08l1-06`, `i08l1-08`, `i08-c03` and `i08-c04` show the
+   position in which no Horse can take back.
+4. **Only a loss that lasts makes a move wrong.** The tables look at 4 and 6 plies first. A wanted move or a known plan that is a Soldier down there, but has it back by the eighth ply, is accepted; the tests list these moves (`BACK`). A move that is
+   still a Soldier down after 8 plies is refused; if nothing is taken at once, its reason is `later`, and the test proves it with Black's reply (`LATE`). Every accepted move is searched 8 plies deep (`scripts/generate-i08.ts deep`).
+5. **Near duplicates.** Opening positions differ by a move or two. As in b09, the strict rule ("one piece moved") applies inside the check pool, and the exact rule applies against all other items.
+6. **The pilot task is unchanged.** A scan with the 6-ply rule found five accepted moves of `i08-g1` that lose a Soldier within 6 plies (they were approved with the shorter rule of S2.15): after `h7-e7` `g3-g4`; after `b7-e7` `c3-c4`; after `h7-e7 b0-c2 h9-g7`
+   `a0-a1` and `a0-a2`; after `h7-e7 b0-c2 h9-g7 h0-g2 b9-c7 a0-a1 i9-h9` `c3-c4`. Changing them alters an approved and measured task (new version, §5.7 again, new review), so this is a follow-up before S3.8, together with the older tables listed in STATUS.

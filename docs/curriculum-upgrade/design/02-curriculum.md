@@ -765,6 +765,7 @@ reviewed); choose a middlegame aim at the end of the line.
 - **Misconceptions → feedback:** `i08.m1` the opening is a fixed sequence → show a deviation and the same plan
   continuing. `i08.m2` always take the central Soldier at once → play out the reviewed line where Black gains time.
   `i08.m3` the Cannon alone makes an attack → count attackers vs defenders on the central file.
+  **As built (S3.7.a):** the other lessons and the check pool are in `i08-plan.md`. Four items show the position in which the early capture is right, because no Horse can take back (D21 no. 3).
 - **Assessment:** unit check (deviations in at least half the `line` items). **Remediation:** default.
 
 #### i09 — Screen Horses defence plans as Black
