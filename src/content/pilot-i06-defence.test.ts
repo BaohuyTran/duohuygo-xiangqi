@@ -2,14 +2,14 @@
 // i06.m2). Every decision table is derived again from its rule (DECISIONS D19), and every reason shown for an accepted move is
 // checked as a claim about the board. Run one item alone with `-t "i06-c05:"`.
 import { describe, expect, it } from 'vitest';
-import { hasForcedWin, isGeneralAttacked, legalMoves, makeMove, PIECE_VALUES, type Position } from '../engine';
+import { hasForcedWin, isGeneralAttacked, legalMoves, type Position } from '../engine';
 import { checkMove, positionOf } from '../lessons/answers';
-import { flip, gives } from './i04-patterns';
-import { between, generalOf, patternOf as cannonPattern } from './i05-patterns';
-import { attackOf, checkersOf, LATE_NODES, matesIn1, patternsOf, type Pattern } from './i06-patterns';
+import { flip } from './i04-patterns';
+import { patternOf as cannonPattern } from './i05-patterns';
+import { attackOf, checkersOf, matesIn1, patternsOf, type Pattern } from './i06-patterns';
 import { someMoveGains } from './proof-search';
 import type { ChoiceExercise, DecisionExercise, LearnExercise, MoveExercise } from './types';
-import { own, byId, lessonOf, keyOf, mv, after, bal, guardOk, keepsOver, punishers } from './i06-test-lib';
+import { own, byId, lessonOf, keyOf, after, punishers, classesOf, holdsLater, CLAIM, quietMove, isGeneralMove } from './i06-test-lib';
 
 const DEFEND = ['i06l5-03', 'i06l5-04', 'i06l5-06'];
 const DECISIONS = ['i06l5-07', 'i06l5-08', 'i06l5-09', 'i06l5-10', 'i06-c03', 'i06-c05', 'i06-c09', 'i06-c11', 'i06-c13', 'i06-c14', 'i06-c15', 'i06-c16'];
@@ -33,36 +33,6 @@ const THREAT: Record<string, { move: string; in: 1 | 2; shows: Pattern | 'horse 
   'i06-c16': { move: 'h0-g2', in: 2, shows: 'chariot-horse' },
 };
 
-/**
- * The rule (gains count from the position before the move, so an even exchange loses nothing): error = the opponent mates by force
- * within 2, or ≥ 1 is lost at 6 plies; a move that fails the guard {h: 3} must be such an error, else "you lose material" would be
- * false; target = nothing lost at 4 and 6 plies and never 2 down at 5 plies; anything else is dubious (no i06 table has such a row).
- */
-function classOf(id: string, p: Position, k: string): { cls: 'target' | 'error' | 'dubious'; mate: 0 | 1 | 2 } {
-  const q = after(p, k);
-  const mate = hasForcedWin(q, 1) ? 1 : hasForcedWin(q, 2) ? 2 : 0;
-  if (mate) return { cls: 'error', mate };
-  const loses = !keepsOver(p, k, 6, -1);
-  if (!guardOk(id, p, k)) expect(loses, `${id} ${k}: fails the guard but keeps the material`).toBe(true);
-  if (loses) return { cls: 'error', mate };
-  return { cls: keepsOver(p, k, 4, -0.5) && keepsOver(p, k, 6, -0.5) && keepsOver(p, k, 5, -2) ? 'target' : 'dubious', mate };
-}
-
-/**
- * The rule looks six plies ahead; this looks two plies further, at every move that is not mated. An accepted move is less than 2 points
- * down (a Soldier at most). A refused move is still down: an error by at least 1 point, a dubious one by half a point, and both by more
- * than every accepted move.
- */
-function holdsLater(p: Position, classes: ReadonlyMap<string, ReturnType<typeof classOf>>) {
-  const over = (k: string, g: number) => keepsOver(p, k, 8, g, LATE_NODES);
-  const of = (cls: string) => [...classes].filter(([, c]) => c.cls === cls && !c.mate).map(([k]) => k);
-  const down = of('target').filter((k) => !over(k, -0.5));
-  for (const k of down) expect(over(k, -2), `${k} is accepted but loses 2 points within 8 plies`).toBe(true);
-  for (const [cls, g] of [['error', -1], ['dubious', -0.5]] as const)
-    for (const k of of(cls)) expect(over(k, down.length ? -2 : g), `${k} is refused but as good as an accepted move after 8 plies`).toBe(false);
-}
-const classesOf = (id: string, p: Position) => new Map(legalMoves(p).map((m) => [keyOf(m), classOf(id, p, keyOf(m))]));
-
 /** The learner is not in check and has nothing better than defending; the opponent threatens exactly this mate. */
 function threatened(id: string, p: Position) {
   const { move, in: moves, shows } = THREAT[id];
@@ -81,57 +51,6 @@ function threatened(id: string, p: Position) {
     expect(attackOf(o, shows as Pattern)?.first).toBe(move);
   }
 }
-
-const file = (s: number) => s % 9;
-const legPoint = (from: number, to: number) => (Math.abs(file(to) - file(from)) === 2 ? from + Math.sign(file(to) - file(from)) : from + 9 * Math.sign(to - from));
-/** The position after `k` and the threatened move `t`, or null when `t` is no longer possible. */
-const comes = (p: Position, k: string, t: string) => (legalMoves(after(p, k)).some((m) => keyOf(m) === t) ? after(after(p, k), t) : null);
-/** What each reason tells the learner about an accepted move, as a fact of the board. */
-const CLAIM: Record<string, (p: Position, k: string, t: string) => boolean> = {
-  /** "You can take the attacking piece when it arrives to give check." */
-  'i05.r.guard': (p, k, t) => {
-    const z = comes(p, k, t)!;
-    return isGeneralAttacked(z.board, z.turn) && legalMoves(z).some((r) => r.to === mv(flip(p), t).to);
-  },
-  /** When the check comes, the piece that moves now can step in between. */
-  'i06.r.back': (p, k, t) => {
-    const z = comes(p, k, t)!;
-    return isGeneralAttacked(z.board, z.turn) && legalMoves(z).some((r) => r.from === mv(p, k).to && !z.board[r.to]);
-  },
-  /** A piece now stands between the two Generals when the learner's General steps onto that file. */
-  'i06.r.file': (p, k, t) => {
-    const z = comes(p, k, t)!,
-      g = generalOf(z, p.turn === 'red' ? 'black' : 'red');
-    return isGeneralAttacked(z.board, z.turn) && legalMoves(z).some((r) => z.board[r.from]!.type === 'general' && file(r.to) === file(g) && between(g, r.to)!.includes(mv(p, k).to));
-  },
-  /** The moved piece stands on the leg of the Horse: of its jump, or of its check from the point it arrives on. */
-  'i06.r.leg': (p, k, t) => {
-    const horse = mv(flip(p), t);
-    expect(p.board[horse.from]!.type).toBe('horse');
-    const z = comes(p, k, t);
-    return [legPoint(horse.from, horse.to), legPoint(horse.to, generalOf(p, p.turn))].includes(mv(p, k).to) && (!z || !isGeneralAttacked(z.board, z.turn));
-  },
-  /** The General moves now, and when the check comes it can still step away. */
-  'i06.r.step': (p, k, t) => {
-    const z = comes(p, k, t)!;
-    return p.board[mv(p, k).from]!.type === 'general' && isGeneralAttacked(z.board, z.turn) && legalMoves(z).some((r) => z.board[r.from]!.type === 'general');
-  },
-  /** An attacker is taken and taken back on the same point, for a piece of the same value. */
-  'i06.r.exchange': (p, k) => {
-    const m = mv(p, k),
-      q = after(p, k);
-    return PIECE_VALUES[p.board[m.to]!.type as 'horse'] === PIECE_VALUES[p.board[m.from]!.type as 'horse'] && legalMoves(q).some((r) => r.to === m.to);
-  },
-  /** A Chariot is taken for good, and the opponent's best answer takes a Chariot elsewhere. */
-  'i06.r.trade': (p, k) => {
-    const m = mv(p, k),
-      q = after(p, k);
-    const back = legalMoves(q).filter((r) => q.board[r.to]?.type === 'chariot');
-    return p.board[m.to]!.type === 'chariot' && !legalMoves(q).some((r) => r.to === m.to) && back.length > 0 && back.every((r) => bal(makeMove(q, r)) === bal(p));
-  },
-};
-const quietMove = (p: Position, k: string) => !gives(p, mv(p, k)) && !p.board[mv(p, k).to];
-const isGeneralMove = (p: Position, k: string) => p.board[mv(p, k).from]!.type === 'general';
 
 it('the defending items of i06 are exactly these', () => {
   expect(own.filter((e) => e.type !== 'learn' && e.strand === 'DE').map((e) => e.id).sort()).toEqual([...DEFEND, ...DECISIONS, ...ANSWERS].sort());

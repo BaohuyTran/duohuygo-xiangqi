@@ -97,7 +97,9 @@ describe('normalize', () => {
     //   exercise join the legacy group of u11l2#0 / #1 (the card shows the exercise's position), the unit pool items differ).
     // + the 35 items of unit i05 (S3.6.a: 4 lessons, 6 learn cards + 29 practice items; the 18 items of u7l1–u7l3 it reuses are intended pairs below).
     // + the 40 items of unit i06 (S3.6.b: 5 lessons, 7 learn cards + 33 practice items; the 20 lesson items of u8l1–u8l4 it reuses are intended pairs below, u8l3#3 / #4 are in the unit pool).
-    expect(entries).toHaveLength(723);
+    // + the 33 items of unit i07 (S3.6.c: 4 lessons, 7 learn cards + 26 practice items with the task i07-g1; the cards u9l3#0 and u11l3#0 it reuses join the legacy groups
+    //   with their exercises, the two repaired exercises and the unit pool items differ).
+    expect(entries).toHaveLength(756);
     const isNew = (ref: string) => /^[biaem]\d\d/.test(ref);
     // i08-g1 (S2.15, `line` → `play` from the initial position) joins the same intended group.
     // b01 (S3.1.a) adds three intended learn cards of the initial position: b01l1-01 and b01l2-01 reuse u1l1#1 and
@@ -132,8 +134,11 @@ describe('normalize', () => {
       ['u1l1#0', 'u1l1#1', 'b01l1-01', 'b01l2-01', 'b01l2-02', 'b09-g1', 'b10l1-01', 'b10-g1', 'b10-g4', 'i08-g1'],
       ['u1l1#2', 'u1l1#3', 'b01l1-03', 'b01l1-04'],
       ['b10l2-01', 'b10l2-03'],
+      // i07 (S3.6.c) keeps the legacy cards u9l3#0 and u11l3#0, which show the position of the exercise after them
+      ['u9l3#0', 'u9l3#1', 'i07l1-01'],
       // i04 (S3.5.d) keeps the legacy card u11l2#0, which shows the position of the exercise u11l2#1, as i04l2-02 / i04l2-07
       ['i04l2-02', 'i04l2-07', 'u11l2#0', 'u11l2#1'],
+      ['i07l1-05', 'u11l3#0', 'u11l3#1'],
     ]);
   });
 });

@@ -57,6 +57,7 @@ import { ReviewView, type ReviewReport } from './ReviewView';
 import { OnwardKeyProvider, PrimaryButton, useOnwardKey, type HeartNote } from './FeedbackPanel';
 import { SoundToggle } from './SoundToggle';
 import { HeartIcon } from './StatsBar';
+import { ThreatLine, threatMove } from './ThreatLine';
 import { useElementHeight } from './useElementHeight';
 
 export interface LessonPlayerProps {
@@ -626,6 +627,7 @@ function ExerciseView({
   /** The analysis could not check the move: neutral feedback, no heart, no shake (04-architecture.md §5.4). */
   const neutral = verdict === 'not-checked';
   const explanation = ex.type !== 'learn' ? ex.explanation : undefined;
+  const threat = threatMove(ex);
 
   return (
     <>
@@ -634,6 +636,7 @@ function ExerciseView({
         <h2 className="mt-1 mb-3 text-lg leading-snug font-bold text-stone-800" data-testid="prompt">
           {t(promptKey)}
         </h2>
+        <ThreatLine threat={threat} start={start} played={played !== null} />
         <div className={`board-fit overflow-hidden rounded-xl shadow-md ${status === 'incorrect' && !neutral ? 'feedback-shake' : ''}`}>
           <Board
             position={position}
@@ -643,6 +646,7 @@ function ExerciseView({
             lastMove={played}
             animateMove={played}
             captured={played && capturedPiece ? { at: played.to, piece: capturedPiece } : null}
+            threat={played ? null : threat}
             checkedGeneral={checked}
             onSquareClick={ex.type === 'learn' ? undefined : onSquareClick}
             orientation={ex.side ?? 'red'}
@@ -908,6 +912,7 @@ function CombinationView({
   const dots = selected !== null && phase === 'playing' ? legalMoves(pos).filter((m) => m.from === selected).map((m) => m.to) : [];
   const checked = isInCheck(shown) ? findGeneral(shown.board, shown.turn) : null;
   const shownMove = wrongMove ?? lastMove;
+  const threat = threatMove(ex);
   const shownCapture = wrongMove ? (pos.board[wrongMove.to] ? { at: wrongMove.to, piece: pos.board[wrongMove.to]! } : null) : captured;
   const left = redMovesLeft(ex, step);
   // A Black exercise uses the colour-neutral twins of the keys that say "Black" (S2.3).
@@ -933,6 +938,7 @@ function CombinationView({
                 ? t('combination.done')
                 : t('combination.movesLeft', { n: left })}
         </p>
+        <ThreatLine threat={threat} start={start} played={shownMove !== null} />
         <div className={`board-fit overflow-hidden rounded-xl shadow-md ${phase === 'wrong' ? 'feedback-shake' : ''}`}>
           <Board
             position={shown}
@@ -942,6 +948,7 @@ function CombinationView({
             lastMove={shownMove}
             animateMove={shownMove}
             captured={shownCapture}
+            threat={shownMove ? null : threat}
             checkedGeneral={checked}
             onSquareClick={onSquareClick}
             orientation={ex.side ?? 'red'}

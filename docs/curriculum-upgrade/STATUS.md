@@ -6,8 +6,8 @@ Procedure: [DRIVER.md](./DRIVER.md) · Work items: [BACKLOG.md](./BACKLOG.md) ·
 
 - **Step:** 3 — Curriculum production (step 2 gate passed 2026-11-12; merged into `main`)
 - **Active items:** S3.6 Intermediate B (i05–i07), one unit per PR. REL-1 is live. S3.5 is complete: `i01` (#19), `i02` (#20), `i03` (#21) and
-  `i04` (#22, `7f3b93c`, deployed 2026-12-22) are merged. S3.6.a `i05` (#23, `fe1cd46`) is merged; S3.6.b `i06` is `reviewed` and delivered by its own PR. The next unit is
-  `i07`.
+  `i04` (#22, `7f3b93c`, deployed 2026-12-22) are merged. S3.6.a `i05` (#23, `fe1cd46`) and S3.6.b `i06` (#25, `36c5eca`) are merged; S3.6.c `i07` is `reviewed` and
+  delivered by its own PR. It completes S3.6; the next item is S3.7 (`i08`, `i09`–`i11`).
 - **Open follow-ups:** (1) i03, non-blocking (any change alters approved hashes and needs an i03 re-review): the card / hint wording "take the
   front piece, attack the front piece" is repetitive; the accepted moves of `i03-c12` are deep wins from 5 plies; the contrast items `i03l1-09`,
   `i03-c04` and `i03-c05` share one idea. (2) The local UI checks (`ui:check`, the preview walkthrough, `offline:check`) do not run on the owner's
@@ -16,7 +16,9 @@ Procedure: [DRIVER.md](./DRIVER.md) · Work items: [BACKLOG.md](./BACKLOG.md) ·
   `i05l4-08` accepts `b6-c8` and `i05-c14` accepts `f0-f1`, although the opponent then mates by force in four (confirmed with the engine's solver); `i05l4-08` also accepts
   `b6-a8` and `b6-d7`, which lose a Horse, and `i04l4-03` accepts only `f7-f8`, which is 2 points down. Refused moves that are level again there: `i02l3-05` `b7-c5`, `i04l4-04`
   `a7-b9`, `i04-c15` `f7-e7`, `i05-c10` `e8-d9`. These units are only in the preview; fix them with a new version and a new review before S3.8. `i01` was not scanned, and no older
-  unit was checked for a rejected first move that is only a slower mate (DECISIONS D19 no. 9).
+  unit was checked for a rejected first move that is only a slower mate (DECISIONS D19 no. 9). (4) Found while building `i07`: the boards of `combination` items show no file numbers, although
+  their texts use the traditional notation (decision, choice and the boards of new-course `move` items have them). (5) The a07 pool cannot take `u11l3#3` and `#4` as 05 §4 plans, because both run into a
+  mate in three (D20 no. 1). (6) On narrow screens the browser may break a move at its hyphen ("H3-" / "5"), in the texts of every unit.
 
 ## Agent ownership
 
@@ -29,6 +31,18 @@ Procedure: [DRIVER.md](./DRIVER.md) · Work items: [BACKLOG.md](./BACKLOG.md) ·
 | state docs, git | driver | `STATUS.md`, `DECISIONS.md`, `BACKLOG.md`, `DRIVER.md` |
 
 ## Completed work and evidence
+
+- 2026-12-24 — **S3.6.c** `i07` (tactical defence, exchanges and counter-threats): `reviewed`, records `reviews/i07.json` (52). Four lessons (7 learn
+  cards, 26 practice items: stop the threat, defend by exchange, counter-threats, choose the defence), a unit pool of 3, the check pool `i07-check` (16 items, 12
+  critical) and the hold task `i07-g1` (Black, F1; passes §5.7 at 20 seeds). New: the opponent's threat shown as an arrow in guided items (field `threat`). Only two of the
+  nine old exercises could be repaired, because every stored answer of `u9l3` and `u11l3` loses. Plan with every item: `i07-plan.md`. Decisions: D20. Proofs:
+  `pilot-i07.test.ts`, `pilot-i07-defence.test.ts`, `pilot-i07-task.test.ts`, `pilot-i07-texts.test.ts` and `i07-patterns.test.ts`;
+  `scripts/generate-i07.ts deep` searches the accepted defences ten plies deep. Texts by Codex. Reviews: wording (Codex, independent of the copywriter) attempt 1 CHANGES_REQUESTED (an "only" that was not true, a wrong option that pointed at the right one, document points), attempt 2
+  CHANGES_REQUESTED (five texts, among them two shared ones that did not fit replaced positions, and the scope of the ten-ply check in the documents), attempt 3 APPROVE;
+  content-reviewer attempt 1 CHANGES_REQUESTED (`i07l3-01` and `i07l4-05` lost material at nine or ten plies, the prompt of `i07-g1` did not say what passes the task), attempt 2
+  APPROVE after four positions were replaced; code reviewer attempt 1 CHANGES_REQUESTED (the proofs used the classifiers that had written the items, "no slower mate" was claimed
+  and not proven, the threat caption stayed after the learner's move), attempt 2 CHANGES_REQUESTED (claims of a card without a test, an outdated sentence in 05), attempt 3 APPROVE.
+  Proving every sentence of the cards showed one more false statement (`i07l1-05`) and a hint that fitted a wrong check; both texts were corrected and confirmed.
 
 - 2026-12-23 — **S3.6.b** `i06` (Horse and Chariot mating patterns and their defence): `reviewed`, records `reviews/i06.json` (58). Five lessons (7 learn
   cards, 33 practice items: Trough Horse, Two Chariots, Chariot and Horse, the General joins the attack with all 22 rows of `u8l1`–`u8l4`, and stopping the mate

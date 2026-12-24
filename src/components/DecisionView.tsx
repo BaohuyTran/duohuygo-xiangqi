@@ -18,6 +18,7 @@ import { formatMove } from '../notation/format';
 import { moveSound, useSound } from '../sound';
 import { Board, type MarkTone } from './Board';
 import { FeedbackLine, FeedbackPanel, PrimaryButton, useOnwardKey, type HeartNote } from './FeedbackPanel';
+import { ThreatLine, threatMove } from './ThreatLine';
 import { useElementHeight } from './useElementHeight';
 
 /** What a view reports about an answer that is not a heart-costing mistake (accepted, or dubious). */
@@ -176,6 +177,7 @@ export function DecisionView({ exercise: ex, onFinished, onMistake, onAnswer, on
   }
   const dots = selected !== null && phase === 'answering' ? legalMoves(start).filter((m) => m.from === selected).map((m) => m.to) : [];
   const checked = isInCheck(shown) ? findGeneral(shown.board, shown.turn) : null;
+  const threat = threatMove(ex);
 
   // ----- Feedback -----
   // Assessments hide the authored feedback parts: they list the accepted moves (S2.19 W3).
@@ -221,6 +223,7 @@ export function DecisionView({ exercise: ex, onFinished, onMistake, onAnswer, on
           {t(ex.prompt)}
         </h2>
         <p className="mb-3 text-sm font-semibold text-stone-500">{t('side.toMove', { side: t(`color.${side}`) })}</p>
+        <ThreatLine threat={threat} start={start} played={shownMove !== null} />
         <div className={`board-fit overflow-hidden rounded-xl shadow-md ${phase === 'error' || phase === 'illegal' ? 'feedback-shake' : ''}`}>
           <Board
             position={shown}
@@ -230,6 +233,7 @@ export function DecisionView({ exercise: ex, onFinished, onMistake, onAnswer, on
             lastMove={shownMove}
             animateMove={shownMove}
             captured={shownMove && victim ? { at: shownMove.to, piece: victim as Piece } : null}
+            threat={shownMove ? null : threat}
             checkedGeneral={checked}
             onSquareClick={onSquareClick}
             orientation={side}

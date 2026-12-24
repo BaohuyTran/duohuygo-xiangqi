@@ -723,13 +723,14 @@ when it works; choose the defence that does not create a new weakness.
 | i07l1 | Stop the threat | `defend` |
 | i07l2 | Defend by exchange | Trade the attacker |
 | i07l3 | Counter-threats | Bigger threat as defence; contrast where it fails |
-| i07l4 | Choosing the defence | Several defences work now; one holds later |
+| i07l4 | Choose the defence | Several defences work now; one holds later |
 
-- **Guided:** `move` (`defend`) with the threat shown as an arrow.
+- **Guided:** `move` (`defend`) with the threat shown as an arrow (field `threat`, D20).
 - **Independent:** `decision`, `combination` from the defender's side (Black).
 - **Transfer:** `i07-g1`, `play` as defender vs the hold chain (threat tree → `forcing-attack(2)` → `pressing(2)`, 03-assessment.md §5.2), rubric R5 + R1.
 - **Misconceptions → feedback:** `i07.m1` any move stopping the immediate threat is fine → play on to the second
-  threat. `i07.m2` counter-attack always beats defence → show the counter-threat that is too slow.
+  threat. `i07.m2` counter-attack always beats defence → show the counter-threat that is too slow. `i07.m3` (added, D20)
+  any trade helps the defender → show the exchange that leaves the attacker on the board.
 - **Assessment:** unit check; `i07-g1` for "applied". **Remediation:** default.
 
 #### i08 — Central Cannon plans as Red

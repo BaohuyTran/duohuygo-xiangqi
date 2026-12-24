@@ -286,6 +286,9 @@ Note on "move" at exercise level for u10–u15: an item of a lesson whose succes
 when it goes to that successor's unit (the level change is recorded once, on the lesson row) and "move" when it goes
 to a unit other than the successor's.
 
+**Changed in S3.6.c (D20):** the rows of `u9l3` and `u11l3` were planned before their answers were checked with the course's rule for defences. Every stored answer loses. Used in `i07l1`: the two cards, `u9l3#5` (a
+Soldier added) and `u11l3#1` (a Chariot on h3 in place of the Horse on f3, the Elephant from c0 to g4). Not used: `u9l3#1`–`#4` and `u11l3#2`. The a07 pool cannot take `u11l3#3` and `#4` as they are, because both run into a mate in three (i07-plan.md §4).
+
 ### 4.1 Derived items (optional, Proposal)
 
 Reused positions can seed **new** items, each with a new id, `derivedFrom`, full re-verification and review:

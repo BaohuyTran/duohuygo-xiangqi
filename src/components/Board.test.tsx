@@ -4,7 +4,7 @@ import { afterEach, describe, expect, it } from 'vitest';
 import { START_FEN, makeMove, parseFen, parseSquare } from '../engine';
 import { I18nProvider } from '../i18n/I18nProvider';
 import { translate } from '../i18n/messages';
-import { Board } from './Board';
+import { Board, type BoardProps } from './Board';
 
 afterEach(cleanup);
 
@@ -127,6 +127,40 @@ describe('Board orientation (playing Black)', () => {
   it('has colour-neutral {side} text in both languages', () => {
     expect(translate('en', 'side.toMove', { side: translate('en', 'color.black') })).toBe('Black to move');
     expect(translate('vi', 'side.toMove', { side: translate('vi', 'color.black') })).toBe('Đen đi');
+  });
+});
+
+describe('Board threat arrow (S3.6.c)', () => {
+  const show = (props: Partial<BoardProps>) =>
+    render(
+      <I18nProvider initial="en">
+        <Board position={parseFen(START_FEN)} {...props} />
+      </I18nProvider>,
+    ).container.querySelector('[data-testid="threat-arrow"]');
+  const threat = { from: parseSquare('b7'), to: parseSquare('b0') };
+
+  it.each([
+    // b7 and b0 are drawn at (15.5, 25.5) and (15.5, 95.5), on the turned board at (75.5, 75.5) and (75.5, 5.5)
+    ['red', [15.5, 29.9, 15.5, 91.5], [15.5, 94.9]],
+    ['black', [75.5, 71.1, 75.5, 9.5], [75.5, 6.1]],
+  ] as const)('points from the rim of the piece to its target (%s at the bottom)', (orientation, line, tip) => {
+    const arrow = show({ threat, orientation })!;
+    const round = (s: string | null) => Math.round(Number(s) * 10) / 10;
+    const shaft = arrow.querySelector('line')!;
+    expect(['x1', 'y1', 'x2', 'y2'].map((a) => round(shaft.getAttribute(a)))).toEqual(line);
+    expect(arrow.querySelector('polygon')!.getAttribute('points')!.split(' ')[0].split(',').map(round)).toEqual(tip);
+  });
+
+  it('is decoration: hidden from screen readers, transparent to taps, and absent without a threat', () => {
+    const taps: number[] = [];
+    const arrow = show({ threat, onSquareClick: (sq) => taps.push(sq) })!;
+    expect([arrow.getAttribute('aria-hidden'), arrow.getAttribute('pointer-events')]).toEqual(['true', 'none']);
+    fireEvent.click(screen.getByRole('gridcell', { name: /^b0,/ }));
+    expect(taps).toEqual([threat.to]);
+    cleanup();
+    expect(show({})).toBeNull();
+    cleanup();
+    expect(show({ threat: null })).toBeNull();
   });
 });
 

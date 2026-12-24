@@ -14,6 +14,7 @@ import {
   searchScore,
   squareName,
   toFen,
+  type Color,
   type Move,
   type Position,
 } from '../engine';
@@ -42,7 +43,7 @@ import {
   searchWinningMove,
   variedDefenceReplies,
 } from '../lessons/combination';
-import { sameMove, toMove } from '../puzzles/logic';
+import { sameMove, toMove, WIN_MATERIAL_DEPTH, WIN_MATERIAL_THRESHOLD } from '../puzzles/logic';
 import { placementProblems } from './legality';
 import retiredIdsFile from './retired-ids.json';
 import {
@@ -54,6 +55,7 @@ import {
   SOURCE_KINDS,
   TASK_KINDS,
   STRANDS,
+  THREAT_TYPES,
   TRANSFORMS,
   type CombinationExercise,
   type DecisionExercise,
@@ -571,8 +573,26 @@ function validateExercise(ex: unknown, ctx: ExerciseContext): string[] {
       problems.push(...validateReview(ex, pos, checkKey));
       break;
   }
-  if (problems.length === 0) problems.push(...feedbackProblems(ex, pos, checkKey));
+  if (problems.length === 0) problems.push(...feedbackProblems(ex, pos, checkKey), ...threatProblems(ex, pos, side as Color));
   return problems;
+}
+
+/** `threat`, the arrow of a guided item: a move that wins for the opponent when the learner passes. */
+function threatProblems(ex: Obj, pos: Position, side: Color): string[] {
+  const threat = ex.threat;
+  if (threat === undefined) return [];
+  if (!(THREAT_TYPES as readonly unknown[]).includes(ex.type) || (ex.type !== 'learn' && ex.assist !== 'G2')) {
+    return [`"threat" gives help: only learn cards and G2 items (${THREAT_TYPES.slice(1).join(', ')}) may show it`];
+  }
+  if (!isObj(threat) || !isSquareName(threat.from) || !isSquareName(threat.to)) return ['"threat" must be { "from": square, "to": square }'];
+  if (pos.turn !== side || isInCheck(pos)) return [`"threat" needs ${capital(side)} to move and not in check`];
+  const passed: Position = { ...pos, turn: side === 'red' ? 'black' : 'red' };
+  const move = legalMoves(passed).find((m) => squareName(m.from) === threat.from && squareName(m.to) === threat.to);
+  if (!move) return [`"threat" ${threat.from}-${threat.to} is not a legal move of ${passed.turn}`];
+  const after = makeMove(passed, move);
+  const mates = legalMoves(after).every((r) => hasForcedWin(makeMove(after, r), 1));
+  const gain = mates ? 0 : moveScore(passed, move, WIN_MATERIAL_DEPTH) - materialBalance(passed.board, passed.turn);
+  return mates || gain >= WIN_MATERIAL_THRESHOLD ? [] : [`"threat" ${threat.from}-${threat.to} neither forces mate within 2 nor wins ${WIN_MATERIAL_THRESHOLD} points`];
 }
 
 /** Misconception ids used by table rows / options must look like `b06.m2` and be listed on the item. */

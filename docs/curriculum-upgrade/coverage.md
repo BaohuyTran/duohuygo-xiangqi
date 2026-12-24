@@ -351,9 +351,9 @@ or without the Black game the exam is not reachable (pilot-xb.test.ts). `xb-r1`'
 
 ## Intermediate (`intermediate`)
 
-Updated through S3.6.b (`i06`). Counts come from `i01-piece-activity.json`, `i02-forks-and-pins.json`, `i03-discovered-attacks.json`,
-`i04-removing-defenders.json`, `i05-cannon-mates.json` and `i06-horse-and-chariot-mates.json` in `src/content/lessons` and the matching check pools
-`i01-check.json` to `i06-check.json` in `src/content/assessment`.
+Updated through S3.6.c (`i07`). Counts come from `i01-piece-activity.json`, `i02-forks-and-pins.json`, `i03-discovered-attacks.json`,
+`i04-removing-defenders.json`, `i05-cannon-mates.json`, `i06-horse-and-chariot-mates.json` and `i07-tactical-defence.json` in `src/content/lessons` and the matching
+check pools `i01-check.json` to `i07-check.json` in `src/content/assessment`.
 
 ### Practice items per unit
 
@@ -365,6 +365,7 @@ Updated through S3.6.b (`i06`). Counts come from `i01-piece-activity.json`, `i02
 | i04 | reviewed (S3.5.d) | 4 | 7 | 24 | 1 | 3 | 0 | 0 | 16 | 4 | 0 | 0 | 11 (46 %) | 5 (21 %) | 8 | 8 | 7 | 1 (`i04l4-07`) | TC 24 |
 | i05 | reviewed (S3.6.a) | 4 | 6 | 29 | 0 | 2 | 14 | 0 | 10 | 3 | 0 | 0 | 13 (45 %) | 2 (7 %) | 8 | 12 | 8 | 1 (`i05l4-09`) | TC 22, DE 7 |
 | i06 | reviewed (S3.6.b) | 5 | 7 | 33 | 0 | 3 | 10 | 0 | 16 | 4 | 0 | 0 | 15 (45 %) | 6 (18 %) | 10 | 12 | 9 | 2 (`i06l4-08`, `i06l5-10`) | TC 25, DE 8 |
+| i07 | reviewed (S3.6.c) | 4 | 7 | 26 | 0 | 3 | 6 | 0 | 2 | 13 | 1 | 1 | 15 (58 %) | 9 (35 %) | 8 | 9 | 8 | 1 (task `i07-g1`) | DE 24, TC 2 |
 
 ### Per lesson
 
@@ -653,6 +654,34 @@ where no General step is right; in `i06l5-04` and `i06l5-09` one is.
 right contrast options say that every reply allows the mate, no text before a retry gives away a right move, and the prompts of the
 check pool, the transfer items and the G0 decisions do not say that there is a mate or a threat.
 
+### Per lesson (i07)
+
+| Lesson | Learn | Practice | Types | Ladder (non-learn, in order) | Black | Quiet | Reuse (05 §4) |
+| --- | ---: | ---: | --- | --- | ---: | ---: | --- |
+| i07l1 | 2 | 7 | move 4 (`defend`), decision 3 | G2 G2 G1 G1 G1 G0 G0 | 4 | 2 | `u9l3#0`, `u11l3#0` (cards), `u9l3#5`, `u11l3#1` (repaired) |
+| i07l2 | 2 | 6 | move 2 (`defend`), decision 3, choice 1 | G2 G2 G1 G1 G0 G0 | 3 | 1 | — (new) |
+| i07l3 | 2 | 6 | combination 2, decision 3, choice 1 | G2 G2 G1 G1 G0 G0 | 4 | 1 | — (new) |
+| i07l4 | 1 | 7 | decision 4, line 1, choice 1, play 1 | G2 G2 G1 G1 G0 G0 TR | 4 | 5 | — (new) |
+
+i07 follows 02 i07: stop threats of one and two moves, defend by exchanging the attacker, answer with a bigger threat, and choose the defence that also stands later (strands DE and TC, both
+colours). Transfer is the hold task `i07-g1`. Three more decisions are the unit pool `i07-p01`–`-p03`. Every item with its source and engine facts is in [i07-plan.md](./i07-plan.md) §3 and §5; the decisions are in DECISIONS D20.
+
+**Deviations from 02 i07 and 05 §4.** (1) Only two of the seven planned old exercises are used, both repaired: under the course's rule all stored answers of `u9l3` and `u11l3` lose. (2) Lessons have 6 or 7 practice items instead of 5 or 6.
+(3) `i07.m3` ("any trade helps the defender") is new. (4) i07l3 also has two faster mates by checks, the strongest kind of counter-attack.
+
+**Threat arrow.** The cards and the eight G2 items show the opponent's threat (field `threat`): an arrow on the board and a line under the prompt that names the move, both until the learner moves. The tests prove that it is the threat the engine finds.
+
+**Sources.** 38 positions come from seeds of `src/content/i06-patterns.ts` (generator `i06-patterns`), 10 from `src/content/i07-patterns.ts` (`arena`: two attacking armies of nearly equal material; `fork`: a piece of the
+opponent attacks two strong pieces), 4 from the old lessons. `scripts/generate-i07.ts` searches seeds and proves the plan again, `scripts/i07-items.ts` holds the items, `scripts/build-i07.ts` writes both content files.
+
+**Rules checked by `pilot-i07-defence.test.ts`.** The opponent has exactly one clear threat (mate in one, mate in two, or a fork that wins at least 2 points), and the learner has no win of its own. The class of every legal move follows the
+rule of i06: gains count from before the move, `error` = a forced mate within 2 or a loss of ≥ 1 at 6 plies, accepted = nothing lost at 4 and 6 plies, and the verdicts still hold at 8 plies. At most a third of the legal moves
+are accepted. A script searches the 90 accepted moves listed in i07-plan.md §7 ten plies deep (`generate-i07.ts deep`, D20 no. 10). After each reply to an accepted check, the learner must have a non-checking move that preserves the result or a forced win within two moves. Every reason of an accepted row is checked on the board, and the misconception of every wrong move follows from what the move does.
+
+**Rules checked by the other files.** `pilot-i07.test.ts`: structure, prompts, arrows, reuse, near duplicates, two unexposed check forms, every claim of the cards, and the three faster attacks (every reply is mated, no
+other first move mates within five moves). `pilot-i07-task.test.ts`: every table of the line `i07l4-04` and of the task, and sound replies of the opponent. `pilot-i07-texts.test.ts`: every text names the moves it relies on in the learner's
+notation, no text for a wrong answer names a right move, and neutral prompts do not say that there is a threat. `i07-patterns.test.ts`: the old rows, the classifiers and the samplers.
+
 ### Misconceptions
 
 | Id | Misconception | Learn card | Tagged wrong answers |
@@ -673,6 +702,9 @@ check pool, the transfer items and the G0 decisions do not say that there is a m
 | i06.m1 | The attack needs a check every move | i06l1-02 | the two wrong checks in each of the choices i06l1-07, i06l2-06 and i06-c01 (the opponent escapes, blocks the check or takes the checking piece) |
 | i06.m2 | Defending means moving the General | i06l5-02 | all wrong options of i06l5-05 and i06-c12, one of i06-c06; the wrong General steps in the tables of i06l5-07, -08, -10 and i06-c03, -c05, -c11, -c13 to -c16 |
 | i06.m3 | Any quiet preparing move is enough | i06l1-02 | the wrong quiet move in each of the choices i06l1-07, i06l2-06 and i06-c01 (at least one reply saves the General) |
+| i07.m1 | Any move that stops the threat is fine | i07l1-01, i07l4-01 | 155 table rows and options in 31 items: the move stops the threat without a check, and the opponent still mates or wins material |
+| i07.m2 | A counter-attack always beats defence | i07l3-04 | 93 table rows and options in 25 items: the move makes a threat of its own, but the opponent's threat comes first |
+| i07.m3 | Any trade helps the defender | i07l2-04 | a capture that still loses: i07l2-06, i07l2-07 (two options), i07l4-05, i07-c04, i07-c05 and i07-c16 (there the second Chariot mates after the first is taken) |
 
 ### Check pool
 
@@ -684,6 +716,10 @@ check pool, the transfer items and the G0 decisions do not say that there is a m
 | i04-check | `reviewed` (16 new) | 16 | 6 own + 2 earlier items per form, two attempts | i04l1 4 · i04l2 4 · i04l3 4 · i04l4 4 | 0 | 3 | 0 | 10 | 3 | 0 | 8 | 4 | 4 |
 | i05-check | `reviewed` (16 new) | 16 | 6 own + 2 earlier items per form, two attempts; at least 3 own defending items per form | i05l1 3 · i05l2 3 · i05l3 3 · i05l4 7 | 0 | 3 | 0 | 5 | 6 | 2 | 9 | 2 | 7 |
 | i06-check | `reviewed` (16 new) | 16 | 6 own + 2 earlier items per form, two attempts; at least 3 own defending items per form | i06l1 3 · i06l2 3 · i06l3 3 · i06l4 3 · i06l5 4 | 0 | 3 | 0 | 4 | 8 | 1 | 9 | 6 | 10 |
+| i07-check | `reviewed` (16 new) | 16 | 6 own + 2 earlier items per form, two attempts | i07l1 4 · i07l2 4 · i07l3 4 · i07l4 4 | 0 | 3 | 0 | 1 | 12 | 0 | 9 | 8 | 12 |
+
+`i07-check`: 15 defences (12 decisions, 3 choices) and one faster attack. 12 items threaten mate in one and are critical; two threaten mate in two (`c02`, `c03`) and two a fork (`c07`, `c12`). Neutral G0 prompts, no hints or
+arrows, 9 Black items. The form builder gave a first form and a fresh second form for all 200 seeds tried, each with at least 3 Black, 2 quiet and 2 critical items.
 
 `i06-check`: six attacking items (i06l1 2, i06l2 1, i06l3 2, i06l4 1) and ten defending items (1, 2, 1, 2 and the four of i06l5), all ten critical: eight
 decisions before the mate and two choices in check. Neutral G0 prompts, no hints or highlights, 9 Black items. The form builder gave a first form and a fresh second
@@ -730,3 +766,7 @@ second plan passes 20/20): all checks passed.
 `i03` has no practical task. Its transfer item is the full-board defence `i03l3-08`.
 
 `i04`, `i05` and `i06` have no practical task either; their transfer items are `i04l4-07`, `i05l4-09`, and `i06l4-08` with `i06l5-10`.
+
+`i07-g1` (S3.6.c): `play`, task `hold` (F1 under fallback), Black, cap 4, R5 90 + R1 10, holding predicate `threat {created, h 2, k 2, T 2}` at the end (necessary: without it R5 gives at most 70). A tree of five positions: exchange
+an attacking Chariot, step aside, block the check with either Advisor, then meet a discovered check with a counter-threat. Before the last move only one or two moves hold. §5.7 at 20 seeds (`npx tsx scripts/verify-practical.ts i07 --runs 20`,
+2026-12-23): reference 20/20, N1 fails 20/20, N2 fails 16/20 (exactly the limit; over 120 seeds N2 passes 7.5 %), 3 narrow positions, second plan 20/20, voided 0: all checks passed.

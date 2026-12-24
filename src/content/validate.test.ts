@@ -469,6 +469,38 @@ describe('content validator: schema v2 (new-course units, metadata, side, legali
   });
 });
 
+describe('content validator: the opponent’s threat (`threat`, S3.6.c)', () => {
+  // Black threatens b3-f3 mate; without the Red Horse the same Chariot only threatens to take the Cannon on b9
+  const pieces = { b3: 'r', b9: 'C', e9: 'k', f1: 'K', g8: 'r', g9: 'N' };
+  const common = { version: 1, status: 'draft', source: { kind: 'authored' }, side: 'red' };
+  const card = { ...common, id: 'b09l3-01', type: 'learn', pieces, text: 'u1l1.e1' };
+  const defend = {
+    ...common, id: 'b09l3-02', type: 'move', strand: 'DE', nature: 'quiet', critical: false, misconceptions: [], assist: 'G2', pieces, prompt: 'u9l3.p1',
+    goal: { kind: 'defend' }, solution: { from: 'g9', to: 'e8' },
+  };
+  const threat = (move: string) => ({ threat: { from: move.slice(0, 2), to: move.slice(3) } });
+  const errors = (item: unknown) => validateUnits(newCourseUnit(item)).join('\n');
+
+  it('accepts a mate, and a capture that wins 2 points, on a card and on a guided (G2) item', () => {
+    expect(errors({ ...card, ...threat('b3-f3') })).toBe('');
+    expect(errors({ ...defend, ...threat('b3-f3') })).toBe('');
+    expect(errors({ ...card, pieces: { e0: 'K', a0: 'N', a5: 'r', d9: 'k' }, ...threat('a5-a0') })).toBe('');
+  });
+
+  it.each([
+    ['at G1, where it would give the answer away', { ...defend, assist: 'G1', ...threat('b3-f3') }, /only learn cards and G2 items \(move, combination, decision\) may show it/],
+    ['on an item type that cannot draw it', { ...defend, type: 'select-squares', square: 'g9', goal: undefined, solution: undefined, ...threat('b3-f3') }, /only learn cards and G2 items/],
+    ['written as one string', { ...card, threat: 'b3-f3' }, /"threat" must be \{ "from": square, "to": square \}/],
+    ['with a square off the board', { ...card, ...threat('b3-j3') }, /"threat" must be/],
+    ['that is not a legal move of the opponent', { ...card, ...threat('b3-c4') }, /b3-c4 is not a legal move of black/],
+    ['that is a move of the learner', { ...card, ...threat('g9-e8') }, /g9-e8 is not a legal move of black/],
+    ['that wins nothing', { ...card, pieces: { e0: 'K', a0: 'N', a5: 'r', d9: 'k' }, ...threat('a5-b5') }, /a5-b5 neither forces mate within 2 nor wins 2 points/],
+    ['when the learner is in check', { ...card, pieces: { e0: 'K', e5: 'r', d9: 'k' }, ...threat('e5-e0') }, /needs Red to move and not in check/],
+  ])('rejects a threat %s', (_name, item, pattern) => {
+    expect(errors(item)).toMatch(pattern);
+  });
+});
+
 describe('content validator: decisions, choices, queries and goal "safe" (S2.7)', () => {
   const errors = (...items: unknown[]) => validateUnits(newCourseUnit(...items));
   const decision = (patch: Partial<DecisionExercise> = {}) => ({ ...decisionFixture(), ...patch });
