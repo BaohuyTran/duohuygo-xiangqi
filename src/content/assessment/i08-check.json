@@ -1,0 +1,4933 @@
+{
+  "id": "i08-check",
+  "kind": "check",
+  "unit": "i08",
+  "primaryStrand": "OD",
+  "version": 1,
+  "items": [
+    {
+      "type": "choice",
+      "id": "i08-c01",
+      "version": 1,
+      "status": "reviewed",
+      "source": {
+        "kind": "authored"
+      },
+      "side": "red",
+      "assist": "G0",
+      "strand": "OD",
+      "nature": "quiet",
+      "critical": false,
+      "misconceptions": [
+        "i08.m1",
+        "i08.m2",
+        "i08.m3"
+      ],
+      "fen": "r2akabnr/9/1cn1b2c1/p1p1p1p1p/9/9/P1P1P1P1P/1CN1C4/9/R1BAKABNR w - - 4 3",
+      "prompt": "i08-c01.p",
+      "options": [
+        {
+          "id": "a",
+          "text": "i08-c01.a.t",
+          "correct": true,
+          "feedback": "i08-c01.a"
+        },
+        {
+          "id": "b",
+          "text": "i08-c01.b.t",
+          "correct": false,
+          "feedback": "i08-c01.b",
+          "misconception": "i08.m2"
+        },
+        {
+          "id": "c",
+          "text": "i08-c01.c.t",
+          "correct": false,
+          "feedback": "i08-c01.c",
+          "misconception": "i08.m3"
+        },
+        {
+          "id": "d",
+          "text": "i08-c01.d.t",
+          "correct": false,
+          "feedback": "i08-c01.d",
+          "misconception": "i08.m1"
+        }
+      ],
+      "unit": "i08",
+      "objective": "i08l1"
+    },
+    {
+      "type": "decision",
+      "id": "i08-c02",
+      "version": 1,
+      "status": "reviewed",
+      "source": {
+        "kind": "authored"
+      },
+      "side": "red",
+      "assist": "G0",
+      "strand": "OD",
+      "nature": "quiet",
+      "critical": false,
+      "misconceptions": [
+        "i08.m2"
+      ],
+      "fen": "r1bakab1r/9/1cn3nc1/p1p1p1p1p/9/6P2/P1P1P3P/1C2C4/9/RNBAKABNR w - - 4 3",
+      "prompt": "i08.p.dev",
+      "table": [
+        {
+          "move": "a0-a1",
+          "class": "error",
+          "source": "computed"
+        },
+        {
+          "move": "a0-a2",
+          "class": "error",
+          "source": "computed"
+        },
+        {
+          "move": "b0-c2",
+          "class": "target",
+          "source": "authored",
+          "reason": "i08.r.horse"
+        },
+        {
+          "move": "b0-a2",
+          "class": "dubious",
+          "source": "authored",
+          "reason": "i08.r.edge"
+        },
+        {
+          "move": "c0-a2",
+          "class": "dubious",
+          "source": "computed"
+        },
+        {
+          "move": "d0-e1",
+          "class": "dubious",
+          "source": "computed"
+        },
+        {
+          "move": "e0-e1",
+          "class": "dubious",
+          "source": "computed"
+        },
+        {
+          "move": "f0-e1",
+          "class": "dubious",
+          "source": "computed"
+        },
+        {
+          "move": "g0-i2",
+          "class": "dubious",
+          "source": "computed"
+        },
+        {
+          "move": "h0-i2",
+          "class": "dubious",
+          "source": "authored",
+          "reason": "i08.r.edge"
+        },
+        {
+          "move": "h0-g2",
+          "class": "target",
+          "source": "authored",
+          "reason": "i08.r.horse"
+        },
+        {
+          "move": "i0-i1",
+          "class": "target",
+          "source": "authored",
+          "reason": "i08.r.chariot"
+        },
+        {
+          "move": "i0-i2",
+          "class": "target",
+          "source": "authored",
+          "reason": "i08.r.chariot"
+        },
+        {
+          "move": "b2-c2",
+          "class": "sound",
+          "source": "authored",
+          "reason": "i08.r.c87"
+        },
+        {
+          "move": "b2-d2",
+          "class": "dubious",
+          "source": "computed"
+        },
+        {
+          "move": "b2-a2",
+          "class": "dubious",
+          "source": "computed"
+        },
+        {
+          "move": "b2-b3",
+          "class": "dubious",
+          "source": "computed"
+        },
+        {
+          "move": "b2-b4",
+          "class": "dubious",
+          "source": "computed"
+        },
+        {
+          "move": "b2-b5",
+          "class": "dubious",
+          "source": "computed"
+        },
+        {
+          "move": "b2-b6",
+          "class": "dubious",
+          "source": "computed"
+        },
+        {
+          "move": "b2-b1",
+          "class": "dubious",
+          "source": "computed"
+        },
+        {
+          "move": "e2-f2",
+          "class": "dubious",
+          "source": "computed"
+        },
+        {
+          "move": "e2-g2",
+          "class": "dubious",
+          "source": "computed"
+        },
+        {
+          "move": "e2-h2",
+          "class": "dubious",
+          "source": "computed"
+        },
+        {
+          "move": "e2-i2",
+          "class": "dubious",
+          "source": "computed"
+        },
+        {
+          "move": "e2-d2",
+          "class": "dubious",
+          "source": "computed"
+        },
+        {
+          "move": "e2-c2",
+          "class": "dubious",
+          "source": "computed"
+        },
+        {
+          "move": "e2-e6",
+          "class": "error",
+          "source": "authored",
+          "reason": "i08.r.capture",
+          "misconception": "i08.m2"
+        },
+        {
+          "move": "e2-e1",
+          "class": "dubious",
+          "source": "computed"
+        },
+        {
+          "move": "a3-a4",
+          "class": "dubious",
+          "source": "computed"
+        },
+        {
+          "move": "c3-c4",
+          "class": "sound",
+          "source": "authored",
+          "reason": "i08.r.soldier"
+        },
+        {
+          "move": "e3-e4",
+          "class": "dubious",
+          "source": "computed"
+        },
+        {
+          "move": "i3-i4",
+          "class": "dubious",
+          "source": "computed"
+        },
+        {
+          "move": "g4-g5",
+          "class": "dubious",
+          "source": "computed"
+        }
+      ],
+      "feedback": {
+        "purpose": "i08-c02.purpose",
+        "keyReply": "i08-c02.key",
+        "commonError": "i08-c02.error",
+        "temptingAlternative": {
+          "move": "e2-e6",
+          "text": "i08-c02.tempt"
+        }
+      },
+      "unit": "i08",
+      "objective": "i08l1"
+    },
+    {
+      "type": "choice",
+      "id": "i08-c03",
+      "version": 1,
+      "status": "reviewed",
+      "source": {
+        "kind": "authored"
+      },
+      "side": "red",
+      "assist": "G0",
+      "strand": "OD",
+      "nature": "tactic",
+      "critical": false,
+      "misconceptions": [
+        "i08.m1",
+        "i08.m3"
+      ],
+      "fen": "r1bakabnr/9/nc7/p1p1p1p1p/7c1/9/P1P1P1P1P/1C2C1N2/9/RNBAKAB1R w - - 4 3",
+      "prompt": "i08-c03.p",
+      "options": [
+        {
+          "id": "a",
+          "text": "i08-c03.a.t",
+          "correct": true,
+          "feedback": "i08-c03.a"
+        },
+        {
+          "id": "b",
+          "text": "i08-c03.b.t",
+          "correct": false,
+          "feedback": "i08-c03.b",
+          "misconception": "i08.m1"
+        },
+        {
+          "id": "c",
+          "text": "i08-c03.c.t",
+          "correct": false,
+          "feedback": "i08-c03.c",
+          "misconception": "i08.m3"
+        }
+      ],
+      "unit": "i08",
+      "objective": "i08l1"
+    },
+    {
+      "type": "decision",
+      "id": "i08-c04",
+      "version": 1,
+      "status": "reviewed",
+      "source": {
+        "kind": "authored"
+      },
+      "side": "red",
+      "assist": "G0",
+      "strand": "OD",
+      "nature": "tactic",
+      "critical": false,
+      "misconceptions": [],
+      "fen": "rnbakabnr/9/1c7/p1p1p3p/6pc1/9/P1P1P1P1P/1CN1C4/9/R1BAKABNR w - - 4 3",
+      "prompt": "i08.p.best",
+      "table": [
+        {
+          "move": "a0-b0",
+          "class": "error",
+          "source": "computed"
+        },
+        {
+          "move": "a0-a1",
+          "class": "dubious",
+          "source": "computed"
+        },
+        {
+          "move": "a0-a2",
+          "class": "dubious",
+          "source": "computed"
+        },
+        {
+          "move": "c0-a2",
+          "class": "dubious",
+          "source": "computed"
+        },
+        {
+          "move": "d0-e1",
+          "class": "dubious",
+          "source": "computed"
+        },
+        {
+          "move": "e0-e1",
+          "class": "dubious",
+          "source": "computed"
+        },
+        {
+          "move": "f0-e1",
+          "class": "dubious",
+          "source": "computed"
+        },
+        {
+          "move": "g0-i2",
+          "class": "dubious",
+          "source": "computed"
+        },
+        {
+          "move": "h0-i2",
+          "class": "dubious",
+          "source": "computed"
+        },
+        {
+          "move": "h0-g2",
+          "class": "dubious",
+          "source": "computed"
+        },
+        {
+          "move": "i0-i1",
+          "class": "dubious",
+          "source": "computed"
+        },
+        {
+          "move": "i0-i2",
+          "class": "dubious",
+          "source": "computed"
+        },
+        {
+          "move": "b2-a2",
+          "class": "dubious",
+          "source": "computed"
+        },
+        {
+          "move": "b2-b3",
+          "class": "dubious",
+          "source": "computed"
+        },
+        {
+          "move": "b2-b4",
+          "class": "dubious",
+          "source": "computed"
+        },
+        {
+          "move": "b2-b5",
+          "class": "error",
+          "source": "computed"
+        },
+        {
+          "move": "b2-b6",
+          "class": "dubious",
+          "source": "computed"
+        },
+        {
+          "move": "b2-b9",
+          "class": "dubious",
+          "source": "authored",
+          "reason": "i08.r.trade"
+        },
+        {
+          "move": "b2-b1",
+          "class": "dubious",
+          "source": "computed"
+        },
+        {
+          "move": "b2-b0",
+          "class": "dubious",
+          "source": "computed"
+        },
+        {
+          "move": "c2-b0",
+          "class": "dubious",
+          "source": "computed"
+        },
+        {
+          "move": "c2-e1",
+          "class": "dubious",
+          "source": "computed"
+        },
+        {
+          "move": "e2-f2",
+          "class": "dubious",
+          "source": "computed"
+        },
+        {
+          "move": "e2-g2",
+          "class": "dubious",
+          "source": "computed"
+        },
+        {
+          "move": "e2-h2",
+          "class": "dubious",
+          "source": "computed"
+        },
+        {
+          "move": "e2-i2",
+          "class": "dubious",
+          "source": "computed"
+        },
+        {
+          "move": "e2-d2",
+          "class": "dubious",
+          "source": "computed"
+        },
+        {
+          "move": "e2-e6",
+          "class": "target",
+          "source": "authored",
+          "reason": "i08-c04.r.e2e6"
+        },
+        {
+          "move": "e2-e1",
+          "class": "dubious",
+          "source": "computed"
+        },
+        {
+          "move": "a3-a4",
+          "class": "dubious",
+          "source": "computed"
+        },
+        {
+          "move": "c3-c4",
+          "class": "dubious",
+          "source": "computed"
+        },
+        {
+          "move": "e3-e4",
+          "class": "dubious",
+          "source": "computed"
+        },
+        {
+          "move": "g3-g4",
+          "class": "dubious",
+          "source": "computed"
+        },
+        {
+          "move": "i3-i4",
+          "class": "dubious",
+          "source": "computed"
+        }
+      ],
+      "alternatives": false,
+      "feedback": {
+        "purpose": "i08-c04.purpose",
+        "keyReply": "i08-c04.key",
+        "commonError": "i08-c04.error",
+        "temptingAlternative": {
+          "move": "h0-g2",
+          "text": "i08-c04.tempt"
+        }
+      },
+      "unit": "i08",
+      "objective": "i08l1"
+    },
+    {
+      "type": "line",
+      "id": "i08-c05",
+      "version": 1,
+      "status": "reviewed",
+      "source": {
+        "kind": "authored"
+      },
+      "side": "red",
+      "assist": "G0",
+      "strand": "OD",
+      "nature": "quiet",
+      "critical": false,
+      "misconceptions": [
+        "i08.m2"
+      ],
+      "fen": "r1bakabr1/9/1cn3nc1/p3p1p1p/2p6/6P2/P1P1P3P/1C2C1N2/9/RNBAKABR1 w - - 8 5",
+      "prompt": "i08.p.dev",
+      "root": {
+        "kind": "learner",
+        "table": [
+          {
+            "move": "a0-a1",
+            "class": "error",
+            "source": "computed"
+          },
+          {
+            "move": "a0-a2",
+            "class": "error",
+            "source": "computed"
+          },
+          {
+            "move": "b0-c2",
+            "class": "target",
+            "source": "authored",
+            "reason": "i08.r.horse"
+          },
+          {
+            "move": "b0-a2",
+            "class": "dubious",
+            "source": "authored",
+            "reason": "i08.r.edge"
+          },
+          {
+            "move": "c0-a2",
+            "class": "dubious",
+            "source": "computed"
+          },
+          {
+            "move": "d0-e1",
+            "class": "dubious",
+            "source": "computed"
+          },
+          {
+            "move": "e0-e1",
+            "class": "dubious",
+            "source": "computed"
+          },
+          {
+            "move": "f0-e1",
+            "class": "dubious",
+            "source": "computed"
+          },
+          {
+            "move": "g0-i2",
+            "class": "dubious",
+            "source": "computed"
+          },
+          {
+            "move": "h0-i0",
+            "class": "dubious",
+            "source": "computed"
+          },
+          {
+            "move": "h0-h1",
+            "class": "dubious",
+            "source": "computed"
+          },
+          {
+            "move": "h0-h2",
+            "class": "dubious",
+            "source": "computed"
+          },
+          {
+            "move": "h0-h3",
+            "class": "dubious",
+            "source": "computed"
+          },
+          {
+            "move": "h0-h4",
+            "class": "sound",
+            "source": "authored",
+            "reason": "i08.r.r24"
+          },
+          {
+            "move": "h0-h5",
+            "class": "dubious",
+            "source": "computed"
+          },
+          {
+            "move": "h0-h6",
+            "class": "sound",
+            "source": "authored",
+            "reason": "i08.r.r26"
+          },
+          {
+            "move": "h0-h7",
+            "class": "error",
+            "source": "authored",
+            "reason": "i08.r.loses"
+          },
+          {
+            "move": "b2-c2",
+            "class": "sound",
+            "source": "authored",
+            "reason": "i08.r.c87"
+          },
+          {
+            "move": "b2-d2",
+            "class": "dubious",
+            "source": "computed"
+          },
+          {
+            "move": "b2-a2",
+            "class": "dubious",
+            "source": "computed"
+          },
+          {
+            "move": "b2-b3",
+            "class": "dubious",
+            "source": "computed"
+          },
+          {
+            "move": "b2-b4",
+            "class": "dubious",
+            "source": "computed"
+          },
+          {
+            "move": "b2-b5",
+            "class": "error",
+            "source": "computed"
+          },
+          {
+            "move": "b2-b6",
+            "class": "dubious",
+            "source": "computed"
+          },
+          {
+            "move": "b2-b1",
+            "class": "dubious",
+            "source": "computed"
+          },
+          {
+            "move": "e2-f2",
+            "class": "dubious",
+            "source": "computed"
+          },
+          {
+            "move": "e2-d2",
+            "class": "dubious",
+            "source": "computed"
+          },
+          {
+            "move": "e2-c2",
+            "class": "dubious",
+            "source": "computed"
+          },
+          {
+            "move": "e2-e6",
+            "class": "error",
+            "source": "authored",
+            "reason": "i08.r.capture",
+            "misconception": "i08.m2"
+          },
+          {
+            "move": "e2-e1",
+            "class": "dubious",
+            "source": "computed"
+          },
+          {
+            "move": "g2-h4",
+            "class": "error",
+            "source": "computed"
+          },
+          {
+            "move": "g2-f4",
+            "class": "dubious",
+            "source": "computed"
+          },
+          {
+            "move": "g2-i1",
+            "class": "dubious",
+            "source": "computed"
+          },
+          {
+            "move": "g2-e1",
+            "class": "dubious",
+            "source": "computed"
+          },
+          {
+            "move": "a3-a4",
+            "class": "dubious",
+            "source": "computed"
+          },
+          {
+            "move": "c3-c4",
+            "class": "sound",
+            "source": "authored",
+            "reason": "i08.r.soldier"
+          },
+          {
+            "move": "e3-e4",
+            "class": "dubious",
+            "source": "computed"
+          },
+          {
+            "move": "i3-i4",
+            "class": "dubious",
+            "source": "computed"
+          },
+          {
+            "move": "g4-g5",
+            "class": "dubious",
+            "source": "computed"
+          }
+        ],
+        "next": {
+          "b0-c2": {
+            "kind": "opponent",
+            "replies": [
+              {
+                "move": "g9-e7",
+                "text": "i08-c05.g9e7",
+                "next": {
+                  "kind": "learner",
+                  "table": [
+                    {
+                      "move": "a0-b0",
+                      "class": "error",
+                      "source": "computed"
+                    },
+                    {
+                      "move": "a0-a1",
+                      "class": "target",
+                      "source": "authored",
+                      "reason": "i08.r.chariot"
+                    },
+                    {
+                      "move": "a0-a2",
+                      "class": "error",
+                      "source": "authored",
+                      "reason": "i08.r.later"
+                    },
+                    {
+                      "move": "c0-a2",
+                      "class": "dubious",
+                      "source": "computed"
+                    },
+                    {
+                      "move": "d0-e1",
+                      "class": "dubious",
+                      "source": "computed"
+                    },
+                    {
+                      "move": "e0-e1",
+                      "class": "dubious",
+                      "source": "computed"
+                    },
+                    {
+                      "move": "f0-e1",
+                      "class": "dubious",
+                      "source": "computed"
+                    },
+                    {
+                      "move": "g0-i2",
+                      "class": "dubious",
+                      "source": "computed"
+                    },
+                    {
+                      "move": "h0-i0",
+                      "class": "dubious",
+                      "source": "computed"
+                    },
+                    {
+                      "move": "h0-h1",
+                      "class": "dubious",
+                      "source": "computed"
+                    },
+                    {
+                      "move": "h0-h2",
+                      "class": "dubious",
+                      "source": "computed"
+                    },
+                    {
+                      "move": "h0-h3",
+                      "class": "dubious",
+                      "source": "computed"
+                    },
+                    {
+                      "move": "h0-h4",
+                      "class": "sound",
+                      "source": "authored",
+                      "reason": "i08.r.r24"
+                    },
+                    {
+                      "move": "h0-h5",
+                      "class": "dubious",
+                      "source": "computed"
+                    },
+                    {
+                      "move": "h0-h6",
+                      "class": "sound",
+                      "source": "authored",
+                      "reason": "i08.r.r26"
+                    },
+                    {
+                      "move": "h0-h7",
+                      "class": "error",
+                      "source": "authored",
+                      "reason": "i08.r.loses"
+                    },
+                    {
+                      "move": "b2-a2",
+                      "class": "dubious",
+                      "source": "computed"
+                    },
+                    {
+                      "move": "b2-b3",
+                      "class": "dubious",
+                      "source": "computed"
+                    },
+                    {
+                      "move": "b2-b4",
+                      "class": "dubious",
+                      "source": "computed"
+                    },
+                    {
+                      "move": "b2-b5",
+                      "class": "error",
+                      "source": "computed"
+                    },
+                    {
+                      "move": "b2-b6",
+                      "class": "dubious",
+                      "source": "computed"
+                    },
+                    {
+                      "move": "b2-b1",
+                      "class": "dubious",
+                      "source": "computed"
+                    },
+                    {
+                      "move": "b2-b0",
+                      "class": "dubious",
+                      "source": "computed"
+                    },
+                    {
+                      "move": "c2-b0",
+                      "class": "dubious",
+                      "source": "computed"
+                    },
+                    {
+                      "move": "c2-e1",
+                      "class": "dubious",
+                      "source": "computed"
+                    },
+                    {
+                      "move": "e2-f2",
+                      "class": "dubious",
+                      "source": "computed"
+                    },
+                    {
+                      "move": "e2-d2",
+                      "class": "dubious",
+                      "source": "computed"
+                    },
+                    {
+                      "move": "e2-e6",
+                      "class": "error",
+                      "source": "authored",
+                      "reason": "i08.r.capture",
+                      "misconception": "i08.m2"
+                    },
+                    {
+                      "move": "e2-e1",
+                      "class": "dubious",
+                      "source": "computed"
+                    },
+                    {
+                      "move": "g2-h4",
+                      "class": "error",
+                      "source": "computed"
+                    },
+                    {
+                      "move": "g2-f4",
+                      "class": "dubious",
+                      "source": "computed"
+                    },
+                    {
+                      "move": "g2-i1",
+                      "class": "dubious",
+                      "source": "computed"
+                    },
+                    {
+                      "move": "g2-e1",
+                      "class": "dubious",
+                      "source": "computed"
+                    },
+                    {
+                      "move": "a3-a4",
+                      "class": "dubious",
+                      "source": "computed"
+                    },
+                    {
+                      "move": "c3-c4",
+                      "class": "sound",
+                      "source": "authored",
+                      "reason": "i08.r.soldier"
+                    },
+                    {
+                      "move": "e3-e4",
+                      "class": "dubious",
+                      "source": "computed"
+                    },
+                    {
+                      "move": "i3-i4",
+                      "class": "dubious",
+                      "source": "computed"
+                    },
+                    {
+                      "move": "g4-g5",
+                      "class": "dubious",
+                      "source": "computed"
+                    }
+                  ],
+                  "next": {
+                    "a0-a1": {
+                      "kind": "leaf",
+                      "goal": {
+                        "kind": "end"
+                      },
+                      "text": "i08-c05.done"
+                    },
+                    "h0-h4": {
+                      "kind": "leaf",
+                      "goal": {
+                        "kind": "end"
+                      },
+                      "text": "i08.done.other"
+                    },
+                    "h0-h6": {
+                      "kind": "leaf",
+                      "goal": {
+                        "kind": "end"
+                      },
+                      "text": "i08.done.other"
+                    },
+                    "c3-c4": {
+                      "kind": "leaf",
+                      "goal": {
+                        "kind": "end"
+                      },
+                      "text": "i08.done.other"
+                    }
+                  }
+                }
+              },
+              {
+                "move": "c9-e7",
+                "text": "i08-c05.c9e7",
+                "next": {
+                  "kind": "learner",
+                  "table": [
+                    {
+                      "move": "a0-b0",
+                      "class": "error",
+                      "source": "computed"
+                    },
+                    {
+                      "move": "a0-a1",
+                      "class": "target",
+                      "source": "authored",
+                      "reason": "i08.r.chariot"
+                    },
+                    {
+                      "move": "a0-a2",
+                      "class": "error",
+                      "source": "authored",
+                      "reason": "i08.r.later"
+                    },
+                    {
+                      "move": "c0-a2",
+                      "class": "dubious",
+                      "source": "computed"
+                    },
+                    {
+                      "move": "d0-e1",
+                      "class": "dubious",
+                      "source": "computed"
+                    },
+                    {
+                      "move": "e0-e1",
+                      "class": "dubious",
+                      "source": "computed"
+                    },
+                    {
+                      "move": "f0-e1",
+                      "class": "dubious",
+                      "source": "computed"
+                    },
+                    {
+                      "move": "g0-i2",
+                      "class": "dubious",
+                      "source": "computed"
+                    },
+                    {
+                      "move": "h0-i0",
+                      "class": "dubious",
+                      "source": "computed"
+                    },
+                    {
+                      "move": "h0-h1",
+                      "class": "dubious",
+                      "source": "computed"
+                    },
+                    {
+                      "move": "h0-h2",
+                      "class": "dubious",
+                      "source": "computed"
+                    },
+                    {
+                      "move": "h0-h3",
+                      "class": "dubious",
+                      "source": "computed"
+                    },
+                    {
+                      "move": "h0-h4",
+                      "class": "sound",
+                      "source": "authored",
+                      "reason": "i08.r.r24"
+                    },
+                    {
+                      "move": "h0-h5",
+                      "class": "dubious",
+                      "source": "computed"
+                    },
+                    {
+                      "move": "h0-h6",
+                      "class": "sound",
+                      "source": "authored",
+                      "reason": "i08.r.r26"
+                    },
+                    {
+                      "move": "h0-h7",
+                      "class": "error",
+                      "source": "authored",
+                      "reason": "i08.r.loses"
+                    },
+                    {
+                      "move": "b2-a2",
+                      "class": "dubious",
+                      "source": "computed"
+                    },
+                    {
+                      "move": "b2-b3",
+                      "class": "dubious",
+                      "source": "computed"
+                    },
+                    {
+                      "move": "b2-b4",
+                      "class": "dubious",
+                      "source": "computed"
+                    },
+                    {
+                      "move": "b2-b5",
+                      "class": "error",
+                      "source": "computed"
+                    },
+                    {
+                      "move": "b2-b6",
+                      "class": "dubious",
+                      "source": "computed"
+                    },
+                    {
+                      "move": "b2-b1",
+                      "class": "dubious",
+                      "source": "computed"
+                    },
+                    {
+                      "move": "b2-b0",
+                      "class": "dubious",
+                      "source": "computed"
+                    },
+                    {
+                      "move": "c2-b0",
+                      "class": "dubious",
+                      "source": "computed"
+                    },
+                    {
+                      "move": "c2-e1",
+                      "class": "dubious",
+                      "source": "computed"
+                    },
+                    {
+                      "move": "e2-f2",
+                      "class": "dubious",
+                      "source": "computed"
+                    },
+                    {
+                      "move": "e2-d2",
+                      "class": "dubious",
+                      "source": "computed"
+                    },
+                    {
+                      "move": "e2-e6",
+                      "class": "error",
+                      "source": "authored",
+                      "reason": "i08.r.capture",
+                      "misconception": "i08.m2"
+                    },
+                    {
+                      "move": "e2-e1",
+                      "class": "dubious",
+                      "source": "computed"
+                    },
+                    {
+                      "move": "g2-h4",
+                      "class": "error",
+                      "source": "computed"
+                    },
+                    {
+                      "move": "g2-f4",
+                      "class": "dubious",
+                      "source": "computed"
+                    },
+                    {
+                      "move": "g2-i1",
+                      "class": "dubious",
+                      "source": "computed"
+                    },
+                    {
+                      "move": "g2-e1",
+                      "class": "dubious",
+                      "source": "computed"
+                    },
+                    {
+                      "move": "a3-a4",
+                      "class": "dubious",
+                      "source": "computed"
+                    },
+                    {
+                      "move": "c3-c4",
+                      "class": "sound",
+                      "source": "authored",
+                      "reason": "i08.r.soldier"
+                    },
+                    {
+                      "move": "e3-e4",
+                      "class": "dubious",
+                      "source": "computed"
+                    },
+                    {
+                      "move": "i3-i4",
+                      "class": "dubious",
+                      "source": "computed"
+                    },
+                    {
+                      "move": "g4-g5",
+                      "class": "dubious",
+                      "source": "computed"
+                    }
+                  ],
+                  "next": {
+                    "a0-a1": {
+                      "kind": "leaf",
+                      "goal": {
+                        "kind": "end"
+                      },
+                      "text": "i08-c05.done"
+                    },
+                    "h0-h4": {
+                      "kind": "leaf",
+                      "goal": {
+                        "kind": "end"
+                      },
+                      "text": "i08.done.other"
+                    },
+                    "h0-h6": {
+                      "kind": "leaf",
+                      "goal": {
+                        "kind": "end"
+                      },
+                      "text": "i08.done.other"
+                    },
+                    "c3-c4": {
+                      "kind": "leaf",
+                      "goal": {
+                        "kind": "end"
+                      },
+                      "text": "i08.done.other"
+                    }
+                  }
+                }
+              }
+            ]
+          },
+          "h0-h4": {
+            "kind": "leaf",
+            "goal": {
+              "kind": "end"
+            },
+            "text": "i08-c05.early"
+          },
+          "h0-h6": {
+            "kind": "leaf",
+            "goal": {
+              "kind": "end"
+            },
+            "text": "i08-c05.early"
+          },
+          "b2-c2": {
+            "kind": "leaf",
+            "goal": {
+              "kind": "end"
+            },
+            "text": "i08-c05.early"
+          },
+          "c3-c4": {
+            "kind": "leaf",
+            "goal": {
+              "kind": "end"
+            },
+            "text": "i08-c05.early"
+          }
+        }
+      },
+      "feedback": {
+        "purpose": "i08-c05.purpose",
+        "keyReply": "i08-c05.key",
+        "commonError": "i08-c05.error",
+        "temptingAlternative": {
+          "move": "e2-e6",
+          "text": "i08-c05.tempt"
+        }
+      },
+      "unit": "i08",
+      "objective": "i08l2"
+    },
+    {
+      "type": "line",
+      "id": "i08-c06",
+      "version": 1,
+      "status": "reviewed",
+      "source": {
+        "kind": "authored"
+      },
+      "side": "red",
+      "assist": "G0",
+      "strand": "OD",
+      "nature": "quiet",
+      "critical": false,
+      "misconceptions": [
+        "i08.m1",
+        "i08.m2"
+      ],
+      "fen": "rnbakabr1/9/1c4nc1/p1p1p1p1p/9/9/P1P1P1P1P/1CN1C4/9/R1BAKABNR w - - 4 3",
+      "prompt": "i08.p.dev",
+      "root": {
+        "kind": "learner",
+        "table": [
+          {
+            "move": "a0-b0",
+            "class": "error",
+            "source": "authored",
+            "reason": "i08.r.hangs",
+            "misconception": "i08.m1"
+          },
+          {
+            "move": "a0-a1",
+            "class": "error",
+            "source": "authored",
+            "reason": "i08.r.later"
+          },
+          {
+            "move": "a0-a2",
+            "class": "error",
+            "source": "authored",
+            "reason": "i08.r.later"
+          },
+          {
+            "move": "c0-a2",
+            "class": "dubious",
+            "source": "computed"
+          },
+          {
+            "move": "d0-e1",
+            "class": "dubious",
+            "source": "computed"
+          },
+          {
+            "move": "e0-e1",
+            "class": "dubious",
+            "source": "computed"
+          },
+          {
+            "move": "f0-e1",
+            "class": "dubious",
+            "source": "computed"
+          },
+          {
+            "move": "g0-i2",
+            "class": "dubious",
+            "source": "computed"
+          },
+          {
+            "move": "h0-i2",
+            "class": "dubious",
+            "source": "authored",
+            "reason": "i08.r.edge"
+          },
+          {
+            "move": "h0-g2",
+            "class": "target",
+            "source": "authored",
+            "reason": "i08.r.horse"
+          },
+          {
+            "move": "i0-i1",
+            "class": "error",
+            "source": "authored",
+            "reason": "i08.r.later"
+          },
+          {
+            "move": "i0-i2",
+            "class": "error",
+            "source": "authored",
+            "reason": "i08.r.later"
+          },
+          {
+            "move": "b2-a2",
+            "class": "dubious",
+            "source": "computed"
+          },
+          {
+            "move": "b2-b3",
+            "class": "dubious",
+            "source": "computed"
+          },
+          {
+            "move": "b2-b4",
+            "class": "dubious",
+            "source": "computed"
+          },
+          {
+            "move": "b2-b5",
+            "class": "dubious",
+            "source": "computed"
+          },
+          {
+            "move": "b2-b6",
+            "class": "dubious",
+            "source": "computed"
+          },
+          {
+            "move": "b2-b9",
+            "class": "dubious",
+            "source": "authored",
+            "reason": "i08.r.trade"
+          },
+          {
+            "move": "b2-b1",
+            "class": "dubious",
+            "source": "computed"
+          },
+          {
+            "move": "b2-b0",
+            "class": "dubious",
+            "source": "computed"
+          },
+          {
+            "move": "c2-b0",
+            "class": "dubious",
+            "source": "computed"
+          },
+          {
+            "move": "c2-e1",
+            "class": "dubious",
+            "source": "computed"
+          },
+          {
+            "move": "e2-f2",
+            "class": "dubious",
+            "source": "computed"
+          },
+          {
+            "move": "e2-g2",
+            "class": "dubious",
+            "source": "computed"
+          },
+          {
+            "move": "e2-h2",
+            "class": "dubious",
+            "source": "computed"
+          },
+          {
+            "move": "e2-i2",
+            "class": "dubious",
+            "source": "computed"
+          },
+          {
+            "move": "e2-d2",
+            "class": "dubious",
+            "source": "computed"
+          },
+          {
+            "move": "e2-e6",
+            "class": "error",
+            "source": "authored",
+            "reason": "i08.r.capture",
+            "misconception": "i08.m2"
+          },
+          {
+            "move": "e2-e1",
+            "class": "dubious",
+            "source": "computed"
+          },
+          {
+            "move": "a3-a4",
+            "class": "dubious",
+            "source": "computed"
+          },
+          {
+            "move": "c3-c4",
+            "class": "sound",
+            "source": "authored",
+            "reason": "i08.r.soldier"
+          },
+          {
+            "move": "e3-e4",
+            "class": "dubious",
+            "source": "computed"
+          },
+          {
+            "move": "g3-g4",
+            "class": "sound",
+            "source": "authored",
+            "reason": "i08.r.soldier"
+          },
+          {
+            "move": "i3-i4",
+            "class": "dubious",
+            "source": "computed"
+          }
+        ],
+        "next": {
+          "h0-g2": {
+            "kind": "opponent",
+            "replies": [
+              {
+                "move": "b9-c7",
+                "text": "i08-c06.b9c7",
+                "next": {
+                  "kind": "learner",
+                  "table": [
+                    {
+                      "move": "a0-b0",
+                      "class": "error",
+                      "source": "authored",
+                      "reason": "i08.r.hangs",
+                      "misconception": "i08.m1"
+                    },
+                    {
+                      "move": "a0-a1",
+                      "class": "target",
+                      "source": "authored",
+                      "reason": "i08.r.chariot"
+                    },
+                    {
+                      "move": "a0-a2",
+                      "class": "target",
+                      "source": "authored",
+                      "reason": "i08.r.chariot"
+                    },
+                    {
+                      "move": "c0-a2",
+                      "class": "dubious",
+                      "source": "computed"
+                    },
+                    {
+                      "move": "d0-e1",
+                      "class": "dubious",
+                      "source": "computed"
+                    },
+                    {
+                      "move": "e0-e1",
+                      "class": "dubious",
+                      "source": "computed"
+                    },
+                    {
+                      "move": "f0-e1",
+                      "class": "dubious",
+                      "source": "computed"
+                    },
+                    {
+                      "move": "g0-i2",
+                      "class": "dubious",
+                      "source": "computed"
+                    },
+                    {
+                      "move": "i0-h0",
+                      "class": "target",
+                      "source": "authored",
+                      "reason": "i08.r.chariot"
+                    },
+                    {
+                      "move": "i0-i1",
+                      "class": "target",
+                      "source": "authored",
+                      "reason": "i08.r.chariot"
+                    },
+                    {
+                      "move": "i0-i2",
+                      "class": "target",
+                      "source": "authored",
+                      "reason": "i08.r.chariot"
+                    },
+                    {
+                      "move": "b2-a2",
+                      "class": "dubious",
+                      "source": "computed"
+                    },
+                    {
+                      "move": "b2-b3",
+                      "class": "dubious",
+                      "source": "computed"
+                    },
+                    {
+                      "move": "b2-b4",
+                      "class": "dubious",
+                      "source": "computed"
+                    },
+                    {
+                      "move": "b2-b5",
+                      "class": "dubious",
+                      "source": "computed"
+                    },
+                    {
+                      "move": "b2-b6",
+                      "class": "dubious",
+                      "source": "computed"
+                    },
+                    {
+                      "move": "b2-b1",
+                      "class": "dubious",
+                      "source": "computed"
+                    },
+                    {
+                      "move": "b2-b0",
+                      "class": "dubious",
+                      "source": "computed"
+                    },
+                    {
+                      "move": "c2-b0",
+                      "class": "dubious",
+                      "source": "computed"
+                    },
+                    {
+                      "move": "c2-e1",
+                      "class": "dubious",
+                      "source": "computed"
+                    },
+                    {
+                      "move": "e2-f2",
+                      "class": "dubious",
+                      "source": "computed"
+                    },
+                    {
+                      "move": "e2-d2",
+                      "class": "dubious",
+                      "source": "computed"
+                    },
+                    {
+                      "move": "e2-e6",
+                      "class": "error",
+                      "source": "authored",
+                      "reason": "i08.r.capture",
+                      "misconception": "i08.m2"
+                    },
+                    {
+                      "move": "e2-e1",
+                      "class": "dubious",
+                      "source": "computed"
+                    },
+                    {
+                      "move": "g2-h0",
+                      "class": "dubious",
+                      "source": "computed"
+                    },
+                    {
+                      "move": "g2-i1",
+                      "class": "dubious",
+                      "source": "computed"
+                    },
+                    {
+                      "move": "g2-e1",
+                      "class": "dubious",
+                      "source": "computed"
+                    },
+                    {
+                      "move": "a3-a4",
+                      "class": "dubious",
+                      "source": "computed"
+                    },
+                    {
+                      "move": "c3-c4",
+                      "class": "sound",
+                      "source": "authored",
+                      "reason": "i08.r.soldier"
+                    },
+                    {
+                      "move": "e3-e4",
+                      "class": "dubious",
+                      "source": "computed"
+                    },
+                    {
+                      "move": "g3-g4",
+                      "class": "sound",
+                      "source": "authored",
+                      "reason": "i08.r.soldier"
+                    },
+                    {
+                      "move": "i3-i4",
+                      "class": "dubious",
+                      "source": "computed"
+                    }
+                  ],
+                  "next": {
+                    "a0-a1": {
+                      "kind": "leaf",
+                      "goal": {
+                        "kind": "end"
+                      },
+                      "text": "i08.done.other"
+                    },
+                    "a0-a2": {
+                      "kind": "leaf",
+                      "goal": {
+                        "kind": "end"
+                      },
+                      "text": "i08.done.other"
+                    },
+                    "i0-h0": {
+                      "kind": "leaf",
+                      "goal": {
+                        "kind": "end"
+                      },
+                      "text": "i08-c06.done"
+                    },
+                    "i0-i1": {
+                      "kind": "leaf",
+                      "goal": {
+                        "kind": "end"
+                      },
+                      "text": "i08.done.other"
+                    },
+                    "i0-i2": {
+                      "kind": "leaf",
+                      "goal": {
+                        "kind": "end"
+                      },
+                      "text": "i08.done.other"
+                    },
+                    "c3-c4": {
+                      "kind": "leaf",
+                      "goal": {
+                        "kind": "end"
+                      },
+                      "text": "i08.done.other"
+                    },
+                    "g3-g4": {
+                      "kind": "leaf",
+                      "goal": {
+                        "kind": "end"
+                      },
+                      "text": "i08.done.other"
+                    }
+                  }
+                }
+              },
+              {
+                "move": "g6-g5",
+                "text": "i08-c06.g6g5",
+                "next": {
+                  "kind": "learner",
+                  "table": [
+                    {
+                      "move": "a0-b0",
+                      "class": "error",
+                      "source": "authored",
+                      "reason": "i08.r.hangs",
+                      "misconception": "i08.m1"
+                    },
+                    {
+                      "move": "a0-a1",
+                      "class": "error",
+                      "source": "authored",
+                      "reason": "i08.r.later"
+                    },
+                    {
+                      "move": "a0-a2",
+                      "class": "error",
+                      "source": "authored",
+                      "reason": "i08.r.later"
+                    },
+                    {
+                      "move": "c0-a2",
+                      "class": "dubious",
+                      "source": "computed"
+                    },
+                    {
+                      "move": "d0-e1",
+                      "class": "dubious",
+                      "source": "computed"
+                    },
+                    {
+                      "move": "e0-e1",
+                      "class": "dubious",
+                      "source": "computed"
+                    },
+                    {
+                      "move": "f0-e1",
+                      "class": "dubious",
+                      "source": "computed"
+                    },
+                    {
+                      "move": "g0-i2",
+                      "class": "dubious",
+                      "source": "computed"
+                    },
+                    {
+                      "move": "i0-h0",
+                      "class": "target",
+                      "source": "authored",
+                      "reason": "i08.r.chariot"
+                    },
+                    {
+                      "move": "i0-i1",
+                      "class": "target",
+                      "source": "authored",
+                      "reason": "i08.r.chariot"
+                    },
+                    {
+                      "move": "i0-i2",
+                      "class": "target",
+                      "source": "authored",
+                      "reason": "i08.r.chariot"
+                    },
+                    {
+                      "move": "b2-a2",
+                      "class": "dubious",
+                      "source": "computed"
+                    },
+                    {
+                      "move": "b2-b3",
+                      "class": "dubious",
+                      "source": "computed"
+                    },
+                    {
+                      "move": "b2-b4",
+                      "class": "dubious",
+                      "source": "computed"
+                    },
+                    {
+                      "move": "b2-b5",
+                      "class": "dubious",
+                      "source": "computed"
+                    },
+                    {
+                      "move": "b2-b6",
+                      "class": "dubious",
+                      "source": "computed"
+                    },
+                    {
+                      "move": "b2-b9",
+                      "class": "dubious",
+                      "source": "authored",
+                      "reason": "i08.r.trade"
+                    },
+                    {
+                      "move": "b2-b1",
+                      "class": "dubious",
+                      "source": "computed"
+                    },
+                    {
+                      "move": "b2-b0",
+                      "class": "dubious",
+                      "source": "computed"
+                    },
+                    {
+                      "move": "c2-b0",
+                      "class": "dubious",
+                      "source": "computed"
+                    },
+                    {
+                      "move": "c2-e1",
+                      "class": "dubious",
+                      "source": "computed"
+                    },
+                    {
+                      "move": "e2-f2",
+                      "class": "dubious",
+                      "source": "computed"
+                    },
+                    {
+                      "move": "e2-d2",
+                      "class": "dubious",
+                      "source": "computed"
+                    },
+                    {
+                      "move": "e2-e6",
+                      "class": "error",
+                      "source": "authored",
+                      "reason": "i08.r.capture",
+                      "misconception": "i08.m2"
+                    },
+                    {
+                      "move": "e2-e1",
+                      "class": "dubious",
+                      "source": "computed"
+                    },
+                    {
+                      "move": "g2-h0",
+                      "class": "dubious",
+                      "source": "computed"
+                    },
+                    {
+                      "move": "g2-i1",
+                      "class": "dubious",
+                      "source": "computed"
+                    },
+                    {
+                      "move": "g2-e1",
+                      "class": "dubious",
+                      "source": "computed"
+                    },
+                    {
+                      "move": "a3-a4",
+                      "class": "dubious",
+                      "source": "computed"
+                    },
+                    {
+                      "move": "c3-c4",
+                      "class": "sound",
+                      "source": "authored",
+                      "reason": "i08.r.soldier"
+                    },
+                    {
+                      "move": "e3-e4",
+                      "class": "dubious",
+                      "source": "computed"
+                    },
+                    {
+                      "move": "g3-g4",
+                      "class": "error",
+                      "source": "authored",
+                      "reason": "i08.r.hangs"
+                    },
+                    {
+                      "move": "i3-i4",
+                      "class": "dubious",
+                      "source": "computed"
+                    }
+                  ],
+                  "next": {
+                    "i0-h0": {
+                      "kind": "leaf",
+                      "goal": {
+                        "kind": "end"
+                      },
+                      "text": "i08-c06.done"
+                    },
+                    "i0-i1": {
+                      "kind": "leaf",
+                      "goal": {
+                        "kind": "end"
+                      },
+                      "text": "i08.done.other"
+                    },
+                    "i0-i2": {
+                      "kind": "leaf",
+                      "goal": {
+                        "kind": "end"
+                      },
+                      "text": "i08.done.other"
+                    },
+                    "c3-c4": {
+                      "kind": "leaf",
+                      "goal": {
+                        "kind": "end"
+                      },
+                      "text": "i08.done.other"
+                    }
+                  }
+                }
+              }
+            ]
+          },
+          "c3-c4": {
+            "kind": "leaf",
+            "goal": {
+              "kind": "end"
+            },
+            "text": "i08-c06.early"
+          },
+          "g3-g4": {
+            "kind": "leaf",
+            "goal": {
+              "kind": "end"
+            },
+            "text": "i08-c06.early"
+          }
+        }
+      },
+      "feedback": {
+        "purpose": "i08-c06.purpose",
+        "keyReply": "i08-c06.key",
+        "commonError": "i08-c06.error",
+        "temptingAlternative": {
+          "move": "a0-b0",
+          "text": "i08-c06.tempt"
+        }
+      },
+      "unit": "i08",
+      "objective": "i08l2"
+    },
+    {
+      "type": "decision",
+      "id": "i08-c07",
+      "version": 1,
+      "status": "reviewed",
+      "source": {
+        "kind": "authored"
+      },
+      "side": "red",
+      "assist": "G0",
+      "strand": "OD",
+      "nature": "quiet",
+      "critical": true,
+      "misconceptions": [
+        "i08.m1",
+        "i08.m2"
+      ],
+      "fen": "r1bakabr1/9/1cn3n2/p1p1p1p1p/9/9/P1P1P1PcP/1CN1C1N2/9/R1BAKABR1 w - - 8 5",
+      "prompt": "i08.p.dev",
+      "table": [
+        {
+          "move": "a0-b0",
+          "class": "error",
+          "source": "computed"
+        },
+        {
+          "move": "a0-a1",
+          "class": "target",
+          "source": "authored",
+          "reason": "i08.r.chariot"
+        },
+        {
+          "move": "a0-a2",
+          "class": "target",
+          "source": "authored",
+          "reason": "i08.r.chariot"
+        },
+        {
+          "move": "c0-a2",
+          "class": "dubious",
+          "source": "computed"
+        },
+        {
+          "move": "d0-e1",
+          "class": "dubious",
+          "source": "computed"
+        },
+        {
+          "move": "e0-e1",
+          "class": "dubious",
+          "source": "computed"
+        },
+        {
+          "move": "f0-e1",
+          "class": "dubious",
+          "source": "computed"
+        },
+        {
+          "move": "g0-i2",
+          "class": "dubious",
+          "source": "computed"
+        },
+        {
+          "move": "h0-i0",
+          "class": "dubious",
+          "source": "computed"
+        },
+        {
+          "move": "h0-h1",
+          "class": "dubious",
+          "source": "computed"
+        },
+        {
+          "move": "h0-h2",
+          "class": "dubious",
+          "source": "computed"
+        },
+        {
+          "move": "h0-h3",
+          "class": "error",
+          "source": "authored",
+          "reason": "i08.r.loses",
+          "misconception": "i08.m1"
+        },
+        {
+          "move": "b2-a2",
+          "class": "dubious",
+          "source": "computed"
+        },
+        {
+          "move": "b2-b3",
+          "class": "dubious",
+          "source": "computed"
+        },
+        {
+          "move": "b2-b4",
+          "class": "dubious",
+          "source": "computed"
+        },
+        {
+          "move": "b2-b5",
+          "class": "dubious",
+          "source": "computed"
+        },
+        {
+          "move": "b2-b6",
+          "class": "dubious",
+          "source": "computed"
+        },
+        {
+          "move": "b2-b1",
+          "class": "dubious",
+          "source": "computed"
+        },
+        {
+          "move": "b2-b0",
+          "class": "dubious",
+          "source": "computed"
+        },
+        {
+          "move": "c2-b0",
+          "class": "dubious",
+          "source": "computed"
+        },
+        {
+          "move": "c2-e1",
+          "class": "dubious",
+          "source": "computed"
+        },
+        {
+          "move": "e2-f2",
+          "class": "dubious",
+          "source": "computed"
+        },
+        {
+          "move": "e2-d2",
+          "class": "dubious",
+          "source": "computed"
+        },
+        {
+          "move": "e2-e6",
+          "class": "error",
+          "source": "authored",
+          "reason": "i08.r.capture",
+          "misconception": "i08.m2"
+        },
+        {
+          "move": "e2-e1",
+          "class": "dubious",
+          "source": "computed"
+        },
+        {
+          "move": "g2-i1",
+          "class": "error",
+          "source": "computed"
+        },
+        {
+          "move": "g2-e1",
+          "class": "dubious",
+          "source": "computed"
+        },
+        {
+          "move": "a3-a4",
+          "class": "dubious",
+          "source": "computed"
+        },
+        {
+          "move": "c3-c4",
+          "class": "sound",
+          "source": "authored",
+          "reason": "i08.r.soldier"
+        },
+        {
+          "move": "e3-e4",
+          "class": "dubious",
+          "source": "computed"
+        },
+        {
+          "move": "g3-g4",
+          "class": "error",
+          "source": "authored",
+          "reason": "i08.r.hangs"
+        },
+        {
+          "move": "i3-i4",
+          "class": "dubious",
+          "source": "computed"
+        }
+      ],
+      "feedback": {
+        "purpose": "i08-c07.purpose",
+        "keyReply": "i08-c07.key",
+        "commonError": "i08-c07.error",
+        "temptingAlternative": {
+          "move": "h0-h3",
+          "text": "i08-c07.tempt"
+        }
+      },
+      "unit": "i08",
+      "objective": "i08l2"
+    },
+    {
+      "type": "decision",
+      "id": "i08-c08",
+      "version": 1,
+      "status": "reviewed",
+      "source": {
+        "kind": "authored"
+      },
+      "side": "red",
+      "assist": "G0",
+      "strand": "OD",
+      "nature": "quiet",
+      "critical": false,
+      "misconceptions": [
+        "i08.m2"
+      ],
+      "fen": "r1baka1r1/9/1cn1b1nc1/p3p1p1p/2p6/7R1/P1P1P1P1P/2C1C1N2/9/RNBAKAB2 w - - 10 6",
+      "prompt": "i08.p.dev",
+      "table": [
+        {
+          "move": "a0-a1",
+          "class": "target",
+          "source": "authored",
+          "reason": "i08.r.chariot"
+        },
+        {
+          "move": "a0-a2",
+          "class": "target",
+          "source": "authored",
+          "reason": "i08.r.chariot"
+        },
+        {
+          "move": "b0-a2",
+          "class": "target",
+          "source": "authored",
+          "reason": "i08-c08.r.b0a2"
+        },
+        {
+          "move": "c0-a2",
+          "class": "dubious",
+          "source": "computed"
+        },
+        {
+          "move": "d0-e1",
+          "class": "dubious",
+          "source": "computed"
+        },
+        {
+          "move": "e0-e1",
+          "class": "dubious",
+          "source": "computed"
+        },
+        {
+          "move": "f0-e1",
+          "class": "dubious",
+          "source": "computed"
+        },
+        {
+          "move": "g0-i2",
+          "class": "dubious",
+          "source": "computed"
+        },
+        {
+          "move": "c2-d2",
+          "class": "dubious",
+          "source": "computed"
+        },
+        {
+          "move": "c2-b2",
+          "class": "dubious",
+          "source": "computed"
+        },
+        {
+          "move": "c2-a2",
+          "class": "dubious",
+          "source": "computed"
+        },
+        {
+          "move": "c2-c5",
+          "class": "error",
+          "source": "authored",
+          "reason": "i08.r.loses"
+        },
+        {
+          "move": "c2-c1",
+          "class": "dubious",
+          "source": "computed"
+        },
+        {
+          "move": "e2-f2",
+          "class": "dubious",
+          "source": "computed"
+        },
+        {
+          "move": "e2-d2",
+          "class": "dubious",
+          "source": "computed"
+        },
+        {
+          "move": "e2-e6",
+          "class": "error",
+          "source": "authored",
+          "reason": "i08.r.capture",
+          "misconception": "i08.m2"
+        },
+        {
+          "move": "e2-e1",
+          "class": "dubious",
+          "source": "computed"
+        },
+        {
+          "move": "g2-h0",
+          "class": "error",
+          "source": "computed"
+        },
+        {
+          "move": "g2-i1",
+          "class": "dubious",
+          "source": "computed"
+        },
+        {
+          "move": "g2-e1",
+          "class": "dubious",
+          "source": "computed"
+        },
+        {
+          "move": "a3-a4",
+          "class": "dubious",
+          "source": "computed"
+        },
+        {
+          "move": "c3-c4",
+          "class": "sound",
+          "source": "authored",
+          "reason": "i08-c08.r.c3c4"
+        },
+        {
+          "move": "e3-e4",
+          "class": "dubious",
+          "source": "computed"
+        },
+        {
+          "move": "g3-g4",
+          "class": "sound",
+          "source": "authored",
+          "reason": "i08.r.soldier"
+        },
+        {
+          "move": "i3-i4",
+          "class": "dubious",
+          "source": "computed"
+        },
+        {
+          "move": "h4-i4",
+          "class": "dubious",
+          "source": "computed"
+        },
+        {
+          "move": "h4-g4",
+          "class": "dubious",
+          "source": "computed"
+        },
+        {
+          "move": "h4-f4",
+          "class": "dubious",
+          "source": "computed"
+        },
+        {
+          "move": "h4-e4",
+          "class": "dubious",
+          "source": "computed"
+        },
+        {
+          "move": "h4-d4",
+          "class": "dubious",
+          "source": "computed"
+        },
+        {
+          "move": "h4-c4",
+          "class": "error",
+          "source": "computed"
+        },
+        {
+          "move": "h4-b4",
+          "class": "dubious",
+          "source": "computed"
+        },
+        {
+          "move": "h4-a4",
+          "class": "dubious",
+          "source": "computed"
+        },
+        {
+          "move": "h4-h5",
+          "class": "dubious",
+          "source": "computed"
+        },
+        {
+          "move": "h4-h6",
+          "class": "dubious",
+          "source": "computed"
+        },
+        {
+          "move": "h4-h7",
+          "class": "error",
+          "source": "authored",
+          "reason": "i08.r.loses"
+        },
+        {
+          "move": "h4-h3",
+          "class": "dubious",
+          "source": "computed"
+        },
+        {
+          "move": "h4-h2",
+          "class": "dubious",
+          "source": "computed"
+        },
+        {
+          "move": "h4-h1",
+          "class": "dubious",
+          "source": "computed"
+        },
+        {
+          "move": "h4-h0",
+          "class": "dubious",
+          "source": "computed"
+        }
+      ],
+      "feedback": {
+        "purpose": "i08-c08.purpose",
+        "keyReply": "i08-c08.key",
+        "commonError": "i08-c08.error",
+        "temptingAlternative": {
+          "move": "e2-e6",
+          "text": "i08-c08.tempt"
+        }
+      },
+      "unit": "i08",
+      "objective": "i08l2"
+    },
+    {
+      "type": "line",
+      "id": "i08-c09",
+      "version": 1,
+      "status": "reviewed",
+      "source": {
+        "kind": "authored"
+      },
+      "side": "red",
+      "assist": "G0",
+      "strand": "OD",
+      "nature": "quiet",
+      "critical": false,
+      "misconceptions": [
+        "i08.m2"
+      ],
+      "fen": "r1bakabnr/9/1cn1c4/p1p1p1p1p/9/9/P1P1P1P1P/1C2C1N2/9/RNBAKAB1R w - - 4 3",
+      "prompt": "i08.p.dev",
+      "root": {
+        "kind": "learner",
+        "table": [
+          {
+            "move": "a0-a1",
+            "class": "error",
+            "source": "computed"
+          },
+          {
+            "move": "a0-a2",
+            "class": "error",
+            "source": "computed"
+          },
+          {
+            "move": "b0-c2",
+            "class": "target",
+            "source": "authored",
+            "reason": "i08.r.horse"
+          },
+          {
+            "move": "b0-a2",
+            "class": "dubious",
+            "source": "authored",
+            "reason": "i08.r.edge"
+          },
+          {
+            "move": "c0-a2",
+            "class": "dubious",
+            "source": "computed"
+          },
+          {
+            "move": "d0-e1",
+            "class": "dubious",
+            "source": "computed"
+          },
+          {
+            "move": "e0-e1",
+            "class": "dubious",
+            "source": "computed"
+          },
+          {
+            "move": "f0-e1",
+            "class": "dubious",
+            "source": "computed"
+          },
+          {
+            "move": "g0-i2",
+            "class": "dubious",
+            "source": "computed"
+          },
+          {
+            "move": "i0-h0",
+            "class": "target",
+            "source": "authored",
+            "reason": "i08.r.chariot"
+          },
+          {
+            "move": "i0-i1",
+            "class": "target",
+            "source": "authored",
+            "reason": "i08.r.chariot"
+          },
+          {
+            "move": "i0-i2",
+            "class": "target",
+            "source": "authored",
+            "reason": "i08.r.chariot"
+          },
+          {
+            "move": "b2-c2",
+            "class": "sound",
+            "source": "authored",
+            "reason": "i08.r.c87"
+          },
+          {
+            "move": "b2-d2",
+            "class": "dubious",
+            "source": "computed"
+          },
+          {
+            "move": "b2-a2",
+            "class": "dubious",
+            "source": "computed"
+          },
+          {
+            "move": "b2-b3",
+            "class": "dubious",
+            "source": "computed"
+          },
+          {
+            "move": "b2-b4",
+            "class": "dubious",
+            "source": "computed"
+          },
+          {
+            "move": "b2-b5",
+            "class": "dubious",
+            "source": "computed"
+          },
+          {
+            "move": "b2-b6",
+            "class": "dubious",
+            "source": "computed"
+          },
+          {
+            "move": "b2-b1",
+            "class": "dubious",
+            "source": "computed"
+          },
+          {
+            "move": "e2-f2",
+            "class": "dubious",
+            "source": "computed"
+          },
+          {
+            "move": "e2-d2",
+            "class": "dubious",
+            "source": "computed"
+          },
+          {
+            "move": "e2-c2",
+            "class": "dubious",
+            "source": "computed"
+          },
+          {
+            "move": "e2-e6",
+            "class": "error",
+            "source": "authored",
+            "reason": "i08.r.capture",
+            "misconception": "i08.m2"
+          },
+          {
+            "move": "e2-e1",
+            "class": "dubious",
+            "source": "computed"
+          },
+          {
+            "move": "g2-h0",
+            "class": "dubious",
+            "source": "computed"
+          },
+          {
+            "move": "g2-i1",
+            "class": "dubious",
+            "source": "computed"
+          },
+          {
+            "move": "g2-e1",
+            "class": "dubious",
+            "source": "computed"
+          },
+          {
+            "move": "a3-a4",
+            "class": "dubious",
+            "source": "computed"
+          },
+          {
+            "move": "c3-c4",
+            "class": "sound",
+            "source": "authored",
+            "reason": "i08.r.soldier"
+          },
+          {
+            "move": "e3-e4",
+            "class": "dubious",
+            "source": "computed"
+          },
+          {
+            "move": "g3-g4",
+            "class": "sound",
+            "source": "authored",
+            "reason": "i08.r.soldier"
+          },
+          {
+            "move": "i3-i4",
+            "class": "dubious",
+            "source": "computed"
+          }
+        ],
+        "next": {
+          "b0-c2": {
+            "kind": "leaf",
+            "goal": {
+              "kind": "end"
+            },
+            "text": "i08-c09.early"
+          },
+          "i0-h0": {
+            "kind": "opponent",
+            "replies": [
+              {
+                "move": "h9-g7",
+                "text": "i08-c09.h9g7",
+                "next": {
+                  "kind": "learner",
+                  "table": [
+                    {
+                      "move": "a0-a1",
+                      "class": "error",
+                      "source": "computed"
+                    },
+                    {
+                      "move": "a0-a2",
+                      "class": "error",
+                      "source": "computed"
+                    },
+                    {
+                      "move": "b0-c2",
+                      "class": "target",
+                      "source": "authored",
+                      "reason": "i08.r.horse"
+                    },
+                    {
+                      "move": "b0-a2",
+                      "class": "dubious",
+                      "source": "authored",
+                      "reason": "i08.r.edge"
+                    },
+                    {
+                      "move": "c0-a2",
+                      "class": "dubious",
+                      "source": "computed"
+                    },
+                    {
+                      "move": "d0-e1",
+                      "class": "dubious",
+                      "source": "computed"
+                    },
+                    {
+                      "move": "e0-e1",
+                      "class": "dubious",
+                      "source": "computed"
+                    },
+                    {
+                      "move": "f0-e1",
+                      "class": "dubious",
+                      "source": "computed"
+                    },
+                    {
+                      "move": "g0-i2",
+                      "class": "dubious",
+                      "source": "computed"
+                    },
+                    {
+                      "move": "h0-i0",
+                      "class": "dubious",
+                      "source": "computed"
+                    },
+                    {
+                      "move": "h0-h1",
+                      "class": "dubious",
+                      "source": "computed"
+                    },
+                    {
+                      "move": "h0-h2",
+                      "class": "dubious",
+                      "source": "computed"
+                    },
+                    {
+                      "move": "h0-h3",
+                      "class": "dubious",
+                      "source": "computed"
+                    },
+                    {
+                      "move": "h0-h4",
+                      "class": "sound",
+                      "source": "authored",
+                      "reason": "i08.r.r24"
+                    },
+                    {
+                      "move": "h0-h5",
+                      "class": "dubious",
+                      "source": "computed"
+                    },
+                    {
+                      "move": "h0-h6",
+                      "class": "sound",
+                      "source": "authored",
+                      "reason": "i08.r.r26"
+                    },
+                    {
+                      "move": "h0-h7",
+                      "class": "error",
+                      "source": "computed"
+                    },
+                    {
+                      "move": "h0-h8",
+                      "class": "dubious",
+                      "source": "computed"
+                    },
+                    {
+                      "move": "h0-h9",
+                      "class": "error",
+                      "source": "computed"
+                    },
+                    {
+                      "move": "b2-c2",
+                      "class": "sound",
+                      "source": "authored",
+                      "reason": "i08.r.c87"
+                    },
+                    {
+                      "move": "b2-d2",
+                      "class": "dubious",
+                      "source": "computed"
+                    },
+                    {
+                      "move": "b2-a2",
+                      "class": "dubious",
+                      "source": "computed"
+                    },
+                    {
+                      "move": "b2-b3",
+                      "class": "dubious",
+                      "source": "computed"
+                    },
+                    {
+                      "move": "b2-b4",
+                      "class": "dubious",
+                      "source": "computed"
+                    },
+                    {
+                      "move": "b2-b5",
+                      "class": "dubious",
+                      "source": "computed"
+                    },
+                    {
+                      "move": "b2-b6",
+                      "class": "dubious",
+                      "source": "computed"
+                    },
+                    {
+                      "move": "b2-b1",
+                      "class": "dubious",
+                      "source": "computed"
+                    },
+                    {
+                      "move": "e2-f2",
+                      "class": "dubious",
+                      "source": "computed"
+                    },
+                    {
+                      "move": "e2-d2",
+                      "class": "dubious",
+                      "source": "computed"
+                    },
+                    {
+                      "move": "e2-c2",
+                      "class": "dubious",
+                      "source": "computed"
+                    },
+                    {
+                      "move": "e2-e6",
+                      "class": "error",
+                      "source": "authored",
+                      "reason": "i08.r.capture",
+                      "misconception": "i08.m2"
+                    },
+                    {
+                      "move": "e2-e1",
+                      "class": "dubious",
+                      "source": "computed"
+                    },
+                    {
+                      "move": "g2-i1",
+                      "class": "dubious",
+                      "source": "computed"
+                    },
+                    {
+                      "move": "g2-e1",
+                      "class": "dubious",
+                      "source": "computed"
+                    },
+                    {
+                      "move": "a3-a4",
+                      "class": "dubious",
+                      "source": "computed"
+                    },
+                    {
+                      "move": "c3-c4",
+                      "class": "sound",
+                      "source": "authored",
+                      "reason": "i08.r.soldier"
+                    },
+                    {
+                      "move": "e3-e4",
+                      "class": "dubious",
+                      "source": "computed"
+                    },
+                    {
+                      "move": "g3-g4",
+                      "class": "sound",
+                      "source": "authored",
+                      "reason": "i08.r.soldier"
+                    },
+                    {
+                      "move": "i3-i4",
+                      "class": "dubious",
+                      "source": "computed"
+                    }
+                  ],
+                  "next": {
+                    "b0-c2": {
+                      "kind": "leaf",
+                      "goal": {
+                        "kind": "end"
+                      },
+                      "text": "i08-c09.done"
+                    },
+                    "h0-h4": {
+                      "kind": "leaf",
+                      "goal": {
+                        "kind": "end"
+                      },
+                      "text": "i08.done.other"
+                    },
+                    "h0-h6": {
+                      "kind": "leaf",
+                      "goal": {
+                        "kind": "end"
+                      },
+                      "text": "i08.done.other"
+                    },
+                    "b2-c2": {
+                      "kind": "leaf",
+                      "goal": {
+                        "kind": "end"
+                      },
+                      "text": "i08.done.other"
+                    },
+                    "c3-c4": {
+                      "kind": "leaf",
+                      "goal": {
+                        "kind": "end"
+                      },
+                      "text": "i08.done.other"
+                    },
+                    "g3-g4": {
+                      "kind": "leaf",
+                      "goal": {
+                        "kind": "end"
+                      },
+                      "text": "i08.done.other"
+                    }
+                  }
+                }
+              },
+              {
+                "move": "a9-a8",
+                "text": "i08-c09.a9a8",
+                "next": {
+                  "kind": "learner",
+                  "table": [
+                    {
+                      "move": "a0-a1",
+                      "class": "error",
+                      "source": "computed"
+                    },
+                    {
+                      "move": "a0-a2",
+                      "class": "error",
+                      "source": "computed"
+                    },
+                    {
+                      "move": "b0-c2",
+                      "class": "target",
+                      "source": "authored",
+                      "reason": "i08.r.horse"
+                    },
+                    {
+                      "move": "b0-a2",
+                      "class": "dubious",
+                      "source": "authored",
+                      "reason": "i08.r.edge"
+                    },
+                    {
+                      "move": "c0-a2",
+                      "class": "dubious",
+                      "source": "computed"
+                    },
+                    {
+                      "move": "d0-e1",
+                      "class": "dubious",
+                      "source": "computed"
+                    },
+                    {
+                      "move": "e0-e1",
+                      "class": "dubious",
+                      "source": "computed"
+                    },
+                    {
+                      "move": "f0-e1",
+                      "class": "dubious",
+                      "source": "computed"
+                    },
+                    {
+                      "move": "g0-i2",
+                      "class": "dubious",
+                      "source": "computed"
+                    },
+                    {
+                      "move": "h0-i0",
+                      "class": "dubious",
+                      "source": "computed"
+                    },
+                    {
+                      "move": "h0-h1",
+                      "class": "dubious",
+                      "source": "computed"
+                    },
+                    {
+                      "move": "h0-h2",
+                      "class": "dubious",
+                      "source": "computed"
+                    },
+                    {
+                      "move": "h0-h3",
+                      "class": "dubious",
+                      "source": "computed"
+                    },
+                    {
+                      "move": "h0-h4",
+                      "class": "sound",
+                      "source": "authored",
+                      "reason": "i08.r.r24"
+                    },
+                    {
+                      "move": "h0-h5",
+                      "class": "dubious",
+                      "source": "computed"
+                    },
+                    {
+                      "move": "h0-h6",
+                      "class": "sound",
+                      "source": "authored",
+                      "reason": "i08.r.r26"
+                    },
+                    {
+                      "move": "h0-h7",
+                      "class": "error",
+                      "source": "computed"
+                    },
+                    {
+                      "move": "h0-h8",
+                      "class": "error",
+                      "source": "computed"
+                    },
+                    {
+                      "move": "h0-h9",
+                      "class": "error",
+                      "source": "authored",
+                      "reason": "i08.r.loses"
+                    },
+                    {
+                      "move": "b2-c2",
+                      "class": "sound",
+                      "source": "authored",
+                      "reason": "i08.r.c87"
+                    },
+                    {
+                      "move": "b2-d2",
+                      "class": "dubious",
+                      "source": "computed"
+                    },
+                    {
+                      "move": "b2-a2",
+                      "class": "dubious",
+                      "source": "computed"
+                    },
+                    {
+                      "move": "b2-b3",
+                      "class": "dubious",
+                      "source": "computed"
+                    },
+                    {
+                      "move": "b2-b4",
+                      "class": "dubious",
+                      "source": "computed"
+                    },
+                    {
+                      "move": "b2-b5",
+                      "class": "dubious",
+                      "source": "computed"
+                    },
+                    {
+                      "move": "b2-b6",
+                      "class": "dubious",
+                      "source": "computed"
+                    },
+                    {
+                      "move": "b2-b1",
+                      "class": "dubious",
+                      "source": "computed"
+                    },
+                    {
+                      "move": "e2-f2",
+                      "class": "dubious",
+                      "source": "computed"
+                    },
+                    {
+                      "move": "e2-d2",
+                      "class": "dubious",
+                      "source": "computed"
+                    },
+                    {
+                      "move": "e2-c2",
+                      "class": "dubious",
+                      "source": "computed"
+                    },
+                    {
+                      "move": "e2-e6",
+                      "class": "error",
+                      "source": "authored",
+                      "reason": "i08.r.capture",
+                      "misconception": "i08.m2"
+                    },
+                    {
+                      "move": "e2-e1",
+                      "class": "dubious",
+                      "source": "computed"
+                    },
+                    {
+                      "move": "g2-i1",
+                      "class": "dubious",
+                      "source": "computed"
+                    },
+                    {
+                      "move": "g2-e1",
+                      "class": "dubious",
+                      "source": "computed"
+                    },
+                    {
+                      "move": "a3-a4",
+                      "class": "dubious",
+                      "source": "computed"
+                    },
+                    {
+                      "move": "c3-c4",
+                      "class": "sound",
+                      "source": "authored",
+                      "reason": "i08.r.soldier"
+                    },
+                    {
+                      "move": "e3-e4",
+                      "class": "dubious",
+                      "source": "computed"
+                    },
+                    {
+                      "move": "g3-g4",
+                      "class": "sound",
+                      "source": "authored",
+                      "reason": "i08.r.soldier"
+                    },
+                    {
+                      "move": "i3-i4",
+                      "class": "dubious",
+                      "source": "computed"
+                    }
+                  ],
+                  "next": {
+                    "b0-c2": {
+                      "kind": "leaf",
+                      "goal": {
+                        "kind": "end"
+                      },
+                      "text": "i08-c09.done"
+                    },
+                    "h0-h4": {
+                      "kind": "leaf",
+                      "goal": {
+                        "kind": "end"
+                      },
+                      "text": "i08.done.other"
+                    },
+                    "h0-h6": {
+                      "kind": "leaf",
+                      "goal": {
+                        "kind": "end"
+                      },
+                      "text": "i08.done.other"
+                    },
+                    "b2-c2": {
+                      "kind": "leaf",
+                      "goal": {
+                        "kind": "end"
+                      },
+                      "text": "i08.done.other"
+                    },
+                    "c3-c4": {
+                      "kind": "leaf",
+                      "goal": {
+                        "kind": "end"
+                      },
+                      "text": "i08.done.other"
+                    },
+                    "g3-g4": {
+                      "kind": "leaf",
+                      "goal": {
+                        "kind": "end"
+                      },
+                      "text": "i08.done.other"
+                    }
+                  }
+                }
+              }
+            ]
+          },
+          "i0-i1": {
+            "kind": "leaf",
+            "goal": {
+              "kind": "end"
+            },
+            "text": "i08-c09.early"
+          },
+          "i0-i2": {
+            "kind": "leaf",
+            "goal": {
+              "kind": "end"
+            },
+            "text": "i08-c09.early"
+          },
+          "b2-c2": {
+            "kind": "leaf",
+            "goal": {
+              "kind": "end"
+            },
+            "text": "i08-c09.early"
+          },
+          "c3-c4": {
+            "kind": "leaf",
+            "goal": {
+              "kind": "end"
+            },
+            "text": "i08-c09.early"
+          },
+          "g3-g4": {
+            "kind": "leaf",
+            "goal": {
+              "kind": "end"
+            },
+            "text": "i08-c09.early"
+          }
+        }
+      },
+      "feedback": {
+        "purpose": "i08-c09.purpose",
+        "keyReply": "i08-c09.key",
+        "commonError": "i08-c09.error",
+        "temptingAlternative": {
+          "move": "e2-e6",
+          "text": "i08-c09.tempt"
+        }
+      },
+      "unit": "i08",
+      "objective": "i08l3"
+    },
+    {
+      "type": "line",
+      "id": "i08-c10",
+      "version": 1,
+      "status": "reviewed",
+      "source": {
+        "kind": "authored"
+      },
+      "side": "red",
+      "assist": "G0",
+      "strand": "OD",
+      "nature": "quiet",
+      "critical": false,
+      "misconceptions": [
+        "i08.m2"
+      ],
+      "fen": "r1bakab1r/9/2n1c1nc1/p1p1p1p1p/9/6P2/P1P1P3P/1CN1C4/9/R1BAKABNR w - - 6 4",
+      "prompt": "i08.p.dev",
+      "root": {
+        "kind": "learner",
+        "table": [
+          {
+            "move": "a0-b0",
+            "class": "target",
+            "source": "authored",
+            "reason": "i08.r.chariot"
+          },
+          {
+            "move": "a0-a1",
+            "class": "target",
+            "source": "authored",
+            "reason": "i08.r.chariot"
+          },
+          {
+            "move": "a0-a2",
+            "class": "target",
+            "source": "authored",
+            "reason": "i08.r.chariot"
+          },
+          {
+            "move": "c0-a2",
+            "class": "dubious",
+            "source": "computed"
+          },
+          {
+            "move": "d0-e1",
+            "class": "dubious",
+            "source": "computed"
+          },
+          {
+            "move": "e0-e1",
+            "class": "dubious",
+            "source": "computed"
+          },
+          {
+            "move": "f0-e1",
+            "class": "dubious",
+            "source": "computed"
+          },
+          {
+            "move": "g0-i2",
+            "class": "dubious",
+            "source": "computed"
+          },
+          {
+            "move": "h0-i2",
+            "class": "dubious",
+            "source": "authored",
+            "reason": "i08.r.edge"
+          },
+          {
+            "move": "h0-g2",
+            "class": "target",
+            "source": "authored",
+            "reason": "i08.r.horse"
+          },
+          {
+            "move": "i0-i1",
+            "class": "target",
+            "source": "authored",
+            "reason": "i08.r.chariot"
+          },
+          {
+            "move": "i0-i2",
+            "class": "target",
+            "source": "authored",
+            "reason": "i08.r.chariot"
+          },
+          {
+            "move": "b2-a2",
+            "class": "dubious",
+            "source": "computed"
+          },
+          {
+            "move": "b2-b3",
+            "class": "dubious",
+            "source": "computed"
+          },
+          {
+            "move": "b2-b4",
+            "class": "dubious",
+            "source": "computed"
+          },
+          {
+            "move": "b2-b5",
+            "class": "dubious",
+            "source": "computed"
+          },
+          {
+            "move": "b2-b6",
+            "class": "dubious",
+            "source": "computed"
+          },
+          {
+            "move": "b2-b7",
+            "class": "error",
+            "source": "computed"
+          },
+          {
+            "move": "b2-b8",
+            "class": "dubious",
+            "source": "computed"
+          },
+          {
+            "move": "b2-b9",
+            "class": "error",
+            "source": "computed"
+          },
+          {
+            "move": "b2-b1",
+            "class": "dubious",
+            "source": "computed"
+          },
+          {
+            "move": "b2-b0",
+            "class": "dubious",
+            "source": "computed"
+          },
+          {
+            "move": "c2-b0",
+            "class": "dubious",
+            "source": "computed"
+          },
+          {
+            "move": "c2-e1",
+            "class": "dubious",
+            "source": "computed"
+          },
+          {
+            "move": "e2-f2",
+            "class": "dubious",
+            "source": "computed"
+          },
+          {
+            "move": "e2-g2",
+            "class": "dubious",
+            "source": "computed"
+          },
+          {
+            "move": "e2-h2",
+            "class": "dubious",
+            "source": "computed"
+          },
+          {
+            "move": "e2-i2",
+            "class": "dubious",
+            "source": "computed"
+          },
+          {
+            "move": "e2-d2",
+            "class": "dubious",
+            "source": "computed"
+          },
+          {
+            "move": "e2-e6",
+            "class": "error",
+            "source": "authored",
+            "reason": "i08.r.capture",
+            "misconception": "i08.m2"
+          },
+          {
+            "move": "e2-e1",
+            "class": "dubious",
+            "source": "computed"
+          },
+          {
+            "move": "a3-a4",
+            "class": "dubious",
+            "source": "computed"
+          },
+          {
+            "move": "c3-c4",
+            "class": "sound",
+            "source": "authored",
+            "reason": "i08.r.soldier"
+          },
+          {
+            "move": "e3-e4",
+            "class": "dubious",
+            "source": "computed"
+          },
+          {
+            "move": "i3-i4",
+            "class": "dubious",
+            "source": "computed"
+          },
+          {
+            "move": "g4-g5",
+            "class": "dubious",
+            "source": "computed"
+          }
+        ],
+        "next": {
+          "a0-b0": {
+            "kind": "leaf",
+            "goal": {
+              "kind": "end"
+            },
+            "text": "i08-c10.early"
+          },
+          "a0-a1": {
+            "kind": "leaf",
+            "goal": {
+              "kind": "end"
+            },
+            "text": "i08-c10.early"
+          },
+          "a0-a2": {
+            "kind": "leaf",
+            "goal": {
+              "kind": "end"
+            },
+            "text": "i08-c10.early"
+          },
+          "h0-g2": {
+            "kind": "opponent",
+            "replies": [
+              {
+                "move": "a9-b9",
+                "text": "i08-c10.a9b9",
+                "next": {
+                  "kind": "learner",
+                  "table": [
+                    {
+                      "move": "a0-b0",
+                      "class": "error",
+                      "source": "authored",
+                      "reason": "i08.r.later"
+                    },
+                    {
+                      "move": "a0-a1",
+                      "class": "error",
+                      "source": "authored",
+                      "reason": "i08.r.later"
+                    },
+                    {
+                      "move": "a0-a2",
+                      "class": "error",
+                      "source": "authored",
+                      "reason": "i08.r.later"
+                    },
+                    {
+                      "move": "c0-a2",
+                      "class": "dubious",
+                      "source": "computed"
+                    },
+                    {
+                      "move": "d0-e1",
+                      "class": "dubious",
+                      "source": "computed"
+                    },
+                    {
+                      "move": "e0-e1",
+                      "class": "dubious",
+                      "source": "computed"
+                    },
+                    {
+                      "move": "f0-e1",
+                      "class": "dubious",
+                      "source": "computed"
+                    },
+                    {
+                      "move": "g0-i2",
+                      "class": "dubious",
+                      "source": "computed"
+                    },
+                    {
+                      "move": "i0-h0",
+                      "class": "target",
+                      "source": "authored",
+                      "reason": "i08.r.chariot"
+                    },
+                    {
+                      "move": "i0-i1",
+                      "class": "error",
+                      "source": "authored",
+                      "reason": "i08.r.later"
+                    },
+                    {
+                      "move": "i0-i2",
+                      "class": "error",
+                      "source": "authored",
+                      "reason": "i08.r.later"
+                    },
+                    {
+                      "move": "b2-a2",
+                      "class": "dubious",
+                      "source": "computed"
+                    },
+                    {
+                      "move": "b2-b3",
+                      "class": "error",
+                      "source": "computed"
+                    },
+                    {
+                      "move": "b2-b4",
+                      "class": "error",
+                      "source": "computed"
+                    },
+                    {
+                      "move": "b2-b5",
+                      "class": "error",
+                      "source": "computed"
+                    },
+                    {
+                      "move": "b2-b6",
+                      "class": "error",
+                      "source": "computed"
+                    },
+                    {
+                      "move": "b2-b7",
+                      "class": "error",
+                      "source": "computed"
+                    },
+                    {
+                      "move": "b2-b8",
+                      "class": "error",
+                      "source": "computed"
+                    },
+                    {
+                      "move": "b2-b1",
+                      "class": "error",
+                      "source": "computed"
+                    },
+                    {
+                      "move": "b2-b0",
+                      "class": "dubious",
+                      "source": "computed"
+                    },
+                    {
+                      "move": "c2-b0",
+                      "class": "error",
+                      "source": "computed"
+                    },
+                    {
+                      "move": "c2-e1",
+                      "class": "error",
+                      "source": "computed"
+                    },
+                    {
+                      "move": "e2-f2",
+                      "class": "dubious",
+                      "source": "computed"
+                    },
+                    {
+                      "move": "e2-d2",
+                      "class": "dubious",
+                      "source": "computed"
+                    },
+                    {
+                      "move": "e2-e6",
+                      "class": "error",
+                      "source": "authored",
+                      "reason": "i08.r.capture",
+                      "misconception": "i08.m2"
+                    },
+                    {
+                      "move": "e2-e1",
+                      "class": "error",
+                      "source": "computed"
+                    },
+                    {
+                      "move": "g2-h4",
+                      "class": "dubious",
+                      "source": "computed"
+                    },
+                    {
+                      "move": "g2-f4",
+                      "class": "dubious",
+                      "source": "computed"
+                    },
+                    {
+                      "move": "g2-h0",
+                      "class": "dubious",
+                      "source": "computed"
+                    },
+                    {
+                      "move": "g2-i1",
+                      "class": "dubious",
+                      "source": "computed"
+                    },
+                    {
+                      "move": "g2-e1",
+                      "class": "dubious",
+                      "source": "computed"
+                    },
+                    {
+                      "move": "a3-a4",
+                      "class": "dubious",
+                      "source": "computed"
+                    },
+                    {
+                      "move": "c3-c4",
+                      "class": "error",
+                      "source": "authored",
+                      "reason": "i08.r.later"
+                    },
+                    {
+                      "move": "e3-e4",
+                      "class": "dubious",
+                      "source": "computed"
+                    },
+                    {
+                      "move": "i3-i4",
+                      "class": "dubious",
+                      "source": "computed"
+                    },
+                    {
+                      "move": "g4-g5",
+                      "class": "dubious",
+                      "source": "computed"
+                    }
+                  ],
+                  "alternatives": false,
+                  "next": {
+                    "i0-h0": {
+                      "kind": "leaf",
+                      "goal": {
+                        "kind": "end"
+                      },
+                      "text": "i08-c10.done"
+                    }
+                  }
+                }
+              },
+              {
+                "move": "i9-h9",
+                "text": "i08-c10.i9h9",
+                "next": {
+                  "kind": "learner",
+                  "table": [
+                    {
+                      "move": "a0-b0",
+                      "class": "target",
+                      "source": "authored",
+                      "reason": "i08.r.chariot"
+                    },
+                    {
+                      "move": "a0-a1",
+                      "class": "target",
+                      "source": "authored",
+                      "reason": "i08.r.chariot"
+                    },
+                    {
+                      "move": "a0-a2",
+                      "class": "target",
+                      "source": "authored",
+                      "reason": "i08.r.chariot"
+                    },
+                    {
+                      "move": "c0-a2",
+                      "class": "dubious",
+                      "source": "computed"
+                    },
+                    {
+                      "move": "d0-e1",
+                      "class": "dubious",
+                      "source": "computed"
+                    },
+                    {
+                      "move": "e0-e1",
+                      "class": "dubious",
+                      "source": "computed"
+                    },
+                    {
+                      "move": "f0-e1",
+                      "class": "dubious",
+                      "source": "computed"
+                    },
+                    {
+                      "move": "g0-i2",
+                      "class": "dubious",
+                      "source": "computed"
+                    },
+                    {
+                      "move": "i0-h0",
+                      "class": "target",
+                      "source": "authored",
+                      "reason": "i08.r.chariot"
+                    },
+                    {
+                      "move": "i0-i1",
+                      "class": "target",
+                      "source": "authored",
+                      "reason": "i08.r.chariot"
+                    },
+                    {
+                      "move": "i0-i2",
+                      "class": "target",
+                      "source": "authored",
+                      "reason": "i08.r.chariot"
+                    },
+                    {
+                      "move": "b2-a2",
+                      "class": "dubious",
+                      "source": "computed"
+                    },
+                    {
+                      "move": "b2-b3",
+                      "class": "dubious",
+                      "source": "computed"
+                    },
+                    {
+                      "move": "b2-b4",
+                      "class": "dubious",
+                      "source": "computed"
+                    },
+                    {
+                      "move": "b2-b5",
+                      "class": "dubious",
+                      "source": "computed"
+                    },
+                    {
+                      "move": "b2-b6",
+                      "class": "dubious",
+                      "source": "computed"
+                    },
+                    {
+                      "move": "b2-b7",
+                      "class": "error",
+                      "source": "computed"
+                    },
+                    {
+                      "move": "b2-b8",
+                      "class": "dubious",
+                      "source": "computed"
+                    },
+                    {
+                      "move": "b2-b9",
+                      "class": "error",
+                      "source": "computed"
+                    },
+                    {
+                      "move": "b2-b1",
+                      "class": "dubious",
+                      "source": "computed"
+                    },
+                    {
+                      "move": "b2-b0",
+                      "class": "dubious",
+                      "source": "computed"
+                    },
+                    {
+                      "move": "c2-b0",
+                      "class": "dubious",
+                      "source": "computed"
+                    },
+                    {
+                      "move": "c2-e1",
+                      "class": "dubious",
+                      "source": "computed"
+                    },
+                    {
+                      "move": "e2-f2",
+                      "class": "dubious",
+                      "source": "computed"
+                    },
+                    {
+                      "move": "e2-d2",
+                      "class": "dubious",
+                      "source": "computed"
+                    },
+                    {
+                      "move": "e2-e6",
+                      "class": "error",
+                      "source": "authored",
+                      "reason": "i08.r.capture",
+                      "misconception": "i08.m2"
+                    },
+                    {
+                      "move": "e2-e1",
+                      "class": "dubious",
+                      "source": "computed"
+                    },
+                    {
+                      "move": "g2-h4",
+                      "class": "dubious",
+                      "source": "computed"
+                    },
+                    {
+                      "move": "g2-f4",
+                      "class": "dubious",
+                      "source": "computed"
+                    },
+                    {
+                      "move": "g2-h0",
+                      "class": "dubious",
+                      "source": "computed"
+                    },
+                    {
+                      "move": "g2-i1",
+                      "class": "dubious",
+                      "source": "computed"
+                    },
+                    {
+                      "move": "g2-e1",
+                      "class": "dubious",
+                      "source": "computed"
+                    },
+                    {
+                      "move": "a3-a4",
+                      "class": "dubious",
+                      "source": "computed"
+                    },
+                    {
+                      "move": "c3-c4",
+                      "class": "sound",
+                      "source": "authored",
+                      "reason": "i08.r.soldier"
+                    },
+                    {
+                      "move": "e3-e4",
+                      "class": "dubious",
+                      "source": "computed"
+                    },
+                    {
+                      "move": "i3-i4",
+                      "class": "dubious",
+                      "source": "computed"
+                    },
+                    {
+                      "move": "g4-g5",
+                      "class": "dubious",
+                      "source": "computed"
+                    }
+                  ],
+                  "next": {
+                    "a0-b0": {
+                      "kind": "leaf",
+                      "goal": {
+                        "kind": "end"
+                      },
+                      "text": "i08.done.other"
+                    },
+                    "a0-a1": {
+                      "kind": "leaf",
+                      "goal": {
+                        "kind": "end"
+                      },
+                      "text": "i08.done.other"
+                    },
+                    "a0-a2": {
+                      "kind": "leaf",
+                      "goal": {
+                        "kind": "end"
+                      },
+                      "text": "i08.done.other"
+                    },
+                    "i0-h0": {
+                      "kind": "leaf",
+                      "goal": {
+                        "kind": "end"
+                      },
+                      "text": "i08-c10.done"
+                    },
+                    "i0-i1": {
+                      "kind": "leaf",
+                      "goal": {
+                        "kind": "end"
+                      },
+                      "text": "i08.done.other"
+                    },
+                    "i0-i2": {
+                      "kind": "leaf",
+                      "goal": {
+                        "kind": "end"
+                      },
+                      "text": "i08.done.other"
+                    },
+                    "c3-c4": {
+                      "kind": "leaf",
+                      "goal": {
+                        "kind": "end"
+                      },
+                      "text": "i08.done.other"
+                    }
+                  }
+                }
+              }
+            ]
+          },
+          "i0-i1": {
+            "kind": "leaf",
+            "goal": {
+              "kind": "end"
+            },
+            "text": "i08-c10.early"
+          },
+          "i0-i2": {
+            "kind": "leaf",
+            "goal": {
+              "kind": "end"
+            },
+            "text": "i08-c10.early"
+          },
+          "c3-c4": {
+            "kind": "leaf",
+            "goal": {
+              "kind": "end"
+            },
+            "text": "i08-c10.early"
+          }
+        }
+      },
+      "feedback": {
+        "purpose": "i08-c10.purpose",
+        "keyReply": "i08-c10.key",
+        "commonError": "i08-c10.error",
+        "temptingAlternative": {
+          "move": "e2-e6",
+          "text": "i08-c10.tempt"
+        }
+      },
+      "unit": "i08",
+      "objective": "i08l3"
+    },
+    {
+      "type": "decision",
+      "id": "i08-c11",
+      "version": 1,
+      "status": "reviewed",
+      "source": {
+        "kind": "authored"
+      },
+      "side": "red",
+      "assist": "G0",
+      "strand": "OD",
+      "nature": "quiet",
+      "critical": true,
+      "misconceptions": [
+        "i08.m1",
+        "i08.m2"
+      ],
+      "fen": "r1bakabnr/9/2n1c4/p3p1p1p/2p6/6P2/PcP1P3P/1C2C1N2/9/RNBAKABR1 w - - 8 5",
+      "prompt": "i08.p.dev",
+      "table": [
+        {
+          "move": "a0-a1",
+          "class": "error",
+          "source": "authored",
+          "reason": "i08.r.hangs",
+          "misconception": "i08.m1"
+        },
+        {
+          "move": "a0-a2",
+          "class": "error",
+          "source": "computed"
+        },
+        {
+          "move": "b0-c2",
+          "class": "target",
+          "source": "authored",
+          "reason": "i08.r.horse"
+        },
+        {
+          "move": "b0-a2",
+          "class": "dubious",
+          "source": "authored",
+          "reason": "i08.r.edge"
+        },
+        {
+          "move": "c0-a2",
+          "class": "dubious",
+          "source": "computed"
+        },
+        {
+          "move": "d0-e1",
+          "class": "dubious",
+          "source": "computed"
+        },
+        {
+          "move": "e0-e1",
+          "class": "dubious",
+          "source": "computed"
+        },
+        {
+          "move": "f0-e1",
+          "class": "dubious",
+          "source": "computed"
+        },
+        {
+          "move": "g0-i2",
+          "class": "dubious",
+          "source": "computed"
+        },
+        {
+          "move": "h0-i0",
+          "class": "dubious",
+          "source": "computed"
+        },
+        {
+          "move": "h0-h1",
+          "class": "dubious",
+          "source": "computed"
+        },
+        {
+          "move": "h0-h2",
+          "class": "dubious",
+          "source": "computed"
+        },
+        {
+          "move": "h0-h3",
+          "class": "dubious",
+          "source": "computed"
+        },
+        {
+          "move": "h0-h4",
+          "class": "sound",
+          "source": "authored",
+          "reason": "i08.r.r24"
+        },
+        {
+          "move": "h0-h5",
+          "class": "dubious",
+          "source": "computed"
+        },
+        {
+          "move": "h0-h6",
+          "class": "sound",
+          "source": "authored",
+          "reason": "i08.r.r26"
+        },
+        {
+          "move": "h0-h7",
+          "class": "dubious",
+          "source": "computed"
+        },
+        {
+          "move": "h0-h8",
+          "class": "dubious",
+          "source": "computed"
+        },
+        {
+          "move": "h0-h9",
+          "class": "error",
+          "source": "authored",
+          "reason": "i08.r.loses"
+        },
+        {
+          "move": "b2-c2",
+          "class": "sound",
+          "source": "authored",
+          "reason": "i08.r.c87"
+        },
+        {
+          "move": "b2-d2",
+          "class": "dubious",
+          "source": "computed"
+        },
+        {
+          "move": "b2-a2",
+          "class": "dubious",
+          "source": "computed"
+        },
+        {
+          "move": "b2-b1",
+          "class": "dubious",
+          "source": "computed"
+        },
+        {
+          "move": "e2-f2",
+          "class": "dubious",
+          "source": "computed"
+        },
+        {
+          "move": "e2-d2",
+          "class": "dubious",
+          "source": "computed"
+        },
+        {
+          "move": "e2-c2",
+          "class": "dubious",
+          "source": "computed"
+        },
+        {
+          "move": "e2-e6",
+          "class": "error",
+          "source": "authored",
+          "reason": "i08.r.capture",
+          "misconception": "i08.m2"
+        },
+        {
+          "move": "e2-e1",
+          "class": "dubious",
+          "source": "computed"
+        },
+        {
+          "move": "g2-h4",
+          "class": "dubious",
+          "source": "computed"
+        },
+        {
+          "move": "g2-f4",
+          "class": "dubious",
+          "source": "computed"
+        },
+        {
+          "move": "g2-i1",
+          "class": "dubious",
+          "source": "computed"
+        },
+        {
+          "move": "g2-e1",
+          "class": "dubious",
+          "source": "computed"
+        },
+        {
+          "move": "a3-a4",
+          "class": "dubious",
+          "source": "computed"
+        },
+        {
+          "move": "c3-c4",
+          "class": "sound",
+          "source": "authored",
+          "reason": "i08.r.soldier"
+        },
+        {
+          "move": "e3-e4",
+          "class": "dubious",
+          "source": "computed"
+        },
+        {
+          "move": "i3-i4",
+          "class": "dubious",
+          "source": "computed"
+        },
+        {
+          "move": "g4-g5",
+          "class": "dubious",
+          "source": "computed"
+        }
+      ],
+      "feedback": {
+        "purpose": "i08-c11.purpose",
+        "keyReply": "i08-c11.key",
+        "commonError": "i08-c11.error",
+        "temptingAlternative": {
+          "move": "a0-a1",
+          "text": "i08-c11.tempt"
+        }
+      },
+      "unit": "i08",
+      "objective": "i08l3"
+    },
+    {
+      "type": "decision",
+      "id": "i08-c12",
+      "version": 1,
+      "status": "reviewed",
+      "source": {
+        "kind": "authored"
+      },
+      "side": "red",
+      "assist": "G0",
+      "strand": "OD",
+      "nature": "quiet",
+      "critical": true,
+      "misconceptions": [
+        "i08.m1",
+        "i08.m2"
+      ],
+      "fen": "1rbakab1r/9/2n1c1nc1/p1p1p1p1p/9/9/P1P1P1P1P/1CN1C1N2/9/R1BAKABR1 w - - 8 5",
+      "prompt": "i08.p.dev",
+      "table": [
+        {
+          "move": "a0-b0",
+          "class": "target",
+          "source": "authored",
+          "reason": "i08.r.chariot"
+        },
+        {
+          "move": "a0-a1",
+          "class": "target",
+          "source": "authored",
+          "reason": "i08.r.chariot"
+        },
+        {
+          "move": "a0-a2",
+          "class": "target",
+          "source": "authored",
+          "reason": "i08.r.chariot"
+        },
+        {
+          "move": "c0-a2",
+          "class": "dubious",
+          "source": "computed"
+        },
+        {
+          "move": "d0-e1",
+          "class": "dubious",
+          "source": "computed"
+        },
+        {
+          "move": "e0-e1",
+          "class": "dubious",
+          "source": "computed"
+        },
+        {
+          "move": "f0-e1",
+          "class": "dubious",
+          "source": "computed"
+        },
+        {
+          "move": "g0-i2",
+          "class": "dubious",
+          "source": "computed"
+        },
+        {
+          "move": "h0-i0",
+          "class": "dubious",
+          "source": "computed"
+        },
+        {
+          "move": "h0-h1",
+          "class": "dubious",
+          "source": "computed"
+        },
+        {
+          "move": "h0-h2",
+          "class": "dubious",
+          "source": "computed"
+        },
+        {
+          "move": "h0-h3",
+          "class": "dubious",
+          "source": "computed"
+        },
+        {
+          "move": "h0-h4",
+          "class": "sound",
+          "source": "authored",
+          "reason": "i08.r.r24"
+        },
+        {
+          "move": "h0-h5",
+          "class": "dubious",
+          "source": "computed"
+        },
+        {
+          "move": "h0-h6",
+          "class": "sound",
+          "source": "authored",
+          "reason": "i08.r.r26"
+        },
+        {
+          "move": "h0-h7",
+          "class": "error",
+          "source": "authored",
+          "reason": "i08.r.loses",
+          "misconception": "i08.m1"
+        },
+        {
+          "move": "b2-a2",
+          "class": "dubious",
+          "source": "computed"
+        },
+        {
+          "move": "b2-b3",
+          "class": "error",
+          "source": "computed"
+        },
+        {
+          "move": "b2-b4",
+          "class": "error",
+          "source": "computed"
+        },
+        {
+          "move": "b2-b5",
+          "class": "error",
+          "source": "computed"
+        },
+        {
+          "move": "b2-b6",
+          "class": "error",
+          "source": "computed"
+        },
+        {
+          "move": "b2-b7",
+          "class": "error",
+          "source": "computed"
+        },
+        {
+          "move": "b2-b8",
+          "class": "error",
+          "source": "computed"
+        },
+        {
+          "move": "b2-b1",
+          "class": "error",
+          "source": "computed"
+        },
+        {
+          "move": "b2-b0",
+          "class": "dubious",
+          "source": "computed"
+        },
+        {
+          "move": "c2-b0",
+          "class": "error",
+          "source": "computed"
+        },
+        {
+          "move": "c2-e1",
+          "class": "error",
+          "source": "computed"
+        },
+        {
+          "move": "e2-f2",
+          "class": "dubious",
+          "source": "computed"
+        },
+        {
+          "move": "e2-d2",
+          "class": "dubious",
+          "source": "computed"
+        },
+        {
+          "move": "e2-e6",
+          "class": "error",
+          "source": "authored",
+          "reason": "i08.r.capture",
+          "misconception": "i08.m2"
+        },
+        {
+          "move": "e2-e1",
+          "class": "error",
+          "source": "computed"
+        },
+        {
+          "move": "g2-i1",
+          "class": "dubious",
+          "source": "computed"
+        },
+        {
+          "move": "g2-e1",
+          "class": "dubious",
+          "source": "computed"
+        },
+        {
+          "move": "a3-a4",
+          "class": "dubious",
+          "source": "computed"
+        },
+        {
+          "move": "c3-c4",
+          "class": "sound",
+          "source": "authored",
+          "reason": "i08.r.soldier"
+        },
+        {
+          "move": "e3-e4",
+          "class": "dubious",
+          "source": "computed"
+        },
+        {
+          "move": "g3-g4",
+          "class": "sound",
+          "source": "authored",
+          "reason": "i08.r.soldier"
+        },
+        {
+          "move": "i3-i4",
+          "class": "dubious",
+          "source": "computed"
+        }
+      ],
+      "feedback": {
+        "purpose": "i08-c12.purpose",
+        "keyReply": "i08-c12.key",
+        "commonError": "i08-c12.error",
+        "temptingAlternative": {
+          "move": "h0-h7",
+          "text": "i08-c12.tempt"
+        }
+      },
+      "unit": "i08",
+      "objective": "i08l3"
+    },
+    {
+      "type": "choice",
+      "id": "i08-c13",
+      "version": 1,
+      "status": "reviewed",
+      "source": {
+        "kind": "authored"
+      },
+      "side": "red",
+      "assist": "G0",
+      "strand": "PA",
+      "nature": "quiet",
+      "critical": false,
+      "misconceptions": [
+        "i08.m1",
+        "i08.m3"
+      ],
+      "fen": "r1baka1r1/9/1cn1b1nc1/p3p1p1p/2p6/6P2/P1P1P3P/NC2C1N2/9/R1BAKABR1 w - - 10 6",
+      "prompt": "i08-c13.p",
+      "options": [
+        {
+          "id": "a",
+          "move": "b2-c2",
+          "correct": true,
+          "feedback": "i08-c13.a"
+        },
+        {
+          "id": "b",
+          "move": "e2-e6",
+          "correct": false,
+          "feedback": "i08-c13.b",
+          "misconception": "i08.m3"
+        },
+        {
+          "id": "c",
+          "move": "a0-b0",
+          "correct": false,
+          "feedback": "i08-c13.c",
+          "misconception": "i08.m1"
+        }
+      ],
+      "unit": "i08",
+      "objective": "i08l4"
+    },
+    {
+      "type": "choice",
+      "id": "i08-c14",
+      "version": 1,
+      "status": "reviewed",
+      "source": {
+        "kind": "authored"
+      },
+      "side": "red",
+      "assist": "G0",
+      "strand": "PA",
+      "nature": "quiet",
+      "critical": false,
+      "misconceptions": [
+        "i08.m1",
+        "i08.m3"
+      ],
+      "fen": "r2akab2/5r3/1cn1b1nc1/p1p1p1p1p/9/2P6/P3P1P1P/1CN1C1N2/R8/2BAKAB1R w - - 10 6",
+      "prompt": "i08-c14.p",
+      "options": [
+        {
+          "id": "a",
+          "move": "a1-d1",
+          "correct": true,
+          "feedback": "i08-c14.a"
+        },
+        {
+          "id": "b",
+          "move": "e2-e6",
+          "correct": false,
+          "feedback": "i08-c14.b",
+          "misconception": "i08.m3"
+        },
+        {
+          "id": "c",
+          "move": "a1-f1",
+          "correct": false,
+          "feedback": "i08-c14.c",
+          "misconception": "i08.m1"
+        }
+      ],
+      "unit": "i08",
+      "objective": "i08l4"
+    },
+    {
+      "type": "decision",
+      "id": "i08-c15",
+      "version": 1,
+      "status": "reviewed",
+      "source": {
+        "kind": "authored"
+      },
+      "side": "red",
+      "assist": "G0",
+      "strand": "PA",
+      "nature": "quiet",
+      "critical": false,
+      "misconceptions": [
+        "i08.m1",
+        "i08.m2"
+      ],
+      "fen": "r2akab1r/9/1cn1b1nc1/p3p1p1p/2p6/9/P1P1P1P1P/1CN1C1N2/8R/R1BAKAB2 w - - 8 5",
+      "prompt": "i08.p.horse",
+      "table": [
+        {
+          "move": "a0-b0",
+          "class": "error",
+          "source": "computed"
+        },
+        {
+          "move": "a0-a1",
+          "class": "dubious",
+          "source": "computed"
+        },
+        {
+          "move": "a0-a2",
+          "class": "dubious",
+          "source": "computed"
+        },
+        {
+          "move": "c0-a2",
+          "class": "dubious",
+          "source": "computed"
+        },
+        {
+          "move": "d0-e1",
+          "class": "dubious",
+          "source": "computed"
+        },
+        {
+          "move": "e0-e1",
+          "class": "dubious",
+          "source": "computed"
+        },
+        {
+          "move": "f0-e1",
+          "class": "dubious",
+          "source": "computed"
+        },
+        {
+          "move": "g0-i2",
+          "class": "dubious",
+          "source": "computed"
+        },
+        {
+          "move": "i1-h1",
+          "class": "dubious",
+          "source": "computed"
+        },
+        {
+          "move": "i1-g1",
+          "class": "dubious",
+          "source": "computed"
+        },
+        {
+          "move": "i1-f1",
+          "class": "dubious",
+          "source": "computed"
+        },
+        {
+          "move": "i1-e1",
+          "class": "dubious",
+          "source": "computed"
+        },
+        {
+          "move": "i1-d1",
+          "class": "dubious",
+          "source": "computed"
+        },
+        {
+          "move": "i1-c1",
+          "class": "dubious",
+          "source": "computed"
+        },
+        {
+          "move": "i1-b1",
+          "class": "error",
+          "source": "computed"
+        },
+        {
+          "move": "i1-a1",
+          "class": "dubious",
+          "source": "computed"
+        },
+        {
+          "move": "i1-i2",
+          "class": "dubious",
+          "source": "computed"
+        },
+        {
+          "move": "i1-i0",
+          "class": "dubious",
+          "source": "computed"
+        },
+        {
+          "move": "b2-a2",
+          "class": "dubious",
+          "source": "computed"
+        },
+        {
+          "move": "b2-b3",
+          "class": "dubious",
+          "source": "computed"
+        },
+        {
+          "move": "b2-b4",
+          "class": "dubious",
+          "source": "computed"
+        },
+        {
+          "move": "b2-b5",
+          "class": "error",
+          "source": "computed"
+        },
+        {
+          "move": "b2-b6",
+          "class": "dubious",
+          "source": "computed"
+        },
+        {
+          "move": "b2-b1",
+          "class": "dubious",
+          "source": "computed"
+        },
+        {
+          "move": "b2-b0",
+          "class": "dubious",
+          "source": "computed"
+        },
+        {
+          "move": "c2-b0",
+          "class": "dubious",
+          "source": "computed"
+        },
+        {
+          "move": "c2-e1",
+          "class": "dubious",
+          "source": "computed"
+        },
+        {
+          "move": "e2-f2",
+          "class": "dubious",
+          "source": "computed"
+        },
+        {
+          "move": "e2-d2",
+          "class": "dubious",
+          "source": "computed"
+        },
+        {
+          "move": "e2-e6",
+          "class": "error",
+          "source": "authored",
+          "reason": "i08.r.capture",
+          "misconception": "i08.m2"
+        },
+        {
+          "move": "e2-e1",
+          "class": "dubious",
+          "source": "computed"
+        },
+        {
+          "move": "g2-h0",
+          "class": "dubious",
+          "source": "computed"
+        },
+        {
+          "move": "g2-e1",
+          "class": "dubious",
+          "source": "computed"
+        },
+        {
+          "move": "a3-a4",
+          "class": "dubious",
+          "source": "computed"
+        },
+        {
+          "move": "c3-c4",
+          "class": "error",
+          "source": "authored",
+          "reason": "i08.r.hangs",
+          "misconception": "i08.m1"
+        },
+        {
+          "move": "e3-e4",
+          "class": "dubious",
+          "source": "computed"
+        },
+        {
+          "move": "g3-g4",
+          "class": "target",
+          "source": "authored",
+          "reason": "i08.r.soldier"
+        },
+        {
+          "move": "i3-i4",
+          "class": "dubious",
+          "source": "computed"
+        }
+      ],
+      "alternatives": false,
+      "feedback": {
+        "purpose": "i08-c15.purpose",
+        "keyReply": "i08-c15.key",
+        "commonError": "i08-c15.error",
+        "temptingAlternative": {
+          "move": "c3-c4",
+          "text": "i08-c15.tempt"
+        }
+      },
+      "unit": "i08",
+      "objective": "i08l4"
+    },
+    {
+      "type": "decision",
+      "id": "i08-c16",
+      "version": 1,
+      "status": "reviewed",
+      "source": {
+        "kind": "authored"
+      },
+      "side": "red",
+      "assist": "G0",
+      "strand": "PA",
+      "nature": "quiet",
+      "critical": false,
+      "misconceptions": [
+        "i08.m2"
+      ],
+      "fen": "r1bakab2/8r/2n1c1nc1/p1p1p1p1p/9/9/P1P1P1P1P/1CN1C1N2/R8/2BAKAB1R w - - 8 5",
+      "prompt": "i08.p.char",
+      "table": [
+        {
+          "move": "c0-a2",
+          "class": "dubious",
+          "source": "computed"
+        },
+        {
+          "move": "d0-e1",
+          "class": "dubious",
+          "source": "computed"
+        },
+        {
+          "move": "e0-e1",
+          "class": "dubious",
+          "source": "computed"
+        },
+        {
+          "move": "f0-e1",
+          "class": "dubious",
+          "source": "computed"
+        },
+        {
+          "move": "g0-i2",
+          "class": "dubious",
+          "source": "computed"
+        },
+        {
+          "move": "i0-h0",
+          "class": "dubious",
+          "source": "computed"
+        },
+        {
+          "move": "i0-i1",
+          "class": "dubious",
+          "source": "computed"
+        },
+        {
+          "move": "i0-i2",
+          "class": "dubious",
+          "source": "computed"
+        },
+        {
+          "move": "a1-b1",
+          "class": "dubious",
+          "source": "computed"
+        },
+        {
+          "move": "a1-c1",
+          "class": "dubious",
+          "source": "computed"
+        },
+        {
+          "move": "a1-d1",
+          "class": "target",
+          "source": "authored",
+          "reason": "i08.r.file"
+        },
+        {
+          "move": "a1-e1",
+          "class": "dubious",
+          "source": "computed"
+        },
+        {
+          "move": "a1-f1",
+          "class": "target",
+          "source": "authored",
+          "reason": "i08.r.file"
+        },
+        {
+          "move": "a1-g1",
+          "class": "dubious",
+          "source": "computed"
+        },
+        {
+          "move": "a1-h1",
+          "class": "dubious",
+          "source": "computed"
+        },
+        {
+          "move": "a1-i1",
+          "class": "dubious",
+          "source": "computed"
+        },
+        {
+          "move": "a1-a2",
+          "class": "dubious",
+          "source": "computed"
+        },
+        {
+          "move": "a1-a0",
+          "class": "dubious",
+          "source": "computed"
+        },
+        {
+          "move": "b2-a2",
+          "class": "dubious",
+          "source": "computed"
+        },
+        {
+          "move": "b2-b3",
+          "class": "dubious",
+          "source": "computed"
+        },
+        {
+          "move": "b2-b4",
+          "class": "dubious",
+          "source": "computed"
+        },
+        {
+          "move": "b2-b5",
+          "class": "dubious",
+          "source": "computed"
+        },
+        {
+          "move": "b2-b6",
+          "class": "dubious",
+          "source": "computed"
+        },
+        {
+          "move": "b2-b7",
+          "class": "error",
+          "source": "computed"
+        },
+        {
+          "move": "b2-b8",
+          "class": "error",
+          "source": "computed"
+        },
+        {
+          "move": "b2-b9",
+          "class": "error",
+          "source": "computed"
+        },
+        {
+          "move": "b2-b1",
+          "class": "dubious",
+          "source": "computed"
+        },
+        {
+          "move": "b2-b0",
+          "class": "dubious",
+          "source": "computed"
+        },
+        {
+          "move": "c2-b0",
+          "class": "dubious",
+          "source": "computed"
+        },
+        {
+          "move": "c2-e1",
+          "class": "dubious",
+          "source": "computed"
+        },
+        {
+          "move": "e2-f2",
+          "class": "dubious",
+          "source": "computed"
+        },
+        {
+          "move": "e2-d2",
+          "class": "dubious",
+          "source": "computed"
+        },
+        {
+          "move": "e2-e6",
+          "class": "error",
+          "source": "authored",
+          "reason": "i08.r.capture",
+          "misconception": "i08.m2"
+        },
+        {
+          "move": "e2-e1",
+          "class": "dubious",
+          "source": "computed"
+        },
+        {
+          "move": "g2-h0",
+          "class": "dubious",
+          "source": "computed"
+        },
+        {
+          "move": "g2-i1",
+          "class": "dubious",
+          "source": "computed"
+        },
+        {
+          "move": "g2-e1",
+          "class": "dubious",
+          "source": "computed"
+        },
+        {
+          "move": "a3-a4",
+          "class": "dubious",
+          "source": "computed"
+        },
+        {
+          "move": "c3-c4",
+          "class": "dubious",
+          "source": "computed"
+        },
+        {
+          "move": "e3-e4",
+          "class": "dubious",
+          "source": "computed"
+        },
+        {
+          "move": "g3-g4",
+          "class": "dubious",
+          "source": "computed"
+        },
+        {
+          "move": "i3-i4",
+          "class": "dubious",
+          "source": "computed"
+        }
+      ],
+      "feedback": {
+        "purpose": "i08-c16.purpose",
+        "keyReply": "i08-c16.key",
+        "commonError": "i08-c16.error",
+        "temptingAlternative": {
+          "move": "e2-e6",
+          "text": "i08-c16.tempt"
+        }
+      },
+      "unit": "i08",
+      "objective": "i08l4"
+    }
+  ]
+}

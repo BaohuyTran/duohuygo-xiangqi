@@ -5,9 +5,9 @@ Procedure: [DRIVER.md](./DRIVER.md) · Work items: [BACKLOG.md](./BACKLOG.md) ·
 ## Current position
 
 - **Step:** 3 — Curriculum production (step 2 gate passed 2026-11-12; merged into `main`)
-- **Active items:** S3.6 Intermediate B (i05–i07), one unit per PR. REL-1 is live. S3.5 is complete: `i01` (#19), `i02` (#20), `i03` (#21) and
-  `i04` (#22, `7f3b93c`, deployed 2026-12-22) are merged. S3.6.a `i05` (#23, `fe1cd46`) and S3.6.b `i06` (#25, `36c5eca`) are merged; S3.6.c `i07` is `reviewed` and
-  delivered by its own PR. It completes S3.6; the next item is S3.7 (`i08`, `i09`–`i11`).
+- **Active items:** S3.7 Intermediate C (i08–i11), one unit per PR. REL-1 is live. S3.5 is complete: `i01` (#19), `i02` (#20), `i03` (#21) and
+  `i04` (#22, `7f3b93c`, deployed 2026-12-22). S3.6 is complete: `i05` (#23, `fe1cd46`), `i06` (#25, `36c5eca`) and `i07` (#26, `1001a75`, deployed 2026-12-24).
+  S3.7.a `i08` is `reviewed` and delivered by its own PR. The next item is `i09` (S3.7.b), then `i10` and `i11`.
 - **Open follow-ups:** (1) i03, non-blocking (any change alters approved hashes and needs an i03 re-review): the card / hint wording "take the
   front piece, attack the front piece" is repetitive; the accepted moves of `i03-c12` are deep wins from 5 plies; the contrast items `i03l1-09`,
   `i03-c04` and `i03-c05` share one idea. (2) The local UI checks (`ui:check`, the preview walkthrough, `offline:check`) do not run on the owner's
@@ -18,7 +18,8 @@ Procedure: [DRIVER.md](./DRIVER.md) · Work items: [BACKLOG.md](./BACKLOG.md) ·
   `a7-b9`, `i04-c15` `f7-e7`, `i05-c10` `e8-d9`. These units are only in the preview; fix them with a new version and a new review before S3.8. `i01` was not scanned, and no older
   unit was checked for a rejected first move that is only a slower mate (DECISIONS D19 no. 9). (4) Found while building `i07`: the boards of `combination` items show no file numbers, although
   their texts use the traditional notation (decision, choice and the boards of new-course `move` items have them). (5) The a07 pool cannot take `u11l3#3` and `#4` as 05 §4 plans, because both run into a
-  mate in three (D20 no. 1). (6) On narrow screens the browser may break a move at its hyphen ("H3-" / "5"), in the texts of every unit.
+  mate in three (D20 no. 1). (6) On narrow screens the browser may break a move at its hyphen ("H3-" / "5"), in the texts of every unit. (7) Five accepted moves of the approved
+  task `i08-g1` lose a Soldier within 6 plies (listed in DECISIONS D21 no. 6). A fix needs a new version, the §5.7 checks and a new review; do it before S3.8 together with (3).
 
 ## Agent ownership
 
@@ -32,6 +33,11 @@ Procedure: [DRIVER.md](./DRIVER.md) · Work items: [BACKLOG.md](./BACKLOG.md) ·
 
 ## Completed work and evidence
 
+- 2026-12-24 — **S3.7.a** `i08` (Central Cannon plans as Red): `reviewed`, records `reviews/i08.json`. The pilot lesson `i08l3` with `i08-g1` is joined by `i08l1`, `i08l2` and
+  `i08l4` (7 cards, 16 practice items) and the check pool `i08-check` (16 items, 3 critical). Red only (02 i08). Plan with every table: `i08-plan.md`. Decisions: D21. Proofs: `pilot-i08-unit.test.ts`,
+  `pilot-i08-lessons.test.ts`, `pilot-i08-pool.test.ts`, `pilot-i08-texts.test.ts`; `scripts/generate-i08.ts deep` searches the 169 accepted moves 8 plies deep. Texts by Codex.
+  Reviews (author not the reviewer): wording by an independent Codex reviewer, approved after two rounds of changes; content approved at attempt 2 (attempt 1: false refusals at 4 and 6 plies, line endings, prompts of the check
+  lines, five check positions too close to lessons); code approved at attempt 2. The pilot task `i08-g1` passes §5.7 at 20 seeds (unchanged).
 - 2026-12-24 — **S3.6.c** `i07` (tactical defence, exchanges and counter-threats): `reviewed`, records `reviews/i07.json` (52). Four lessons (7 learn
   cards, 26 practice items: stop the threat, defend by exchange, counter-threats, choose the defence), a unit pool of 3, the check pool `i07-check` (16 items, 12
   critical) and the hold task `i07-g1` (Black, F1; passes §5.7 at 20 seeds). New: the opponent's threat shown as an arrow in guided items (field `threat`). Only two of the

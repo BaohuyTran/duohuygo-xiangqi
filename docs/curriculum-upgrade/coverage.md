@@ -351,9 +351,9 @@ or without the Black game the exam is not reachable (pilot-xb.test.ts). `xb-r1`'
 
 ## Intermediate (`intermediate`)
 
-Updated through S3.6.c (`i07`). Counts come from `i01-piece-activity.json`, `i02-forks-and-pins.json`, `i03-discovered-attacks.json`,
-`i04-removing-defenders.json`, `i05-cannon-mates.json`, `i06-horse-and-chariot-mates.json` and `i07-tactical-defence.json` in `src/content/lessons` and the matching
-check pools `i01-check.json` to `i07-check.json` in `src/content/assessment`.
+Updated through S3.7.a (`i08`). Counts come from `i01-piece-activity.json`, `i02-forks-and-pins.json`, `i03-discovered-attacks.json`,
+`i04-removing-defenders.json`, `i05-cannon-mates.json`, `i06-horse-and-chariot-mates.json`, `i07-tactical-defence.json` and `i08-central-cannon.json` in `src/content/lessons` and the matching
+check pools `i01-check.json` to `i08-check.json` in `src/content/assessment`.
 
 ### Practice items per unit
 
@@ -366,6 +366,7 @@ check pools `i01-check.json` to `i07-check.json` in `src/content/assessment`.
 | i05 | reviewed (S3.6.a) | 4 | 6 | 29 | 0 | 2 | 14 | 0 | 10 | 3 | 0 | 0 | 13 (45 %) | 2 (7 %) | 8 | 12 | 8 | 1 (`i05l4-09`) | TC 22, DE 7 |
 | i06 | reviewed (S3.6.b) | 5 | 7 | 33 | 0 | 3 | 10 | 0 | 16 | 4 | 0 | 0 | 15 (45 %) | 6 (18 %) | 10 | 12 | 9 | 2 (`i06l4-08`, `i06l5-10`) | TC 25, DE 8 |
 | i07 | reviewed (S3.6.c) | 4 | 7 | 26 | 0 | 3 | 6 | 0 | 2 | 13 | 1 | 1 | 15 (58 %) | 9 (35 %) | 8 | 9 | 8 | 1 (task `i07-g1`) | DE 24, TC 2 |
+| i08 | reviewed (S2.15 + S3.7.a) | 4 | 9 | 22 | 1 | 4 | 0 | 0 | 0 | 8 | 8 | 1 | 0 (Red only, 02 i08) | 19 (86 %) | 8 | 9 | 4 | 1 (task `i08-g1`) | OD 16, PA 6 |
 
 ### Per lesson
 
@@ -654,6 +655,18 @@ where no General step is right; in `i06l5-04` and `i06l5-09` one is.
 right contrast options say that every reply allows the mate, no text before a retry gives away a right move, and the prompts of the
 check pool, the transfer items and the G0 decisions do not say that there is a mate or a threat.
 
+### Per lesson (i08)
+
+| Lesson | Learn | Practice | Types | Ladder (non-learn, in order) | Black | Quiet | Reuse (05 §4) |
+| --- | ---: | ---: | --- | --- | ---: | ---: | --- |
+| i08l1 | 3 | 5 | select-squares 1, choice 2, decision 2 | G2 G2 G1 G1 G0 | 0 | 3 | — (new) |
+| i08l2 | 2 | 5 | line 3, decision 2 | G2 G2 G1 G1 G0 | 0 | 5 | — (new) |
+| i08l3 | 2 | 6 | line 4, decision 1, play 1 | G2 G2 G1 G1 G0 TR | 0 | 6 | — (pilot, S2.15) |
+| i08l4 | 2 | 6 | choice 2, decision 3, line 1 | G2 G2 G1 G1 G1 G0 | 0 | 5 | — (new) |
+
+i08 follows 02 i08: what the Central Cannon threatens and costs, development against the Screen Horses, other replies, and aims after the opening. The transfer item `i08-g1` is in i08l3, where the pilot put it. Every new item with
+its moves and answers is in [i08-plan.md](./i08-plan.md); the decisions are in DECISIONS D21.
+
 ### Per lesson (i07)
 
 | Lesson | Learn | Practice | Types | Ladder (non-learn, in order) | Black | Quiet | Reuse (05 §4) |
@@ -705,6 +718,9 @@ notation, no text for a wrong answer names a right move, and neutral prompts do 
 | i07.m1 | Any move that stops the threat is fine | i07l1-01, i07l4-01 | 155 table rows and options in 31 items: the move stops the threat without a check, and the opponent still mates or wins material |
 | i07.m2 | A counter-attack always beats defence | i07l3-04 | 93 table rows and options in 25 items: the move makes a threat of its own, but the opponent's threat comes first |
 | i07.m3 | Any trade helps the defender | i07l2-04 | a capture that still loses: i07l2-06, i07l2-07 (two options), i07l4-05, i07-c04, i07-c05 and i07-c16 (there the second Chariot mates after the first is taken) |
+| i08.m1 | The opening is a fixed sequence | i08l2-02 | 25 table rows and options in 19 new items: a natural move that loses a piece in this position, or a rule used instead of the board |
+| i08.m2 | Always take the central Soldier at once | i08l1-03 | 39 table rows and options in 23 new items: C5+4 although a Horse can take back |
+| i08.m3 | The Cannon alone makes an attack | i08l4-01 | one option in each of 8 choices |
 
 ### Check pool
 
@@ -717,6 +733,9 @@ notation, no text for a wrong answer names a right move, and neutral prompts do 
 | i05-check | `reviewed` (16 new) | 16 | 6 own + 2 earlier items per form, two attempts; at least 3 own defending items per form | i05l1 3 · i05l2 3 · i05l3 3 · i05l4 7 | 0 | 3 | 0 | 5 | 6 | 2 | 9 | 2 | 7 |
 | i06-check | `reviewed` (16 new) | 16 | 6 own + 2 earlier items per form, two attempts; at least 3 own defending items per form | i06l1 3 · i06l2 3 · i06l3 3 · i06l4 3 · i06l5 4 | 0 | 3 | 0 | 4 | 8 | 1 | 9 | 6 | 10 |
 | i07-check | `reviewed` (16 new) | 16 | 6 own + 2 earlier items per form, two attempts | i07l1 4 · i07l2 4 · i07l3 4 · i07l4 4 | 0 | 3 | 0 | 1 | 12 | 0 | 9 | 8 | 12 |
+| i08-check | `reviewed` (16 new) | 16 | 6 own + 2 earlier items per form, two attempts | i08l1 4 · i08l2 4 · i08l3 4 · i08l4 4 | 0 | 4 | 0 | 0 | 8 | 0 | 0 | 14 | 3 |
+
+`i08-check` also has 4 `line` items (`c05`, `c06`, `c09`, `c10`), each with two Black replies. Red only. The form builder gave a first form and a fresh second form for all 20 seeds of the test.
 
 `i07-check`: 15 defences (12 decisions, 3 choices) and one faster attack. 12 items threaten mate in one and are critical; two threaten mate in two (`c02`, `c03`) and two a fork (`c07`, `c12`). Neutral G0 prompts, no hints or
 arrows, 9 Black items. The form builder gave a first form and a fresh second form for all 200 seeds tried, each with at least 3 Black, 2 quiet and 2 critical items.

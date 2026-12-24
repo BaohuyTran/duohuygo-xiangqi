@@ -90,6 +90,10 @@ vite-plugin-pwa (manifest + Workbox service worker, `registerType: 'autoUpdate'`
 │   ├── generate-i07.ts     # Dev-time i07 (S3.6.c): seed search (`defend`, `faster`), `plan` re-proves docs/curriculum-upgrade/i07-plan.md and replays its move lines (`--part K/N` for parallel runs), `deep` searches the 90 accepted moves of the plan's §7 ten plies deep (~18 min of CPU: run `--part 0/8` … `7/8` together), `show <seed>`
 │   ├── i07-items.ts        # The i07 items as data with their engine facts (used by generate-i07.ts and build-i07.ts)
 │   ├── build-i07.ts        # Dev-time writer of the i07 lesson and check-pool JSON (status `verified`; with item ids it rebuilds only those)
+│   ├── generate-i08.ts     # Dev-time i08 (S3.7.a): `plan [ids] [--fresh]` shows and proves every table (~1 min with `--fresh`; without it, answers are reused as long as the item and the rule are the same: use `--fresh` after a change in the engine or the analysis layer), `deep [ids]` searches every accepted move 8 plies deep (~7 min)
+│   ├── i08-items.ts        # The new i08 items as move sequences and trees, the rule of their tables (`rowOf`) and their drafts (used by generate-i08.ts and build-i08.ts)
+│   ├── i08-queue.ts        # Runs the i08 searches in child processes and remembers the answers in ui-check-output/i08/cache (keyed by item + rule source, not by the engine)
+│   ├── build-i08.ts        # Dev-time writer of i08l1, i08l2, i08l4 and the check pool (status `verified`; keeps the pilot i08l3 + i08-g1; stops on any problem)
 │   ├── review-hash.ts      # Prints id / version / contentHash of a unit's items for review records
 │   ├── ui-check.mjs        # Phone-size Playwright smoke check of the built app (used by the tester)
 │   ├── ui-fixtures/        # Test-only Black-orientation page for ui:check + the S2.19 preview fixture page (own vite configs; never in the app build)
@@ -174,6 +178,11 @@ vite-plugin-pwa (manifest + Workbox service worker, `registerType: 'autoUpdate'`
     │   ├── pilot-i07-defence.test.ts # The i07 defences: the threat, the class of every legal move, reasons and misconceptions, one test per item
     │   ├── pilot-i07-task.test.ts # The line i07l4-04 and the hold task i07-g1: every table and every reply
     │   ├── pilot-i07-texts.test.ts # The i07 texts: the moves each must name, no leaked answer, neutral prompts, no unused key
+    │   ├── i08-test-lib.ts # TEST-ONLY helpers shared by the four i08 unit tests: `spots` (every position the learner has to move in), `checkSpot` (the table rule and the truth of every reason)
+    │   ├── pilot-i08-unit.test.ts # Proofs for the new i08 lessons and assessment/i08-check.json (structure, forms, positions, lines, cards, choices); the pilot i08l3 stays in pilot-i08.test.ts
+    │   ├── pilot-i08-lessons.test.ts # The table rule in every position of i08l1, i08l2, i08l4, one test each
+    │   ├── pilot-i08-pool.test.ts # The table rule in every position of the i08 check pool
+    │   ├── pilot-i08-texts.test.ts # The i08 texts: every named move is a line on the board (`LINES`), the lines hold, no leaked answer, no unused key
     │   ├── retired-legacy/ # TEST-ONLY frozen copies of the retired legacy units u1–u4 (u1.json …); `retired-legacy.ts` loads them (+ `preRel1Units`, the pre-REL-1 course injected by App tests). Never imported by app code
     │   └── index.ts        # EAGER loader (tests/scripts only): `allUnits`, `units` (path Home shows), `COURSE_PREVIEW`, `allLessons`, `findLesson`
     ├── lessons/
@@ -624,8 +633,13 @@ Tests live next to the code as `*.test.ts(x)`. Component tests start with
   and an accepted CHECK must settle the matter, because perpetual check loses (`settles`: after each reply to an accepted check, the learner must have a non-checking move that preserves the result or a forced win within two moves). `generate-i07.ts deep` searches the 90 accepted moves listed in the plan's §7 ten plies deep (D20 no. 10): run it after changing a position. A decision has one clear threat (`threatOf`: mate in one,
   mate in two, or a fork that wins ≥ 2 points) and no win for the learner. Misconceptions follow from what a move does: `i07.m1` stops the threat without a check and loses, `i07.m2` threatens something and is too slow, `i07.m3`
   (an addition to 02 i07) loses despite taking a Chariot, Horse or Cannon worth at least the capturing piece's value minus half a point. Every G2 item and card shows the threat (`threat`). Decisions: DECISIONS D20. Counts: `docs/curriculum-upgrade/coverage.md` ("Intermediate").
-- Pilot `i08` (S2.15: `i08l3` + `i08-g1`, Red) is `src/content/lessons/i08-central-cannon.json` (`verified` until review);
-  `src/content/pilot-i08.test.ts` pins its ladder, deviations, contrasts and the material safety of accepted moves / replies.
+- Unit `i08` (S3.7.a; `reviewed`, record `reviews/i08.json`, in the preview until the level release S3.8) is
+  `src/content/lessons/i08-central-cannon.json` + `assessment/i08-check.json` (16 items, 4 per lesson, three critical; two forms of 6 own + 2 earlier items). Red only (02 i08). Four lessons: why the Central
+  Cannon (5 practice), against the Screen Horses (5), other replies (the pilot `i08l3` of S2.15 with the task `i08-g1`, unchanged; `pilot-i08.test.ts`), aims after the opening (6). No unit pool. Items with their
+  tables: `docs/curriculum-upgrade/i08-plan.md`; `npx tsx scripts/generate-i08.ts plan --fresh` proves them again; `npx tsx scripts/build-i08.ts` writes the new lessons and the pool with status `verified` (it resets approved
+  statuses). Every position is a move sequence from the start and must not repeat a position of another pool (Basic's `b01-check` holds common ones). Table rule (`checkSpot` in `i08-test-lib.ts`): `target` = the graded predicate, `sound` =
+  a known plan (C8=7, R2+6, R2+4, P7+1, P3+1) or a won Soldier, both less than a Soldier down at 4 and 6 plies, or again at 8 (the test lists those in `BACK`); at most 1/3 of the moves that are no errors are accepted (`i08l4-08`, any safe move: 1/3 of the legal moves), and every safe move that does what the prompt asks or follows a known plan is accepted (`missing`). `generate-i08.ts deep` searches the accepted moves 8 plies deep; a refused move with reason `later` is proven by Black's reply in `LATE` (test library). C5+4 is right only where no Horse can take back (`i08l1-06`, `i08l1-08`, `i08-c03`, `i08-c04`), else `i08.m2`. A new or changed text that names a
+  move needs its line in `LINES`. Decisions: DECISIONS D21 (also the five weak rows of `i08-g1`, a follow-up before S3.8). Counts: `docs/curriculum-upgrade/coverage.md` ("Intermediate").
 - Pilot `a03` (S2.16: `a03l1`–`a03l3` + `a03-g1`, both colours) is `src/content/lessons/a03-improving-pieces.json`, with the
   first assessment pools `assessment/a03-check.json`, `pa.json` (slice), `i01-check.json`, `b08-check.json` (all `verified`);
   `src/content/pilot-a03.test.ts`. A pool `decision` / `line` carries no predicate (its `objective` is the lesson id; every

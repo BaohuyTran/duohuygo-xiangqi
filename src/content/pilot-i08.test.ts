@@ -1,17 +1,17 @@
 // Content checks of the pilot unit i08 (S2.15: lesson i08l3 "Against other replies" + practical task i08-g1), loaded in
 // release state REL-P (preview only). The validator, T1 and the release test run on it with every other unit
-// (content.test.ts, release.test.ts); this file pins what the pilot itself must show. The §5.7 checks of i08-g1 are
+// (content.test.ts, release.test.ts); this file pins what the pilot itself must show. The lessons and the check pool added in
+// S3.7.a are in pilot-i08-unit.test.ts, pilot-i08-lessons.test.ts, pilot-i08-pool.test.ts and pilot-i08-texts.test.ts. The §5.7 checks of i08-g1 are
 // slower (~2 min): `npx tsx scripts/verify-practical.ts i08 --runs 20`.
 import { describe, expect, it } from 'vitest';
 import { legalMoves, makeMove, materialBalance, moveScore, parseFen, type Position } from '../engine';
 import { isAccepted, parseMoveKey } from '../lessons/decision';
 import { learnerNodeStats } from '../lessons/line';
 import { allUnits } from './index';
-import { unitItems } from './release';
 import type { DecisionExercise, Exercise, LineExercise, LineLearnerNode, LineNode, PlayExercise, Unit } from './types';
 
 const i08 = allUnits.find((u) => u.id === 'i08') as Unit;
-const lesson = i08.lessons[0];
+const lesson = i08.lessons.find((l) => l.id === 'i08l3')!;
 const byId = (id: string) => lesson.exercises.find((e) => e.id === id) as Exercise;
 const lines = lesson.exercises.filter((e): e is LineExercise => e.type === 'line');
 
@@ -48,9 +48,9 @@ describe('pilot unit i08', () => {
     expect(items.map((e) => e.type)).toEqual(['learn', 'learn', 'line', 'line', 'decision', 'line', 'line', 'play']);
     expect(items.every((e) => e.side === 'red')).toBe(true);
     expect(items.filter((e) => e.type !== 'learn').map((e) => e.assist)).toEqual(['G2', 'G2', 'G1', 'G1', 'G0', undefined]);
-    const tagged = new Set(JSON.stringify(i08).match(/i08\.m[1-3]/g));
+    const tagged = new Set(JSON.stringify(lesson).match(/i08\.m[1-3]/g));
     expect([...tagged].sort()).toEqual(['i08.m1', 'i08.m2', 'i08.m3']);
-    expect(unitItems(i08).every(({ item }) => item.status === 'reviewed')).toBe(true);
+    expect(items.every((e) => e.status === 'reviewed')).toBe(true);
   });
 
   it('deviations in at least half the line items; every line node selective', () => {
