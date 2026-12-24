@@ -636,7 +636,7 @@ function ExerciseView({
         <h2 className="mt-1 mb-3 text-lg leading-snug font-bold text-stone-800" data-testid="prompt">
           {t(promptKey)}
         </h2>
-        <ThreatLine threat={threat} start={start} />
+        <ThreatLine threat={threat} start={start} played={played !== null} />
         <div className={`board-fit overflow-hidden rounded-xl shadow-md ${status === 'incorrect' && !neutral ? 'feedback-shake' : ''}`}>
           <Board
             position={position}
@@ -938,7 +938,7 @@ function CombinationView({
                 ? t('combination.done')
                 : t('combination.movesLeft', { n: left })}
         </p>
-        <ThreatLine threat={threat} start={start} />
+        <ThreatLine threat={threat} start={start} played={shownMove !== null} />
         <div className={`board-fit overflow-hidden rounded-xl shadow-md ${phase === 'wrong' ? 'feedback-shake' : ''}`}>
           <Board
             position={shown}

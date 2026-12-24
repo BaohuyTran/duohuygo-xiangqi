@@ -669,14 +669,14 @@ colours). Transfer is the hold task `i07-g1`. Three more decisions are the unit 
 **Deviations from 02 i07 and 05 §4.** (1) Only two of the seven planned old exercises are used, both repaired: under the course's rule all stored answers of `u9l3` and `u11l3` lose. (2) Lessons have 6 or 7 practice items instead of 5 or 6.
 (3) `i07.m3` ("any trade helps the defender") is new. (4) i07l3 also has two faster mates by checks, the strongest kind of counter-attack.
 
-**Threat arrow.** The cards and the eight G2 items show the opponent's threat (field `threat`): an arrow on the board until the learner moves, and a line under the prompt that names the move. The tests prove that it is the threat the engine finds.
+**Threat arrow.** The cards and the eight G2 items show the opponent's threat (field `threat`): an arrow on the board and a line under the prompt that names the move, both until the learner moves. The tests prove that it is the threat the engine finds.
 
 **Sources.** 37 positions come from seeds of `src/content/i06-patterns.ts` (generator `i06-patterns`), 11 from `src/content/i07-patterns.ts` (`arena`: two attacking armies of nearly equal material; `fork`: a piece of the
 opponent attacks two strong pieces), 4 from the old lessons. `scripts/generate-i07.ts` searches seeds and proves the plan again, `scripts/i07-items.ts` holds the items, `scripts/build-i07.ts` writes both content files.
 
 **Rules checked by `pilot-i07-defence.test.ts`.** The opponent has exactly one clear threat (mate in one, mate in two, or a fork that wins at least 2 points), and the learner has no win of its own. The class of every legal move follows the
 rule of i06: gains count from before the move, `error` = a forced mate within 2 or a loss of ≥ 1 at 6 plies, accepted = nothing lost at 4 and 6 plies, and the verdicts still hold at 8 plies. At most a third of the legal moves
-are accepted. An accepted check must settle the matter without further checks. Every reason of an accepted row is checked on the board, and the misconception of every wrong move follows from what the move does.
+are accepted. After each reply to an accepted check, the learner must have a non-checking move that preserves the result or a forced win within two moves. Every reason of an accepted row is checked on the board, and the misconception of every wrong move follows from what the move does.
 
 **Rules checked by the other files.** `pilot-i07.test.ts`: structure, prompts, arrows, reuse, near duplicates, two unexposed check forms, every claim of the cards, and the three faster attacks (every reply is mated, no
 other first move mates within five moves). `pilot-i07-task.test.ts`: every table of the line `i07l4-04` and of the task, and sound replies of the opponent. `pilot-i07-texts.test.ts`: every text names the moves it relies on in the learner's

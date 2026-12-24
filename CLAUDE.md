@@ -115,7 +115,7 @@ vite-plugin-pwa (manifest + Workbox service worker, `registerType: 'autoUpdate'`
     │   ├── LineView.tsx    # `line` items: tree play, authored replies by coverage + seed, hand-over to a partner off the tree
     │   ├── PlayView.tsx    # `play` tasks: game vs a training partner, disclosures, refusal/warning, saved mid-game, rubric result
     │   ├── ReviewView.tsx  # `review` tasks: mark the turning point, play a better move, choose the reason (R7)
-    │   ├── ThreatLine.tsx  # Names the opponent's threat (`threat`), which the board draws as an arrow until the learner moves
+    │   ├── ThreatLine.tsx  # Names the opponent's threat (`threat`), which the board draws as an arrow; both show until the learner moves
     │   ├── FeedbackPanel.tsx# Shared fixed feedback footer + PrimaryButton (decision / choice / line)
     │   ├── PuzzleList.tsx  # Puzzles grouped by difficulty or theme, solved state
     │   ├── PuzzlePlayer.tsx# Puzzle play: hints, auto reply, show solution, next puzzle
@@ -308,8 +308,8 @@ Tests live next to the code as `*.test.ts(x)`. Component tests start with
   some stored step) makes the practice opponent pick among `variedDefenceReplies` (mate: the longest mate distance
   only, never a reply allowing a quicker mate; win-material: best search score), unseen first, then by seed; the
   record gets `path`. Without the flag, and in jump tests, the stored line is played as before.
-- `threat` (`{ from, to }`, optional; S3.6.c, D20): the move the opponent would play if the learner passed. The board draws it as an arrow until the learner moves, and `ThreatLine` names it
-  under the prompt. It is help, so only `learn` cards and G2 `move` / `decision` / `combination` items may have it; the validator proves that it forces mate within 2 or wins ≥ 2 points.
+- `threat` (`{ from, to }`, optional; S3.6.c, D20): the move the opponent would play if the learner passed. The board draws it as an arrow and `ThreatLine` names it under the
+  prompt, both until the learner moves. It is help, so only `learn` cards and G2 `move` / `decision` / `combination` items may have it; the validator proves that it forces mate within 2 or wins ≥ 2 points.
 - `assist` (G3 G2 G1 G0 TR) is required on decision/choice/line. Move items (move, capture, combination, decision, line) at
   G1/G0/TR need `feedback { purpose, keyReply, commonError, temptingAlternative: { move, text } }`; the tempting move
   must be a legal move the item rejects. Hint ladder (decision `hints { idea, move }`, a target): 1 idea text, 2 the
@@ -621,9 +621,9 @@ Tests live next to the code as `*.test.ts(x)`. Component tests start with
   R5 90 + R1 10, counter-threat predicate at the end; §5.7 passes at 20 seeds). Unit pool `i07-p01`–`-p03`. Only four old rows are used (cards `u9l3#0`, `u11l3#0`; repaired `u9l3#5`, `u11l3#1`): every stored
   answer of these lessons loses under the course's rule. Items with their engine facts: `docs/curriculum-upgrade/i07-plan.md`; `npx tsx scripts/generate-i07.ts plan` proves them again (keep the plan and
   `scripts/i07-items.ts` in step); `npx tsx scripts/build-i07.ts [ids]` writes both JSON files with status `verified` (it resets approved statuses). Decision rule (`pilot-i07-defence.test.ts`): the rule of i06,
-  and an accepted CHECK must settle the matter (`settles`: after every reply a move without check keeps what the check kept), because perpetual check loses. A decision has one clear threat (`threatOf`: mate in one,
+  and an accepted CHECK must settle the matter, because perpetual check loses (`settles`: after each reply to an accepted check, the learner must have a non-checking move that preserves the result or a forced win within two moves). A decision has one clear threat (`threatOf`: mate in one,
   mate in two, or a fork that wins ≥ 2 points) and no win for the learner. Misconceptions follow from what a move does: `i07.m1` stops the threat without a check and loses, `i07.m2` threatens something and is too slow, `i07.m3`
-  (an addition to 02 i07) takes a Chariot, Horse or Cannon of at least the same value and loses. Every G2 item and card shows the threat (`threat`). Decisions: DECISIONS D20. Counts: `docs/curriculum-upgrade/coverage.md` ("Intermediate").
+  (an addition to 02 i07) loses despite taking a Chariot, Horse or Cannon worth at least the capturing piece's value minus half a point. Every G2 item and card shows the threat (`threat`). Decisions: DECISIONS D20. Counts: `docs/curriculum-upgrade/coverage.md` ("Intermediate").
 - Pilot `i08` (S2.15: `i08l3` + `i08-g1`, Red) is `src/content/lessons/i08-central-cannon.json` (`verified` until review);
   `src/content/pilot-i08.test.ts` pins its ladder, deviations, contrasts and the material safety of accepted moves / replies.
 - Pilot `a03` (S2.16: `a03l1`–`a03l3` + `a03-g1`, both colours) is `src/content/lessons/a03-improving-pieces.json`, with the

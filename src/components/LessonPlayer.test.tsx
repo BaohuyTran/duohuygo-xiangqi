@@ -296,7 +296,12 @@ describe('LessonPlayer', () => {
       );
     };
     const arrow = () => screen.queryByTestId('threat-arrow') !== null;
-    const line = () => screen.queryByTestId('threat-line')?.textContent;
+    /** The line that names the threat; 'hidden' while a move is on the board (it keeps its place). */
+    const line = () => {
+      const p = screen.queryByTestId('threat-line');
+      expect(p?.classList.contains('invisible') ?? false).toBe(p?.getAttribute('aria-hidden') === 'true');
+      return p?.getAttribute('aria-hidden') ? 'hidden' : p?.textContent;
+    };
     const named = (move: string) => translate('en', 'lesson.threat', { move });
 
     it('a card shows the arrow and names the move, in the notation of the opponent’s side', () => {
@@ -304,19 +309,19 @@ describe('LessonPlayer', () => {
       expect([arrow(), line()]).toEqual([true, named('R2=6')]); // Black threatens b3-f3
     });
 
-    it('a guided move item shows the arrow until the learner moves, and again for a retry', () => {
+    it('a guided move item shows both until the learner moves, and again for a retry', () => {
       play('i07l1-03', 'i07l1-04');
       expect([arrow(), line()]).toEqual([true, named('R8+6')]); // Red threatens b3-b9
       tap('g7');
       tap('h7');
       expect(screen.getByRole('alert').textContent).toMatch(/Not quite/);
-      expect(arrow()).toBe(false);
+      expect([arrow(), line()]).toEqual([false, 'hidden']);
       press('Try again');
-      expect(arrow()).toBe(true);
+      expect([arrow(), line()]).toEqual([true, named('R8+6')]);
       tap('e9');
       tap('f9');
       expect(screen.getByRole('alert').textContent).toMatch(/Correct!/);
-      expect([arrow(), line()]).toEqual([false, named('R8+6')]);
+      expect([arrow(), line()]).toEqual([false, 'hidden']);
       // the next item (G1) gives no such help
       press('Continue');
       expect([arrow(), line()]).toEqual([false, undefined]);
@@ -329,16 +334,16 @@ describe('LessonPlayer', () => {
         expect([arrow(), line()]).toEqual([true, named('R2+4')]);
         tap('f9');
         tap('g9');
-        expect([screen.getByTestId('feedback-panel').dataset.tone, arrow()]).toEqual(['correct', false]);
+        expect([screen.getByTestId('feedback-panel').dataset.tone, arrow(), line()]).toEqual(['correct', false, 'hidden']);
         cleanup();
         play('i07l3-02');
         expect([arrow(), line()]).toEqual([true, named('R2+4')]);
         tap('g8');
         tap('d8');
-        expect(arrow()).toBe(false);
+        expect([arrow(), line()]).toEqual([false, 'hidden']);
         act(() => vi.advanceTimersByTime(COMBINATION_REPLY_MS));
         expect(screen.getByTestId('combination-status').textContent).toMatch(/moves left: 1/);
-        expect(arrow()).toBe(false);
+        expect([arrow(), line()]).toEqual([false, 'hidden']);
       } finally {
         vi.useRealTimers();
       }

@@ -275,8 +275,8 @@ The implementer decided these points while building the unit. The independent co
    move of these positions is better. `i07l1` keeps both cards at their positions and one exercise of each lesson with a repair: `u9l3#5` (a Red Soldier added on d5) and `u11l3#1` (a Horse
    and an Elephant moved). `u9l3#1`–`#4` and `u11l3#2` are not used. T2 holds, and the planned `LEGACY_MAP` targets do not change. For a07: `u11l3#3` and `#4` run into a mate in three, so
    its pool cannot take them as they are.
-2. **Threat arrow.** 02 asks for "`move` (`defend`) with the threat shown as an arrow". The new optional field `threat` (`ExerciseMeta`) is a move of the opponent. The board draws it until the learner moves, and a line under the prompt
-   names it in the learner's notation, also for screen readers. The validator allows it on cards and on `move`, `decision` and `combination` items at G2 only. From G1 on the learner has to
+2. **Threat arrow.** 02 asks for "`move` (`defend`) with the threat shown as an arrow". The new optional field `threat` (`ExerciseMeta`) is a move of the opponent. The board draws it as an arrow and a line under the prompt
+   names it in the learner's notation, also for screen readers. Both show until the learner moves, and again for a retry. The validator allows it on cards and on `move`, `decision` and `combination` items at G2 only. From G1 on the learner has to
    find the threat, because that is the first step of every defence.
 3. **`i07.m3`, "any trade helps the defender"**, is an addition to the two misconceptions of 02. `i07l2` teaches the exchange of the attacker, so it also needs exchanges that lose.
 4. **Critical items.** Only the 12 check items with a threatened mate in one are `critical` (03 §4.1: "escaping mate in one"). In `i06` all ten defending items are critical, also those against a mate in two. There they are
@@ -286,7 +286,7 @@ The implementer decided these points while building the unit. The independent co
    `i02l3-06` (`e0-d2`) is outside it, and nothing needs to change there: in one line Black gives back one point of a lead of ten, and every other move is worse.
 6. **Explanations of decisions.** The decisions of the lessons and of the unit pool have an `explanation` with the moves of their position (16 items). In `i05` and `i06` they had only the reason of the played row. The decisions of the check pool have
    none, because assessments show no authored feedback.
-7. **No slower mate.** The three faster attacks (`combination`, mate in two while the opponent threatens mate in one) have no other first move that mates within five moves, also where the prompt states the number of moves (stricter than D19 no. 9).
+7. **No slower mate.** The three faster attacks (`combination`, mate in two while the opponent threatens mate in one) have no other first move that forces mate within five moves, also where the prompt states the number of moves (stricter than D19 no. 9).
 8. **The last position of the task.** `i07-g1` ends with a counter-threat, as `a07-g1` does. Its last tree node uses the holding predicate as objective. A sound move without a threat is `dubious` there, and `R5` alone cannot reach the pass mark without
    the threat.
 9. **Shared code.** The defence rule, the longer look and the reasons moved from `pilot-i06-defence.test.ts` to `i06-test-lib.ts`, so both units are proven with the same functions. The assertions of `i06` did not change.

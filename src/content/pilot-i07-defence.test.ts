@@ -4,9 +4,8 @@ import { describe, expect, it } from 'vitest';
 import { isGeneralAttacked, legalMoves } from '../engine';
 import { checkMove, positionOf } from '../lessons/answers';
 import { gives } from './i04-patterns';
-import { settles } from './i07-patterns';
 import type { AssessmentItem, ChoiceExercise, DecisionExercise, MoveExercise } from './types';
-import { own, pool, byId, lessonOf, keyOf, mv, punishers, classesOf, holdsLater, quietMove, isGeneralMove, threatened, CLAIM, misconceptionOf, tableFollowsTheRule } from './i07-test-lib';
+import { own, pool, byId, lessonOf, keyOf, mv, punishers, classesOf, holdsLater, quietMove, isGeneralMove, threatened, settles, CLAIM, misconceptionOf, tableFollowsTheRule } from './i07-test-lib';
 
 /** What the opponent threatens in every defence: `mate1 <move>`, `mate2 <first move>` or `fork <captures> (<pieces>)`. */
 const DEFEND: Record<string, string> = {
@@ -29,7 +28,7 @@ const DECISIONS: Record<string, string> = {
   'i07l3-08': 'mate1 i6-f6',
   'i07l4-02': 'mate1 h4-h8',
   'i07l4-03': 'mate1 c0-c1',
-  'i07l4-05': 'mate1 c2-c0',
+  'i07l4-05': 'mate1 g4-g0',
   'i07l4-07': 'mate1 b4-d4',
   'i07-p01': 'mate1 h8-h9',
   'i07-p02': 'fork d6-f7 d6-b7 (f7 b7)',
@@ -45,7 +44,7 @@ const DECISIONS: Record<string, string> = {
   'i07-c12': 'fork c6-e5 c6-a7 c9-a7 (e5 a7)',
   'i07-c13': 'mate1 h5-h8',
   'i07-c15': 'mate1 f5-f9',
-  'i07-c16': 'mate1 e4-f4',
+  'i07-c16': 'mate1 a0-b0',
 };
 const PICKS: Record<string, string> = {
   'i07l2-07': 'mate1 f6-g8',
@@ -96,7 +95,7 @@ describe('goal defend', () => {
       const classes = classesOf(id, p);
       for (const [k, { cls }] of classes) expect(cls === 'target', k).toBe(stops.includes(k));
       holdsLater(p, classes);
-      for (const k of stops) if (gives(p, mv(p, k))) expect(settles(p, mv(p, k)), `${k}: holds only by checking for ever`).not.toBeNull();
+      for (const k of stops) if (gives(p, mv(p, k))) expect(settles(p, k), `${k}: holds only by checking for ever`).toBe(true);
       if (e.prompt === 'i07.p.trade') for (const k of stops) expect(CLAIM['i06.r.exchange'](p, k, t), k).toBe(true);
       expect(e.nature).toBe(stops.every((k) => quietMove(p, k)) ? 'quiet' : 'tactic');
       expect([e.misconceptions, e.explanation]).toEqual([[], `${id}.x`]);
@@ -147,7 +146,7 @@ describe('choices', () => {
       const classes = classesOf(id, p);
       const accepted = [...classes].filter(([, c]) => c.cls === 'target').map(([k]) => k);
       expect(accepted.length * 3).toBeLessThanOrEqual(classes.size);
-      for (const k of accepted) if (gives(p, mv(p, k))) expect(settles(p, mv(p, k)), k).not.toBeNull();
+      for (const k of accepted) if (gives(p, mv(p, k))) expect(settles(p, k), k).toBe(true);
       holdsLater(p, classes);
       expect(e.options.map((o) => o.id)).toEqual(['a', 'b', 'c', 'd']);
       const [right, ...wrong] = e.options;

@@ -2462,7 +2462,7 @@
         "kind": "generated",
         "generator": "i06-patterns",
         "generatorVersion": "1",
-        "seed": "4272:mixfull:def:black"
+        "seed": "77250:rrfull:def:black"
       },
       "side": "red",
       "strand": "DE",
@@ -2471,9 +2471,10 @@
       "assist": "G0",
       "misconceptions": [
         "i07.m1",
-        "i07.m2"
+        "i07.m2",
+        "i07.m3"
       ],
-      "fen": "2baka3/1P7/R8/1c7/6p2/2Ppr4/2p6/2p5B/2n2K3/1C1A3R1 w - - 0 1",
+      "fen": "2b1k1b2/N7P/n2a5/p5p2/9/r8/6Pc1/4BA3/3RA4/rR1K1NB2 w - - 0 1",
       "unit": "i07",
       "objective": "i07l4",
       "prompt": "a03.n.red",
@@ -2485,280 +2486,142 @@
           "move": "b0-c0",
           "class": "error",
           "source": "authored",
-          "reason": "i05.r.mate"
+          "reason": "i07.r.slow.mate",
+          "misconception": "i07.m2"
         },
         {
           "move": "b0-a0",
           "class": "error",
           "source": "authored",
-          "reason": "i05.r.mate"
+          "reason": "i07.r.trade.mate",
+          "misconception": "i07.m3"
         },
         {
-          "move": "b0-b1",
-          "class": "error",
-          "source": "authored",
-          "reason": "i05.r.mate"
-        },
-        {
-          "move": "b0-b2",
-          "class": "error",
-          "source": "authored",
-          "reason": "i05.r.mate"
-        },
-        {
-          "move": "b0-b3",
-          "class": "error",
-          "source": "authored",
-          "reason": "i05.r.mate"
-        },
-        {
-          "move": "b0-b4",
-          "class": "error",
-          "source": "authored",
-          "reason": "i05.r.mate"
-        },
-        {
-          "move": "b0-b5",
-          "class": "error",
-          "source": "authored",
-          "reason": "i05.r.mate"
-        },
-        {
-          "move": "d0-e1",
+          "move": "d0-e0",
           "class": "error",
           "source": "authored",
           "reason": "i07.r.later.loses",
           "misconception": "i07.m1"
         },
         {
-          "move": "h0-i0",
+          "move": "f0-g2",
           "class": "error",
           "source": "authored",
           "reason": "i05.r.mate"
         },
         {
-          "move": "h0-g0",
+          "move": "g0-i2",
           "class": "error",
           "source": "authored",
           "reason": "i05.r.mate"
         },
         {
-          "move": "h0-f0",
-          "class": "error",
-          "source": "authored",
-          "reason": "i05.r.mate"
-        },
-        {
-          "move": "h0-e0",
+          "move": "d1-c1",
           "class": "error",
           "source": "authored",
           "reason": "i07.r.later.loses",
           "misconception": "i07.m1"
         },
         {
-          "move": "h0-h1",
-          "class": "error",
+          "move": "d1-b1",
+          "class": "target",
           "source": "authored",
-          "reason": "i05.r.mate"
+          "reason": "i05.r.guard"
         },
         {
-          "move": "h0-h2",
-          "class": "error",
-          "source": "authored",
-          "reason": "i07.r.later.loses",
-          "misconception": "i07.m1"
-        },
-        {
-          "move": "h0-h3",
-          "class": "error",
-          "source": "authored",
-          "reason": "i07.r.later.mate",
-          "misconception": "i07.m1"
-        },
-        {
-          "move": "h0-h4",
+          "move": "d1-a1",
           "class": "error",
           "source": "authored",
           "reason": "i07.r.later.loses",
           "misconception": "i07.m1"
         },
         {
-          "move": "h0-h5",
+          "move": "d1-d2",
+          "class": "error",
+          "source": "authored",
+          "reason": "i07.r.later.loses",
+          "misconception": "i07.m1"
+        },
+        {
+          "move": "d1-d3",
+          "class": "error",
+          "source": "authored",
+          "reason": "i07.r.later.loses",
+          "misconception": "i07.m1"
+        },
+        {
+          "move": "d1-d4",
+          "class": "error",
+          "source": "authored",
+          "reason": "i07.r.later.loses",
+          "misconception": "i07.m1"
+        },
+        {
+          "move": "d1-d5",
+          "class": "error",
+          "source": "authored",
+          "reason": "i07.r.later.loses",
+          "misconception": "i07.m1"
+        },
+        {
+          "move": "d1-d6",
+          "class": "error",
+          "source": "authored",
+          "reason": "i07.r.later.loses",
+          "misconception": "i07.m1"
+        },
+        {
+          "move": "d1-d7",
+          "class": "error",
+          "source": "authored",
+          "reason": "i07.r.later.loses",
+          "misconception": "i07.m1"
+        },
+        {
+          "move": "e1-d2",
           "class": "error",
           "source": "authored",
           "reason": "i05.r.mate"
         },
         {
-          "move": "h0-h6",
+          "move": "e2-g4",
           "class": "error",
           "source": "authored",
           "reason": "i05.r.mate"
         },
         {
-          "move": "h0-h7",
+          "move": "e2-c4",
           "class": "error",
           "source": "authored",
           "reason": "i05.r.mate"
         },
         {
-          "move": "h0-h8",
+          "move": "g3-g4",
           "class": "error",
           "source": "authored",
           "reason": "i05.r.mate"
         },
         {
-          "move": "h0-h9",
+          "move": "a8-c9",
           "class": "error",
           "source": "authored",
           "reason": "i07.r.slow.mate",
           "misconception": "i07.m2"
         },
         {
-          "move": "f1-f2",
+          "move": "a8-c7",
           "class": "error",
           "source": "authored",
           "reason": "i05.r.mate"
         },
         {
-          "move": "f1-f0",
+          "move": "i8-i9",
           "class": "error",
           "source": "authored",
           "reason": "i05.r.mate"
         },
         {
-          "move": "i2-g4",
-          "class": "error",
-          "source": "authored",
-          "reason": "i05.r.mate"
-        },
-        {
-          "move": "i2-g0",
-          "class": "error",
-          "source": "authored",
-          "reason": "i05.r.mate"
-        },
-        {
-          "move": "c4-c5",
-          "class": "error",
-          "source": "authored",
-          "reason": "i05.r.mate"
-        },
-        {
-          "move": "a7-b7",
-          "class": "error",
-          "source": "authored",
-          "reason": "i05.r.mate"
-        },
-        {
-          "move": "a7-c7",
-          "class": "error",
-          "source": "authored",
-          "reason": "i05.r.mate"
-        },
-        {
-          "move": "a7-d7",
-          "class": "error",
-          "source": "authored",
-          "reason": "i05.r.mate"
-        },
-        {
-          "move": "a7-e7",
-          "class": "error",
-          "source": "authored",
-          "reason": "i06.r.loses"
-        },
-        {
-          "move": "a7-f7",
-          "class": "target",
-          "source": "authored",
-          "reason": "i05.r.guard"
-        },
-        {
-          "move": "a7-g7",
-          "class": "error",
-          "source": "authored",
-          "reason": "i05.r.mate"
-        },
-        {
-          "move": "a7-h7",
-          "class": "error",
-          "source": "authored",
-          "reason": "i05.r.mate"
-        },
-        {
-          "move": "a7-i7",
-          "class": "error",
-          "source": "authored",
-          "reason": "i05.r.mate"
-        },
-        {
-          "move": "a7-a8",
-          "class": "error",
-          "source": "authored",
-          "reason": "i05.r.mate"
-        },
-        {
-          "move": "a7-a9",
-          "class": "error",
-          "source": "authored",
-          "reason": "i05.r.mate"
-        },
-        {
-          "move": "a7-a6",
-          "class": "error",
-          "source": "authored",
-          "reason": "i05.r.mate"
-        },
-        {
-          "move": "a7-a5",
-          "class": "error",
-          "source": "authored",
-          "reason": "i05.r.mate"
-        },
-        {
-          "move": "a7-a4",
-          "class": "error",
-          "source": "authored",
-          "reason": "i05.r.mate"
-        },
-        {
-          "move": "a7-a3",
-          "class": "error",
-          "source": "authored",
-          "reason": "i05.r.mate"
-        },
-        {
-          "move": "a7-a2",
-          "class": "error",
-          "source": "authored",
-          "reason": "i05.r.mate"
-        },
-        {
-          "move": "a7-a1",
-          "class": "error",
-          "source": "authored",
-          "reason": "i05.r.mate"
-        },
-        {
-          "move": "a7-a0",
-          "class": "error",
-          "source": "authored",
-          "reason": "i05.r.mate"
-        },
-        {
-          "move": "b8-b9",
-          "class": "error",
-          "source": "authored",
-          "reason": "i05.r.mate"
-        },
-        {
-          "move": "b8-a8",
-          "class": "error",
-          "source": "authored",
-          "reason": "i05.r.mate"
-        },
-        {
-          "move": "b8-c8",
+          "move": "i8-h8",
           "class": "error",
           "source": "authored",
           "reason": "i05.r.mate"
@@ -2770,7 +2633,7 @@
         "keyReply": "i07.fb.later.key",
         "commonError": "i07.fb.later.error",
         "temptingAlternative": {
-          "move": "h0-h2",
+          "move": "d0-e0",
           "text": "i07-c16.tempt"
         }
       }

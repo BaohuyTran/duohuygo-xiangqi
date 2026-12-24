@@ -8,13 +8,13 @@ import { positionOf } from '../lessons/answers';
 import { bestCombinationReplies, winningMoves } from '../lessons/combination';
 import { flip, gives } from './i04-patterns';
 import { escapes, GENERATOR_VERSION as I06_VERSION, holds, isQuiet, matesIn1, sample as sampleI06 } from './i06-patterns';
-import { counterOf, GENERATOR_VERSION, sample } from './i07-patterns';
+import { GENERATOR_VERSION, sample } from './i07-patterns';
 import { nearDuplicate } from './near-duplicate';
 import { normalKey } from './normalize';
 import { poolFiles } from './pools';
 import { allUnits } from './index';
 import type { AssessmentItem, CombinationExercise, Exercise, LearnExercise, MoveExercise } from './types';
-import { i07, lessonItems, practice, unitPool, pool, own, byId, keyOf, mv, after, threatened, classesOf, misconceptionOf } from './i07-test-lib';
+import { i07, lessonItems, practice, unitPool, pool, own, byId, keyOf, mv, after, keepsOver, threatened, classesOf, misconceptionOf } from './i07-test-lib';
 
 const step = (s: { from: string; to: string }) => `${s.from}-${s.to}`;
 const races = own.filter((e) => e.type === 'combination') as CombinationExercise[];
@@ -120,11 +120,11 @@ describe('unit i07 (S3.6.c)', () => {
       expect(e.side, e.id).toBe(p.turn);
     }
     expect(from).toEqual({ 'i07l1-01': 'u9l3#0', 'i07l1-02': 'u9l3#5', 'i07l1-05': 'u11l3#0', 'i07l1-06': 'u11l3#1' });
-    // the repairs (docs/curriculum-upgrade/i07-plan.md): a Red Soldier added; the hanging Horse and Elephant moved. The stored answer of u9l3#5 stays
+    // the repairs (docs/curriculum-upgrade/i07-plan.md): a Red Soldier added; a Chariot in place of the hanging Horse, the Elephant moved. The stored answer of u9l3#5 stays
     expect(pieces(byId('i07l1-02'))).toEqual({ ...pieces(old('u9l3#5')), d5: 'P' });
     expect((byId('i07l1-02') as MoveExercise).solution).toEqual((old('u9l3#5') as MoveExercise).solution);
-    const { f3, c0, ...rest } = pieces(old('u11l3#1'))!;
-    expect(pieces(byId('i07l1-06'))).toEqual({ ...rest, h8: f3, g4: c0 });
+    const { f3: _horse, c0, ...rest } = pieces(old('u11l3#1'))!;
+    expect(pieces(byId('i07l1-06'))).toEqual({ ...rest, h3: 'R', g4: c0 });
   });
 
   it('the threat is shown (field `threat`) on every card and every G2 item, and nowhere else', () => {
@@ -173,16 +173,17 @@ describe('i07 cards', () => {
     expect(classes.get('b5-b8')!.cls).toBe('error');
     expect(misconceptionOf(p, 'b5-b8', t, classes.get('b5-b8')!.mate)).toBe('i07.m3');
   }, 120000);
-  it('i07l3-01: the counter-threat: if the Chariot takes the Horse, mate follows', () => {
+  it('i07l3-01: the counter-threat: mate follows if the Elephant takes the Cannon, and every other answer loses material', () => {
     const e = byId('i07l3-01') as LearnExercise,
       p = positionOf(e),
-      t = threatened(p, 'capture b1-a1 (a1)');
+      t = threatened(p, 'capture g9-i7 (i7)', true);
     expect(step(e.threat!)).toBe(t.moves[0]);
-    expect(isQuiet(p, mv(p, 'c6-c7'))).toBe(true);
-    const q = after(p, 'c6-c7');
-    expect(matesIn1(flip(q)).map((m) => m.move)).toEqual(['g9-g8']);
-    expect(counterOf(p, mv(p, 'c6-c7'), mv(q, 'b1-a1'))).toEqual({ answer: 'g9-g8', kind: 'mate' });
-    expect(classesOf(e.id!, p).get('c6-c7')!.cls).toBe('target');
+    expect(isQuiet(p, mv(p, 'i6-c6'))).toBe(true);
+    const q = after(p, 'i6-c6');
+    expect(matesIn1(flip(q)).map((m) => m.move)).toEqual(['c6-c9']);
+    expect(matesIn1(after(q, 'g9-i7')).map((m) => m.move)).toEqual(['c6-c9']);
+    // whatever the opponent answers, ten plies on the learner is at least 2 points up
+    expect(keepsOver(p, 'i6-c6', 10, 1.5)).toBe(true);
   }, 120000);
   it('i07l3-04 (i07.m2): every counter-attack is too slow; only two quiet guards hold', () => {
     const { p, t, classes, right } = verdicts('i07l3-04', 'mate1 h6-f6');
@@ -223,11 +224,12 @@ describe('i07: the learner is threatened with mate and mates first', () => {
       expect(e.prompt).toBe(neutral ? `a03.n.${e.side}` : 'i07.p.race');
       expect(e.hints).toEqual(neutral ? undefined : ['i07.h.race']);
       expect(!!e.feedback).toBe(e.assist !== 'G2');
-      if (!e.feedback) return;
-      // the tempting check only delays: some reply leaves no forced mate within four more moves
-      const t = mv(p, e.feedback.temptingAlternative.move);
-      expect(gives(p, t)).toBe(true);
-      expect(escapes(p, t, 2).some((r) => holds(p, t, r)), 'mates too, only later').toBe(true);
+      if (e.feedback) expect(gives(p, mv(p, e.feedback.temptingAlternative.move)), 'the tempting move is a check').toBe(true);
+      // no other first move mates later: the opponent mates within two, or some reply leaves no forced mate within four more moves
+      for (const m of legalMoves(p).filter((x) => keyOf(x) !== first)) {
+        const q = makeMove(p, m);
+        expect(hasForcedWin(q, 1) || hasForcedWin(q, 2) || escapes(p, m, 2).some((r) => holds(p, m, r)), `${keyOf(m)} mates too, only later`).toBe(true);
+      }
     }, 120000);
 });
 

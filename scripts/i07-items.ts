@@ -84,7 +84,7 @@ const LESSONS: Record<string, Item[]> = {
     { id: 'i07l1-03', kind: 'defend', from: 'i06:2029:rh:def', assist: 'G2', prompt: 'one', depth: 2, solution: 'e9-f9' },
     { id: 'i07l1-04', kind: 'defend', from: 'i06:1380:tr:def', assist: 'G1', prompt: 'one', depth: 2, solution: 'e8-f7', fb: 'stop', tempt: 'b3-b0' },
     { id: 'i07l1-05', kind: 'card', from: 'u11l3#0' },
-    { id: 'i07l1-06', kind: 'defend', from: 'u11l3#1', edit: { f3: null, h8: 'N', c0: null, g4: 'B' }, assist: 'G1', prompt: 'two', depth: 2, solution: 'd2-e1', fb: 'stop', tempt: 'f0-e1' },
+    { id: 'i07l1-06', kind: 'defend', from: 'u11l3#1', edit: { f3: null, h3: 'R', c0: null, g4: 'B' }, assist: 'G1', prompt: 'two', depth: 2, solution: 'd2-e1', fb: 'stop', tempt: 'f0-e1' },
     { id: 'i07l1-07', kind: 'decision', from: 'i06:356:mix:def:black', assist: 'G1', prompt: 'two', fb: 'stop', hint: 'two', solution: 'd0-e1', tempt: 'd5-f5' },
     { id: 'i07l1-08', kind: 'decision', from: 'i06:6571:mix:def', assist: 'G0', fb: 'stop', tempt: 'a9-a4' },
     { id: 'i07l1-09', kind: 'decision', from: 'i06:75:mix:def', assist: 'G0', fb: 'stop', tempt: 'c8-b8' },
@@ -100,7 +100,7 @@ const LESSONS: Record<string, Item[]> = {
     { id: 'i07l2-08', kind: 'decision', from: 'i06:99385:mix:def', assist: 'G0', fb: 'trade', tempt: 'h9-i9' },
   ],
   i07l3: [
-    { id: 'i07l3-01', kind: 'card', from: 'arena:3097:lean' },
+    { id: 'i07l3-01', kind: 'card', from: 'i06:6578:mix' },
     { id: 'i07l3-02', kind: 'race', from: 'arena:100730:duel', assist: 'G2', prompt: 'race', hint: 'race' },
     { id: 'i07l3-03', kind: 'decision', from: 'fork:2927:rhlean:black', assist: 'G2', prompt: 'counter', hint: 'counter', solution: 'b2-d2' },
     { id: 'i07l3-04', kind: 'card', from: 'arena:7126:duel:black', misconceptions: [M2] },
@@ -114,7 +114,7 @@ const LESSONS: Record<string, Item[]> = {
     { id: 'i07l4-02', kind: 'decision', from: 'i06:10197:mix:def', assist: 'G2', prompt: 'later', hint: 'later', solution: 'f9-g9' },
     { id: 'i07l4-03', kind: 'decision', from: 'i06:6838:mix:def:black', assist: 'G2', prompt: 'later', hint: 'later', solution: 'e1-f1' },
     { id: 'i07l4-04', kind: 'line', from: 'i06:6992:mix:def', assist: 'G1', prompt: 'line', fb: 'later', tempt: 'f8-h8' },
-    { id: 'i07l4-05', kind: 'decision', from: 'i06:6585:mix:def:black', assist: 'G1', prompt: 'later', fb: 'later', hint: 'later', solution: 'c0-e2', tempt: 'g0-e2' },
+    { id: 'i07l4-05', kind: 'decision', from: 'i06:4311:mix:def:black', assist: 'G1', prompt: 'later', fb: 'later', hint: 'later', solution: 'g0-e2', tempt: 'c0-e2' },
     { id: 'i07l4-06', kind: 'pick', from: 'i06:6100:mixfull:def', assist: 'G0', right: 'f1-g1', wrong: { 'b3-g3': M1, 'f9-g9': M1, 'b3-b7': M2 } },
     { id: 'i07l4-07', kind: 'decision', from: 'arena:6533:duel', assist: 'G0', fb: 'later', tempt: 'a7-a4' },
     { id: 'i07-g1', kind: 'play', from: 'i06:61735:rr:def', assist: 'TR' },
@@ -141,7 +141,7 @@ const CHECKS: Item[] = [
   { id: 'i07-c13', kind: 'decision', from: 'i06:8403:mix:def', objective: 'i07l4', fb: 'later', tempt: 'i9-h9' },
   { id: 'i07-c14', kind: 'pick', from: 'i06:9772:mix:def:black', objective: 'i07l4', right: 'c0-e2', wrong: { 'g0-e2': M1, 'i0-i1': M1, 'f0-f1': M1 } },
   { id: 'i07-c15', kind: 'decision', from: 'i06:3328:mix:def', objective: 'i07l4', fb: 'later', tempt: 'd8-c8' },
-  { id: 'i07-c16', kind: 'decision', from: 'i06:4272:mixfull:def:black', objective: 'i07l4', fb: 'later', tempt: 'h0-h2' },
+  { id: 'i07-c16', kind: 'decision', from: 'i06:77250:rrfull:def:black', objective: 'i07l4', fb: 'later', tempt: 'd0-e0' },
 ].map((x) => ({ ...x, assist: 'G0' as const, extra: true }) as Item);
 export const ITEMS: readonly Item[] = [...Object.values(LESSONS).flat(), ...EXTRA, ...CHECKS];
 
@@ -151,7 +151,7 @@ const REASON: Readonly<Partial<Record<Way, string>>> = {
   back: 'i06.r.back', answer: 'i05.r.block',
 };
 /** The same for a threatened capture or fork. */
-const REASON_GAIN: Readonly<Partial<Record<Way, string>>> = { check: 'i07.r.check', exchange: 'i06.r.exchange', counter: 'i07.r.counter', guard: 'i07.r.guard', away: 'i07.r.away' };
+const REASON_GAIN: Readonly<Partial<Record<Way, string>>> = { check: 'i07.r.check', exchange: 'i06.r.exchange', counter: 'i07.r.counter' };
 
 const sol = (k: string) => ({ from: k.slice(0, 2), to: k.slice(3) });
 const flat = (k: string) => k.replace('-', '');

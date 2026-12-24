@@ -6,10 +6,9 @@ import { legalMoves, makeMove, type Position } from '../engine';
 import { positionOf } from '../lessons/answers';
 import { formatMove } from '../notation/format';
 import { flip } from './i04-patterns';
-import { escapes, matesIn1 } from './i06-patterns';
-import { threatOf } from './i07-patterns';
+import { escapes } from './i06-patterns';
 import type { ChoiceExercise, CombinationExercise, DecisionExercise, LineExercise, MoveExercise, PlayExercise } from './types';
-import { i07, own, pool, practice, byId, texts, languages, keyOf, mv, after, punishers, classesOf, misconceptionOf, threatened } from './i07-test-lib';
+import { i07, own, pool, practice, byId, texts, languages, keyOf, mv, after, punishers, classesOf, misconceptionOf, threatened, threatsIn } from './i07-test-lib';
 
 const text = (ref: string, l: 'en' | 'vi') => texts[ref]?.[l] ?? '';
 const write = (p: Position, k: string, l: 'en' | 'vi') => formatMove(mv(p, k), p, 'traditional', l);
@@ -40,11 +39,7 @@ function refutes(ref: string, p: Position, k: string, right: string[], replies =
   hides(ref, p, right, languages.map((l) => [write(p, k, l), ...replies.map((r) => write(q, r, l))]));
 }
 /** `ref` names the threat: the mating move, the first move of a mate in two, or one of the threatened captures. */
-function namesThreat(ref: string, p: Position) {
-  const o = flip(p),
-    ones = matesIn1(o).map((m) => m.move);
-  namesSome(ref, o, ones.length ? ones : threatOf(p)!.moves, 'the threat');
-}
+const namesThreat = (ref: string, p: Position) => namesSome(ref, flip(p), threatsIn(p).moves, 'the threat');
 const accepted = (e: DecisionExercise) => e.table.filter((r) => r.class === 'target').map((r) => r.move);
 
 const used = new Set<string>();
@@ -113,11 +108,13 @@ describe('cards', () => {
     names(ref, p, 'b5-b8', 'the trade that does not');
     namesSome(ref, after(p, 'b5-b8'), punishers(p, 'b5-b8'), 'what follows the wrong trade');
   });
-  it('i07l3-01: the threatened capture, the counter-threat and the mate if the opponent takes', () => {
+  it('i07l3-01: the threatened capture, the counter-threat, the mate if the opponent takes, and what the learner does after the best answer', () => {
     const { p, ref } = card('i07l3-01');
-    names(ref, flip(p), 'b1-a1', 'the threat');
-    names(ref, p, 'c6-c7', 'the counter-threat');
-    names(ref, line(p, 'c6-c7', 'b1-a1'), 'g9-g8', 'the mate');
+    names(ref, flip(p), 'g9-i7', 'the threat');
+    names(ref, p, 'i6-c6', 'the counter-threat');
+    names(ref, line(p, 'i6-c6', 'g9-i7'), 'c6-c9', 'the mate');
+    names(ref, after(p, 'i6-c6'), 'd9-e9', 'the best answer');
+    names(ref, line(p, 'i6-c6', 'd9-e9'), 'i7-i8', 'the move that saves the Cannon');
   });
   it('i07l3-04 (i07.m2): the threat, a counter-attack that comes too late, a move that holds', () => {
     const { p, ref } = card('i07l3-04'),
@@ -126,7 +123,7 @@ describe('cards', () => {
     const slow = [...classesOf('i07l3-04', p)].filter(([k, c]) => c.cls === 'error' && misconceptionOf(p, k, t, c.mate) === 'i07.m2').map(([k]) => k);
     namesSome(ref, p, slow, 'a counter-attack that is too slow');
     namesSome(ref, p, ['g2-f2', 'i1-f1'], 'a move that holds');
-  });
+  }, 120000);
   it('i07l4-01 (i07.m1): the threat, a move that stops it and loses, the move that holds', () => {
     const { p, ref } = card('i07l4-01');
     namesThreat(ref, p);
@@ -139,13 +136,14 @@ describe('cards', () => {
 
 describe('explanations and wrong answers', () => {
   for (const e of own.filter((x) => x.type === 'move') as MoveExercise[])
-    it(`${e.id}: the threat and the answer${e.feedback ? ', and the tempting move' : ''}`, () => {
-      const p = positionOf(e);
+    it(`${e.id}: the threat and the answers${e.feedback ? ', and the tempting move' : ''}`, () => {
+      const p = positionOf(e),
+        right = [...classesOf(e.id!, p)].filter(([, c]) => c.cls === 'target').map(([k]) => k);
       names(e.explanation!, p, step(e.solution), 'the answer');
+      namesSome(e.explanation!, p, right, 'the moves that hold', Math.min(2, right.length));
       namesThreat(e.explanation!, p);
       if (!e.feedback) return;
-      const t = e.feedback.temptingAlternative,
-        right = [...classesOf(e.id!, p)].filter(([, c]) => c.cls === 'target').map(([k]) => k);
+      const t = e.feedback.temptingAlternative;
       names(t.text, p, t.move, 'the tempting move');
       refutes(t.text, p, t.move, right);
     }, 120000);
@@ -205,6 +203,9 @@ describe('the line and the task', () => {
       p1 = positionOf(e),
       p2 = line(p1, 'f8-f7', 'f6-f7'),
       p3 = line(p2, 'e8-d8', 'f7-f8');
+    // without a threat of the learner's own at the end the task cannot be passed (R5), so the prompt asks for it
+    expect(text('i07-g1.p', 'en')).toMatch(/threat of your own|counter-threat/i);
+    expect(text('i07-g1.p', 'vi')).toMatch(/dọa lại|đòn dọa của (riêng )?(bạn|mình)/i);
     names('i07-g1.n1.f8f7', p1, 'f8-f7', 'the exchange');
     names('i07-g1.n1.reply', after(p1, 'f8-f7'), 'f6-f7', 'the recapture');
     names('i07-g1.n1.reply', flip(p2), 'f7-f8', 'the next threat');

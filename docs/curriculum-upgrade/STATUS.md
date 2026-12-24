@@ -18,7 +18,7 @@ Procedure: [DRIVER.md](./DRIVER.md) · Work items: [BACKLOG.md](./BACKLOG.md) ·
   `a7-b9`, `i04-c15` `f7-e7`, `i05-c10` `e8-d9`. These units are only in the preview; fix them with a new version and a new review before S3.8. `i01` was not scanned, and no older
   unit was checked for a rejected first move that is only a slower mate (DECISIONS D19 no. 9). (4) Found while building `i07`: the boards of `combination` items show no file numbers, although
   their texts use the traditional notation (decision, choice and the boards of new-course `move` items have them). (5) The a07 pool cannot take `u11l3#3` and `#4` as 05 §4 plans, because both run into a
-  mate in three (D20 no. 1).
+  mate in three (D20 no. 1). (6) On narrow screens the browser may break a move at its hyphen ("H3-" / "5"), in the texts of every unit.
 
 ## Agent ownership
 

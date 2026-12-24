@@ -223,7 +223,7 @@ export function DecisionView({ exercise: ex, onFinished, onMistake, onAnswer, on
           {t(ex.prompt)}
         </h2>
         <p className="mb-3 text-sm font-semibold text-stone-500">{t('side.toMove', { side: t(`color.${side}`) })}</p>
-        <ThreatLine threat={threat} start={start} />
+        <ThreatLine threat={threat} start={start} played={shownMove !== null} />
         <div className={`board-fit overflow-hidden rounded-xl shadow-md ${phase === 'error' || phase === 'illegal' ? 'feedback-shake' : ''}`}>
           <Board
             position={shown}
