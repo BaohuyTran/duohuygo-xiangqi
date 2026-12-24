@@ -98,7 +98,7 @@ export const LESSONS: Record<string, Item[]> = {
     { id: 'i09l3-02', kind: 'card', seq: `${R} a0-a1 g7-f5`, highlight: ['f5', 'g5', 'd4', 'c7'], misconceptions: [M2] },
     { id: 'i09l3-03', kind: 'choice', seq: `${R} a0-a1 c9-e7 a1-d1`, assist: 'G2', strand: 'DE', options: [{ move: 'g7-f5' }, { move: 'h9-i9', tag: M1 }, { move: 'a9-b9', tag: M3 }] },
     { id: 'i09l3-04', kind: 'line', seq: `${R} c3-c4`, assist: 'G2', strand: 'DE', goal: 'jump', tempt: 'g7-h5', tree: { 'g7-f5': { 'h0-h5': { goal: 'elephant', tree: { 'c9-e7': null } }, 'h0-h6': { goal: 'elephant', tree: { 'c9-e7': null } } } } },
-    { id: 'i09l3-05', kind: 'decision', seq: `${R} h0-h6 c9-e7 a0-a1`, assist: 'G1', strand: 'DE', goal: { attack: 'h6' }, tempt: 'a9-a8', hint: 'h7-i7' },
+    { id: 'i09l3-05', kind: 'decision', seq: `${R} h0-h6 c9-e7 a0-a1`, assist: 'G1', strand: 'DE', goal: { attack: 'h6' }, tempt: 'g5-g4', hint: 'h7-i7' },
     { id: 'i09l3-06', kind: 'decision', seq: `${R} a0-a1 c6-c5 a1-f1`, assist: 'G1', strand: 'DE', goal: 'jump', tempt: 'g7-f5', hint: 'c7-d5' },
     { id: 'i09l3-07', kind: 'decision', seq: `${R} h0-h6`, assist: 'G0', prompt: 'counter', strand: 'DE', goal: { counter: 'h6' }, tempt: 'h9-i9', tag: M1, hint: 'h7-i7', critical: true },
   ],
@@ -113,18 +113,17 @@ export const LESSONS: Record<string, Item[]> = {
       id: 'i09-g1', kind: 'play', seq: 'h2-e2', goal: 'dev', tempt: 'a9-a8',
       sound: ['c6-c5', 'g6-g5', 'c9-e7', 'g9-e7', 'g7-f5', 'c7-d5', 'h7-i7', 'h7-h3'],
       lines: [
-        // each order of the first moves works against every reply; the Soldier step answers the Soldier that Red has pushed
-        'h9-g7 h0-g2 i9-h9 i0-h0 c9-e7 b0-c2 b9-c7 a0-a1 a9-a8 c3-c4 h7-h3',
+        // right side first: P7+1 against each set-up of Red
         'h9-g7 h0-g2 i9-h9 i0-h0 g6-g5 b0-c2 b9-c7 c3-c4 c9-e7 a0-a1 g7-f5',
-        'h9-g7 h0-g2 i9-h9 g3-g4 c9-e7 b0-c2 b9-c7 a0-a1 a9-a8 i0-h0 h7-h3',
-        'h9-g7 h0-g2 i9-h9 g3-g4 c6-c5 b0-c2 b9-c7 a0-a1 c9-e7 i0-h0 c7-d5',
-        'h9-g7 i0-i1 i9-h9 h0-g2 c9-e7 b0-c2 b9-c7 i1-d1 a9-a8 c3-c4 h7-h3',
-        'b9-c7 b0-c2 h9-g7 h0-g2 i9-h9 g3-g4 c9-e7 a0-a1 a9-a8 i0-h0 h7-h3',
+        'h9-g7 h0-g2 i9-h9 c3-c4 g6-g5 b0-c2 b9-c7 i0-h0 c9-e7 a0-a1 g7-f5',
+        'h9-g7 i0-i1 i9-h9 i1-d1 g6-g5 h0-g2 b9-c7 b0-c2 c9-e7 c3-c4 g7-f5',
+        // both Horses first: the Soldier step answers the Soldier that Red has pushed, or an Elephant comes first
+        'b9-c7 b0-c2 h9-g7 h0-g2 i9-h9 g3-g4 c9-e7 a0-a1 h7-i7 i0-i1 a9-a8',
         'b9-c7 b0-c2 h9-g7 h0-g2 i9-h9 g3-g4 c6-c5 a0-a1 c9-e7 i0-h0 c7-d5',
-        'b9-c7 c3-c4 h9-g7 b0-c2 i9-h9 h0-g2 c9-e7 a0-a1 a9-a8 i0-h0 h7-h3',
+        'b9-c7 c3-c4 h9-g7 b0-c2 i9-h9 h0-g2 c9-e7 a0-a1 h7-i7 i0-i1 a9-a8',
         'b9-c7 c3-c4 h9-g7 b0-c2 i9-h9 h0-g2 g6-g5 i0-h0 c9-e7 a0-a1 g7-f5',
       ],
-      reference: [['h9-g7', 'i9-h9', 'c9-e7', 'b9-c7', 'a9-a8', 'h7-h3'], ['b9-c7', 'h9-g7', 'i9-h9', 'c9-e7', 'a9-a8', 'h7-h3']],
+      reference: [['h9-g7', 'i9-h9', 'g6-g5', 'b9-c7', 'c9-e7', 'g7-f5'], ['b9-c7', 'h9-g7', 'i9-h9', 'c9-e7', 'h7-i7', 'a9-a8']],
     },
   ],
 };
