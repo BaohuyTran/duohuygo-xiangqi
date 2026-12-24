@@ -60,10 +60,10 @@ const LINES: Record<string, string[]> = {
   'i09l4-05.tempt': ['e6-e5 e4-e5'],
   'i09l4-06.h0g2': ['~h9-g7 h0-g2'],
   'i09l4-06.b0c2': ['~h9-g7 b0-c2'],
-  'i09l4-06.key': ['~h9-g7 e2-g2 b7-b0 a0-b0'],
-  'i09l4-06.tempt': ['c6-c5 b6-g6'],
+  'i09l4-06.key': ['~h9-g7 e2-c2 c6-c5'],
+  'i09l4-06.tempt': ['a9-b9 b5-b9'],
   'i09-c02.key': ['~b9-c7 c0-a2 a6-a5'],
-  'i09-c02.tempt': ['b9-a7 b2-b6 c5-c4 c3-c4'],
+  'i09-c02.tempt': ['b9-a7 b2-b6 a6-a5 b6-g6'],
   'i09-c04.key': ['~g7-e6 a0-a1 a6-a5'],
   'i09-c04.tempt': ['i9-h9 e6-a6'],
   'i09-c05.i0i1': ['~h9-g7 i0-i1'],
@@ -74,11 +74,11 @@ const LINES: Record<string, string[]> = {
   'i09-c06.tempt': ['g6-g5 g4-g5'],
   'i09-c07.key': ['a9-a8 a0-a1 a6-a5'],
   'i09-c07.tempt': ['a9-b9 b2-b9'],
-  'i09-c08.key': ['~c9-e7 e2-g2 b7-c7 g2-g6 b9-d8'],
-  'i09-c08.tempt': ['g9-e7 e2-g2 a6-a5 g2-g6'],
+  'i09-c08.key': ['~c9-e7 a0-a1 a6-a5'],
+  'i09-c08.tempt': ['e6-e5 e2-e5'],
   'i09-c09.h0h6': ['~c7-d5 h0-h6'],
-  'i09-c09.c3c4': ['~c7-d5 c3-c4'],
-  'i09-c09.key': ['~c7-d5 h0-h6 d5-c3'],
+  'i09-c09.b2b6': ['~c7-d5 b2-b6'],
+  'i09-c09.key': ['~c7-d5 h0-h6'],
   'i09-c09.tempt': ['c7-b5 b2-b7'],
   'i09-c10.key': ['h9-h8 g6-g5 h8-h3 a0-a1 i7-i3'],
   'i09-c10.tempt': ['h9-h2 e2-h2'],
@@ -89,20 +89,21 @@ const LINES: Record<string, string[]> = {
   'i09-c12.c': ['h9-i9 h0-h7'],
   'i09-c13.key': ['h7-h5 a0-b0 b7-e7'],
   'i09-c13.tempt': ['h7-i7 h0-h9 g7-h9 e2-e6'],
-  'i09-c14.h0g2': ['~b9-c7 h0-g2'],
-  'i09-c14.key': ['~b9-c7 e2-g2 g6-g5 g2-g5 g7-h5'],
-  'i09-c14.tempt': ['a9-a8 b2-b9'],
-  'i09-c15.key': ['b9-c7 e2-g2 b7-b0 a0-b0'],
-  'i09-c15.tempt': ['a9-a8 b6-b9'],
+  'i09-c14.h0g2': ['~c6-c5 h0-g2'],
+  'i09-c14.b0c2': ['~c6-c5 b0-c2'],
+  'i09-c14.key': ['~c6-c5 c0-a2 a6-a5'],
+  'i09-c14.tempt': ['c9-e7 d6-c6'],
+  'i09-c15.key': ['h7-i7', 'i9-h9'],
+  'i09-c15.tempt': ['g6-g5 h0-h7'],
   'i09-c16.b': ['~c9-e7 h6-i6'],
   'i09-c16.c': ['~a9-a8 b2-b9'],
   'i09l1-07.a': ['h9-g7'],
-  'i09l1-07.b': ['~c9-e7 e2-e6 e7-g5 e6-a6'],
+  'i09l1-07.b': ['~c9-e7 e2-e6 d9-e8 e6-a6'],
   'i09l1-07.c': ['~i9-i8 e2-e6'],
 };
 
 /** The loss shows only after more plies. */
-const SLOW = ['i09-c08.tempt', 'i09-c02.tempt'];
+const SLOW = ['i09-c02.tempt'];
 
 interface Ply {
   p: Position;

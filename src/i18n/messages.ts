@@ -6625,8 +6625,8 @@ export const messages = {
     vi: 'Hãy ra Mã hoặc Xe mà không mất quân.',
   },
   'i09.r.trade': {
-    en: 'This move trades pieces but doesn’t accomplish the task.',
-    vi: 'Nước này chỉ dẫn đến đổi quân, chưa đạt mục tiêu của bài.',
+    en: 'This capture doesn’t accomplish the task.',
+    vi: 'Nước ăn quân này chưa đạt mục tiêu của bài.',
   },
   'i09l1-06.hint': {
     en: 'What can Red’s central Cannon take now?',
@@ -6657,8 +6657,8 @@ export const messages = {
     vi: 'M8.7 vừa ra Mã vừa giữ Tốt đầu.',
   },
   'i09l1-07.b': {
-    en: 'The Elephant cannot take back after C5+4. Red can even take another Soldier with C5=9 after E5+7.',
-    vi: 'Sau P5.4, Tượng không ăn lại được Pháo. Nếu bạn đi T5.7, Đỏ còn có thể đi P5-9 ăn thêm Tốt.',
+    en: 'Red takes your central Soldier with C5+4. For example, if you play A4+5, Red can take another Soldier with C5=9.',
+    vi: 'Đỏ đi P5.4 ăn Tốt đầu của bạn. Chẳng hạn, nếu bạn đi S4.5, Đỏ có thể đi P5-9 ăn thêm một Tốt.',
   },
   'i09l1-07.c': {
     en: 'Lifting the Chariot leaves the central Soldier undefended against C5+4.',
@@ -6689,24 +6689,24 @@ export const messages = {
     vi: 'Xe nào còn phải giữ Mã ở vị trí ban đầu?',
   },
   'i09l2-03.c3c4': {
-    en: 'Red advances the Soldier on file 7 with P7+1. Free a Horse safely by advancing the Soldier that doesn’t face Red’s advanced Soldier.',
-    vi: 'Đỏ đi B7.1 tiến Tốt lộ 7. Hãy mở đường cho Mã mà không mất quân bằng cách tiến Tốt không đối mặt với Tốt Đỏ vừa tiến.',
+    en: 'Red plays P7+1. Advance your file-3 or file-7 Soldier without losing anything.',
+    vi: 'Đỏ đi B7.1. Hãy tiến Tốt lộ 3 hoặc 7 mà không mất quân.',
   },
   'i09.r.step': {
-    en: 'The Soldier clears the point in front of your Horse.',
-    vi: 'Tốt tiến lên mở đường cho Mã phía sau.',
+    en: 'Advancing the Soldier makes room for a Horse on that file.',
+    vi: 'Tiến Tốt mở đường cho Mã trên lộ này.',
   },
   'i09l2-03.hint2': {
     en: 'Which Soldier could Red take as soon as it steps forward?',
     vi: 'Tốt nào vừa tiến lên là Đỏ có thể ăn ngay?',
   },
   'i09l2-03.done': {
-    en: 'Your Chariot is out and your Soldier has cleared a path for a Horse without offering Red a capture.',
-    vi: 'Xe đã ra trận, còn Tốt đã mở đường cho Mã mà không để Đỏ ăn ngay.',
+    en: 'You brought out a Chariot and advanced a Soldier without losing anything.',
+    vi: 'Bạn đã ra Xe và tiến Tốt mà không mất quân.',
   },
   'i09l2-03.g3g4': {
-    en: 'Red advances the Soldier on file 3 with P3+1. Free a Horse safely by advancing the Soldier that doesn’t face Red’s advanced Soldier.',
-    vi: 'Đỏ đi B3.1 tiến Tốt lộ 3. Hãy mở đường cho Mã mà không mất quân bằng cách tiến Tốt không đối mặt với Tốt Đỏ vừa tiến.',
+    en: 'Red plays P3+1. Advance your file-3 or file-7 Soldier without losing anything.',
+    vi: 'Đỏ đi B3.1. Hãy tiến Tốt lộ 3 hoặc 7 mà không mất quân.',
   },
   'i09l2-03.early': {
     en: 'That lift works too. The main plan puts the Chariot behind the Cannon before a Soldier advances.',
@@ -6725,8 +6725,8 @@ export const messages = {
     vi: 'Hãy xem Đỏ có thể ăn gì khi bạn đi Xe hoặc Tốt.',
   },
   'i09l2-03.tempt': {
-    en: 'R1+1 leaves the Horse behind for Red’s C8+7.',
-    vi: 'X1.1 bỏ Mã phía sau, để Đỏ đi P8.7 ăn Mã.',
+    en: 'After R1+1, your Chariot no longer guards the Horse. Red takes it with C8+7.',
+    vi: 'Sau X1.1, Xe không còn giữ Mã. Đỏ đi P8.7 ăn Mã.',
   },
   'i09l2-04.p': {
     en: 'Connect your Elephants in the centre without losing anything.',
@@ -6789,8 +6789,8 @@ export const messages = {
     vi: 'Sau vài nước, Đỏ có thể ăn hơn ít nhất một Tốt.',
   },
   'i09l2-05.hint': {
-    en: 'Which Soldier blocks the way forward for the Horse you’ve already brought out?',
-    vi: 'Tốt nào đang cản đường tiến của Mã bạn đã đưa ra trận?',
+    en: 'What limits your Horse’s movement?',
+    vi: 'Điều gì đang hạn chế đường đi của Mã?',
   },
   'i09l2-05.purpose': {
     en: 'Your Horse has room to advance and Red cannot take the Soldier at once.',
@@ -6890,7 +6890,7 @@ export const messages = {
   },
   'i09l3-03.c': {
     en: 'Here R1=2 puts your Chariot in the path of C8+7.',
-    vi: 'Ở đây, X1-2 đưa Xe vào tầm ăn của Pháo Đỏ bằng P8.7.',
+    vi: 'X1-2 đưa Xe vào tầm Pháo Đỏ. Đỏ đi P8.7 ăn Xe.',
   },
   'i09l3-04.p': {
     en: 'Advance a Horse to the riverbank without losing anything.',
@@ -6901,8 +6901,8 @@ export const messages = {
     vi: 'Mã tiến lên an toàn và hoạt động linh hoạt hơn.',
   },
   'i09l3-04.hint': {
-    en: 'Which landing point is out of the path of Red’s Chariot?',
-    vi: 'Điểm đến nào nằm ngoài đường đi của Xe Đỏ?',
+    en: 'Which points can your Horse reach that Red already attacks?',
+    vi: 'Trong các điểm Mã có thể đến, Đỏ đang khống chế những điểm nào?',
   },
   'i09l3-04.h0h5': {
     en: 'Red crosses the river with R2+5. Strengthen the centre with an Elephant without losing anything.',
@@ -7149,16 +7149,16 @@ export const messages = {
     vi: 'Dù Pháo Đỏ đã tiến sâu, bạn vẫn lập được thế Bình phong mã.',
   },
   'i09l4-06.key': {
-    en: 'If Red plays C5=3, you can take a Horse with C2+7 and exchange your Cannon for it after R9=8.',
-    vi: 'Nếu Đỏ đi P5-3, bạn có thể đi P2.7 ăn Mã. Đỏ đáp X9-8 thì hai bên đổi Pháo lấy Mã.',
+    en: 'For example, if Red plays C5=7, you can make room for your Horse with P3+1.',
+    vi: 'Chẳng hạn, nếu Đỏ đi P5-7, bạn có thể đi B3.1 để mở đường cho Mã.',
   },
   'i09l4-06.error': {
     en: 'Check what the advanced Cannon can take as you develop.',
     vi: 'Khi ra quân, hãy xem Pháo Đỏ bên sân bạn có thể ăn gì.',
   },
   'i09l4-06.tempt': {
-    en: 'After P3+1 Red can take a Soldier with C8=3.',
-    vi: 'Sau B3.1, Đỏ có thể đi P8-3 ăn Tốt.',
+    en: 'R1=2 puts your Chariot on the same file as Red’s advanced Cannon. Red takes it with C8+4.',
+    vi: 'X1-2 đưa Xe đến cùng lộ với Pháo Đỏ đã qua sông. Đỏ đi P8.4 ăn Xe.',
   },
   'i09-g1.p': {
     en: 'You play Black against the Central Cannon. Set up the Screen Horses, bring out your pieces and lose nothing.',
@@ -7169,16 +7169,16 @@ export const messages = {
     vi: 'Pháo tiến đến hàng Tốt Đỏ, hạn chế Đỏ ra quân ở cánh đó.',
   },
   'i09.r.plan.c6c5': {
-    en: 'Your file-3 Soldier clears a path for the Horse behind it.',
-    vi: 'Tốt lộ 3 tiến lên mở đường cho Mã phía sau.',
+    en: 'Advancing your file-3 Soldier makes room for a Horse on that file.',
+    vi: 'Tiến Tốt lộ 3 mở đường cho Mã trên lộ này.',
   },
   'i09.r.plan.g6g5': {
-    en: 'Your file-7 Soldier clears a path for the Horse behind it.',
-    vi: 'Tốt lộ 7 tiến lên mở đường cho Mã phía sau.',
+    en: 'Advancing your file-7 Soldier makes room for a Horse on that file.',
+    vi: 'Tiến Tốt lộ 7 mở đường cho Mã trên lộ này.',
   },
   'i09.r.plan.h7i7': {
-    en: 'Your Cannon clears file 8 for your Chariot.',
-    vi: 'Pháo nhường lộ 8 cho Xe.',
+    en: 'Your Cannon leaves file 8 open for a Chariot.',
+    vi: 'Pháo rời lộ 8, mở đường cho Xe.',
   },
   'i09.r.plan.c9e7': {
     en: 'Your file-3 Elephant strengthens the centre.',
@@ -7197,32 +7197,40 @@ export const messages = {
     vi: 'Mã lộ 3 lên bờ sông, khống chế các điểm bên kia sông.',
   },
   'i09-c01.p': {
-    en: 'Red wants to take your central Soldier with the Cannon. Which statement is true?',
-    vi: 'Đỏ định dùng Pháo ăn Tốt đầu của bạn. Nhận định nào đúng?',
+    en: 'Red wants to use the Cannon to take your central Soldier. What’s true here?',
+    vi: 'Đỏ định dùng Pháo ăn Tốt đầu của bạn. Ở thế này, nhận định nào đúng?',
   },
   'i09-c01.a.t': {
-    en: 'A Horse can take back, costing Red a Cannon for a Soldier.',
-    vi: 'Mã có thể ăn lại, khiến Đỏ mất Pháo đổi lấy Tốt.',
+    en: 'The file-3 Horse can take back, so Red gives up a Cannon for a Soldier.',
+    vi: 'Mã lộ 3 ăn lại được, nên Đỏ phải đổi Pháo lấy Tốt.',
   },
   'i09-c01.a': {
-    en: 'Both Horses have a clear path to the point where the Cannon would land.',
-    vi: 'Cả hai Mã đều thông chân đến điểm Pháo sẽ tới.',
+    en: 'The file-3 Horse has a clear path to the point where your Soldier stands.',
+    vi: 'Mã lộ 3 không bị cản chân nên có thể nhảy đến điểm Tốt đầu đang đứng.',
   },
   'i09-c01.b.t': {
-    en: 'You need another guard for the Soldier before doing anything else.',
-    vi: 'Bạn cần thêm quân giữ Tốt đầu trước khi làm việc khác.',
+    en: 'You have to bring in another piece to guard the Soldier before doing anything else.',
+    vi: 'Trước khi làm gì khác, bạn phải đưa thêm một quân đến giữ Tốt đầu.',
   },
   'i09-c01.b': {
-    en: 'The Soldier already has two guards, one Horse on each side.',
-    vi: 'Tốt đầu đã có hai Mã hai bên bảo vệ.',
+    en: 'One guard is enough here because a Cannon is worth more than a Soldier.',
+    vi: 'Ở đây chỉ cần một quân giữ Tốt vì Pháo đáng giá hơn Tốt.',
   },
   'i09-c01.c.t': {
-    en: 'Both Horses guard the Soldier, so neither can ever move away.',
-    vi: 'Cả hai Mã giữ Tốt đầu nên không con nào được rời vị trí.',
+    en: 'Both Horses guard the central Soldier, as they always do in the Screen Horses.',
+    vi: 'Cả hai Mã đều giữ Tốt đầu, như mọi khi trong thế Bình phong mã.',
   },
   'i09-c01.c': {
-    en: 'One Horse can move later while the other keeps guarding the Soldier.',
-    vi: 'Sau này một Mã có thể đi nơi khác trong khi Mã kia vẫn giữ Tốt.',
+    en: 'Only the file-3 Horse guards the Soldier. The Horse at the edge can’t reach that point.',
+    vi: 'Chỉ Mã lộ 3 giữ Tốt đầu. Mã biên không tới được điểm đó.',
+  },
+  'i09-c01.d.t': {
+    en: 'The file-3 Horse must now stay where it is for the rest of the game.',
+    vi: 'Từ giờ đến hết ván, Mã lộ 3 phải ở nguyên vị trí này.',
+  },
+  'i09-c01.d': {
+    en: 'The Horse can move away once another piece guards the Soldier.',
+    vi: 'Khi có quân khác giữ Tốt đầu, Mã có thể rời vị trí này.',
   },
   'i09.p.horse': {
     en: 'Bring out your second Horse without losing anything.',
@@ -7241,8 +7249,8 @@ export const messages = {
     vi: 'Hãy tính thêm vài nước xem có mất Tốt không.',
   },
   'i09-c02.tempt': {
-    en: 'After H2+1 Red can play C8+4 and meet P3+1 with P7+1 to take your Soldier.',
-    vi: 'Sau M2.1, Đỏ có thể đi P8.4 rồi đáp B3.1 bằng B7.1 ăn Tốt.',
+    en: 'After H2+1, Red can play C8+4. If you then play P1+1, Red’s Cannon takes your file-7 Soldier with C8=3.',
+    vi: 'Sau M2.1, Đỏ có thể đi P8.4. Nếu bạn đi tiếp B1.1, Đỏ đi P8-3 ăn Tốt lộ 7 của bạn.',
   },
   'i09-c03.p': {
     en: 'Tap every piece of yours that can take Red’s central Cannon.',
@@ -7349,20 +7357,20 @@ export const messages = {
     vi: 'Hãy lên Tượng giữa mà không mất quân.',
   },
   'i09-c08.purpose': {
-    en: 'Your Elephants connect and the file-7 Elephant stays home.',
-    vi: 'Hai Tượng bảo vệ nhau, Tượng lộ 7 vẫn ở vị trí ban đầu.',
+    en: 'Red’s Cannon is on your Soldier line. Either Elephant can come to the centre and guard the other.',
+    vi: 'Pháo Đỏ đã lên đến hàng Tốt của bạn. Lên Tượng giữa từ bên nào thì hai Tượng cũng giữ nhau.',
   },
   'i09-c08.key': {
-    en: 'If Red plays C5=3, you can reply C2=3 and prepare H2+4 after C3+4.',
-    vi: 'Nếu Đỏ đi P5-3, bạn có thể đáp P2-3 để sẵn sàng đi M2.4 sau P3.4.',
+    en: 'For example, if Red plays R9+1, you can continue with P1+1.',
+    vi: 'Chẳng hạn, nếu Đỏ đi X9.1, bạn có thể đi tiếp B1.1.',
   },
   'i09-c08.error': {
-    en: 'Check how the two Elephant moves differ after Red shifts the Cannon.',
-    vi: 'Hãy so sánh hai cách lên Tượng khi Đỏ bình Pháo.',
+    en: 'Check what Red’s Cannons can take after your move.',
+    vi: 'Hãy xem sau nước đi của bạn, các Pháo Đỏ có thể ăn quân nào.',
   },
   'i09-c08.tempt': {
-    en: 'After E7+5 Red can play C5=3 and take a Soldier with C3+4 if you play P1+1.',
-    vi: 'Sau T7.5, Đỏ có thể đi P5-3 rồi ăn Tốt bằng P3.4 nếu bạn đi B1.1.',
+    en: 'After P5+1, Red takes your central Soldier with C5+3.',
+    vi: 'Nếu bạn đi B5.1, Đỏ đi P5.3 ăn Tốt đầu của bạn.',
   },
   'i09-c09.p': {
     en: 'Advance a Horse without losing anything.',
@@ -7376,17 +7384,17 @@ export const messages = {
     en: 'A Horse is active at the river and your Elephants are connected.',
     vi: 'Mã đã lên bờ sông và hai Tượng bảo vệ nhau.',
   },
-  'i09-c09.c3c4': {
-    en: 'Red plays P7+1. Bring an Elephant to the centre without losing anything.',
-    vi: 'Đỏ đi B7.1. Hãy lên Tượng giữa mà không mất quân.',
+  'i09-c09.b2b6': {
+    en: 'Red plays C8+4. Bring an Elephant to the centre without losing anything.',
+    vi: 'Đỏ đi P8.4. Hãy lên Tượng giữa mà không mất quân.',
   },
   'i09-c09.purpose': {
     en: 'Your Horse reaches the riverbank within striking distance of a Soldier.',
     vi: 'Mã lên bờ sông và nhắm vào Tốt Đỏ.',
   },
   'i09-c09.key': {
-    en: 'If Red plays R2+6, you can take a Soldier with H4+3.',
-    vi: 'Nếu Đỏ đi X2.6, bạn có thể đi M4.3 ăn Tốt.',
+    en: 'If Red plays R2+6, your Horse still attacks the Soldier on your file 3.',
+    vi: 'Nếu Đỏ đi X2.6, Mã của bạn vẫn nhắm vào Tốt Đỏ trên lộ 3 của bạn.',
   },
   'i09-c09.error': {
     en: 'Check the safety of your Cannons as well as your Horse.',
@@ -7481,52 +7489,56 @@ export const messages = {
     vi: 'Sau P8-9, Đỏ có thể đi X2.9. Nếu bạn đáp M7/8 ăn lại Xe, Đỏ đi P5.4 ăn Tốt đầu.',
   },
   'i09-c14.p': {
-    en: 'Bring out your second Horse toward the centre without losing anything.',
-    vi: 'Hãy ra Mã thứ hai hướng vào trung lộ mà không mất quân.',
+    en: 'Advance your file-3 or file-7 Soldier without losing anything.',
+    vi: 'Hãy tiến Tốt lộ 3 hoặc 7 mà không mất quân.',
   },
-  'i09-c14.i2f2': {
-    en: 'Red shifts the Chariot to file 4. Bring an Elephant to the centre without losing anything.',
-    vi: 'Đỏ bình Xe sang lộ 4. Hãy lên Tượng giữa mà không mất quân.',
+  'i09-c14.b0c2': {
+    en: 'Red plays H8+7. Bring an Elephant to the centre without losing anything.',
+    vi: 'Đỏ đi M8.7. Hãy lên Tượng giữa mà không mất quân.',
   },
   'i09-c14.done': {
-    en: 'Both Horses guard your central Soldier and your Elephants guard each other.',
-    vi: 'Hai Mã cùng giữ Tốt đầu và hai Tượng bảo vệ nhau.',
+    en: 'You advanced a Soldier safely, then brought an Elephant to the centre.',
+    vi: 'Bạn đã tiến Tốt an toàn rồi lên Tượng giữa.',
   },
   'i09-c14.h0g2': {
     en: 'Red plays H2+3. Bring an Elephant to the centre without losing anything.',
     vi: 'Đỏ đi M2.3. Hãy lên Tượng giữa mà không mất quân.',
   },
+  'i09-c14.early': {
+    en: 'Advancing the file-7 Soldier works too. The line shown advances the file-3 Soldier first, then brings an Elephant to the centre.',
+    vi: 'Tiến Tốt lộ 7 cũng được. Trong phương án minh họa, bạn tiến Tốt lộ 3 trước rồi lên Tượng giữa.',
+  },
   'i09-c14.purpose': {
-    en: 'The Horse leaves Red’s Cannon line and helps guard the centre.',
-    vi: 'Mã rời đường ăn của Pháo Đỏ và góp sức giữ trung lộ.',
+    en: 'Advancing the Soldier makes room for your Horse. On file 3, it also saves the Soldier from Red’s Chariot.',
+    vi: 'Tiến Tốt mở đường cho Mã. Nếu tiến Tốt lộ 3, bạn còn tránh được đòn ăn Tốt của Xe Đỏ.',
   },
   'i09-c14.key': {
-    en: 'If Red plays C5=3, you can play P7+1 and answer C3+3 with H7+8.',
-    vi: 'Nếu Đỏ đi P5-3, bạn có thể đáp B7.1 rồi đi M7.8 nếu Đỏ đi P3.3.',
+    en: 'For example, if Red plays E7+9, you can continue with P1+1.',
+    vi: 'Chẳng hạn, nếu Đỏ đi T7.9, bạn có thể đi tiếp B1.1.',
   },
   'i09-c14.error': {
-    en: 'Check which piece is exposed when the Chariot moves.',
-    vi: 'Hãy xem quân nào mất bảo vệ khi Xe di chuyển.',
+    en: 'What can Red’s Chariot take on your Soldier line?',
+    vi: 'Xe Đỏ có thể ăn quân nào trên hàng Tốt của bạn?',
   },
   'i09-c14.tempt': {
-    en: 'R1+1 lets Red take your Horse with C8+7.',
-    vi: 'Sau X1.1, Đỏ có thể đi P8.7 ăn Mã.',
+    en: 'If you bring out an Elephant first with E3+5, Red takes your file-3 Soldier with R6=7.',
+    vi: 'Nếu bạn lên Tượng trước bằng T3.5, Đỏ đi X6-7 ăn Tốt lộ 3 của bạn.',
   },
   'i09-c15.purpose': {
-    en: 'Your Horse steps out of the advanced Cannon’s line.',
-    vi: 'Mã ra khỏi đường ăn của Pháo Đỏ đã tiến sâu.',
+    en: 'Red’s Chariot attacks your unguarded Cannon on file 8. You’ve made the Cannon safe.',
+    vi: 'Xe Đỏ nhắm vào Pháo lộ 8 khi chưa có quân nào giữ Pháo. Bạn đã giúp Pháo thoát hiểm.',
   },
   'i09-c15.key': {
-    en: 'After H2+3 and Red’s C5=3, you can exchange your Cannon for a Horse with C2+7 if Red replies R9=8.',
-    vi: 'Sau M2.3, nếu Đỏ đi P5-3, bạn có thể đi P2.7 ăn Mã rồi đổi Pháo lấy Mã khi Đỏ đáp X9-8.',
+    en: 'You can move the Cannon away with C8=9 or guard it with R9=8.',
+    vi: 'Bạn có thể đi P8-9 để dời Pháo hoặc đi X9-8 để Xe giữ Pháo.',
   },
   'i09-c15.error': {
-    en: 'Check what the advanced Cannon can take.',
-    vi: 'Hãy xem Pháo Đỏ đã tiến sâu có thể ăn gì.',
+    en: 'After your move, can Red take a piece for free?',
+    vi: 'Hãy xem sau nước đi của bạn, quân nào có thể bị Đỏ ăn mà bạn không ăn lại được.',
   },
   'i09-c15.tempt': {
-    en: 'After R1+1 Red can take your Horse with C8+3.',
-    vi: 'Sau X1.1, Đỏ có thể đi P8.3 ăn Mã.',
+    en: 'After P7+1, Red takes your Cannon with R2+7.',
+    vi: 'Nếu bạn đi B7.1, Đỏ đi X2.7 ăn Pháo của bạn.',
   },
   'i09-c16.p': {
     en: 'Black to move. Which of these moves is best?',

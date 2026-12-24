@@ -733,9 +733,9 @@ notation, no text for a wrong answer names a right move, and neutral prompts do 
 | i08.m1 | The opening is a fixed sequence | i08l2-02 | 25 table rows and options in 19 new items: a natural move that loses a piece in this position, or a rule used instead of the board |
 | i08.m2 | Always take the central Soldier at once | i08l1-03 | 39 table rows and options in 23 new items: C5+4 although a Horse can take back |
 | i08.m3 | The Cannon alone makes an attack | i08l4-01 | one option in each of 8 choices |
-| i09.m1 | Black only defends | i09l3-01 | 95 table rows and options in 14 items: a safe move that only defends or goes back where the item asks for active play, or a passive move that leaves a piece |
+| i09.m1 | Black only defends | i09l3-01 | 92 table rows and options in 12 items: a safe move that only defends or goes back where the item asks for active play, or a passive move that leaves a piece |
 | i09.m2 | The Horses must never move again | i09l3-02 | one option each in i09l1-04 and i09-c01; the right moves of i09l3-04, i09l3-06 and i09-c09 answer it |
-| i09.m3 | A move that is normal in one line is good against every set-up of Red (added, D22 no. 3) | i09l4-01 | 49 table rows and options in 30 items: a natural move that this set-up punishes |
+| i09.m3 | A move that is normal in one line is good against every set-up of Red (added, D22 no. 3) | i09l4-01 | 52 table rows and options in 32 items: a natural move that this set-up punishes |
 
 ### Check pool
 

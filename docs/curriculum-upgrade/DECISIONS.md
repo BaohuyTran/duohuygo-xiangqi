@@ -315,7 +315,7 @@ The implementer decided these points while building the unit. The independent co
 The implementer decided these points while building the unit. The independent content review checks the result. The item tables are in `i09-plan.md`.
 
 1. **One job per prompt.** As in D21 no. 1, the prompt says what is graded, here even more narrowly: "bring out your second Horse", "bring an Elephant to the centre", "advance a Horse". Every safe move that does this job is accepted (the test `missing` proves it), other safe moves
-   are `dubious`. Only `i09-c04` (a capture that wins) and `i09-c11` (any safe move) have a neutral prompt. No prompt names a danger.
+   are `dubious`. Only `i09-c04` (a capture that wins), `i09-c11` and `i09-c15` (any safe move) have a neutral prompt. No prompt names a danger.
 2. **The standard second Horse is accepted in the task.** The rule of D21 no. 4 (a loss that lasts 8 plies makes a move wrong) would refuse H2+3 at three nodes of `i09-g1`, because Red can play C8=7 and take the Soldier in front of that Horse with C7+4. H2+3 is the normal move order of
    the Screen Horses, the lessons show the resulting position, and Red spends three Cannon moves on one Soldier. So the task accepts it (`STANDARD` in `i09-proofs.ts`). In `i09l4-04` the Cannon already stands on file 7 and takes the Soldier at once: there the item
    asks for the edge Horse.
@@ -324,3 +324,5 @@ The implementer decided these points while building the unit. The independent co
    four moves to spare. The §5.7 result is in `i09-plan.md` §4.
 5. **An even exchange that the guard refuses.** In `i09-c10` the capture C9+4 fails the guard at 2 plies, so its class must be `error`, but Black wins the piece back. Its reason therefore says that it is an exchange that does not do the job, not that it loses.
 6. **Shared start positions.** Three items start from common opening positions that an older item also uses (`i09-plan.md` §1). Their tasks differ, and no position of a check pool is repeated.
+7. **Accepted means safe for 8 plies.** The first version accepted a move that held at 4 and 6 plies. A longer search found 15 accepted moves that lose a Soldier by the eighth ply. The rule now asks for 8 plies (`rowOf` in `scripts/i09-items.ts`), such moves are errors with the reason `later`, and
+   some items got a new position in which the natural answers hold. The three standard moves of no. 2 are the only exception.

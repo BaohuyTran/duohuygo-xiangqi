@@ -90,9 +90,9 @@ const CLAIM: Record<string, (s: Spot, k: string) => boolean> = {
   'i09.r.trade': ({ p }, k) => forcing(p, k) && keeps(p, k, 6) && !gains(p, k, 6),
   'i09.r.quiet': ({ p }, k) => ['advisor', 'general', 'elephant'].includes(type(p, k)) || Number(k[4]) > rank(k),
   'i09.r.loses': (s, k) => forcing(s.p, k) && !keeps(s.p, k, 4) && wrong(s, k),
-  // the very next move takes something
+  // the very next move takes something for good; what Black can win back first is lost `later`
   'i09.r.hangs': (s, k) => !keeps(s.p, k, 2) && !keeps(s.p, k, 4) && wrong(s, k),
-  'i09.r.later': (s, k) => keeps(s.p, k, 2) && wrong(s, k),
+  'i09.r.later': (s, k) => (keeps(s.p, k, 2) || keeps(s.p, k, 4)) && wrong(s, k),
 };
 /** The moves that do what the prompt asks and are neither accepted nor proven wrong. */
 export const missing = (s: Spot): string[] => {

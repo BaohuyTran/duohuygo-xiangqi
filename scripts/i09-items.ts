@@ -168,7 +168,7 @@ function rowOf(it: Item, p: Position, k: string, goal: Goal): any {
   const wanted = meets(predicateOf(goal, p), p, k);
   const tempting = k === it.tempt;
   const tag = tempting ? (it.tag ?? M3) : undefined;
-  const lost = () => (force ? 'loses' : !keeps(p, k, 2) ? 'hangs' : 'later');
+  const lost = () => (force ? 'loses' : !keeps(p, k, 2) && !keeps(p, k, 4) ? 'hangs' : 'later');
   if (!guardOk(it.id, p, k)) return force || wanted || tempting ? row('error', force && keeps(p, k, 4) ? 'trade' : lost(), tag) : row('error');
   if (wanted || known || force || tempting) {
     // the task: a Horse that completes the Screen Horses is the standard move even where Red can go after a Soldier with C8=7 (i09-plan.md §2)

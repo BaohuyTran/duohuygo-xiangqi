@@ -3296,7 +3296,7 @@
           "move": "h7-h4",
           "class": "error",
           "source": "authored",
-          "reason": "i09.r.hangs"
+          "reason": "i09.r.later"
         },
         {
           "move": "h7-h3",
@@ -4162,7 +4162,7 @@
           "move": "c7-b9",
           "class": "error",
           "source": "authored",
-          "reason": "i09.r.hangs"
+          "reason": "i09.r.later"
         },
         {
           "move": "c7-e8",
