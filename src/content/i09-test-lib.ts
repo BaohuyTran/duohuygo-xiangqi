@@ -40,7 +40,7 @@ const ASK = {
     const on = (q: Position) => legalMoves({ ...q, turn: 'red' }).filter((m) => squareName(m.from) === 'h0').length;
     return on(p) - on(after(p, k)) >= 2;
   },
-  offer: (p: Position, k: string) => legalMoves({ ...after(p, k), turn: 'black' }).some((m) => squareName(m.to) === 'h6'),
+  offer: (p: Position, k: string) => legalMoves({ ...after(p, k), turn: 'black' }).some((m) => squareName(m.to) === 'h6' && squareName(m.from) === 'h9'),
   take: (_: Position, k: string) => to(k) === 'e6',
   /** The right Chariot goes along its file. */
   file: (_: Position, k: string) => k.startsWith('h9-h'),
@@ -77,17 +77,19 @@ const CLAIM: Record<string, (s: Spot, k: string) => boolean> = {
   'i09.r.horse': ({ p }, k) => ASK.horse(p, k) || ASK.edge(p, k),
   'i09.r.edge': ({ p }, k) => ASK.edge(p, k),
   'i09.r.chariot': ({ p }, k) => ASK.chariot(p, k),
-  'i09.r.elephant': ({ p }, k) => ASK.elephant(p, k),
+  // the other Elephant can take back on e7
+  'i09.r.elephant': ({ p }, k) => ASK.elephant(p, k) && legalMoves({ ...p, turn: 'black' }).filter((m) => p.board[m.from]!.type === 'elephant' && squareName(m.to) === 'e7').length === 2,
   // the Soldier leaves the point in front of a Horse that stands behind it, or can come there
   'i09.r.step': ({ p }, k) => ASK.step(p, k) && ['horse', undefined].includes(p.board[7 * 9 + k.charCodeAt(0) - 97]?.type),
   'i09.r.jump': ({ p }, k) => ASK.jump(p, k),
   'i09.r.block': ({ p }, k) => ASK.block(p, k),
   'i09.r.offer': ({ p }, k) => ASK.offer(p, k),
-  'i09.r.file': ({ p }, k) => ASK.file(p, k),
+  // no Soldier stands on the file
+  'i09.r.file': ({ p }, k) => ASK.file(p, k) && !p.board.some((x, i) => x?.type === 'soldier' && squareName(i)[0] === 'h'),
   'i09.r.take': ({ p }, k) => ASK.take(p, k) && gains(p, k, 6),
   'i09.r.safe': ({ p }, k) => keeps(p, k, 4),
   'i09.r.wins': ({ p }, k) => !!p.board[mv(p, k).to] && gains(p, k, 6),
-  'i09.r.trade': ({ p }, k) => forcing(p, k) && keeps(p, k, 6) && !gains(p, k, 6),
+  'i09.r.trade': ({ p }, k) => !!p.board[mv(p, k).to] && keeps(p, k, 6) && !gains(p, k, 6),
   'i09.r.quiet': ({ p }, k) => ['advisor', 'general', 'elephant'].includes(type(p, k)) || Number(k[4]) > rank(k),
   'i09.r.loses': (s, k) => forcing(s.p, k) && !keeps(s.p, k, 4) && wrong(s, k),
   // the very next move takes something for good; what Black can win back first is lost `later`
@@ -130,7 +132,11 @@ export function checkSpot(s: Spot) {
     if (isAccepted(r.class)) {
       const name = `${s.name} ${r.move}`;
       if (STANDARD.includes(name)) expect([keeps(p, r.move, 6, 2), keeps(p, r.move, 4) && keeps(p, r.move, 6)], tag).toEqual([true, false]);
-      else expect([4, 6].every((depth) => keeps(p, r.move, depth)) || (BACK.includes(name) && keeps(p, r.move, 8)), tag).toBe(true);
+      else {
+        const now = [4, 6].every((depth) => keeps(p, r.move, depth));
+        expect(now, tag).toBe(!BACK.includes(name));
+        if (!now) expect(keeps(p, r.move, 8), tag).toBe(true);
+      }
       if (r.reason !== 'i09.r.wins') expect(goalOf(s)(p, r.move), tag).toBe(true);
     }
     if (r.source !== 'authored') continue;
