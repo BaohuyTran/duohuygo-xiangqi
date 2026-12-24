@@ -107,7 +107,7 @@ export const LESSONS: Record<string, Item[]> = {
     { id: 'i09l4-02', kind: 'card', seq: 'h2-e2 h9-g7 h0-g2 b9-c7 i0-i1 i9-h9', highlight: ['i1', 'c7', 'g7', 'h9'] },
     { id: 'i09l4-03', kind: 'line', seq: 'h2-e2 h9-g7 i0-i1', assist: 'G2', goal: 'horse', tempt: 'a9-a8', tree: { 'b9-c7': { 'i1-d1': { goal: 'chariot', tree: { 'i9-h9': null } }, 'i1-f1': { goal: 'chariot', tree: { 'i9-h9': null } } } } },
     { id: 'i09l4-04', kind: 'decision', seq: `${S} i0-h0 g6-g5 b2-c2`, assist: 'G1', goal: 'horse-any', own: ['b9-a7'], tempt: 'b9-c7', hint: 'b9-a7' },
-    { id: 'i09l4-05', kind: 'decision', seq: 'h2-e2 h9-g7 h0-g2 b9-c7 e3-e4', assist: 'G1', goal: 'elephant', tempt: 'i9-h9', hint: 'c9-e7' },
+    { id: 'i09l4-05', kind: 'decision', seq: 'h2-e2 h9-g7 h0-g2 b9-c7 e3-e4', assist: 'G1', goal: 'elephant', tempt: 'e6-e5', hint: 'c9-e7' },
     { id: 'i09l4-06', kind: 'line', seq: 'h2-e2 b9-c7 b2-b6', assist: 'G1', goal: 'horse', tempt: 'c6-c5', tree: { 'h9-g7': { 'h0-g2': { goal: 'elephant', tree: { 'c9-e7': null } }, 'b0-c2': { goal: 'elephant', tree: { 'c9-e7': null } } } } },
     {
       id: 'i09-g1', kind: 'play', seq: 'h2-e2', goal: 'dev', tempt: 'a9-a8',
@@ -171,7 +171,9 @@ function rowOf(it: Item, p: Position, k: string, goal: Goal): any {
   const lost = () => (force ? 'loses' : !keeps(p, k, 2) ? 'hangs' : 'later');
   if (!guardOk(it.id, p, k)) return force || wanted || tempting ? row('error', force && keeps(p, k, 4) ? 'trade' : lost(), tag) : row('error');
   if (wanted || known || force || tempting) {
-    const holds = (keeps(p, k, 4) && keeps(p, k, 6)) || keeps(p, k, 8);
+    // the task: a Horse that completes the Screen Horses is the standard move even where Red can go after a Soldier with C8=7 (i09-plan.md §2)
+    const standard = it.kind === 'play' && ['b9-c7', 'h9-g7'].includes(k) && keeps(p, k, 6, 2);
+    const holds = standard || (keeps(p, k, 4) && keeps(p, k, 6)) || keeps(p, k, 8);
     if (!holds) return row('error', lost(), tag);
     if (wanted) return row('target', it.own?.includes(k) ? `${it.id}.r.${k.replace('-', '')}` : typeof goal === 'object' ? ('counter' in goal ? (p.board[mv(p, k).from]!.type === 'horse' ? 'jump' : 'offer') : 'file' in goal ? 'file' : 'attack' in goal ? 'offer' : 'block' in goal ? 'block' : 'take') : goal === 'dev' ? (p.board[mv(p, k).from]!.type === 'horse' ? 'horse' : 'chariot') : REASON[goal]);
     if (known) return row('sound', `plan.${k.replace('-', '')}`);

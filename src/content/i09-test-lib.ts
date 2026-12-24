@@ -5,7 +5,7 @@ import { isGeneralAttacked, legalMoves, squareName, type Position } from '../eng
 import { isAccepted } from '../lessons/decision';
 import { accepted, after, gains, keeps, keyOf, mv, safe, spotsOf as lineSpots, type Spot } from './i08-test-lib';
 import { allUnits } from './index';
-import { BACK, LATE } from './i09-proofs';
+import { BACK, LATE, STANDARD } from './i09-proofs';
 import { poolFiles } from './pools';
 import { searchAtLeast, someMoveGains } from './proof-search';
 import { materialBalance } from '../engine';
@@ -113,7 +113,9 @@ export function checkSpot(s: Spot) {
   for (const r of table) {
     const tag = `${s.name}: ${r.move} (${r.reason ?? r.class})`;
     if (isAccepted(r.class)) {
-      expect([4, 6].every((depth) => keeps(p, r.move, depth)), tag).toBe(!BACK.includes(`${s.name} ${r.move}`));
+      const name = `${s.name} ${r.move}`;
+      if (STANDARD.includes(name)) expect([keeps(p, r.move, 6, 2), keeps(p, r.move, 4) && keeps(p, r.move, 6)], tag).toEqual([true, false]);
+      else expect([4, 6].every((depth) => keeps(p, r.move, depth)), tag).toBe(!BACK.includes(name));
       if (r.reason !== 'i09.r.wins') expect(goalOf(s)(p, r.move), tag).toBe(true);
     }
     if (r.source !== 'authored') continue;

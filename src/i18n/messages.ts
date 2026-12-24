@@ -7117,8 +7117,8 @@ export const messages = {
     vi: 'Hãy xem nước đi có vừa củng cố trung lộ vừa giữ được Tốt không.',
   },
   'i09l4-05.tempt': {
-    en: 'After R9=8 Red can shift with C8=7 and then take a Soldier with C7+4 if you play P1+1.',
-    vi: 'Sau X9-8, Đỏ có thể bình Pháo bằng P8-7 rồi đi P7.4 ăn Tốt nếu bạn đáp B1.1.',
+    en: 'If you play P5+1, Red takes your central Soldier with P5+1.',
+    vi: 'Nếu bạn đi B5.1, Đỏ đi B5.1 ăn ngay Tốt đầu của bạn.',
   },
   'i09l4-06.p': {
     en: 'Red’s Cannon has crossed the river. Develop your second Horse to help guard the centre without losing anything.',

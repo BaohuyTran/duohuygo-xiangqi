@@ -57,7 +57,7 @@ const LINES: Record<string, string[]> = {
   'i09l4-04.key': ['~b9-a7 h0-h6 b7-c7'],
   'i09l4-04.tempt': ['b9-c7 c2-c6'],
   'i09l4-05.key': ['~c9-e7 b0-c2 a6-a5'],
-  'i09l4-05.tempt': ['i9-h9 b2-c2 a6-a5 c2-c6'],
+  'i09l4-05.tempt': ['e6-e5 e4-e5'],
   'i09l4-06.h0g2': ['~h9-g7 h0-g2'],
   'i09l4-06.b0c2': ['~h9-g7 b0-c2'],
   'i09l4-06.key': ['~h9-g7 e2-g2 b7-b0 a0-b0'],
@@ -102,7 +102,7 @@ const LINES: Record<string, string[]> = {
 };
 
 /** The loss shows only after more plies. */
-const SLOW = ['i09l4-05.tempt', 'i09-c08.tempt', 'i09-c02.tempt'];
+const SLOW = ['i09-c08.tempt', 'i09-c02.tempt'];
 
 interface Ply {
   p: Position;

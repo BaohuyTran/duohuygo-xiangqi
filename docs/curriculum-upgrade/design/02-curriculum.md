@@ -790,6 +790,7 @@ the plan when Red deviates.
 - **Transfer:** `i09-g1` as Black (`scripted` → `pressing(2)`; F5 under fallback, 03-assessment.md §5.2), rubrics R6 + R1.
 - **Misconceptions → feedback:** `i09.m1` Black only defends → show the counter-chance in the line. `i09.m2` the Horses
   must never move again → show a reviewed position where a Horse move is the plan.
+  **As built (S3.7.b):** the items are in `i09-plan.md`. `i09.m3` is added: a move that is normal in one line is good against every set-up of Red (D22 no. 3).
 - **Assessment:** unit check (all items as Black). **Remediation:** default.
 
 #### i10 — Elementary endgames and General/Soldier activity

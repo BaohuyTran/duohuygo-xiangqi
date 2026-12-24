@@ -309,3 +309,18 @@ The implementer decided these points while building the unit. The independent co
 5. **Near duplicates.** Opening positions differ by a move or two. As in b09, the strict rule ("one piece moved") applies inside the check pool, and the exact rule applies against all other items.
 6. **The pilot task is unchanged.** A scan with the 6-ply rule found five accepted moves of `i08-g1` that lose a Soldier within 6 plies (they were approved with the shorter rule of S2.15): after `h7-e7` `g3-g4`; after `b7-e7` `c3-c4`; after `h7-e7 b0-c2 h9-g7`
    `a0-a1` and `a0-a2`; after `h7-e7 b0-c2 h9-g7 h0-g2 b9-c7 a0-a1 i9-h9` `c3-c4`. Changing them alters an approved and measured task (new version, §5.7 again, new review), so this is a follow-up before S3.8, together with the older tables listed in STATUS.
+
+## D22 — 2026-12-24 — Unit i09: the wanted kind of move, the standard second Horse, the task limit (S3.7.b)
+
+The implementer decided these points while building the unit. The independent content review checks the result. The item tables are in `i09-plan.md`.
+
+1. **One job per prompt.** As in D21 no. 1, the prompt says what is graded, here even more narrowly: "bring out your second Horse", "bring an Elephant to the centre", "advance a Horse". Every safe move that does this job is accepted (the test `missing` proves it), other safe moves
+   are `dubious`. Only `i09-c04` (a capture that wins) and `i09-c11` (any safe move) have a neutral prompt. No prompt names a danger.
+2. **The standard second Horse is accepted in the task.** The rule of D21 no. 4 (a loss that lasts 8 plies makes a move wrong) would refuse H2+3 at three nodes of `i09-g1`, because Red can play C8=7 and take the Soldier in front of that Horse with C7+4. H2+3 is the normal move order of
+   the Screen Horses, the lessons show the resulting position, and Red spends three Cannon moves on one Soldier. So the task accepts it (`STANDARD` in `i09-proofs.ts`). In `i09l4-04` the Cannon already stands on file 7 and takes the Soldier at once: there the item
+   asks for the edge Horse.
+3. **A third misconception.** 02 i09 lists `i09.m1` and `i09.m2`. Most wrong moves of this unit show neither of them: they are normal moves (R1=2, H7+6, H2+3) that this set-up of Red punishes. They are tagged `i09.m3`: "a move that is normal in one line is good against every set-up of Red". Its card is `i09l4-01`.
+4. **The task has 10 moves, not 8.** The line share counts 6 moves at which the choice is selective. With a limit of 8, 6 of 20 runs of the naive learner N2 ended with fewer than 6 counted moves and were void; ruling D allows a fifth. With 10 moves the learner has
+   four moves to spare. The §5.7 result is in `i09-plan.md` §4.
+5. **An even exchange that the guard refuses.** In `i09-c10` the capture C9+4 fails the guard at 2 plies, so its class must be `error`, but Black wins the piece back. Its reason therefore says that it is an exchange that does not do the job, not that it loses.
+6. **Shared start positions.** Three items start from common opening positions that an older item also uses (`i09-plan.md` §1). Their tasks differ, and no position of a check pool is repeated.

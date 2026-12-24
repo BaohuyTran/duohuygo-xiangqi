@@ -11,6 +11,8 @@ export const BACK: readonly string[] = [
   'i09-g1 h9-g7 h0-g2 i9-h9 i0-h0 g9-e7',
   'i09l4-03 b9-c7 i1-d1 a9-a7',
 ];
+/** The second Horse of the Screen Horses in the task: the standard move order, accepted although Red can win a Soldier with C8=7 and C7+4. */
+export const STANDARD: readonly string[] = ['i09-g1 h9-g7 h0-g2 b9-c7', 'i09-g1 h9-g7 h0-g2 i9-h9 i0-h0 b9-c7', 'i09-g1 h9-g7 h0-g2 i9-h9 c3-c4 b9-c7'];
 /** Refused moves that pass the guard of the level: the reply after which Black is a Soldier or more down 6 plies later. */
 export const LATE: Record<string, string> = {
   'i09-c02 b9-a7': 'b2-b6',
@@ -42,16 +44,13 @@ export const LATE: Record<string, string> = {
   'i09-g1 g6-g5': 'e2-e6',
   'i09-g1 g9-e7': 'b2-b9',
   'i09-g1 h7-i7': 'e2-e6',
-  'i09-g1 h9-g7 h0-g2 b9-c7': 'i0-h0',
   'i09-g1 h9-g7 h0-g2 i9-h9 c3-c4 b9-a7': 'b2-a2',
-  'i09-g1 h9-g7 h0-g2 i9-h9 c3-c4 b9-c7': 'b2-c2',
   'i09-g1 h9-g7 h0-g2 i9-h9 c3-c4 c6-c5': 'c4-c5',
   'i09-g1 h9-g7 h0-g2 i9-h9 c3-c4 g6-g5 b0-c2 b9-a7': 'c2-d4',
   'i09-g1 h9-g7 h0-g2 i9-h9 c3-c4 g6-g5 b0-c2 b9-c7 i0-h0 a9-a7': 'c2-d4',
   'i09-g1 h9-g7 h0-g2 i9-h9 c3-c4 g6-g5 b0-c2 b9-c7 i0-h0 c6-c5': 'c4-c5',
   'i09-g1 h9-g7 h0-g2 i9-h9 c3-c4 g6-g5 b0-c2 c6-c5': 'c4-c5',
   'i09-g1 h9-g7 h0-g2 i9-h9 i0-h0 b9-a7': 'h0-h6',
-  'i09-g1 h9-g7 h0-g2 i9-h9 i0-h0 b9-c7': 'b2-c2',
   'i09-g1 h9-g7 h0-g2 i9-h9 i0-h0 c6-c5': 'h0-h6',
   'i09-g1 h9-g7 h0-g2 i9-h9 i0-h0 g6-g5 b0-c2 b9-c7 c3-c4 a9-a7': 'c2-d4',
   'i09-g1 h9-g7 h0-g2 i9-h9 i0-h0 g6-g5 b0-c2 b9-c7 c3-c4 c6-c5': 'c4-c5',
@@ -72,7 +71,7 @@ export const LATE: Record<string, string> = {
   'i09l3-05 g5-g4': 'g3-g4',
   'i09l4-03 b9-c7 i1-d1 a9-a8': 'e2-c2',
   'i09l4-04 b9-c7': 'c2-c6',
-  'i09l4-05 i9-h9': 'b2-c2',
+  'i09l4-05 e6-e5': 'e4-e5',
   'i09l4-06 c6-c5': 'b6-g6',
   'i09l4-06 h9-g7 h0-g2 c6-c5': 'b6-g6',
 };
