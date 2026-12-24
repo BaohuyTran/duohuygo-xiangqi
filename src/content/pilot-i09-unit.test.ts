@@ -6,11 +6,11 @@ import { assembleCheckForm } from '../assessment/checks';
 import { positionOf } from '../lessons/answers';
 import { learnerNodeStats } from '../lessons/line';
 import { accepted, after, gains, keyOf, keeps, play } from './i08-test-lib';
-import { byId, i09, lessonItems, own, pool, spotsOf, task } from './i09-test-lib';
+import { badReplies, byId, i09, lessonItems, nodesOf, own, pool, spotsOf, task } from './i09-test-lib';
 import { nearDuplicate } from './near-duplicate';
 import { normalKey } from './normalize';
 import { poolFiles } from './pools';
-import type { AssessmentItem, ChoiceExercise, LineExercise } from './types';
+import type { AssessmentItem, ChoiceExercise, DecisionExercise, LineExercise, LineNode } from './types';
 
 const lines = own.filter((e): e is LineExercise => e.type === 'line');
 const choices = own.filter((e): e is ChoiceExercise => e.type === 'choice');
@@ -54,6 +54,7 @@ describe('unit i09 (S3.7.b)', () => {
     for (const i of pool) expect(i, i.id).toMatchObject({ unit: 'i09', assist: 'G0' });
     expect(pool.filter((i) => 'hints' in i)).toEqual([]);
     expect(pool.filter((i) => i.critical).map((i) => i.id)).toEqual(['i09-c07', 'i09-c11', 'i09-c15']);
+    for (const i of pool.filter((x) => x.critical)) expect(keeps(positionOf(i), (i as DecisionExercise).feedback!.temptingAlternative.move, 4, 3), i.id).toBe(false);
     expect(pool.filter((i) => i.type === 'line').map((i) => i.id)).toEqual(['i09-c05', 'i09-c09', 'i09-c14']);
     expect(own.filter((e) => e.type !== 'learn' && e.nature === 'tactic').map((e) => e.id)).toEqual(['i09-c04']);
   });
@@ -101,20 +102,13 @@ describe('unit i09 (S3.7.b)', () => {
     expect(pool.flatMap((a, i) => pool.slice(i + 1).filter((b) => nearDuplicate(positionOf(a), positionOf(b))).map((b) => `${a.id} ~ ${b.id}`))).toEqual([]);
   });
 
-  it('lines: each has two different replies of Red (02 i09: deviations), sound for Red, and leaves no Soldier to win; every node is selective', () => {
+  it('lines: each has two different replies of Red (02 i09: deviations), sound for Red and with no Soldier left to win; every node is selective', () => {
     for (const l of lines) {
-      const replies = Object.entries(l.root.next!).flatMap(([k, n]) => (n.kind === 'opponent' ? [{ k, n }] : []));
-      expect(replies.map(({ n }) => n.replies.length), l.id).toEqual([2]);
+      const replies = Object.values(l.root.next!).flatMap((n) => (n.kind === 'opponent' ? [n.replies.length] : []));
+      expect(replies, l.id).toEqual([2]);
       for (const s of learnerNodeStats(l)) expect(s.selective, `${l.id} ${s.path.join(' ')}`).toBe(true);
-      for (const { k, n } of replies) {
-        const mid = after(positionOf(l), k);
-        for (const r of n.replies) {
-          expect(keeps(mid, r.move, 4), `${l.id} ${k} ${r.move}`).toBe(true);
-          const q = after(mid, r.move);
-          const wins = legalMoves(q).filter((m) => q.board[m.to] && gains(q, keyOf(m), 6)).map(keyOf);
-          expect(wins.filter((w) => r.next.kind !== 'learner' || !accepted(r.next.table).includes(w)), `${l.id} ${k} ${r.move}: something hangs`).toEqual([]);
-        }
-      }
+      const nodes = new Map(nodesOf(l.id!, l.root));
+      expect(spotsOf(l).flatMap((s) => badReplies(s, nodes.get(s.name)!.next))).toEqual([]);
     }
   }, 120_000);
 });
@@ -179,16 +173,29 @@ describe('i09 choices and the task', () => {
       expect(keeps(red(p), 'e2-e6', 4, 2), id).toBe(false);
     }
   });
-  it('i09-g1: scripted opening, then a partner; R6 + R1, L = 6; Red has three set-ups; both reference orders stay on the tree against the main replies', () => {
+  it('i09-g1: scripted opening, then a partner; R6 + R1, L = 6; Red goes R1=2, P7+1 or R1+1 against the right side first; both reference orders stay on the tree against the main replies', () => {
     expect(task).toMatchObject({ task: 'opening', lineShare: 6, cap: 10, rubrics: [{ rubric: 'R6', weight: 50 }, { rubric: 'R1', weight: 50 }] });
     const root = task.tree!.next!;
     expect(Object.keys(root)).toEqual(['h9-g7', 'b9-c7']);
     const first = root['h9-g7'];
-    expect(first.kind === 'opponent' && first.replies.map((r) => r.move)).toEqual(['h0-g2', 'i0-i1']);
+    const replies = (n: LineNode | undefined) => (n?.kind === 'opponent' ? n.replies : []);
+    expect(replies(first).map((r) => r.move)).toEqual(['h0-g2', 'i0-i1']);
+    const quiet = replies(first)[0].next;
+    expect(quiet.kind === 'learner' && replies(quiet.next!['i9-h9']).map((r) => r.move)).toEqual(['i0-h0', 'c3-c4']);
+    expect(replies(root['b9-c7']).map((r) => r.move)).toEqual(['b0-c2', 'c3-c4']);
     const stats = learnerNodeStats({ root: task.tree! });
     expect(stats.length).toBeGreaterThanOrEqual(20);
     for (const s of stats) expect(s.selective, s.path.join(' ')).toBe(true);
     expect(task.reference).toHaveLength(2);
     expect(task.reference![0][0]).not.toBe(task.reference![1][0]);
+    for (const line of task.reference!) {
+      let node: LineNode = task.tree!;
+      line.forEach((k, i) => {
+        if (node.kind !== 'learner') throw new Error(`${line.slice(0, i)} leaves the tree`);
+        expect(accepted(node.table), line.slice(0, i + 1).join(' ')).toContain(k);
+        const next = replies(node.next?.[k]);
+        if (i + 1 < line.length) node = next[0].next;
+      });
+    }
   });
 });

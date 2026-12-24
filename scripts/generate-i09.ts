@@ -1,11 +1,12 @@
 // Dev-time: facts and problems of the i09 items (scripts/i09-items.ts). Writes nothing into the repository.
 //   npx tsx scripts/generate-i09.ts plan [ids…]   every item in its own process, a queue of 14; unchanged items come from the cache (--fresh: search all again)
 //   npx tsx scripts/generate-i09.ts deep [ids…] [--fresh]   every accepted move 8 plies deep: less than a Soldier down (minutes; one process per move)
-//   npx tsx scripts/generate-i09.ts one <id>      one card or choice as JSON on stdout; `judge <id> <path…>` one position of a decision or line (both used by i09-queue.ts)
+//   npx tsx scripts/generate-i09.ts one <id>      one card or choice as JSON on stdout; `judge <id> <path…>` one position of a decision, line or task (both used by i09-queue.ts)
 /* eslint-disable @typescript-eslint/no-explicit-any */
 import { keeps, play } from './i08-items';
 import { draft, ITEMS, judgeAt, positionsOf, replyProblems } from './i09-items';
 import { drafts, inQueue, remembered } from './i09-queue';
+import { STANDARD } from '../src/content/i09-proofs';
 
 const [cmd, ...ids] = process.argv.slice(2);
 if (cmd === 'one') console.log(JSON.stringify(draft(ITEMS.find((it) => it.id === ids[0])!)));
@@ -26,7 +27,7 @@ else if (cmd === 'deep1') {
       ...n.table.filter((r: any) => r.class === 'target' || r.class === 'sound').map((r: any) => [id, r.move, ...path]),
       ...Object.entries<any>(n.next ?? {}).flatMap(([k, x]) => (x.replies ?? []).flatMap((r: any) => at(r.next, [...path, k, r.move]))),
     ];
-    return it.kind === 'decision' ? at(d.item, []) : it.kind === 'line' ? at(d.item.root, []) : [];
+    return it.kind === 'decision' ? at(d.item, []) : it.kind === 'line' ? at(d.item.root, []) : it.kind === 'play' ? at(d.item.tree, []).filter(([, k, ...path]) => !STANDARD.includes([id, ...path, k].join(' '))) : [];
   });
   let bad = 0;
   await inQueue(jobs, async (job) => {

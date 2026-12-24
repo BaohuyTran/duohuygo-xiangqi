@@ -9,7 +9,7 @@ import { BACK, LATE, STANDARD } from './i09-proofs';
 import { poolFiles } from './pools';
 import { searchAtLeast, someMoveGains } from './proof-search';
 import { materialBalance } from '../engine';
-import type { AssessmentItem, Exercise, LineExercise, PlayExercise, Unit } from './types';
+import type { AssessmentItem, Exercise, LineExercise, LineLearnerNode, LineNode, PlayExercise, Unit } from './types';
 
 export const i09 = allUnits.find((u) => u.id === 'i09') as Unit;
 export const pool = poolFiles['i09-check'].items as AssessmentItem[];
@@ -71,7 +71,7 @@ const lasts = (s: Spot, k: string) => {
   const reply = LATE[`${s.name} ${k}`];
   return !!reply && !searchAtLeast(after(s.p, k, reply), bal(s.p) - 1 + 1e-6, { depth: 6 }).value;
 };
-const wrong = (s: Spot, k: string) => (safe(s.id, s.p, k) ? lasts(s, k) : true);
+const wrong = (s: Spot, k: string) => (safe(s.id, s.p, k) ? lasts(s, k) : ![4, 6].every((depth) => keeps(s.p, k, depth)));
 /** What each shared reason says, checked on the board. */
 const CLAIM: Record<string, (s: Spot, k: string) => boolean> = {
   'i09.r.horse': ({ p }, k) => ASK.horse(p, k) || ASK.edge(p, k),
@@ -87,18 +87,33 @@ const CLAIM: Record<string, (s: Spot, k: string) => boolean> = {
   'i09.r.take': ({ p }, k) => ASK.take(p, k) && gains(p, k, 6),
   'i09.r.safe': ({ p }, k) => keeps(p, k, 4),
   'i09.r.wins': ({ p }, k) => !!p.board[mv(p, k).to] && gains(p, k, 6),
-  'i09.r.trade': ({ p }, k) => forcing(p, k) && !gains(p, k, 6),
+  'i09.r.trade': ({ p }, k) => forcing(p, k) && keeps(p, k, 6) && !gains(p, k, 6),
   'i09.r.quiet': ({ p }, k) => ['advisor', 'general', 'elephant'].includes(type(p, k)) || Number(k[4]) > rank(k),
   'i09.r.loses': (s, k) => forcing(s.p, k) && !keeps(s.p, k, 4) && wrong(s, k),
   // the very next move takes something
-  'i09.r.hangs': (s, k) => !keeps(s.p, k, 2) && wrong(s, k),
+  'i09.r.hangs': (s, k) => !keeps(s.p, k, 2) && !keeps(s.p, k, 4) && wrong(s, k),
   'i09.r.later': (s, k) => keeps(s.p, k, 2) && wrong(s, k),
 };
 /** The moves that do what the prompt asks and are neither accepted nor proven wrong. */
 export const missing = (s: Spot): string[] => {
   const good = accepted(s.table);
-  return legalMoves(s.p).map(keyOf).filter((k) => !good.includes(k) && goalOf(s)(s.p, k) && safe(s.id, s.p, k) && !LATE[`${s.name} ${k}`]);
+  return legalMoves(s.p).map(keyOf).filter((k) => !good.includes(k) && goalOf(s)(s.p, k) && safe(s.id, s.p, k) && !lasts(s, k));
 };
+/** The replies of Red in a tree: each keeps everything for Red at 4 plies and leaves Black no capture that wins a Soldier. Returns what is wrong. */
+export function badReplies(s: Spot, next: LineLearnerNode['next']): string[] {
+  return Object.entries(next ?? {}).flatMap(([k, n]) => {
+    if (n.kind !== 'opponent') return [];
+    const mid = after(s.p, k);
+    return n.replies.flatMap((r) => {
+      const q = after(mid, r.move);
+      const wins = legalMoves(q).filter((m) => q.board[m.to] && gains(q, keyOf(m), 6)).map(keyOf);
+      return [...(keeps(mid, r.move, 4) ? [] : [`${s.name} ${k} ${r.move}: Red loses something`]), ...wins.map((w) => `${s.name} ${k} ${r.move}: ${w} wins a Soldier`)];
+    });
+  });
+}
+/** The learner nodes of a tree by the name of their position (`spotsOf`). */
+export const nodesOf = (id: string, root: LineNode, path: string[] = []): [string, LineLearnerNode][] =>
+  root.kind !== 'learner' ? [] : [[[id, ...path].join(' '), root], ...Object.entries(root.next ?? {}).flatMap(([k, n]) => (n.kind === 'opponent' ? n.replies.flatMap((r) => nodesOf(id, r.next, [...path, k, r.move])) : []))];
 /** The rule of every table: complete; no move wins 2 points (except the capture of a tactic item); accepted moves do what the prompt asks and stay
  *  less than a Soldier down at 4 and 6 plies, except those of BACK (even again at 8); at most a third is accepted; every reason is true. */
 export function checkSpot(s: Spot) {
@@ -120,7 +135,7 @@ export function checkSpot(s: Spot) {
     }
     if (r.source !== 'authored') continue;
     const claim = CLAIM[r.reason!];
-    if (r.reason!.startsWith('i09.r.plan.')) expect(PLANS.map((k) => `i09.r.plan.${k.replace('-', '')}`), tag).toContain(r.reason);
+    if (r.reason!.startsWith('i09.r.plan.')) expect([PLANS.includes(r.move), r.reason], tag).toEqual([true, `i09.r.plan.${r.move.replace('-', '')}`]);
     else if (claim) expect(claim(s, r.move), tag).toBe(true);
     else expect(r.reason, tag).toBe(`${s.id}.r.${r.move.replace('-', '')}`);
   }
