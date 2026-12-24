@@ -32,11 +32,17 @@ Procedure: [DRIVER.md](./DRIVER.md) · Work items: [BACKLOG.md](./BACKLOG.md) ·
 
 ## Completed work and evidence
 
-- 2026-12-23 — **S3.6.c** `i07` (tactical defence, exchanges and counter-threats): `reviewed`, records `reviews/i07.json` (52). Four lessons (7 learn
+- 2026-12-24 — **S3.6.c** `i07` (tactical defence, exchanges and counter-threats): `reviewed`, records `reviews/i07.json` (52). Four lessons (7 learn
   cards, 26 practice items: stop the threat, defend by exchange, counter-threats, choose the defence), a unit pool of 3, the check pool `i07-check` (16 items, 12
   critical) and the hold task `i07-g1` (Black, F1; passes §5.7 at 20 seeds). New: the opponent's threat shown as an arrow in guided items (field `threat`). Only two of the
   nine old exercises could be repaired, because every stored answer of `u9l3` and `u11l3` loses. Plan with every item: `i07-plan.md`. Decisions: D20. Proofs:
-  `pilot-i07.test.ts`, `pilot-i07-defence.test.ts`, `pilot-i07-task.test.ts`, `pilot-i07-texts.test.ts` and `i07-patterns.test.ts`. Texts by Codex. Reviews: in progress.
+  `pilot-i07.test.ts`, `pilot-i07-defence.test.ts`, `pilot-i07-task.test.ts`, `pilot-i07-texts.test.ts` and `i07-patterns.test.ts`;
+  `scripts/generate-i07.ts deep` searches the accepted defences ten plies deep. Texts by Codex. Reviews: wording (Codex, independent of the copywriter) attempt 1 CHANGES_REQUESTED (an "only" that was not true, a wrong option that pointed at the right one, document points), attempt 2
+  CHANGES_REQUESTED (five texts, among them two shared ones that did not fit replaced positions, and the scope of the ten-ply check in the documents), attempt 3 APPROVE;
+  content-reviewer attempt 1 CHANGES_REQUESTED (`i07l3-01` and `i07l4-05` lost material at nine or ten plies, the prompt of `i07-g1` did not say what passes the task), attempt 2
+  APPROVE after four positions were replaced; code reviewer attempt 1 CHANGES_REQUESTED (the proofs used the classifiers that had written the items, "no slower mate" was claimed
+  and not proven, the threat caption stayed after the learner's move), attempt 2 CHANGES_REQUESTED (claims of a card without a test, an outdated sentence in 05), attempt 3 APPROVE.
+  Proving every sentence of the cards showed one more false statement (`i07l1-05`) and a hint that fitted a wrong check; both texts were corrected and confirmed.
 
 - 2026-12-23 — **S3.6.b** `i06` (Horse and Chariot mating patterns and their defence): `reviewed`, records `reviews/i06.json` (58). Five lessons (7 learn
   cards, 33 practice items: Trough Horse, Two Chariots, Chariot and Horse, the General joins the attack with all 22 rows of `u8l1`–`u8l4`, and stopping the mate

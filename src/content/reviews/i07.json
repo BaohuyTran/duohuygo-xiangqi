@@ -1,0 +1,2085 @@
+{
+  "unit": "i07",
+  "records": [
+    {
+      "id": "i07l1-01",
+      "version": 1,
+      "contentHash": "f54a7a72b0082ba048fe44b3ce6fca5d4f211b8d1c316bdf995efce9b7c757fc",
+      "author": "implementer-S3.6.c",
+      "checks": [
+        {
+          "name": "content validator + pool validator + release test + i07-patterns + pilot-i07 + pilot-i07-defence + pilot-i07-task + pilot-i07-texts",
+          "tool": "npx vitest run src/content",
+          "result": "pass",
+          "at": "2026-12-24"
+        }
+      ],
+      "reviews": [
+        {
+          "role": "wording-reviewer",
+          "by": "codex-wording-reviewer-S3.6.c",
+          "at": "2026-12-24",
+          "verdict": "approve",
+          "scope": [
+            "en",
+            "vi"
+          ],
+          "notes": "Codex wording review, independent of the Codex copywriter. Attempt 1 (fbafa3a) changes requested: an \"only\" in i07l1-08 that was not true, a wrong option of i07l4-06 that pointed at the right one, a hint that announced a mate instead of a threat, eight document points. Attempt 2 (d718c8a) changes requested: five texts (i07l1-08, i07l3-01, the prompt of i07-g1, two shared texts that did not fit the replaced positions) and three document points. Attempt 3 (d3da1a1): approve, whole unit. Confirmed at 079688a for the last two texts (i07l1-05, i07.h.race)."
+        },
+        {
+          "role": "content-reviewer",
+          "by": "content-reviewer-S3.6.c",
+          "at": "2026-12-24",
+          "verdict": "approve",
+          "scope": [
+            "chess",
+            "en",
+            "vi",
+            "assessment"
+          ],
+          "notes": "Attempt 1 (fbafa3a) changes requested: the counter-threat of i07l3-01 and two defences of i07l4-05 lose material at nine or ten plies, the prompt of i07-g1 did not name the counter-threat it asks for. Attempt 2 (d3da1a1): approve; the four replaced positions (i07l1-06, i07l3-01, i07l4-05, i07-c16) searched ten plies deep, all replies to the card's counter-threat and the pass rule of i07-g1 checked. Confirmed at 079688a for the last two texts (i07l1-05, i07.h.race)."
+        }
+      ]
+    },
+    {
+      "id": "i07l1-02",
+      "version": 1,
+      "contentHash": "c621ab594a1513d91eec26584f9d98d1eab400f65a8f9e4295ebdde3f7aa2e6b",
+      "author": "implementer-S3.6.c",
+      "checks": [
+        {
+          "name": "content validator + pool validator + release test + i07-patterns + pilot-i07 + pilot-i07-defence + pilot-i07-task + pilot-i07-texts",
+          "tool": "npx vitest run src/content",
+          "result": "pass",
+          "at": "2026-12-24"
+        }
+      ],
+      "reviews": [
+        {
+          "role": "wording-reviewer",
+          "by": "codex-wording-reviewer-S3.6.c",
+          "at": "2026-12-24",
+          "verdict": "approve",
+          "scope": [
+            "en",
+            "vi"
+          ],
+          "notes": "Codex wording review, independent of the Codex copywriter. Attempt 1 (fbafa3a) changes requested: an \"only\" in i07l1-08 that was not true, a wrong option of i07l4-06 that pointed at the right one, a hint that announced a mate instead of a threat, eight document points. Attempt 2 (d718c8a) changes requested: five texts (i07l1-08, i07l3-01, the prompt of i07-g1, two shared texts that did not fit the replaced positions) and three document points. Attempt 3 (d3da1a1): approve, whole unit. Confirmed at 079688a for the last two texts (i07l1-05, i07.h.race)."
+        },
+        {
+          "role": "content-reviewer",
+          "by": "content-reviewer-S3.6.c",
+          "at": "2026-12-24",
+          "verdict": "approve",
+          "scope": [
+            "chess",
+            "en",
+            "vi",
+            "assessment"
+          ],
+          "notes": "Attempt 1 (fbafa3a) changes requested: the counter-threat of i07l3-01 and two defences of i07l4-05 lose material at nine or ten plies, the prompt of i07-g1 did not name the counter-threat it asks for. Attempt 2 (d3da1a1): approve; the four replaced positions (i07l1-06, i07l3-01, i07l4-05, i07-c16) searched ten plies deep, all replies to the card's counter-threat and the pass rule of i07-g1 checked. Confirmed at 079688a for the last two texts (i07l1-05, i07.h.race)."
+        }
+      ]
+    },
+    {
+      "id": "i07l1-03",
+      "version": 1,
+      "contentHash": "724f30d954eceeedb7170c6a0d176160d360b5093b7280a46b52dd5fb8545d91",
+      "author": "implementer-S3.6.c",
+      "checks": [
+        {
+          "name": "content validator + pool validator + release test + i07-patterns + pilot-i07 + pilot-i07-defence + pilot-i07-task + pilot-i07-texts",
+          "tool": "npx vitest run src/content",
+          "result": "pass",
+          "at": "2026-12-24"
+        }
+      ],
+      "reviews": [
+        {
+          "role": "wording-reviewer",
+          "by": "codex-wording-reviewer-S3.6.c",
+          "at": "2026-12-24",
+          "verdict": "approve",
+          "scope": [
+            "en",
+            "vi"
+          ],
+          "notes": "Codex wording review, independent of the Codex copywriter. Attempt 1 (fbafa3a) changes requested: an \"only\" in i07l1-08 that was not true, a wrong option of i07l4-06 that pointed at the right one, a hint that announced a mate instead of a threat, eight document points. Attempt 2 (d718c8a) changes requested: five texts (i07l1-08, i07l3-01, the prompt of i07-g1, two shared texts that did not fit the replaced positions) and three document points. Attempt 3 (d3da1a1): approve, whole unit. Confirmed at 079688a for the last two texts (i07l1-05, i07.h.race)."
+        },
+        {
+          "role": "content-reviewer",
+          "by": "content-reviewer-S3.6.c",
+          "at": "2026-12-24",
+          "verdict": "approve",
+          "scope": [
+            "chess",
+            "en",
+            "vi",
+            "assessment"
+          ],
+          "notes": "Attempt 1 (fbafa3a) changes requested: the counter-threat of i07l3-01 and two defences of i07l4-05 lose material at nine or ten plies, the prompt of i07-g1 did not name the counter-threat it asks for. Attempt 2 (d3da1a1): approve; the four replaced positions (i07l1-06, i07l3-01, i07l4-05, i07-c16) searched ten plies deep, all replies to the card's counter-threat and the pass rule of i07-g1 checked. Confirmed at 079688a for the last two texts (i07l1-05, i07.h.race)."
+        }
+      ]
+    },
+    {
+      "id": "i07l1-04",
+      "version": 1,
+      "contentHash": "2d69aa6694ed86107f80ba7106f4c3e48e8cd10e2a0587db33747e6fc143ae67",
+      "author": "implementer-S3.6.c",
+      "checks": [
+        {
+          "name": "content validator + pool validator + release test + i07-patterns + pilot-i07 + pilot-i07-defence + pilot-i07-task + pilot-i07-texts",
+          "tool": "npx vitest run src/content",
+          "result": "pass",
+          "at": "2026-12-24"
+        }
+      ],
+      "reviews": [
+        {
+          "role": "wording-reviewer",
+          "by": "codex-wording-reviewer-S3.6.c",
+          "at": "2026-12-24",
+          "verdict": "approve",
+          "scope": [
+            "en",
+            "vi"
+          ],
+          "notes": "Codex wording review, independent of the Codex copywriter. Attempt 1 (fbafa3a) changes requested: an \"only\" in i07l1-08 that was not true, a wrong option of i07l4-06 that pointed at the right one, a hint that announced a mate instead of a threat, eight document points. Attempt 2 (d718c8a) changes requested: five texts (i07l1-08, i07l3-01, the prompt of i07-g1, two shared texts that did not fit the replaced positions) and three document points. Attempt 3 (d3da1a1): approve, whole unit. Confirmed at 079688a for the last two texts (i07l1-05, i07.h.race)."
+        },
+        {
+          "role": "content-reviewer",
+          "by": "content-reviewer-S3.6.c",
+          "at": "2026-12-24",
+          "verdict": "approve",
+          "scope": [
+            "chess",
+            "en",
+            "vi",
+            "assessment"
+          ],
+          "notes": "Attempt 1 (fbafa3a) changes requested: the counter-threat of i07l3-01 and two defences of i07l4-05 lose material at nine or ten plies, the prompt of i07-g1 did not name the counter-threat it asks for. Attempt 2 (d3da1a1): approve; the four replaced positions (i07l1-06, i07l3-01, i07l4-05, i07-c16) searched ten plies deep, all replies to the card's counter-threat and the pass rule of i07-g1 checked. Confirmed at 079688a for the last two texts (i07l1-05, i07.h.race)."
+        }
+      ]
+    },
+    {
+      "id": "i07l1-05",
+      "version": 1,
+      "contentHash": "631e4e6315c32bce7df42b8e7df839e941105e2e2fc9c0b985902ffbd03d7c12",
+      "author": "implementer-S3.6.c",
+      "checks": [
+        {
+          "name": "content validator + pool validator + release test + i07-patterns + pilot-i07 + pilot-i07-defence + pilot-i07-task + pilot-i07-texts",
+          "tool": "npx vitest run src/content",
+          "result": "pass",
+          "at": "2026-12-24"
+        }
+      ],
+      "reviews": [
+        {
+          "role": "wording-reviewer",
+          "by": "codex-wording-reviewer-S3.6.c",
+          "at": "2026-12-24",
+          "verdict": "approve",
+          "scope": [
+            "en",
+            "vi"
+          ],
+          "notes": "Codex wording review, independent of the Codex copywriter. Attempt 1 (fbafa3a) changes requested: an \"only\" in i07l1-08 that was not true, a wrong option of i07l4-06 that pointed at the right one, a hint that announced a mate instead of a threat, eight document points. Attempt 2 (d718c8a) changes requested: five texts (i07l1-08, i07l3-01, the prompt of i07-g1, two shared texts that did not fit the replaced positions) and three document points. Attempt 3 (d3da1a1): approve, whole unit. Confirmed at 079688a for the last two texts (i07l1-05, i07.h.race)."
+        },
+        {
+          "role": "content-reviewer",
+          "by": "content-reviewer-S3.6.c",
+          "at": "2026-12-24",
+          "verdict": "approve",
+          "scope": [
+            "chess",
+            "en",
+            "vi",
+            "assessment"
+          ],
+          "notes": "Attempt 1 (fbafa3a) changes requested: the counter-threat of i07l3-01 and two defences of i07l4-05 lose material at nine or ten plies, the prompt of i07-g1 did not name the counter-threat it asks for. Attempt 2 (d3da1a1): approve; the four replaced positions (i07l1-06, i07l3-01, i07l4-05, i07-c16) searched ten plies deep, all replies to the card's counter-threat and the pass rule of i07-g1 checked. Confirmed at 079688a for the last two texts (i07l1-05, i07.h.race)."
+        }
+      ]
+    },
+    {
+      "id": "i07l1-06",
+      "version": 1,
+      "contentHash": "ec353c765b771d8cd41a5f1376e827e1404b596698855808f6c4dfebe0e66684",
+      "author": "implementer-S3.6.c",
+      "checks": [
+        {
+          "name": "content validator + pool validator + release test + i07-patterns + pilot-i07 + pilot-i07-defence + pilot-i07-task + pilot-i07-texts",
+          "tool": "npx vitest run src/content",
+          "result": "pass",
+          "at": "2026-12-24"
+        }
+      ],
+      "reviews": [
+        {
+          "role": "wording-reviewer",
+          "by": "codex-wording-reviewer-S3.6.c",
+          "at": "2026-12-24",
+          "verdict": "approve",
+          "scope": [
+            "en",
+            "vi"
+          ],
+          "notes": "Codex wording review, independent of the Codex copywriter. Attempt 1 (fbafa3a) changes requested: an \"only\" in i07l1-08 that was not true, a wrong option of i07l4-06 that pointed at the right one, a hint that announced a mate instead of a threat, eight document points. Attempt 2 (d718c8a) changes requested: five texts (i07l1-08, i07l3-01, the prompt of i07-g1, two shared texts that did not fit the replaced positions) and three document points. Attempt 3 (d3da1a1): approve, whole unit. Confirmed at 079688a for the last two texts (i07l1-05, i07.h.race)."
+        },
+        {
+          "role": "content-reviewer",
+          "by": "content-reviewer-S3.6.c",
+          "at": "2026-12-24",
+          "verdict": "approve",
+          "scope": [
+            "chess",
+            "en",
+            "vi",
+            "assessment"
+          ],
+          "notes": "Attempt 1 (fbafa3a) changes requested: the counter-threat of i07l3-01 and two defences of i07l4-05 lose material at nine or ten plies, the prompt of i07-g1 did not name the counter-threat it asks for. Attempt 2 (d3da1a1): approve; the four replaced positions (i07l1-06, i07l3-01, i07l4-05, i07-c16) searched ten plies deep, all replies to the card's counter-threat and the pass rule of i07-g1 checked. Confirmed at 079688a for the last two texts (i07l1-05, i07.h.race)."
+        }
+      ]
+    },
+    {
+      "id": "i07l1-07",
+      "version": 1,
+      "contentHash": "b98bb30f2f71fbe083156167d584fdeb363788587e29764041db485290b78d2d",
+      "author": "implementer-S3.6.c",
+      "checks": [
+        {
+          "name": "content validator + pool validator + release test + i07-patterns + pilot-i07 + pilot-i07-defence + pilot-i07-task + pilot-i07-texts",
+          "tool": "npx vitest run src/content",
+          "result": "pass",
+          "at": "2026-12-24"
+        }
+      ],
+      "reviews": [
+        {
+          "role": "wording-reviewer",
+          "by": "codex-wording-reviewer-S3.6.c",
+          "at": "2026-12-24",
+          "verdict": "approve",
+          "scope": [
+            "en",
+            "vi"
+          ],
+          "notes": "Codex wording review, independent of the Codex copywriter. Attempt 1 (fbafa3a) changes requested: an \"only\" in i07l1-08 that was not true, a wrong option of i07l4-06 that pointed at the right one, a hint that announced a mate instead of a threat, eight document points. Attempt 2 (d718c8a) changes requested: five texts (i07l1-08, i07l3-01, the prompt of i07-g1, two shared texts that did not fit the replaced positions) and three document points. Attempt 3 (d3da1a1): approve, whole unit. Confirmed at 079688a for the last two texts (i07l1-05, i07.h.race)."
+        },
+        {
+          "role": "content-reviewer",
+          "by": "content-reviewer-S3.6.c",
+          "at": "2026-12-24",
+          "verdict": "approve",
+          "scope": [
+            "chess",
+            "en",
+            "vi",
+            "assessment"
+          ],
+          "notes": "Attempt 1 (fbafa3a) changes requested: the counter-threat of i07l3-01 and two defences of i07l4-05 lose material at nine or ten plies, the prompt of i07-g1 did not name the counter-threat it asks for. Attempt 2 (d3da1a1): approve; the four replaced positions (i07l1-06, i07l3-01, i07l4-05, i07-c16) searched ten plies deep, all replies to the card's counter-threat and the pass rule of i07-g1 checked. Confirmed at 079688a for the last two texts (i07l1-05, i07.h.race)."
+        }
+      ]
+    },
+    {
+      "id": "i07l1-08",
+      "version": 1,
+      "contentHash": "d0d6e88d0f809b7fdf71bd2e5fa73c2413fd4ea3d734879120b6a365ff854dc0",
+      "author": "implementer-S3.6.c",
+      "checks": [
+        {
+          "name": "content validator + pool validator + release test + i07-patterns + pilot-i07 + pilot-i07-defence + pilot-i07-task + pilot-i07-texts",
+          "tool": "npx vitest run src/content",
+          "result": "pass",
+          "at": "2026-12-24"
+        }
+      ],
+      "reviews": [
+        {
+          "role": "wording-reviewer",
+          "by": "codex-wording-reviewer-S3.6.c",
+          "at": "2026-12-24",
+          "verdict": "approve",
+          "scope": [
+            "en",
+            "vi"
+          ],
+          "notes": "Codex wording review, independent of the Codex copywriter. Attempt 1 (fbafa3a) changes requested: an \"only\" in i07l1-08 that was not true, a wrong option of i07l4-06 that pointed at the right one, a hint that announced a mate instead of a threat, eight document points. Attempt 2 (d718c8a) changes requested: five texts (i07l1-08, i07l3-01, the prompt of i07-g1, two shared texts that did not fit the replaced positions) and three document points. Attempt 3 (d3da1a1): approve, whole unit. Confirmed at 079688a for the last two texts (i07l1-05, i07.h.race)."
+        },
+        {
+          "role": "content-reviewer",
+          "by": "content-reviewer-S3.6.c",
+          "at": "2026-12-24",
+          "verdict": "approve",
+          "scope": [
+            "chess",
+            "en",
+            "vi",
+            "assessment"
+          ],
+          "notes": "Attempt 1 (fbafa3a) changes requested: the counter-threat of i07l3-01 and two defences of i07l4-05 lose material at nine or ten plies, the prompt of i07-g1 did not name the counter-threat it asks for. Attempt 2 (d3da1a1): approve; the four replaced positions (i07l1-06, i07l3-01, i07l4-05, i07-c16) searched ten plies deep, all replies to the card's counter-threat and the pass rule of i07-g1 checked. Confirmed at 079688a for the last two texts (i07l1-05, i07.h.race)."
+        }
+      ]
+    },
+    {
+      "id": "i07l1-09",
+      "version": 1,
+      "contentHash": "f2632add106d3068c147ff29b3ebe1b7b5cb6fd70f9a066829a7034824e5c2e8",
+      "author": "implementer-S3.6.c",
+      "checks": [
+        {
+          "name": "content validator + pool validator + release test + i07-patterns + pilot-i07 + pilot-i07-defence + pilot-i07-task + pilot-i07-texts",
+          "tool": "npx vitest run src/content",
+          "result": "pass",
+          "at": "2026-12-24"
+        }
+      ],
+      "reviews": [
+        {
+          "role": "wording-reviewer",
+          "by": "codex-wording-reviewer-S3.6.c",
+          "at": "2026-12-24",
+          "verdict": "approve",
+          "scope": [
+            "en",
+            "vi"
+          ],
+          "notes": "Codex wording review, independent of the Codex copywriter. Attempt 1 (fbafa3a) changes requested: an \"only\" in i07l1-08 that was not true, a wrong option of i07l4-06 that pointed at the right one, a hint that announced a mate instead of a threat, eight document points. Attempt 2 (d718c8a) changes requested: five texts (i07l1-08, i07l3-01, the prompt of i07-g1, two shared texts that did not fit the replaced positions) and three document points. Attempt 3 (d3da1a1): approve, whole unit. Confirmed at 079688a for the last two texts (i07l1-05, i07.h.race)."
+        },
+        {
+          "role": "content-reviewer",
+          "by": "content-reviewer-S3.6.c",
+          "at": "2026-12-24",
+          "verdict": "approve",
+          "scope": [
+            "chess",
+            "en",
+            "vi",
+            "assessment"
+          ],
+          "notes": "Attempt 1 (fbafa3a) changes requested: the counter-threat of i07l3-01 and two defences of i07l4-05 lose material at nine or ten plies, the prompt of i07-g1 did not name the counter-threat it asks for. Attempt 2 (d3da1a1): approve; the four replaced positions (i07l1-06, i07l3-01, i07l4-05, i07-c16) searched ten plies deep, all replies to the card's counter-threat and the pass rule of i07-g1 checked. Confirmed at 079688a for the last two texts (i07l1-05, i07.h.race)."
+        }
+      ]
+    },
+    {
+      "id": "i07l2-01",
+      "version": 1,
+      "contentHash": "0deaba2d89dd0dca47b42d7dbab49bf59f7472267cab098ca4b7bf88800cfad4",
+      "author": "implementer-S3.6.c",
+      "checks": [
+        {
+          "name": "content validator + pool validator + release test + i07-patterns + pilot-i07 + pilot-i07-defence + pilot-i07-task + pilot-i07-texts",
+          "tool": "npx vitest run src/content",
+          "result": "pass",
+          "at": "2026-12-24"
+        }
+      ],
+      "reviews": [
+        {
+          "role": "wording-reviewer",
+          "by": "codex-wording-reviewer-S3.6.c",
+          "at": "2026-12-24",
+          "verdict": "approve",
+          "scope": [
+            "en",
+            "vi"
+          ],
+          "notes": "Codex wording review, independent of the Codex copywriter. Attempt 1 (fbafa3a) changes requested: an \"only\" in i07l1-08 that was not true, a wrong option of i07l4-06 that pointed at the right one, a hint that announced a mate instead of a threat, eight document points. Attempt 2 (d718c8a) changes requested: five texts (i07l1-08, i07l3-01, the prompt of i07-g1, two shared texts that did not fit the replaced positions) and three document points. Attempt 3 (d3da1a1): approve, whole unit. Confirmed at 079688a for the last two texts (i07l1-05, i07.h.race)."
+        },
+        {
+          "role": "content-reviewer",
+          "by": "content-reviewer-S3.6.c",
+          "at": "2026-12-24",
+          "verdict": "approve",
+          "scope": [
+            "chess",
+            "en",
+            "vi",
+            "assessment"
+          ],
+          "notes": "Attempt 1 (fbafa3a) changes requested: the counter-threat of i07l3-01 and two defences of i07l4-05 lose material at nine or ten plies, the prompt of i07-g1 did not name the counter-threat it asks for. Attempt 2 (d3da1a1): approve; the four replaced positions (i07l1-06, i07l3-01, i07l4-05, i07-c16) searched ten plies deep, all replies to the card's counter-threat and the pass rule of i07-g1 checked. Confirmed at 079688a for the last two texts (i07l1-05, i07.h.race)."
+        }
+      ]
+    },
+    {
+      "id": "i07l2-02",
+      "version": 1,
+      "contentHash": "f6624e4343c861bff10c385b7993b301a59e7c42c3a027dccaca0efc2f0155b8",
+      "author": "implementer-S3.6.c",
+      "checks": [
+        {
+          "name": "content validator + pool validator + release test + i07-patterns + pilot-i07 + pilot-i07-defence + pilot-i07-task + pilot-i07-texts",
+          "tool": "npx vitest run src/content",
+          "result": "pass",
+          "at": "2026-12-24"
+        }
+      ],
+      "reviews": [
+        {
+          "role": "wording-reviewer",
+          "by": "codex-wording-reviewer-S3.6.c",
+          "at": "2026-12-24",
+          "verdict": "approve",
+          "scope": [
+            "en",
+            "vi"
+          ],
+          "notes": "Codex wording review, independent of the Codex copywriter. Attempt 1 (fbafa3a) changes requested: an \"only\" in i07l1-08 that was not true, a wrong option of i07l4-06 that pointed at the right one, a hint that announced a mate instead of a threat, eight document points. Attempt 2 (d718c8a) changes requested: five texts (i07l1-08, i07l3-01, the prompt of i07-g1, two shared texts that did not fit the replaced positions) and three document points. Attempt 3 (d3da1a1): approve, whole unit. Confirmed at 079688a for the last two texts (i07l1-05, i07.h.race)."
+        },
+        {
+          "role": "content-reviewer",
+          "by": "content-reviewer-S3.6.c",
+          "at": "2026-12-24",
+          "verdict": "approve",
+          "scope": [
+            "chess",
+            "en",
+            "vi",
+            "assessment"
+          ],
+          "notes": "Attempt 1 (fbafa3a) changes requested: the counter-threat of i07l3-01 and two defences of i07l4-05 lose material at nine or ten plies, the prompt of i07-g1 did not name the counter-threat it asks for. Attempt 2 (d3da1a1): approve; the four replaced positions (i07l1-06, i07l3-01, i07l4-05, i07-c16) searched ten plies deep, all replies to the card's counter-threat and the pass rule of i07-g1 checked. Confirmed at 079688a for the last two texts (i07l1-05, i07.h.race)."
+        }
+      ]
+    },
+    {
+      "id": "i07l2-03",
+      "version": 1,
+      "contentHash": "b1b0ee4e3062cbf724f58687a9feb3c081899502b14a3199c97a4fe8d2012c22",
+      "author": "implementer-S3.6.c",
+      "checks": [
+        {
+          "name": "content validator + pool validator + release test + i07-patterns + pilot-i07 + pilot-i07-defence + pilot-i07-task + pilot-i07-texts",
+          "tool": "npx vitest run src/content",
+          "result": "pass",
+          "at": "2026-12-24"
+        }
+      ],
+      "reviews": [
+        {
+          "role": "wording-reviewer",
+          "by": "codex-wording-reviewer-S3.6.c",
+          "at": "2026-12-24",
+          "verdict": "approve",
+          "scope": [
+            "en",
+            "vi"
+          ],
+          "notes": "Codex wording review, independent of the Codex copywriter. Attempt 1 (fbafa3a) changes requested: an \"only\" in i07l1-08 that was not true, a wrong option of i07l4-06 that pointed at the right one, a hint that announced a mate instead of a threat, eight document points. Attempt 2 (d718c8a) changes requested: five texts (i07l1-08, i07l3-01, the prompt of i07-g1, two shared texts that did not fit the replaced positions) and three document points. Attempt 3 (d3da1a1): approve, whole unit. Confirmed at 079688a for the last two texts (i07l1-05, i07.h.race)."
+        },
+        {
+          "role": "content-reviewer",
+          "by": "content-reviewer-S3.6.c",
+          "at": "2026-12-24",
+          "verdict": "approve",
+          "scope": [
+            "chess",
+            "en",
+            "vi",
+            "assessment"
+          ],
+          "notes": "Attempt 1 (fbafa3a) changes requested: the counter-threat of i07l3-01 and two defences of i07l4-05 lose material at nine or ten plies, the prompt of i07-g1 did not name the counter-threat it asks for. Attempt 2 (d3da1a1): approve; the four replaced positions (i07l1-06, i07l3-01, i07l4-05, i07-c16) searched ten plies deep, all replies to the card's counter-threat and the pass rule of i07-g1 checked. Confirmed at 079688a for the last two texts (i07l1-05, i07.h.race)."
+        }
+      ]
+    },
+    {
+      "id": "i07l2-04",
+      "version": 1,
+      "contentHash": "06fad3ea1eff2938f16633570eca0189a83d0ce136fd7f38b21a10a2d3a1b6ac",
+      "author": "implementer-S3.6.c",
+      "checks": [
+        {
+          "name": "content validator + pool validator + release test + i07-patterns + pilot-i07 + pilot-i07-defence + pilot-i07-task + pilot-i07-texts",
+          "tool": "npx vitest run src/content",
+          "result": "pass",
+          "at": "2026-12-24"
+        }
+      ],
+      "reviews": [
+        {
+          "role": "wording-reviewer",
+          "by": "codex-wording-reviewer-S3.6.c",
+          "at": "2026-12-24",
+          "verdict": "approve",
+          "scope": [
+            "en",
+            "vi"
+          ],
+          "notes": "Codex wording review, independent of the Codex copywriter. Attempt 1 (fbafa3a) changes requested: an \"only\" in i07l1-08 that was not true, a wrong option of i07l4-06 that pointed at the right one, a hint that announced a mate instead of a threat, eight document points. Attempt 2 (d718c8a) changes requested: five texts (i07l1-08, i07l3-01, the prompt of i07-g1, two shared texts that did not fit the replaced positions) and three document points. Attempt 3 (d3da1a1): approve, whole unit. Confirmed at 079688a for the last two texts (i07l1-05, i07.h.race)."
+        },
+        {
+          "role": "content-reviewer",
+          "by": "content-reviewer-S3.6.c",
+          "at": "2026-12-24",
+          "verdict": "approve",
+          "scope": [
+            "chess",
+            "en",
+            "vi",
+            "assessment"
+          ],
+          "notes": "Attempt 1 (fbafa3a) changes requested: the counter-threat of i07l3-01 and two defences of i07l4-05 lose material at nine or ten plies, the prompt of i07-g1 did not name the counter-threat it asks for. Attempt 2 (d3da1a1): approve; the four replaced positions (i07l1-06, i07l3-01, i07l4-05, i07-c16) searched ten plies deep, all replies to the card's counter-threat and the pass rule of i07-g1 checked. Confirmed at 079688a for the last two texts (i07l1-05, i07.h.race)."
+        }
+      ]
+    },
+    {
+      "id": "i07l2-05",
+      "version": 1,
+      "contentHash": "2a1a11b62e7af7b3d91e34a4e53f248f6754a66558a0e38af555a174f3eb8a26",
+      "author": "implementer-S3.6.c",
+      "checks": [
+        {
+          "name": "content validator + pool validator + release test + i07-patterns + pilot-i07 + pilot-i07-defence + pilot-i07-task + pilot-i07-texts",
+          "tool": "npx vitest run src/content",
+          "result": "pass",
+          "at": "2026-12-24"
+        }
+      ],
+      "reviews": [
+        {
+          "role": "wording-reviewer",
+          "by": "codex-wording-reviewer-S3.6.c",
+          "at": "2026-12-24",
+          "verdict": "approve",
+          "scope": [
+            "en",
+            "vi"
+          ],
+          "notes": "Codex wording review, independent of the Codex copywriter. Attempt 1 (fbafa3a) changes requested: an \"only\" in i07l1-08 that was not true, a wrong option of i07l4-06 that pointed at the right one, a hint that announced a mate instead of a threat, eight document points. Attempt 2 (d718c8a) changes requested: five texts (i07l1-08, i07l3-01, the prompt of i07-g1, two shared texts that did not fit the replaced positions) and three document points. Attempt 3 (d3da1a1): approve, whole unit. Confirmed at 079688a for the last two texts (i07l1-05, i07.h.race)."
+        },
+        {
+          "role": "content-reviewer",
+          "by": "content-reviewer-S3.6.c",
+          "at": "2026-12-24",
+          "verdict": "approve",
+          "scope": [
+            "chess",
+            "en",
+            "vi",
+            "assessment"
+          ],
+          "notes": "Attempt 1 (fbafa3a) changes requested: the counter-threat of i07l3-01 and two defences of i07l4-05 lose material at nine or ten plies, the prompt of i07-g1 did not name the counter-threat it asks for. Attempt 2 (d3da1a1): approve; the four replaced positions (i07l1-06, i07l3-01, i07l4-05, i07-c16) searched ten plies deep, all replies to the card's counter-threat and the pass rule of i07-g1 checked. Confirmed at 079688a for the last two texts (i07l1-05, i07.h.race)."
+        }
+      ]
+    },
+    {
+      "id": "i07l2-06",
+      "version": 1,
+      "contentHash": "c01055962a2a1d9b6c2d803478037bd260179f02272e1269a5a657e26143e1a1",
+      "author": "implementer-S3.6.c",
+      "checks": [
+        {
+          "name": "content validator + pool validator + release test + i07-patterns + pilot-i07 + pilot-i07-defence + pilot-i07-task + pilot-i07-texts",
+          "tool": "npx vitest run src/content",
+          "result": "pass",
+          "at": "2026-12-24"
+        }
+      ],
+      "reviews": [
+        {
+          "role": "wording-reviewer",
+          "by": "codex-wording-reviewer-S3.6.c",
+          "at": "2026-12-24",
+          "verdict": "approve",
+          "scope": [
+            "en",
+            "vi"
+          ],
+          "notes": "Codex wording review, independent of the Codex copywriter. Attempt 1 (fbafa3a) changes requested: an \"only\" in i07l1-08 that was not true, a wrong option of i07l4-06 that pointed at the right one, a hint that announced a mate instead of a threat, eight document points. Attempt 2 (d718c8a) changes requested: five texts (i07l1-08, i07l3-01, the prompt of i07-g1, two shared texts that did not fit the replaced positions) and three document points. Attempt 3 (d3da1a1): approve, whole unit. Confirmed at 079688a for the last two texts (i07l1-05, i07.h.race)."
+        },
+        {
+          "role": "content-reviewer",
+          "by": "content-reviewer-S3.6.c",
+          "at": "2026-12-24",
+          "verdict": "approve",
+          "scope": [
+            "chess",
+            "en",
+            "vi",
+            "assessment"
+          ],
+          "notes": "Attempt 1 (fbafa3a) changes requested: the counter-threat of i07l3-01 and two defences of i07l4-05 lose material at nine or ten plies, the prompt of i07-g1 did not name the counter-threat it asks for. Attempt 2 (d3da1a1): approve; the four replaced positions (i07l1-06, i07l3-01, i07l4-05, i07-c16) searched ten plies deep, all replies to the card's counter-threat and the pass rule of i07-g1 checked. Confirmed at 079688a for the last two texts (i07l1-05, i07.h.race)."
+        }
+      ]
+    },
+    {
+      "id": "i07l2-07",
+      "version": 1,
+      "contentHash": "3fdd61b44e18f4351f81ab80235020b2bbbc080b7eded9145302b88a1ca90c5b",
+      "author": "implementer-S3.6.c",
+      "checks": [
+        {
+          "name": "content validator + pool validator + release test + i07-patterns + pilot-i07 + pilot-i07-defence + pilot-i07-task + pilot-i07-texts",
+          "tool": "npx vitest run src/content",
+          "result": "pass",
+          "at": "2026-12-24"
+        }
+      ],
+      "reviews": [
+        {
+          "role": "wording-reviewer",
+          "by": "codex-wording-reviewer-S3.6.c",
+          "at": "2026-12-24",
+          "verdict": "approve",
+          "scope": [
+            "en",
+            "vi"
+          ],
+          "notes": "Codex wording review, independent of the Codex copywriter. Attempt 1 (fbafa3a) changes requested: an \"only\" in i07l1-08 that was not true, a wrong option of i07l4-06 that pointed at the right one, a hint that announced a mate instead of a threat, eight document points. Attempt 2 (d718c8a) changes requested: five texts (i07l1-08, i07l3-01, the prompt of i07-g1, two shared texts that did not fit the replaced positions) and three document points. Attempt 3 (d3da1a1): approve, whole unit. Confirmed at 079688a for the last two texts (i07l1-05, i07.h.race)."
+        },
+        {
+          "role": "content-reviewer",
+          "by": "content-reviewer-S3.6.c",
+          "at": "2026-12-24",
+          "verdict": "approve",
+          "scope": [
+            "chess",
+            "en",
+            "vi",
+            "assessment"
+          ],
+          "notes": "Attempt 1 (fbafa3a) changes requested: the counter-threat of i07l3-01 and two defences of i07l4-05 lose material at nine or ten plies, the prompt of i07-g1 did not name the counter-threat it asks for. Attempt 2 (d3da1a1): approve; the four replaced positions (i07l1-06, i07l3-01, i07l4-05, i07-c16) searched ten plies deep, all replies to the card's counter-threat and the pass rule of i07-g1 checked. Confirmed at 079688a for the last two texts (i07l1-05, i07.h.race)."
+        }
+      ]
+    },
+    {
+      "id": "i07l2-08",
+      "version": 1,
+      "contentHash": "21600ade054e6405209d5b7c3a682afb751d363a4337530476c49cd179ffbb0e",
+      "author": "implementer-S3.6.c",
+      "checks": [
+        {
+          "name": "content validator + pool validator + release test + i07-patterns + pilot-i07 + pilot-i07-defence + pilot-i07-task + pilot-i07-texts",
+          "tool": "npx vitest run src/content",
+          "result": "pass",
+          "at": "2026-12-24"
+        }
+      ],
+      "reviews": [
+        {
+          "role": "wording-reviewer",
+          "by": "codex-wording-reviewer-S3.6.c",
+          "at": "2026-12-24",
+          "verdict": "approve",
+          "scope": [
+            "en",
+            "vi"
+          ],
+          "notes": "Codex wording review, independent of the Codex copywriter. Attempt 1 (fbafa3a) changes requested: an \"only\" in i07l1-08 that was not true, a wrong option of i07l4-06 that pointed at the right one, a hint that announced a mate instead of a threat, eight document points. Attempt 2 (d718c8a) changes requested: five texts (i07l1-08, i07l3-01, the prompt of i07-g1, two shared texts that did not fit the replaced positions) and three document points. Attempt 3 (d3da1a1): approve, whole unit. Confirmed at 079688a for the last two texts (i07l1-05, i07.h.race)."
+        },
+        {
+          "role": "content-reviewer",
+          "by": "content-reviewer-S3.6.c",
+          "at": "2026-12-24",
+          "verdict": "approve",
+          "scope": [
+            "chess",
+            "en",
+            "vi",
+            "assessment"
+          ],
+          "notes": "Attempt 1 (fbafa3a) changes requested: the counter-threat of i07l3-01 and two defences of i07l4-05 lose material at nine or ten plies, the prompt of i07-g1 did not name the counter-threat it asks for. Attempt 2 (d3da1a1): approve; the four replaced positions (i07l1-06, i07l3-01, i07l4-05, i07-c16) searched ten plies deep, all replies to the card's counter-threat and the pass rule of i07-g1 checked. Confirmed at 079688a for the last two texts (i07l1-05, i07.h.race)."
+        }
+      ]
+    },
+    {
+      "id": "i07l3-01",
+      "version": 1,
+      "contentHash": "93e965e44eaa594a3ce7b50633b39ea6fe99388c1ba95820bdca9f14ebf3273a",
+      "author": "implementer-S3.6.c",
+      "checks": [
+        {
+          "name": "content validator + pool validator + release test + i07-patterns + pilot-i07 + pilot-i07-defence + pilot-i07-task + pilot-i07-texts",
+          "tool": "npx vitest run src/content",
+          "result": "pass",
+          "at": "2026-12-24"
+        }
+      ],
+      "reviews": [
+        {
+          "role": "wording-reviewer",
+          "by": "codex-wording-reviewer-S3.6.c",
+          "at": "2026-12-24",
+          "verdict": "approve",
+          "scope": [
+            "en",
+            "vi"
+          ],
+          "notes": "Codex wording review, independent of the Codex copywriter. Attempt 1 (fbafa3a) changes requested: an \"only\" in i07l1-08 that was not true, a wrong option of i07l4-06 that pointed at the right one, a hint that announced a mate instead of a threat, eight document points. Attempt 2 (d718c8a) changes requested: five texts (i07l1-08, i07l3-01, the prompt of i07-g1, two shared texts that did not fit the replaced positions) and three document points. Attempt 3 (d3da1a1): approve, whole unit. Confirmed at 079688a for the last two texts (i07l1-05, i07.h.race)."
+        },
+        {
+          "role": "content-reviewer",
+          "by": "content-reviewer-S3.6.c",
+          "at": "2026-12-24",
+          "verdict": "approve",
+          "scope": [
+            "chess",
+            "en",
+            "vi",
+            "assessment"
+          ],
+          "notes": "Attempt 1 (fbafa3a) changes requested: the counter-threat of i07l3-01 and two defences of i07l4-05 lose material at nine or ten plies, the prompt of i07-g1 did not name the counter-threat it asks for. Attempt 2 (d3da1a1): approve; the four replaced positions (i07l1-06, i07l3-01, i07l4-05, i07-c16) searched ten plies deep, all replies to the card's counter-threat and the pass rule of i07-g1 checked. Confirmed at 079688a for the last two texts (i07l1-05, i07.h.race)."
+        }
+      ]
+    },
+    {
+      "id": "i07l3-02",
+      "version": 1,
+      "contentHash": "4ffd4094e7a35fe36c1523a4bd92a69cdb4cd0e3ebab8030ed3d63adcb297092",
+      "author": "implementer-S3.6.c",
+      "checks": [
+        {
+          "name": "content validator + pool validator + release test + i07-patterns + pilot-i07 + pilot-i07-defence + pilot-i07-task + pilot-i07-texts",
+          "tool": "npx vitest run src/content",
+          "result": "pass",
+          "at": "2026-12-24"
+        }
+      ],
+      "reviews": [
+        {
+          "role": "wording-reviewer",
+          "by": "codex-wording-reviewer-S3.6.c",
+          "at": "2026-12-24",
+          "verdict": "approve",
+          "scope": [
+            "en",
+            "vi"
+          ],
+          "notes": "Codex wording review, independent of the Codex copywriter. Attempt 1 (fbafa3a) changes requested: an \"only\" in i07l1-08 that was not true, a wrong option of i07l4-06 that pointed at the right one, a hint that announced a mate instead of a threat, eight document points. Attempt 2 (d718c8a) changes requested: five texts (i07l1-08, i07l3-01, the prompt of i07-g1, two shared texts that did not fit the replaced positions) and three document points. Attempt 3 (d3da1a1): approve, whole unit. Confirmed at 079688a for the last two texts (i07l1-05, i07.h.race)."
+        },
+        {
+          "role": "content-reviewer",
+          "by": "content-reviewer-S3.6.c",
+          "at": "2026-12-24",
+          "verdict": "approve",
+          "scope": [
+            "chess",
+            "en",
+            "vi",
+            "assessment"
+          ],
+          "notes": "Attempt 1 (fbafa3a) changes requested: the counter-threat of i07l3-01 and two defences of i07l4-05 lose material at nine or ten plies, the prompt of i07-g1 did not name the counter-threat it asks for. Attempt 2 (d3da1a1): approve; the four replaced positions (i07l1-06, i07l3-01, i07l4-05, i07-c16) searched ten plies deep, all replies to the card's counter-threat and the pass rule of i07-g1 checked. Confirmed at 079688a for the last two texts (i07l1-05, i07.h.race)."
+        }
+      ]
+    },
+    {
+      "id": "i07l3-03",
+      "version": 1,
+      "contentHash": "129ce8ec542bbf56a4bac16bfb610b55f50a3532d7a0b50f4085753b0d687ddf",
+      "author": "implementer-S3.6.c",
+      "checks": [
+        {
+          "name": "content validator + pool validator + release test + i07-patterns + pilot-i07 + pilot-i07-defence + pilot-i07-task + pilot-i07-texts",
+          "tool": "npx vitest run src/content",
+          "result": "pass",
+          "at": "2026-12-24"
+        }
+      ],
+      "reviews": [
+        {
+          "role": "wording-reviewer",
+          "by": "codex-wording-reviewer-S3.6.c",
+          "at": "2026-12-24",
+          "verdict": "approve",
+          "scope": [
+            "en",
+            "vi"
+          ],
+          "notes": "Codex wording review, independent of the Codex copywriter. Attempt 1 (fbafa3a) changes requested: an \"only\" in i07l1-08 that was not true, a wrong option of i07l4-06 that pointed at the right one, a hint that announced a mate instead of a threat, eight document points. Attempt 2 (d718c8a) changes requested: five texts (i07l1-08, i07l3-01, the prompt of i07-g1, two shared texts that did not fit the replaced positions) and three document points. Attempt 3 (d3da1a1): approve, whole unit. Confirmed at 079688a for the last two texts (i07l1-05, i07.h.race)."
+        },
+        {
+          "role": "content-reviewer",
+          "by": "content-reviewer-S3.6.c",
+          "at": "2026-12-24",
+          "verdict": "approve",
+          "scope": [
+            "chess",
+            "en",
+            "vi",
+            "assessment"
+          ],
+          "notes": "Attempt 1 (fbafa3a) changes requested: the counter-threat of i07l3-01 and two defences of i07l4-05 lose material at nine or ten plies, the prompt of i07-g1 did not name the counter-threat it asks for. Attempt 2 (d3da1a1): approve; the four replaced positions (i07l1-06, i07l3-01, i07l4-05, i07-c16) searched ten plies deep, all replies to the card's counter-threat and the pass rule of i07-g1 checked. Confirmed at 079688a for the last two texts (i07l1-05, i07.h.race)."
+        }
+      ]
+    },
+    {
+      "id": "i07l3-04",
+      "version": 1,
+      "contentHash": "90dbcd791ed6527864efa6f955d5e99afb965d06173f49f124ee0e8842450924",
+      "author": "implementer-S3.6.c",
+      "checks": [
+        {
+          "name": "content validator + pool validator + release test + i07-patterns + pilot-i07 + pilot-i07-defence + pilot-i07-task + pilot-i07-texts",
+          "tool": "npx vitest run src/content",
+          "result": "pass",
+          "at": "2026-12-24"
+        }
+      ],
+      "reviews": [
+        {
+          "role": "wording-reviewer",
+          "by": "codex-wording-reviewer-S3.6.c",
+          "at": "2026-12-24",
+          "verdict": "approve",
+          "scope": [
+            "en",
+            "vi"
+          ],
+          "notes": "Codex wording review, independent of the Codex copywriter. Attempt 1 (fbafa3a) changes requested: an \"only\" in i07l1-08 that was not true, a wrong option of i07l4-06 that pointed at the right one, a hint that announced a mate instead of a threat, eight document points. Attempt 2 (d718c8a) changes requested: five texts (i07l1-08, i07l3-01, the prompt of i07-g1, two shared texts that did not fit the replaced positions) and three document points. Attempt 3 (d3da1a1): approve, whole unit. Confirmed at 079688a for the last two texts (i07l1-05, i07.h.race)."
+        },
+        {
+          "role": "content-reviewer",
+          "by": "content-reviewer-S3.6.c",
+          "at": "2026-12-24",
+          "verdict": "approve",
+          "scope": [
+            "chess",
+            "en",
+            "vi",
+            "assessment"
+          ],
+          "notes": "Attempt 1 (fbafa3a) changes requested: the counter-threat of i07l3-01 and two defences of i07l4-05 lose material at nine or ten plies, the prompt of i07-g1 did not name the counter-threat it asks for. Attempt 2 (d3da1a1): approve; the four replaced positions (i07l1-06, i07l3-01, i07l4-05, i07-c16) searched ten plies deep, all replies to the card's counter-threat and the pass rule of i07-g1 checked. Confirmed at 079688a for the last two texts (i07l1-05, i07.h.race)."
+        }
+      ]
+    },
+    {
+      "id": "i07l3-05",
+      "version": 1,
+      "contentHash": "c04b76ba2e9a926816116906cfc0ba55fc30670c1fe171b42e4dda606ffa6818",
+      "author": "implementer-S3.6.c",
+      "checks": [
+        {
+          "name": "content validator + pool validator + release test + i07-patterns + pilot-i07 + pilot-i07-defence + pilot-i07-task + pilot-i07-texts",
+          "tool": "npx vitest run src/content",
+          "result": "pass",
+          "at": "2026-12-24"
+        }
+      ],
+      "reviews": [
+        {
+          "role": "wording-reviewer",
+          "by": "codex-wording-reviewer-S3.6.c",
+          "at": "2026-12-24",
+          "verdict": "approve",
+          "scope": [
+            "en",
+            "vi"
+          ],
+          "notes": "Codex wording review, independent of the Codex copywriter. Attempt 1 (fbafa3a) changes requested: an \"only\" in i07l1-08 that was not true, a wrong option of i07l4-06 that pointed at the right one, a hint that announced a mate instead of a threat, eight document points. Attempt 2 (d718c8a) changes requested: five texts (i07l1-08, i07l3-01, the prompt of i07-g1, two shared texts that did not fit the replaced positions) and three document points. Attempt 3 (d3da1a1): approve, whole unit. Confirmed at 079688a for the last two texts (i07l1-05, i07.h.race)."
+        },
+        {
+          "role": "content-reviewer",
+          "by": "content-reviewer-S3.6.c",
+          "at": "2026-12-24",
+          "verdict": "approve",
+          "scope": [
+            "chess",
+            "en",
+            "vi",
+            "assessment"
+          ],
+          "notes": "Attempt 1 (fbafa3a) changes requested: the counter-threat of i07l3-01 and two defences of i07l4-05 lose material at nine or ten plies, the prompt of i07-g1 did not name the counter-threat it asks for. Attempt 2 (d3da1a1): approve; the four replaced positions (i07l1-06, i07l3-01, i07l4-05, i07-c16) searched ten plies deep, all replies to the card's counter-threat and the pass rule of i07-g1 checked. Confirmed at 079688a for the last two texts (i07l1-05, i07.h.race)."
+        }
+      ]
+    },
+    {
+      "id": "i07l3-06",
+      "version": 1,
+      "contentHash": "d565e3958cd89290f8706bec0b6f44f3a390f4ebe408a7d61813c39eafcac77b",
+      "author": "implementer-S3.6.c",
+      "checks": [
+        {
+          "name": "content validator + pool validator + release test + i07-patterns + pilot-i07 + pilot-i07-defence + pilot-i07-task + pilot-i07-texts",
+          "tool": "npx vitest run src/content",
+          "result": "pass",
+          "at": "2026-12-24"
+        }
+      ],
+      "reviews": [
+        {
+          "role": "wording-reviewer",
+          "by": "codex-wording-reviewer-S3.6.c",
+          "at": "2026-12-24",
+          "verdict": "approve",
+          "scope": [
+            "en",
+            "vi"
+          ],
+          "notes": "Codex wording review, independent of the Codex copywriter. Attempt 1 (fbafa3a) changes requested: an \"only\" in i07l1-08 that was not true, a wrong option of i07l4-06 that pointed at the right one, a hint that announced a mate instead of a threat, eight document points. Attempt 2 (d718c8a) changes requested: five texts (i07l1-08, i07l3-01, the prompt of i07-g1, two shared texts that did not fit the replaced positions) and three document points. Attempt 3 (d3da1a1): approve, whole unit. Confirmed at 079688a for the last two texts (i07l1-05, i07.h.race)."
+        },
+        {
+          "role": "content-reviewer",
+          "by": "content-reviewer-S3.6.c",
+          "at": "2026-12-24",
+          "verdict": "approve",
+          "scope": [
+            "chess",
+            "en",
+            "vi",
+            "assessment"
+          ],
+          "notes": "Attempt 1 (fbafa3a) changes requested: the counter-threat of i07l3-01 and two defences of i07l4-05 lose material at nine or ten plies, the prompt of i07-g1 did not name the counter-threat it asks for. Attempt 2 (d3da1a1): approve; the four replaced positions (i07l1-06, i07l3-01, i07l4-05, i07-c16) searched ten plies deep, all replies to the card's counter-threat and the pass rule of i07-g1 checked. Confirmed at 079688a for the last two texts (i07l1-05, i07.h.race)."
+        }
+      ]
+    },
+    {
+      "id": "i07l3-07",
+      "version": 1,
+      "contentHash": "f2ab96361cf64ce519ea64ea87dfae3d84348151a7e8959162a7531629ad7df6",
+      "author": "implementer-S3.6.c",
+      "checks": [
+        {
+          "name": "content validator + pool validator + release test + i07-patterns + pilot-i07 + pilot-i07-defence + pilot-i07-task + pilot-i07-texts",
+          "tool": "npx vitest run src/content",
+          "result": "pass",
+          "at": "2026-12-24"
+        }
+      ],
+      "reviews": [
+        {
+          "role": "wording-reviewer",
+          "by": "codex-wording-reviewer-S3.6.c",
+          "at": "2026-12-24",
+          "verdict": "approve",
+          "scope": [
+            "en",
+            "vi"
+          ],
+          "notes": "Codex wording review, independent of the Codex copywriter. Attempt 1 (fbafa3a) changes requested: an \"only\" in i07l1-08 that was not true, a wrong option of i07l4-06 that pointed at the right one, a hint that announced a mate instead of a threat, eight document points. Attempt 2 (d718c8a) changes requested: five texts (i07l1-08, i07l3-01, the prompt of i07-g1, two shared texts that did not fit the replaced positions) and three document points. Attempt 3 (d3da1a1): approve, whole unit. Confirmed at 079688a for the last two texts (i07l1-05, i07.h.race)."
+        },
+        {
+          "role": "content-reviewer",
+          "by": "content-reviewer-S3.6.c",
+          "at": "2026-12-24",
+          "verdict": "approve",
+          "scope": [
+            "chess",
+            "en",
+            "vi",
+            "assessment"
+          ],
+          "notes": "Attempt 1 (fbafa3a) changes requested: the counter-threat of i07l3-01 and two defences of i07l4-05 lose material at nine or ten plies, the prompt of i07-g1 did not name the counter-threat it asks for. Attempt 2 (d3da1a1): approve; the four replaced positions (i07l1-06, i07l3-01, i07l4-05, i07-c16) searched ten plies deep, all replies to the card's counter-threat and the pass rule of i07-g1 checked. Confirmed at 079688a for the last two texts (i07l1-05, i07.h.race)."
+        }
+      ]
+    },
+    {
+      "id": "i07l3-08",
+      "version": 1,
+      "contentHash": "6c7094390a8917a970e09841cfcac46517086e2c86eba2d3565244f64a2504ea",
+      "author": "implementer-S3.6.c",
+      "checks": [
+        {
+          "name": "content validator + pool validator + release test + i07-patterns + pilot-i07 + pilot-i07-defence + pilot-i07-task + pilot-i07-texts",
+          "tool": "npx vitest run src/content",
+          "result": "pass",
+          "at": "2026-12-24"
+        }
+      ],
+      "reviews": [
+        {
+          "role": "wording-reviewer",
+          "by": "codex-wording-reviewer-S3.6.c",
+          "at": "2026-12-24",
+          "verdict": "approve",
+          "scope": [
+            "en",
+            "vi"
+          ],
+          "notes": "Codex wording review, independent of the Codex copywriter. Attempt 1 (fbafa3a) changes requested: an \"only\" in i07l1-08 that was not true, a wrong option of i07l4-06 that pointed at the right one, a hint that announced a mate instead of a threat, eight document points. Attempt 2 (d718c8a) changes requested: five texts (i07l1-08, i07l3-01, the prompt of i07-g1, two shared texts that did not fit the replaced positions) and three document points. Attempt 3 (d3da1a1): approve, whole unit. Confirmed at 079688a for the last two texts (i07l1-05, i07.h.race)."
+        },
+        {
+          "role": "content-reviewer",
+          "by": "content-reviewer-S3.6.c",
+          "at": "2026-12-24",
+          "verdict": "approve",
+          "scope": [
+            "chess",
+            "en",
+            "vi",
+            "assessment"
+          ],
+          "notes": "Attempt 1 (fbafa3a) changes requested: the counter-threat of i07l3-01 and two defences of i07l4-05 lose material at nine or ten plies, the prompt of i07-g1 did not name the counter-threat it asks for. Attempt 2 (d3da1a1): approve; the four replaced positions (i07l1-06, i07l3-01, i07l4-05, i07-c16) searched ten plies deep, all replies to the card's counter-threat and the pass rule of i07-g1 checked. Confirmed at 079688a for the last two texts (i07l1-05, i07.h.race)."
+        }
+      ]
+    },
+    {
+      "id": "i07l4-01",
+      "version": 1,
+      "contentHash": "e3cbb9208d3b2c6cb7205528926e329e11580507ab919cb680c5020937dd7a2a",
+      "author": "implementer-S3.6.c",
+      "checks": [
+        {
+          "name": "content validator + pool validator + release test + i07-patterns + pilot-i07 + pilot-i07-defence + pilot-i07-task + pilot-i07-texts",
+          "tool": "npx vitest run src/content",
+          "result": "pass",
+          "at": "2026-12-24"
+        }
+      ],
+      "reviews": [
+        {
+          "role": "wording-reviewer",
+          "by": "codex-wording-reviewer-S3.6.c",
+          "at": "2026-12-24",
+          "verdict": "approve",
+          "scope": [
+            "en",
+            "vi"
+          ],
+          "notes": "Codex wording review, independent of the Codex copywriter. Attempt 1 (fbafa3a) changes requested: an \"only\" in i07l1-08 that was not true, a wrong option of i07l4-06 that pointed at the right one, a hint that announced a mate instead of a threat, eight document points. Attempt 2 (d718c8a) changes requested: five texts (i07l1-08, i07l3-01, the prompt of i07-g1, two shared texts that did not fit the replaced positions) and three document points. Attempt 3 (d3da1a1): approve, whole unit. Confirmed at 079688a for the last two texts (i07l1-05, i07.h.race)."
+        },
+        {
+          "role": "content-reviewer",
+          "by": "content-reviewer-S3.6.c",
+          "at": "2026-12-24",
+          "verdict": "approve",
+          "scope": [
+            "chess",
+            "en",
+            "vi",
+            "assessment"
+          ],
+          "notes": "Attempt 1 (fbafa3a) changes requested: the counter-threat of i07l3-01 and two defences of i07l4-05 lose material at nine or ten plies, the prompt of i07-g1 did not name the counter-threat it asks for. Attempt 2 (d3da1a1): approve; the four replaced positions (i07l1-06, i07l3-01, i07l4-05, i07-c16) searched ten plies deep, all replies to the card's counter-threat and the pass rule of i07-g1 checked. Confirmed at 079688a for the last two texts (i07l1-05, i07.h.race)."
+        }
+      ]
+    },
+    {
+      "id": "i07l4-02",
+      "version": 1,
+      "contentHash": "1925a62e12df35f580b47ac7ad45de05515b66733ae7ba5d4d500dad52c2bb18",
+      "author": "implementer-S3.6.c",
+      "checks": [
+        {
+          "name": "content validator + pool validator + release test + i07-patterns + pilot-i07 + pilot-i07-defence + pilot-i07-task + pilot-i07-texts",
+          "tool": "npx vitest run src/content",
+          "result": "pass",
+          "at": "2026-12-24"
+        }
+      ],
+      "reviews": [
+        {
+          "role": "wording-reviewer",
+          "by": "codex-wording-reviewer-S3.6.c",
+          "at": "2026-12-24",
+          "verdict": "approve",
+          "scope": [
+            "en",
+            "vi"
+          ],
+          "notes": "Codex wording review, independent of the Codex copywriter. Attempt 1 (fbafa3a) changes requested: an \"only\" in i07l1-08 that was not true, a wrong option of i07l4-06 that pointed at the right one, a hint that announced a mate instead of a threat, eight document points. Attempt 2 (d718c8a) changes requested: five texts (i07l1-08, i07l3-01, the prompt of i07-g1, two shared texts that did not fit the replaced positions) and three document points. Attempt 3 (d3da1a1): approve, whole unit. Confirmed at 079688a for the last two texts (i07l1-05, i07.h.race)."
+        },
+        {
+          "role": "content-reviewer",
+          "by": "content-reviewer-S3.6.c",
+          "at": "2026-12-24",
+          "verdict": "approve",
+          "scope": [
+            "chess",
+            "en",
+            "vi",
+            "assessment"
+          ],
+          "notes": "Attempt 1 (fbafa3a) changes requested: the counter-threat of i07l3-01 and two defences of i07l4-05 lose material at nine or ten plies, the prompt of i07-g1 did not name the counter-threat it asks for. Attempt 2 (d3da1a1): approve; the four replaced positions (i07l1-06, i07l3-01, i07l4-05, i07-c16) searched ten plies deep, all replies to the card's counter-threat and the pass rule of i07-g1 checked. Confirmed at 079688a for the last two texts (i07l1-05, i07.h.race)."
+        }
+      ]
+    },
+    {
+      "id": "i07l4-03",
+      "version": 1,
+      "contentHash": "20189907d7330777cb1a996e8d0f09e5685c33b2074d94f49c930c5b9a12e110",
+      "author": "implementer-S3.6.c",
+      "checks": [
+        {
+          "name": "content validator + pool validator + release test + i07-patterns + pilot-i07 + pilot-i07-defence + pilot-i07-task + pilot-i07-texts",
+          "tool": "npx vitest run src/content",
+          "result": "pass",
+          "at": "2026-12-24"
+        }
+      ],
+      "reviews": [
+        {
+          "role": "wording-reviewer",
+          "by": "codex-wording-reviewer-S3.6.c",
+          "at": "2026-12-24",
+          "verdict": "approve",
+          "scope": [
+            "en",
+            "vi"
+          ],
+          "notes": "Codex wording review, independent of the Codex copywriter. Attempt 1 (fbafa3a) changes requested: an \"only\" in i07l1-08 that was not true, a wrong option of i07l4-06 that pointed at the right one, a hint that announced a mate instead of a threat, eight document points. Attempt 2 (d718c8a) changes requested: five texts (i07l1-08, i07l3-01, the prompt of i07-g1, two shared texts that did not fit the replaced positions) and three document points. Attempt 3 (d3da1a1): approve, whole unit. Confirmed at 079688a for the last two texts (i07l1-05, i07.h.race)."
+        },
+        {
+          "role": "content-reviewer",
+          "by": "content-reviewer-S3.6.c",
+          "at": "2026-12-24",
+          "verdict": "approve",
+          "scope": [
+            "chess",
+            "en",
+            "vi",
+            "assessment"
+          ],
+          "notes": "Attempt 1 (fbafa3a) changes requested: the counter-threat of i07l3-01 and two defences of i07l4-05 lose material at nine or ten plies, the prompt of i07-g1 did not name the counter-threat it asks for. Attempt 2 (d3da1a1): approve; the four replaced positions (i07l1-06, i07l3-01, i07l4-05, i07-c16) searched ten plies deep, all replies to the card's counter-threat and the pass rule of i07-g1 checked. Confirmed at 079688a for the last two texts (i07l1-05, i07.h.race)."
+        }
+      ]
+    },
+    {
+      "id": "i07l4-04",
+      "version": 1,
+      "contentHash": "081557fdcee4d63d601583af4c2011ff0195e116ca2ccbb5bed31825232cd77c",
+      "author": "implementer-S3.6.c",
+      "checks": [
+        {
+          "name": "content validator + pool validator + release test + i07-patterns + pilot-i07 + pilot-i07-defence + pilot-i07-task + pilot-i07-texts",
+          "tool": "npx vitest run src/content",
+          "result": "pass",
+          "at": "2026-12-24"
+        }
+      ],
+      "reviews": [
+        {
+          "role": "wording-reviewer",
+          "by": "codex-wording-reviewer-S3.6.c",
+          "at": "2026-12-24",
+          "verdict": "approve",
+          "scope": [
+            "en",
+            "vi"
+          ],
+          "notes": "Codex wording review, independent of the Codex copywriter. Attempt 1 (fbafa3a) changes requested: an \"only\" in i07l1-08 that was not true, a wrong option of i07l4-06 that pointed at the right one, a hint that announced a mate instead of a threat, eight document points. Attempt 2 (d718c8a) changes requested: five texts (i07l1-08, i07l3-01, the prompt of i07-g1, two shared texts that did not fit the replaced positions) and three document points. Attempt 3 (d3da1a1): approve, whole unit. Confirmed at 079688a for the last two texts (i07l1-05, i07.h.race)."
+        },
+        {
+          "role": "content-reviewer",
+          "by": "content-reviewer-S3.6.c",
+          "at": "2026-12-24",
+          "verdict": "approve",
+          "scope": [
+            "chess",
+            "en",
+            "vi",
+            "assessment"
+          ],
+          "notes": "Attempt 1 (fbafa3a) changes requested: the counter-threat of i07l3-01 and two defences of i07l4-05 lose material at nine or ten plies, the prompt of i07-g1 did not name the counter-threat it asks for. Attempt 2 (d3da1a1): approve; the four replaced positions (i07l1-06, i07l3-01, i07l4-05, i07-c16) searched ten plies deep, all replies to the card's counter-threat and the pass rule of i07-g1 checked. Confirmed at 079688a for the last two texts (i07l1-05, i07.h.race)."
+        }
+      ]
+    },
+    {
+      "id": "i07l4-05",
+      "version": 1,
+      "contentHash": "59efa4125cab72943b679eeb87682df5b4f39f8e0119924257a751d28538813f",
+      "author": "implementer-S3.6.c",
+      "checks": [
+        {
+          "name": "content validator + pool validator + release test + i07-patterns + pilot-i07 + pilot-i07-defence + pilot-i07-task + pilot-i07-texts",
+          "tool": "npx vitest run src/content",
+          "result": "pass",
+          "at": "2026-12-24"
+        }
+      ],
+      "reviews": [
+        {
+          "role": "wording-reviewer",
+          "by": "codex-wording-reviewer-S3.6.c",
+          "at": "2026-12-24",
+          "verdict": "approve",
+          "scope": [
+            "en",
+            "vi"
+          ],
+          "notes": "Codex wording review, independent of the Codex copywriter. Attempt 1 (fbafa3a) changes requested: an \"only\" in i07l1-08 that was not true, a wrong option of i07l4-06 that pointed at the right one, a hint that announced a mate instead of a threat, eight document points. Attempt 2 (d718c8a) changes requested: five texts (i07l1-08, i07l3-01, the prompt of i07-g1, two shared texts that did not fit the replaced positions) and three document points. Attempt 3 (d3da1a1): approve, whole unit. Confirmed at 079688a for the last two texts (i07l1-05, i07.h.race)."
+        },
+        {
+          "role": "content-reviewer",
+          "by": "content-reviewer-S3.6.c",
+          "at": "2026-12-24",
+          "verdict": "approve",
+          "scope": [
+            "chess",
+            "en",
+            "vi",
+            "assessment"
+          ],
+          "notes": "Attempt 1 (fbafa3a) changes requested: the counter-threat of i07l3-01 and two defences of i07l4-05 lose material at nine or ten plies, the prompt of i07-g1 did not name the counter-threat it asks for. Attempt 2 (d3da1a1): approve; the four replaced positions (i07l1-06, i07l3-01, i07l4-05, i07-c16) searched ten plies deep, all replies to the card's counter-threat and the pass rule of i07-g1 checked. Confirmed at 079688a for the last two texts (i07l1-05, i07.h.race)."
+        }
+      ]
+    },
+    {
+      "id": "i07l4-06",
+      "version": 1,
+      "contentHash": "e989b243b24e3f54bfc1a1cfeb99e62672cc1c63bec1b491fbc99ae337d41afa",
+      "author": "implementer-S3.6.c",
+      "checks": [
+        {
+          "name": "content validator + pool validator + release test + i07-patterns + pilot-i07 + pilot-i07-defence + pilot-i07-task + pilot-i07-texts",
+          "tool": "npx vitest run src/content",
+          "result": "pass",
+          "at": "2026-12-24"
+        }
+      ],
+      "reviews": [
+        {
+          "role": "wording-reviewer",
+          "by": "codex-wording-reviewer-S3.6.c",
+          "at": "2026-12-24",
+          "verdict": "approve",
+          "scope": [
+            "en",
+            "vi"
+          ],
+          "notes": "Codex wording review, independent of the Codex copywriter. Attempt 1 (fbafa3a) changes requested: an \"only\" in i07l1-08 that was not true, a wrong option of i07l4-06 that pointed at the right one, a hint that announced a mate instead of a threat, eight document points. Attempt 2 (d718c8a) changes requested: five texts (i07l1-08, i07l3-01, the prompt of i07-g1, two shared texts that did not fit the replaced positions) and three document points. Attempt 3 (d3da1a1): approve, whole unit. Confirmed at 079688a for the last two texts (i07l1-05, i07.h.race)."
+        },
+        {
+          "role": "content-reviewer",
+          "by": "content-reviewer-S3.6.c",
+          "at": "2026-12-24",
+          "verdict": "approve",
+          "scope": [
+            "chess",
+            "en",
+            "vi",
+            "assessment"
+          ],
+          "notes": "Attempt 1 (fbafa3a) changes requested: the counter-threat of i07l3-01 and two defences of i07l4-05 lose material at nine or ten plies, the prompt of i07-g1 did not name the counter-threat it asks for. Attempt 2 (d3da1a1): approve; the four replaced positions (i07l1-06, i07l3-01, i07l4-05, i07-c16) searched ten plies deep, all replies to the card's counter-threat and the pass rule of i07-g1 checked. Confirmed at 079688a for the last two texts (i07l1-05, i07.h.race)."
+        }
+      ]
+    },
+    {
+      "id": "i07l4-07",
+      "version": 1,
+      "contentHash": "ca0bd5c36eac4d151b172d1cbc5cabc052c28ce4cf952390c6b67b644930c8b1",
+      "author": "implementer-S3.6.c",
+      "checks": [
+        {
+          "name": "content validator + pool validator + release test + i07-patterns + pilot-i07 + pilot-i07-defence + pilot-i07-task + pilot-i07-texts",
+          "tool": "npx vitest run src/content",
+          "result": "pass",
+          "at": "2026-12-24"
+        }
+      ],
+      "reviews": [
+        {
+          "role": "wording-reviewer",
+          "by": "codex-wording-reviewer-S3.6.c",
+          "at": "2026-12-24",
+          "verdict": "approve",
+          "scope": [
+            "en",
+            "vi"
+          ],
+          "notes": "Codex wording review, independent of the Codex copywriter. Attempt 1 (fbafa3a) changes requested: an \"only\" in i07l1-08 that was not true, a wrong option of i07l4-06 that pointed at the right one, a hint that announced a mate instead of a threat, eight document points. Attempt 2 (d718c8a) changes requested: five texts (i07l1-08, i07l3-01, the prompt of i07-g1, two shared texts that did not fit the replaced positions) and three document points. Attempt 3 (d3da1a1): approve, whole unit. Confirmed at 079688a for the last two texts (i07l1-05, i07.h.race)."
+        },
+        {
+          "role": "content-reviewer",
+          "by": "content-reviewer-S3.6.c",
+          "at": "2026-12-24",
+          "verdict": "approve",
+          "scope": [
+            "chess",
+            "en",
+            "vi",
+            "assessment"
+          ],
+          "notes": "Attempt 1 (fbafa3a) changes requested: the counter-threat of i07l3-01 and two defences of i07l4-05 lose material at nine or ten plies, the prompt of i07-g1 did not name the counter-threat it asks for. Attempt 2 (d3da1a1): approve; the four replaced positions (i07l1-06, i07l3-01, i07l4-05, i07-c16) searched ten plies deep, all replies to the card's counter-threat and the pass rule of i07-g1 checked. Confirmed at 079688a for the last two texts (i07l1-05, i07.h.race)."
+        }
+      ]
+    },
+    {
+      "id": "i07-g1",
+      "version": 1,
+      "contentHash": "1dd7ba4d1b1d4c450c2742305923658f14fc413419e887d692c3ff78d4986c5d",
+      "author": "implementer-S3.6.c",
+      "checks": [
+        {
+          "name": "content validator + pool validator + release test + i07-patterns + pilot-i07 + pilot-i07-defence + pilot-i07-task + pilot-i07-texts",
+          "tool": "npx vitest run src/content",
+          "result": "pass",
+          "at": "2026-12-24"
+        }
+      ],
+      "reviews": [
+        {
+          "role": "wording-reviewer",
+          "by": "codex-wording-reviewer-S3.6.c",
+          "at": "2026-12-24",
+          "verdict": "approve",
+          "scope": [
+            "en",
+            "vi"
+          ],
+          "notes": "Codex wording review, independent of the Codex copywriter. Attempt 1 (fbafa3a) changes requested: an \"only\" in i07l1-08 that was not true, a wrong option of i07l4-06 that pointed at the right one, a hint that announced a mate instead of a threat, eight document points. Attempt 2 (d718c8a) changes requested: five texts (i07l1-08, i07l3-01, the prompt of i07-g1, two shared texts that did not fit the replaced positions) and three document points. Attempt 3 (d3da1a1): approve, whole unit. Confirmed at 079688a for the last two texts (i07l1-05, i07.h.race)."
+        },
+        {
+          "role": "content-reviewer",
+          "by": "content-reviewer-S3.6.c",
+          "at": "2026-12-24",
+          "verdict": "approve",
+          "scope": [
+            "chess",
+            "en",
+            "vi",
+            "assessment"
+          ],
+          "notes": "Attempt 1 (fbafa3a) changes requested: the counter-threat of i07l3-01 and two defences of i07l4-05 lose material at nine or ten plies, the prompt of i07-g1 did not name the counter-threat it asks for. Attempt 2 (d3da1a1): approve; the four replaced positions (i07l1-06, i07l3-01, i07l4-05, i07-c16) searched ten plies deep, all replies to the card's counter-threat and the pass rule of i07-g1 checked. Confirmed at 079688a for the last two texts (i07l1-05, i07.h.race)."
+        }
+      ]
+    },
+    {
+      "id": "i07-p01",
+      "version": 1,
+      "contentHash": "3937b569f119dce299488f9715e9038cbaae54bb8faa56481e7a4b32ea73caca",
+      "author": "implementer-S3.6.c",
+      "checks": [
+        {
+          "name": "content validator + pool validator + release test + i07-patterns + pilot-i07 + pilot-i07-defence + pilot-i07-task + pilot-i07-texts",
+          "tool": "npx vitest run src/content",
+          "result": "pass",
+          "at": "2026-12-24"
+        }
+      ],
+      "reviews": [
+        {
+          "role": "wording-reviewer",
+          "by": "codex-wording-reviewer-S3.6.c",
+          "at": "2026-12-24",
+          "verdict": "approve",
+          "scope": [
+            "en",
+            "vi"
+          ],
+          "notes": "Codex wording review, independent of the Codex copywriter. Attempt 1 (fbafa3a) changes requested: an \"only\" in i07l1-08 that was not true, a wrong option of i07l4-06 that pointed at the right one, a hint that announced a mate instead of a threat, eight document points. Attempt 2 (d718c8a) changes requested: five texts (i07l1-08, i07l3-01, the prompt of i07-g1, two shared texts that did not fit the replaced positions) and three document points. Attempt 3 (d3da1a1): approve, whole unit. Confirmed at 079688a for the last two texts (i07l1-05, i07.h.race)."
+        },
+        {
+          "role": "content-reviewer",
+          "by": "content-reviewer-S3.6.c",
+          "at": "2026-12-24",
+          "verdict": "approve",
+          "scope": [
+            "chess",
+            "en",
+            "vi",
+            "assessment"
+          ],
+          "notes": "Attempt 1 (fbafa3a) changes requested: the counter-threat of i07l3-01 and two defences of i07l4-05 lose material at nine or ten plies, the prompt of i07-g1 did not name the counter-threat it asks for. Attempt 2 (d3da1a1): approve; the four replaced positions (i07l1-06, i07l3-01, i07l4-05, i07-c16) searched ten plies deep, all replies to the card's counter-threat and the pass rule of i07-g1 checked. Confirmed at 079688a for the last two texts (i07l1-05, i07.h.race)."
+        }
+      ]
+    },
+    {
+      "id": "i07-p02",
+      "version": 1,
+      "contentHash": "12e2e1002227dd87424678927092b3b3eecef617a07f94e91d07f68db5e92403",
+      "author": "implementer-S3.6.c",
+      "checks": [
+        {
+          "name": "content validator + pool validator + release test + i07-patterns + pilot-i07 + pilot-i07-defence + pilot-i07-task + pilot-i07-texts",
+          "tool": "npx vitest run src/content",
+          "result": "pass",
+          "at": "2026-12-24"
+        }
+      ],
+      "reviews": [
+        {
+          "role": "wording-reviewer",
+          "by": "codex-wording-reviewer-S3.6.c",
+          "at": "2026-12-24",
+          "verdict": "approve",
+          "scope": [
+            "en",
+            "vi"
+          ],
+          "notes": "Codex wording review, independent of the Codex copywriter. Attempt 1 (fbafa3a) changes requested: an \"only\" in i07l1-08 that was not true, a wrong option of i07l4-06 that pointed at the right one, a hint that announced a mate instead of a threat, eight document points. Attempt 2 (d718c8a) changes requested: five texts (i07l1-08, i07l3-01, the prompt of i07-g1, two shared texts that did not fit the replaced positions) and three document points. Attempt 3 (d3da1a1): approve, whole unit. Confirmed at 079688a for the last two texts (i07l1-05, i07.h.race)."
+        },
+        {
+          "role": "content-reviewer",
+          "by": "content-reviewer-S3.6.c",
+          "at": "2026-12-24",
+          "verdict": "approve",
+          "scope": [
+            "chess",
+            "en",
+            "vi",
+            "assessment"
+          ],
+          "notes": "Attempt 1 (fbafa3a) changes requested: the counter-threat of i07l3-01 and two defences of i07l4-05 lose material at nine or ten plies, the prompt of i07-g1 did not name the counter-threat it asks for. Attempt 2 (d3da1a1): approve; the four replaced positions (i07l1-06, i07l3-01, i07l4-05, i07-c16) searched ten plies deep, all replies to the card's counter-threat and the pass rule of i07-g1 checked. Confirmed at 079688a for the last two texts (i07l1-05, i07.h.race)."
+        }
+      ]
+    },
+    {
+      "id": "i07-p03",
+      "version": 1,
+      "contentHash": "46052a040754bc41c186d46fae167f925b84ad512992ab5ba006f2eaf7ec6cc2",
+      "author": "implementer-S3.6.c",
+      "checks": [
+        {
+          "name": "content validator + pool validator + release test + i07-patterns + pilot-i07 + pilot-i07-defence + pilot-i07-task + pilot-i07-texts",
+          "tool": "npx vitest run src/content",
+          "result": "pass",
+          "at": "2026-12-24"
+        }
+      ],
+      "reviews": [
+        {
+          "role": "wording-reviewer",
+          "by": "codex-wording-reviewer-S3.6.c",
+          "at": "2026-12-24",
+          "verdict": "approve",
+          "scope": [
+            "en",
+            "vi"
+          ],
+          "notes": "Codex wording review, independent of the Codex copywriter. Attempt 1 (fbafa3a) changes requested: an \"only\" in i07l1-08 that was not true, a wrong option of i07l4-06 that pointed at the right one, a hint that announced a mate instead of a threat, eight document points. Attempt 2 (d718c8a) changes requested: five texts (i07l1-08, i07l3-01, the prompt of i07-g1, two shared texts that did not fit the replaced positions) and three document points. Attempt 3 (d3da1a1): approve, whole unit. Confirmed at 079688a for the last two texts (i07l1-05, i07.h.race)."
+        },
+        {
+          "role": "content-reviewer",
+          "by": "content-reviewer-S3.6.c",
+          "at": "2026-12-24",
+          "verdict": "approve",
+          "scope": [
+            "chess",
+            "en",
+            "vi",
+            "assessment"
+          ],
+          "notes": "Attempt 1 (fbafa3a) changes requested: the counter-threat of i07l3-01 and two defences of i07l4-05 lose material at nine or ten plies, the prompt of i07-g1 did not name the counter-threat it asks for. Attempt 2 (d3da1a1): approve; the four replaced positions (i07l1-06, i07l3-01, i07l4-05, i07-c16) searched ten plies deep, all replies to the card's counter-threat and the pass rule of i07-g1 checked. Confirmed at 079688a for the last two texts (i07l1-05, i07.h.race)."
+        }
+      ]
+    },
+    {
+      "id": "i07-c01",
+      "version": 1,
+      "contentHash": "d5e06032be29f77e3a9a687944ee29b3bd0007cc5f77ca81ef7f1c4597e3ceaf",
+      "author": "implementer-S3.6.c",
+      "checks": [
+        {
+          "name": "content validator + pool validator + release test + i07-patterns + pilot-i07 + pilot-i07-defence + pilot-i07-task + pilot-i07-texts",
+          "tool": "npx vitest run src/content",
+          "result": "pass",
+          "at": "2026-12-24"
+        }
+      ],
+      "reviews": [
+        {
+          "role": "wording-reviewer",
+          "by": "codex-wording-reviewer-S3.6.c",
+          "at": "2026-12-24",
+          "verdict": "approve",
+          "scope": [
+            "en",
+            "vi"
+          ],
+          "notes": "Codex wording review, independent of the Codex copywriter. Attempt 1 (fbafa3a) changes requested: an \"only\" in i07l1-08 that was not true, a wrong option of i07l4-06 that pointed at the right one, a hint that announced a mate instead of a threat, eight document points. Attempt 2 (d718c8a) changes requested: five texts (i07l1-08, i07l3-01, the prompt of i07-g1, two shared texts that did not fit the replaced positions) and three document points. Attempt 3 (d3da1a1): approve, whole unit. Confirmed at 079688a for the last two texts (i07l1-05, i07.h.race)."
+        },
+        {
+          "role": "content-reviewer",
+          "by": "content-reviewer-S3.6.c",
+          "at": "2026-12-24",
+          "verdict": "approve",
+          "scope": [
+            "chess",
+            "en",
+            "vi",
+            "assessment"
+          ],
+          "notes": "Attempt 1 (fbafa3a) changes requested: the counter-threat of i07l3-01 and two defences of i07l4-05 lose material at nine or ten plies, the prompt of i07-g1 did not name the counter-threat it asks for. Attempt 2 (d3da1a1): approve; the four replaced positions (i07l1-06, i07l3-01, i07l4-05, i07-c16) searched ten plies deep, all replies to the card's counter-threat and the pass rule of i07-g1 checked. Confirmed at 079688a for the last two texts (i07l1-05, i07.h.race)."
+        }
+      ]
+    },
+    {
+      "id": "i07-c02",
+      "version": 1,
+      "contentHash": "d6891802d3efb8a363fe9bb8a71601f74e0e34f6e204804aa6bb5a210e294170",
+      "author": "implementer-S3.6.c",
+      "checks": [
+        {
+          "name": "content validator + pool validator + release test + i07-patterns + pilot-i07 + pilot-i07-defence + pilot-i07-task + pilot-i07-texts",
+          "tool": "npx vitest run src/content",
+          "result": "pass",
+          "at": "2026-12-24"
+        }
+      ],
+      "reviews": [
+        {
+          "role": "wording-reviewer",
+          "by": "codex-wording-reviewer-S3.6.c",
+          "at": "2026-12-24",
+          "verdict": "approve",
+          "scope": [
+            "en",
+            "vi"
+          ],
+          "notes": "Codex wording review, independent of the Codex copywriter. Attempt 1 (fbafa3a) changes requested: an \"only\" in i07l1-08 that was not true, a wrong option of i07l4-06 that pointed at the right one, a hint that announced a mate instead of a threat, eight document points. Attempt 2 (d718c8a) changes requested: five texts (i07l1-08, i07l3-01, the prompt of i07-g1, two shared texts that did not fit the replaced positions) and three document points. Attempt 3 (d3da1a1): approve, whole unit. Confirmed at 079688a for the last two texts (i07l1-05, i07.h.race)."
+        },
+        {
+          "role": "content-reviewer",
+          "by": "content-reviewer-S3.6.c",
+          "at": "2026-12-24",
+          "verdict": "approve",
+          "scope": [
+            "chess",
+            "en",
+            "vi",
+            "assessment"
+          ],
+          "notes": "Attempt 1 (fbafa3a) changes requested: the counter-threat of i07l3-01 and two defences of i07l4-05 lose material at nine or ten plies, the prompt of i07-g1 did not name the counter-threat it asks for. Attempt 2 (d3da1a1): approve; the four replaced positions (i07l1-06, i07l3-01, i07l4-05, i07-c16) searched ten plies deep, all replies to the card's counter-threat and the pass rule of i07-g1 checked. Confirmed at 079688a for the last two texts (i07l1-05, i07.h.race)."
+        }
+      ]
+    },
+    {
+      "id": "i07-c03",
+      "version": 1,
+      "contentHash": "acbb675c9725c43882ce38887b767a8bbf919dd870ffd48f84b233dc24f689ef",
+      "author": "implementer-S3.6.c",
+      "checks": [
+        {
+          "name": "content validator + pool validator + release test + i07-patterns + pilot-i07 + pilot-i07-defence + pilot-i07-task + pilot-i07-texts",
+          "tool": "npx vitest run src/content",
+          "result": "pass",
+          "at": "2026-12-24"
+        }
+      ],
+      "reviews": [
+        {
+          "role": "wording-reviewer",
+          "by": "codex-wording-reviewer-S3.6.c",
+          "at": "2026-12-24",
+          "verdict": "approve",
+          "scope": [
+            "en",
+            "vi"
+          ],
+          "notes": "Codex wording review, independent of the Codex copywriter. Attempt 1 (fbafa3a) changes requested: an \"only\" in i07l1-08 that was not true, a wrong option of i07l4-06 that pointed at the right one, a hint that announced a mate instead of a threat, eight document points. Attempt 2 (d718c8a) changes requested: five texts (i07l1-08, i07l3-01, the prompt of i07-g1, two shared texts that did not fit the replaced positions) and three document points. Attempt 3 (d3da1a1): approve, whole unit. Confirmed at 079688a for the last two texts (i07l1-05, i07.h.race)."
+        },
+        {
+          "role": "content-reviewer",
+          "by": "content-reviewer-S3.6.c",
+          "at": "2026-12-24",
+          "verdict": "approve",
+          "scope": [
+            "chess",
+            "en",
+            "vi",
+            "assessment"
+          ],
+          "notes": "Attempt 1 (fbafa3a) changes requested: the counter-threat of i07l3-01 and two defences of i07l4-05 lose material at nine or ten plies, the prompt of i07-g1 did not name the counter-threat it asks for. Attempt 2 (d3da1a1): approve; the four replaced positions (i07l1-06, i07l3-01, i07l4-05, i07-c16) searched ten plies deep, all replies to the card's counter-threat and the pass rule of i07-g1 checked. Confirmed at 079688a for the last two texts (i07l1-05, i07.h.race)."
+        }
+      ]
+    },
+    {
+      "id": "i07-c04",
+      "version": 1,
+      "contentHash": "0af59a3d49365911946a7daa5015b5f798795945cc36c72148630f07e8dffb4b",
+      "author": "implementer-S3.6.c",
+      "checks": [
+        {
+          "name": "content validator + pool validator + release test + i07-patterns + pilot-i07 + pilot-i07-defence + pilot-i07-task + pilot-i07-texts",
+          "tool": "npx vitest run src/content",
+          "result": "pass",
+          "at": "2026-12-24"
+        }
+      ],
+      "reviews": [
+        {
+          "role": "wording-reviewer",
+          "by": "codex-wording-reviewer-S3.6.c",
+          "at": "2026-12-24",
+          "verdict": "approve",
+          "scope": [
+            "en",
+            "vi"
+          ],
+          "notes": "Codex wording review, independent of the Codex copywriter. Attempt 1 (fbafa3a) changes requested: an \"only\" in i07l1-08 that was not true, a wrong option of i07l4-06 that pointed at the right one, a hint that announced a mate instead of a threat, eight document points. Attempt 2 (d718c8a) changes requested: five texts (i07l1-08, i07l3-01, the prompt of i07-g1, two shared texts that did not fit the replaced positions) and three document points. Attempt 3 (d3da1a1): approve, whole unit. Confirmed at 079688a for the last two texts (i07l1-05, i07.h.race)."
+        },
+        {
+          "role": "content-reviewer",
+          "by": "content-reviewer-S3.6.c",
+          "at": "2026-12-24",
+          "verdict": "approve",
+          "scope": [
+            "chess",
+            "en",
+            "vi",
+            "assessment"
+          ],
+          "notes": "Attempt 1 (fbafa3a) changes requested: the counter-threat of i07l3-01 and two defences of i07l4-05 lose material at nine or ten plies, the prompt of i07-g1 did not name the counter-threat it asks for. Attempt 2 (d3da1a1): approve; the four replaced positions (i07l1-06, i07l3-01, i07l4-05, i07-c16) searched ten plies deep, all replies to the card's counter-threat and the pass rule of i07-g1 checked. Confirmed at 079688a for the last two texts (i07l1-05, i07.h.race)."
+        }
+      ]
+    },
+    {
+      "id": "i07-c05",
+      "version": 1,
+      "contentHash": "450ef968e85eff80dbf8db309c387f4c44dca267ffe38dd43995c68337720f07",
+      "author": "implementer-S3.6.c",
+      "checks": [
+        {
+          "name": "content validator + pool validator + release test + i07-patterns + pilot-i07 + pilot-i07-defence + pilot-i07-task + pilot-i07-texts",
+          "tool": "npx vitest run src/content",
+          "result": "pass",
+          "at": "2026-12-24"
+        }
+      ],
+      "reviews": [
+        {
+          "role": "wording-reviewer",
+          "by": "codex-wording-reviewer-S3.6.c",
+          "at": "2026-12-24",
+          "verdict": "approve",
+          "scope": [
+            "en",
+            "vi"
+          ],
+          "notes": "Codex wording review, independent of the Codex copywriter. Attempt 1 (fbafa3a) changes requested: an \"only\" in i07l1-08 that was not true, a wrong option of i07l4-06 that pointed at the right one, a hint that announced a mate instead of a threat, eight document points. Attempt 2 (d718c8a) changes requested: five texts (i07l1-08, i07l3-01, the prompt of i07-g1, two shared texts that did not fit the replaced positions) and three document points. Attempt 3 (d3da1a1): approve, whole unit. Confirmed at 079688a for the last two texts (i07l1-05, i07.h.race)."
+        },
+        {
+          "role": "content-reviewer",
+          "by": "content-reviewer-S3.6.c",
+          "at": "2026-12-24",
+          "verdict": "approve",
+          "scope": [
+            "chess",
+            "en",
+            "vi",
+            "assessment"
+          ],
+          "notes": "Attempt 1 (fbafa3a) changes requested: the counter-threat of i07l3-01 and two defences of i07l4-05 lose material at nine or ten plies, the prompt of i07-g1 did not name the counter-threat it asks for. Attempt 2 (d3da1a1): approve; the four replaced positions (i07l1-06, i07l3-01, i07l4-05, i07-c16) searched ten plies deep, all replies to the card's counter-threat and the pass rule of i07-g1 checked. Confirmed at 079688a for the last two texts (i07l1-05, i07.h.race)."
+        }
+      ]
+    },
+    {
+      "id": "i07-c06",
+      "version": 1,
+      "contentHash": "4b5637c6a97505c2c7c37cb3d1dc1ec092a022452d97bd080e262b87e7f754e0",
+      "author": "implementer-S3.6.c",
+      "checks": [
+        {
+          "name": "content validator + pool validator + release test + i07-patterns + pilot-i07 + pilot-i07-defence + pilot-i07-task + pilot-i07-texts",
+          "tool": "npx vitest run src/content",
+          "result": "pass",
+          "at": "2026-12-24"
+        }
+      ],
+      "reviews": [
+        {
+          "role": "wording-reviewer",
+          "by": "codex-wording-reviewer-S3.6.c",
+          "at": "2026-12-24",
+          "verdict": "approve",
+          "scope": [
+            "en",
+            "vi"
+          ],
+          "notes": "Codex wording review, independent of the Codex copywriter. Attempt 1 (fbafa3a) changes requested: an \"only\" in i07l1-08 that was not true, a wrong option of i07l4-06 that pointed at the right one, a hint that announced a mate instead of a threat, eight document points. Attempt 2 (d718c8a) changes requested: five texts (i07l1-08, i07l3-01, the prompt of i07-g1, two shared texts that did not fit the replaced positions) and three document points. Attempt 3 (d3da1a1): approve, whole unit. Confirmed at 079688a for the last two texts (i07l1-05, i07.h.race)."
+        },
+        {
+          "role": "content-reviewer",
+          "by": "content-reviewer-S3.6.c",
+          "at": "2026-12-24",
+          "verdict": "approve",
+          "scope": [
+            "chess",
+            "en",
+            "vi",
+            "assessment"
+          ],
+          "notes": "Attempt 1 (fbafa3a) changes requested: the counter-threat of i07l3-01 and two defences of i07l4-05 lose material at nine or ten plies, the prompt of i07-g1 did not name the counter-threat it asks for. Attempt 2 (d3da1a1): approve; the four replaced positions (i07l1-06, i07l3-01, i07l4-05, i07-c16) searched ten plies deep, all replies to the card's counter-threat and the pass rule of i07-g1 checked. Confirmed at 079688a for the last two texts (i07l1-05, i07.h.race)."
+        }
+      ]
+    },
+    {
+      "id": "i07-c07",
+      "version": 1,
+      "contentHash": "a994e311acc060e6c0db3e88e4667f22afa3876953c0cc0a4f676055068eda65",
+      "author": "implementer-S3.6.c",
+      "checks": [
+        {
+          "name": "content validator + pool validator + release test + i07-patterns + pilot-i07 + pilot-i07-defence + pilot-i07-task + pilot-i07-texts",
+          "tool": "npx vitest run src/content",
+          "result": "pass",
+          "at": "2026-12-24"
+        }
+      ],
+      "reviews": [
+        {
+          "role": "wording-reviewer",
+          "by": "codex-wording-reviewer-S3.6.c",
+          "at": "2026-12-24",
+          "verdict": "approve",
+          "scope": [
+            "en",
+            "vi"
+          ],
+          "notes": "Codex wording review, independent of the Codex copywriter. Attempt 1 (fbafa3a) changes requested: an \"only\" in i07l1-08 that was not true, a wrong option of i07l4-06 that pointed at the right one, a hint that announced a mate instead of a threat, eight document points. Attempt 2 (d718c8a) changes requested: five texts (i07l1-08, i07l3-01, the prompt of i07-g1, two shared texts that did not fit the replaced positions) and three document points. Attempt 3 (d3da1a1): approve, whole unit. Confirmed at 079688a for the last two texts (i07l1-05, i07.h.race)."
+        },
+        {
+          "role": "content-reviewer",
+          "by": "content-reviewer-S3.6.c",
+          "at": "2026-12-24",
+          "verdict": "approve",
+          "scope": [
+            "chess",
+            "en",
+            "vi",
+            "assessment"
+          ],
+          "notes": "Attempt 1 (fbafa3a) changes requested: the counter-threat of i07l3-01 and two defences of i07l4-05 lose material at nine or ten plies, the prompt of i07-g1 did not name the counter-threat it asks for. Attempt 2 (d3da1a1): approve; the four replaced positions (i07l1-06, i07l3-01, i07l4-05, i07-c16) searched ten plies deep, all replies to the card's counter-threat and the pass rule of i07-g1 checked. Confirmed at 079688a for the last two texts (i07l1-05, i07.h.race)."
+        }
+      ]
+    },
+    {
+      "id": "i07-c08",
+      "version": 1,
+      "contentHash": "a26ce589e2bda3dc4f695cbb2444bc9d3777eebe832c8bf9a67700f241efc5d8",
+      "author": "implementer-S3.6.c",
+      "checks": [
+        {
+          "name": "content validator + pool validator + release test + i07-patterns + pilot-i07 + pilot-i07-defence + pilot-i07-task + pilot-i07-texts",
+          "tool": "npx vitest run src/content",
+          "result": "pass",
+          "at": "2026-12-24"
+        }
+      ],
+      "reviews": [
+        {
+          "role": "wording-reviewer",
+          "by": "codex-wording-reviewer-S3.6.c",
+          "at": "2026-12-24",
+          "verdict": "approve",
+          "scope": [
+            "en",
+            "vi"
+          ],
+          "notes": "Codex wording review, independent of the Codex copywriter. Attempt 1 (fbafa3a) changes requested: an \"only\" in i07l1-08 that was not true, a wrong option of i07l4-06 that pointed at the right one, a hint that announced a mate instead of a threat, eight document points. Attempt 2 (d718c8a) changes requested: five texts (i07l1-08, i07l3-01, the prompt of i07-g1, two shared texts that did not fit the replaced positions) and three document points. Attempt 3 (d3da1a1): approve, whole unit. Confirmed at 079688a for the last two texts (i07l1-05, i07.h.race)."
+        },
+        {
+          "role": "content-reviewer",
+          "by": "content-reviewer-S3.6.c",
+          "at": "2026-12-24",
+          "verdict": "approve",
+          "scope": [
+            "chess",
+            "en",
+            "vi",
+            "assessment"
+          ],
+          "notes": "Attempt 1 (fbafa3a) changes requested: the counter-threat of i07l3-01 and two defences of i07l4-05 lose material at nine or ten plies, the prompt of i07-g1 did not name the counter-threat it asks for. Attempt 2 (d3da1a1): approve; the four replaced positions (i07l1-06, i07l3-01, i07l4-05, i07-c16) searched ten plies deep, all replies to the card's counter-threat and the pass rule of i07-g1 checked. Confirmed at 079688a for the last two texts (i07l1-05, i07.h.race)."
+        }
+      ]
+    },
+    {
+      "id": "i07-c09",
+      "version": 1,
+      "contentHash": "0b549014300815e6c472281cc2fd9c178bbe2be4b8916763a57e5a8aa9538a61",
+      "author": "implementer-S3.6.c",
+      "checks": [
+        {
+          "name": "content validator + pool validator + release test + i07-patterns + pilot-i07 + pilot-i07-defence + pilot-i07-task + pilot-i07-texts",
+          "tool": "npx vitest run src/content",
+          "result": "pass",
+          "at": "2026-12-24"
+        }
+      ],
+      "reviews": [
+        {
+          "role": "wording-reviewer",
+          "by": "codex-wording-reviewer-S3.6.c",
+          "at": "2026-12-24",
+          "verdict": "approve",
+          "scope": [
+            "en",
+            "vi"
+          ],
+          "notes": "Codex wording review, independent of the Codex copywriter. Attempt 1 (fbafa3a) changes requested: an \"only\" in i07l1-08 that was not true, a wrong option of i07l4-06 that pointed at the right one, a hint that announced a mate instead of a threat, eight document points. Attempt 2 (d718c8a) changes requested: five texts (i07l1-08, i07l3-01, the prompt of i07-g1, two shared texts that did not fit the replaced positions) and three document points. Attempt 3 (d3da1a1): approve, whole unit. Confirmed at 079688a for the last two texts (i07l1-05, i07.h.race)."
+        },
+        {
+          "role": "content-reviewer",
+          "by": "content-reviewer-S3.6.c",
+          "at": "2026-12-24",
+          "verdict": "approve",
+          "scope": [
+            "chess",
+            "en",
+            "vi",
+            "assessment"
+          ],
+          "notes": "Attempt 1 (fbafa3a) changes requested: the counter-threat of i07l3-01 and two defences of i07l4-05 lose material at nine or ten plies, the prompt of i07-g1 did not name the counter-threat it asks for. Attempt 2 (d3da1a1): approve; the four replaced positions (i07l1-06, i07l3-01, i07l4-05, i07-c16) searched ten plies deep, all replies to the card's counter-threat and the pass rule of i07-g1 checked. Confirmed at 079688a for the last two texts (i07l1-05, i07.h.race)."
+        }
+      ]
+    },
+    {
+      "id": "i07-c10",
+      "version": 1,
+      "contentHash": "f2b75b1bb4cdc3d20e12339aa95052ce8789b5761efa2fe991567f9c526dbbff",
+      "author": "implementer-S3.6.c",
+      "checks": [
+        {
+          "name": "content validator + pool validator + release test + i07-patterns + pilot-i07 + pilot-i07-defence + pilot-i07-task + pilot-i07-texts",
+          "tool": "npx vitest run src/content",
+          "result": "pass",
+          "at": "2026-12-24"
+        }
+      ],
+      "reviews": [
+        {
+          "role": "wording-reviewer",
+          "by": "codex-wording-reviewer-S3.6.c",
+          "at": "2026-12-24",
+          "verdict": "approve",
+          "scope": [
+            "en",
+            "vi"
+          ],
+          "notes": "Codex wording review, independent of the Codex copywriter. Attempt 1 (fbafa3a) changes requested: an \"only\" in i07l1-08 that was not true, a wrong option of i07l4-06 that pointed at the right one, a hint that announced a mate instead of a threat, eight document points. Attempt 2 (d718c8a) changes requested: five texts (i07l1-08, i07l3-01, the prompt of i07-g1, two shared texts that did not fit the replaced positions) and three document points. Attempt 3 (d3da1a1): approve, whole unit. Confirmed at 079688a for the last two texts (i07l1-05, i07.h.race)."
+        },
+        {
+          "role": "content-reviewer",
+          "by": "content-reviewer-S3.6.c",
+          "at": "2026-12-24",
+          "verdict": "approve",
+          "scope": [
+            "chess",
+            "en",
+            "vi",
+            "assessment"
+          ],
+          "notes": "Attempt 1 (fbafa3a) changes requested: the counter-threat of i07l3-01 and two defences of i07l4-05 lose material at nine or ten plies, the prompt of i07-g1 did not name the counter-threat it asks for. Attempt 2 (d3da1a1): approve; the four replaced positions (i07l1-06, i07l3-01, i07l4-05, i07-c16) searched ten plies deep, all replies to the card's counter-threat and the pass rule of i07-g1 checked. Confirmed at 079688a for the last two texts (i07l1-05, i07.h.race)."
+        }
+      ]
+    },
+    {
+      "id": "i07-c11",
+      "version": 1,
+      "contentHash": "e1d7fd24b83e1723a3031f24be2decd4c9aa32ed8d7a054734ac871e7baa47db",
+      "author": "implementer-S3.6.c",
+      "checks": [
+        {
+          "name": "content validator + pool validator + release test + i07-patterns + pilot-i07 + pilot-i07-defence + pilot-i07-task + pilot-i07-texts",
+          "tool": "npx vitest run src/content",
+          "result": "pass",
+          "at": "2026-12-24"
+        }
+      ],
+      "reviews": [
+        {
+          "role": "wording-reviewer",
+          "by": "codex-wording-reviewer-S3.6.c",
+          "at": "2026-12-24",
+          "verdict": "approve",
+          "scope": [
+            "en",
+            "vi"
+          ],
+          "notes": "Codex wording review, independent of the Codex copywriter. Attempt 1 (fbafa3a) changes requested: an \"only\" in i07l1-08 that was not true, a wrong option of i07l4-06 that pointed at the right one, a hint that announced a mate instead of a threat, eight document points. Attempt 2 (d718c8a) changes requested: five texts (i07l1-08, i07l3-01, the prompt of i07-g1, two shared texts that did not fit the replaced positions) and three document points. Attempt 3 (d3da1a1): approve, whole unit. Confirmed at 079688a for the last two texts (i07l1-05, i07.h.race)."
+        },
+        {
+          "role": "content-reviewer",
+          "by": "content-reviewer-S3.6.c",
+          "at": "2026-12-24",
+          "verdict": "approve",
+          "scope": [
+            "chess",
+            "en",
+            "vi",
+            "assessment"
+          ],
+          "notes": "Attempt 1 (fbafa3a) changes requested: the counter-threat of i07l3-01 and two defences of i07l4-05 lose material at nine or ten plies, the prompt of i07-g1 did not name the counter-threat it asks for. Attempt 2 (d3da1a1): approve; the four replaced positions (i07l1-06, i07l3-01, i07l4-05, i07-c16) searched ten plies deep, all replies to the card's counter-threat and the pass rule of i07-g1 checked. Confirmed at 079688a for the last two texts (i07l1-05, i07.h.race)."
+        }
+      ]
+    },
+    {
+      "id": "i07-c12",
+      "version": 1,
+      "contentHash": "4c580752495d3ffe02b98b688b5a7f78980ea8794ff3f06647cd571945bd42be",
+      "author": "implementer-S3.6.c",
+      "checks": [
+        {
+          "name": "content validator + pool validator + release test + i07-patterns + pilot-i07 + pilot-i07-defence + pilot-i07-task + pilot-i07-texts",
+          "tool": "npx vitest run src/content",
+          "result": "pass",
+          "at": "2026-12-24"
+        }
+      ],
+      "reviews": [
+        {
+          "role": "wording-reviewer",
+          "by": "codex-wording-reviewer-S3.6.c",
+          "at": "2026-12-24",
+          "verdict": "approve",
+          "scope": [
+            "en",
+            "vi"
+          ],
+          "notes": "Codex wording review, independent of the Codex copywriter. Attempt 1 (fbafa3a) changes requested: an \"only\" in i07l1-08 that was not true, a wrong option of i07l4-06 that pointed at the right one, a hint that announced a mate instead of a threat, eight document points. Attempt 2 (d718c8a) changes requested: five texts (i07l1-08, i07l3-01, the prompt of i07-g1, two shared texts that did not fit the replaced positions) and three document points. Attempt 3 (d3da1a1): approve, whole unit. Confirmed at 079688a for the last two texts (i07l1-05, i07.h.race)."
+        },
+        {
+          "role": "content-reviewer",
+          "by": "content-reviewer-S3.6.c",
+          "at": "2026-12-24",
+          "verdict": "approve",
+          "scope": [
+            "chess",
+            "en",
+            "vi",
+            "assessment"
+          ],
+          "notes": "Attempt 1 (fbafa3a) changes requested: the counter-threat of i07l3-01 and two defences of i07l4-05 lose material at nine or ten plies, the prompt of i07-g1 did not name the counter-threat it asks for. Attempt 2 (d3da1a1): approve; the four replaced positions (i07l1-06, i07l3-01, i07l4-05, i07-c16) searched ten plies deep, all replies to the card's counter-threat and the pass rule of i07-g1 checked. Confirmed at 079688a for the last two texts (i07l1-05, i07.h.race)."
+        }
+      ]
+    },
+    {
+      "id": "i07-c13",
+      "version": 1,
+      "contentHash": "9d6a43b676030e6d5e13a3d577329759aeba5790be99bcfaf765cd902e0b6d05",
+      "author": "implementer-S3.6.c",
+      "checks": [
+        {
+          "name": "content validator + pool validator + release test + i07-patterns + pilot-i07 + pilot-i07-defence + pilot-i07-task + pilot-i07-texts",
+          "tool": "npx vitest run src/content",
+          "result": "pass",
+          "at": "2026-12-24"
+        }
+      ],
+      "reviews": [
+        {
+          "role": "wording-reviewer",
+          "by": "codex-wording-reviewer-S3.6.c",
+          "at": "2026-12-24",
+          "verdict": "approve",
+          "scope": [
+            "en",
+            "vi"
+          ],
+          "notes": "Codex wording review, independent of the Codex copywriter. Attempt 1 (fbafa3a) changes requested: an \"only\" in i07l1-08 that was not true, a wrong option of i07l4-06 that pointed at the right one, a hint that announced a mate instead of a threat, eight document points. Attempt 2 (d718c8a) changes requested: five texts (i07l1-08, i07l3-01, the prompt of i07-g1, two shared texts that did not fit the replaced positions) and three document points. Attempt 3 (d3da1a1): approve, whole unit. Confirmed at 079688a for the last two texts (i07l1-05, i07.h.race)."
+        },
+        {
+          "role": "content-reviewer",
+          "by": "content-reviewer-S3.6.c",
+          "at": "2026-12-24",
+          "verdict": "approve",
+          "scope": [
+            "chess",
+            "en",
+            "vi",
+            "assessment"
+          ],
+          "notes": "Attempt 1 (fbafa3a) changes requested: the counter-threat of i07l3-01 and two defences of i07l4-05 lose material at nine or ten plies, the prompt of i07-g1 did not name the counter-threat it asks for. Attempt 2 (d3da1a1): approve; the four replaced positions (i07l1-06, i07l3-01, i07l4-05, i07-c16) searched ten plies deep, all replies to the card's counter-threat and the pass rule of i07-g1 checked. Confirmed at 079688a for the last two texts (i07l1-05, i07.h.race)."
+        }
+      ]
+    },
+    {
+      "id": "i07-c14",
+      "version": 1,
+      "contentHash": "91457c5c83ac9c96cc3b821ad15109b528bd93e717519c3858e258c6fcd48e37",
+      "author": "implementer-S3.6.c",
+      "checks": [
+        {
+          "name": "content validator + pool validator + release test + i07-patterns + pilot-i07 + pilot-i07-defence + pilot-i07-task + pilot-i07-texts",
+          "tool": "npx vitest run src/content",
+          "result": "pass",
+          "at": "2026-12-24"
+        }
+      ],
+      "reviews": [
+        {
+          "role": "wording-reviewer",
+          "by": "codex-wording-reviewer-S3.6.c",
+          "at": "2026-12-24",
+          "verdict": "approve",
+          "scope": [
+            "en",
+            "vi"
+          ],
+          "notes": "Codex wording review, independent of the Codex copywriter. Attempt 1 (fbafa3a) changes requested: an \"only\" in i07l1-08 that was not true, a wrong option of i07l4-06 that pointed at the right one, a hint that announced a mate instead of a threat, eight document points. Attempt 2 (d718c8a) changes requested: five texts (i07l1-08, i07l3-01, the prompt of i07-g1, two shared texts that did not fit the replaced positions) and three document points. Attempt 3 (d3da1a1): approve, whole unit. Confirmed at 079688a for the last two texts (i07l1-05, i07.h.race)."
+        },
+        {
+          "role": "content-reviewer",
+          "by": "content-reviewer-S3.6.c",
+          "at": "2026-12-24",
+          "verdict": "approve",
+          "scope": [
+            "chess",
+            "en",
+            "vi",
+            "assessment"
+          ],
+          "notes": "Attempt 1 (fbafa3a) changes requested: the counter-threat of i07l3-01 and two defences of i07l4-05 lose material at nine or ten plies, the prompt of i07-g1 did not name the counter-threat it asks for. Attempt 2 (d3da1a1): approve; the four replaced positions (i07l1-06, i07l3-01, i07l4-05, i07-c16) searched ten plies deep, all replies to the card's counter-threat and the pass rule of i07-g1 checked. Confirmed at 079688a for the last two texts (i07l1-05, i07.h.race)."
+        }
+      ]
+    },
+    {
+      "id": "i07-c15",
+      "version": 1,
+      "contentHash": "57732fde97b8109e550dc5752a6486fd2bd3fb181cd9084a408c44d4eb2d9c02",
+      "author": "implementer-S3.6.c",
+      "checks": [
+        {
+          "name": "content validator + pool validator + release test + i07-patterns + pilot-i07 + pilot-i07-defence + pilot-i07-task + pilot-i07-texts",
+          "tool": "npx vitest run src/content",
+          "result": "pass",
+          "at": "2026-12-24"
+        }
+      ],
+      "reviews": [
+        {
+          "role": "wording-reviewer",
+          "by": "codex-wording-reviewer-S3.6.c",
+          "at": "2026-12-24",
+          "verdict": "approve",
+          "scope": [
+            "en",
+            "vi"
+          ],
+          "notes": "Codex wording review, independent of the Codex copywriter. Attempt 1 (fbafa3a) changes requested: an \"only\" in i07l1-08 that was not true, a wrong option of i07l4-06 that pointed at the right one, a hint that announced a mate instead of a threat, eight document points. Attempt 2 (d718c8a) changes requested: five texts (i07l1-08, i07l3-01, the prompt of i07-g1, two shared texts that did not fit the replaced positions) and three document points. Attempt 3 (d3da1a1): approve, whole unit. Confirmed at 079688a for the last two texts (i07l1-05, i07.h.race)."
+        },
+        {
+          "role": "content-reviewer",
+          "by": "content-reviewer-S3.6.c",
+          "at": "2026-12-24",
+          "verdict": "approve",
+          "scope": [
+            "chess",
+            "en",
+            "vi",
+            "assessment"
+          ],
+          "notes": "Attempt 1 (fbafa3a) changes requested: the counter-threat of i07l3-01 and two defences of i07l4-05 lose material at nine or ten plies, the prompt of i07-g1 did not name the counter-threat it asks for. Attempt 2 (d3da1a1): approve; the four replaced positions (i07l1-06, i07l3-01, i07l4-05, i07-c16) searched ten plies deep, all replies to the card's counter-threat and the pass rule of i07-g1 checked. Confirmed at 079688a for the last two texts (i07l1-05, i07.h.race)."
+        }
+      ]
+    },
+    {
+      "id": "i07-c16",
+      "version": 1,
+      "contentHash": "113b160a902113a4c445f483c1f53a9e33826da945c822cfdf1b33f249d1dc85",
+      "author": "implementer-S3.6.c",
+      "checks": [
+        {
+          "name": "content validator + pool validator + release test + i07-patterns + pilot-i07 + pilot-i07-defence + pilot-i07-task + pilot-i07-texts",
+          "tool": "npx vitest run src/content",
+          "result": "pass",
+          "at": "2026-12-24"
+        }
+      ],
+      "reviews": [
+        {
+          "role": "wording-reviewer",
+          "by": "codex-wording-reviewer-S3.6.c",
+          "at": "2026-12-24",
+          "verdict": "approve",
+          "scope": [
+            "en",
+            "vi"
+          ],
+          "notes": "Codex wording review, independent of the Codex copywriter. Attempt 1 (fbafa3a) changes requested: an \"only\" in i07l1-08 that was not true, a wrong option of i07l4-06 that pointed at the right one, a hint that announced a mate instead of a threat, eight document points. Attempt 2 (d718c8a) changes requested: five texts (i07l1-08, i07l3-01, the prompt of i07-g1, two shared texts that did not fit the replaced positions) and three document points. Attempt 3 (d3da1a1): approve, whole unit. Confirmed at 079688a for the last two texts (i07l1-05, i07.h.race)."
+        },
+        {
+          "role": "content-reviewer",
+          "by": "content-reviewer-S3.6.c",
+          "at": "2026-12-24",
+          "verdict": "approve",
+          "scope": [
+            "chess",
+            "en",
+            "vi",
+            "assessment"
+          ],
+          "notes": "Attempt 1 (fbafa3a) changes requested: the counter-threat of i07l3-01 and two defences of i07l4-05 lose material at nine or ten plies, the prompt of i07-g1 did not name the counter-threat it asks for. Attempt 2 (d3da1a1): approve; the four replaced positions (i07l1-06, i07l3-01, i07l4-05, i07-c16) searched ten plies deep, all replies to the card's counter-threat and the pass rule of i07-g1 checked. Confirmed at 079688a for the last two texts (i07l1-05, i07.h.race)."
+        }
+      ]
+    }
+  ]
+}
