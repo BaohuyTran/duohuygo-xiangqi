@@ -9759,8 +9759,8 @@ export const messages = {
     vi: 'M5.7 vừa bảo vệ Xe của bạn vừa dọa bắt cả Pháo lẫn Xe đỏ. Mã có thể bắt Xe bằng M7/6.',
   },
   'i07-g1.p': {
-    en: 'Black to move. Hold for four moves without losing material. Finish with a counter-threat to mate within two moves or win a piece.',
-    vi: 'Đen đi. Hãy trụ vững bốn nước mà không thiệt quân. Ở nước cuối, hãy dọa lại bằng đòn chiếu bí trong hai nước hoặc đòn bắt quân.',
+    en: 'Black to move. Hold for four moves without losing material. On move four, make a counter-threat to mate within two moves or win at least an Advisor’s worth of material.',
+    vi: 'Đen đi. Hãy trụ vững bốn nước mà không thiệt quân. Ở nước thứ tư, hãy dọa lại bằng đòn chiếu bí trong hai nước hoặc đòn thắng quân có giá trị ít nhất bằng một Sĩ.',
   },
   'i07-g1.x': {
     en: 'Exchange one attacking Chariot and move your General aside. Block the next check, then make a counter-threat.',
@@ -9811,8 +9811,8 @@ export const messages = {
     vi: 'Dù bạn đỡ được đòn dọa đầu tiên, đối phương còn có thể tấn công đâu nữa?',
   },
   'i07.fb.later.key': {
-    en: 'Your opponent can still check or capture, but you can reply without losing material.',
-    vi: 'Đối phương vẫn có thể chiếu hoặc bắt quân, nhưng bạn có cách đáp mà không thiệt quân.',
+    en: 'Even if your opponent checks or captures next, you can respond without losing material.',
+    vi: 'Dù đối phương có chiếu hay bắt quân tiếp, bạn vẫn có cách đỡ mà không thiệt quân.',
   },
   'i07.fb.later.purpose': {
     en: 'You stop the threat without creating a new weakness.',
@@ -9915,8 +9915,8 @@ export const messages = {
     vi: 'Giờ bạn có cách đáp nước mở đầu đòn tấn công để tránh bị chiếu bí trong hai nước.',
   },
   'i07.r.later.loses': {
-    en: 'You stop the first threat, but a new attack wins material for your opponent.',
-    vi: 'Bạn đỡ được đòn đầu, nhưng đối phương chuyển sang đòn khác khiến bạn thiệt quân.',
+    en: 'You stop the first threat, but your opponent can still win material.',
+    vi: 'Bạn đỡ được đòn đầu, nhưng đối phương vẫn có thể thắng quân.',
   },
   'i07.r.later.mate': {
     en: 'You stop the first threat, but your opponent can still force mate within two moves.',
@@ -9987,8 +9987,8 @@ export const messages = {
     vi: 'X1.5 bắt được Tốt, nhưng đối phương chiếu X8-6. Nếu bạn chặn bằng X1-4, đối phương bắt Xe và chiếu bí bằng X6.2.',
   },
   'i07l1-08.x': {
-    en: 'Only H7+5 stops the threat of R8=6 without allowing a quick mate or losing material. Your Horse guards the point where the Chariot would check.',
-    vi: 'Chỉ M7.5 mới đỡ được đòn X8-6 mà không bị chiếu bí trong hai nước hoặc thiệt quân. Mã giữ đúng điểm Xe định đến để chiếu.',
+    en: 'Only H7+5 stops the threat of R8=6 without allowing mate in two or an immediate loss of material. Your Horse guards the point where the Chariot would check.',
+    vi: 'Chỉ M7.5 mới đỡ được đòn X8-6 mà không bị thiệt quân ngay hoặc bị chiếu bí trong hai nước. Mã giữ đúng điểm Xe định đến để chiếu.',
   },
   'i07l1-09.tempt': {
     en: 'R3=2 offers an exchange, but nothing protects your Chariot. R8+2 takes it.',
@@ -10063,8 +10063,8 @@ export const messages = {
     vi: 'Đổi quân để phòng thủ',
   },
   'i07l3-01.text': {
-    en: 'Your opponent threatens to take your Cannon with E7+9. Moving it keeps the balance, but R1=7 makes a stronger counter-threat. If they take, R7+3 mates. That buys you time. Look at their best reply, K4=5. Now C1+1 saves your Cannon and attacks the Chariot their General just left unprotected.',
-    vi: 'Đối phương dọa bắt Pháo bằng T7.9. Dời Pháo vẫn giữ được thế cân bằng, nhưng X1-7 dọa lại mạnh hơn. Nếu đối phương bắt Pháo, X7.3 chiếu bí. Nhờ vậy bạn có thêm thời gian. Hãy xét nước đáp tốt nhất là Tg4-5. Tướng không còn bảo vệ Xe nên P1.1 vừa cứu Pháo vừa đuổi Xe.',
+    en: 'Your opponent threatens to take your Cannon with E7+9. You can move the Cannon to safety, but R1=7 makes a stronger counter-threat. If they take, R7+3 mates. That buys you time. Look at their best reply, K4=5. Now C1+1 saves your Cannon and attacks the Chariot their General just left unprotected.',
+    vi: 'Đối phương dọa bắt Pháo bằng T7.9. Bạn có thể đưa Pháo đến nơi an toàn, nhưng X1-7 dọa lại mạnh hơn. Nếu đối phương bắt Pháo, X7.3 chiếu bí. Nhờ vậy bạn có thêm thời gian. Hãy xét nước đáp tốt nhất là Tg4-5. Tướng không còn bảo vệ Xe nên P1.1 vừa cứu Pháo vừa đuổi Xe.',
   },
   'i07l3-02.x': {
     en: 'Your opponent threatens mate with R2+4. R3=6 checks and forces K4=5. Your other Chariot mates with R2=5.',

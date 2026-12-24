@@ -291,5 +291,5 @@ The implementer decided these points while building the unit. The independent co
    the threat.
 9. **Shared code.** The defence rule, the longer look and the reasons moved from `pilot-i06-defence.test.ts` to `i06-test-lib.ts`, so both units are proven with the same functions. The assertions of `i06` did not change.
 10. **Ten plies.** The rule of `i06` looks six plies ahead and checks the verdicts at eight. The content review found accepted defences of `i07` that lose material at nine or ten plies, although their feedback says that nothing is lost.
-   So every accepted move of `i07` is also searched ten plies deep: it may lose one Soldier at most, and nothing where a text says so. Four positions were replaced. The check is a command (`scripts/generate-i07.ts deep`), not a test,
+   So the 90 accepted moves listed in i07-plan.md §7 are also searched ten plies deep: a move may lose one Soldier at most, and nothing where a text says so. (The three faster attacks are proved to the mate, and two cards show old positions that are lost.) Four positions were replaced. The check is a command (`scripts/generate-i07.ts deep`), not a test,
    because it takes about 18 minutes of CPU.

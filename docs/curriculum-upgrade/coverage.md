@@ -365,7 +365,7 @@ check pools `i01-check.json` to `i07-check.json` in `src/content/assessment`.
 | i04 | reviewed (S3.5.d) | 4 | 7 | 24 | 1 | 3 | 0 | 0 | 16 | 4 | 0 | 0 | 11 (46 %) | 5 (21 %) | 8 | 8 | 7 | 1 (`i04l4-07`) | TC 24 |
 | i05 | reviewed (S3.6.a) | 4 | 6 | 29 | 0 | 2 | 14 | 0 | 10 | 3 | 0 | 0 | 13 (45 %) | 2 (7 %) | 8 | 12 | 8 | 1 (`i05l4-09`) | TC 22, DE 7 |
 | i06 | reviewed (S3.6.b) | 5 | 7 | 33 | 0 | 3 | 10 | 0 | 16 | 4 | 0 | 0 | 15 (45 %) | 6 (18 %) | 10 | 12 | 9 | 2 (`i06l4-08`, `i06l5-10`) | TC 25, DE 8 |
-| i07 | reviewed (S3.6.c) | 4 | 7 | 26 | 0 | 3 | 6 | 0 | 2 | 13 | 1 | 1 | 15 (58 %) | 11 (42 %) | 8 | 9 | 8 | 1 (task `i07-g1`) | DE 24, TC 2 |
+| i07 | reviewed (S3.6.c) | 4 | 7 | 26 | 0 | 3 | 6 | 0 | 2 | 13 | 1 | 1 | 15 (58 %) | 9 (35 %) | 8 | 9 | 8 | 1 (task `i07-g1`) | DE 24, TC 2 |
 
 ### Per lesson
 
@@ -676,7 +676,7 @@ opponent attacks two strong pieces), 4 from the old lessons. `scripts/generate-i
 
 **Rules checked by `pilot-i07-defence.test.ts`.** The opponent has exactly one clear threat (mate in one, mate in two, or a fork that wins at least 2 points), and the learner has no win of its own. The class of every legal move follows the
 rule of i06: gains count from before the move, `error` = a forced mate within 2 or a loss of ≥ 1 at 6 plies, accepted = nothing lost at 4 and 6 plies, and the verdicts still hold at 8 plies. At most a third of the legal moves
-are accepted. A script searches every accepted move ten plies deep (`generate-i07.ts deep`, D20 no. 10). After each reply to an accepted check, the learner must have a non-checking move that preserves the result or a forced win within two moves. Every reason of an accepted row is checked on the board, and the misconception of every wrong move follows from what the move does.
+are accepted. A script searches the 90 accepted moves listed in i07-plan.md §7 ten plies deep (`generate-i07.ts deep`, D20 no. 10). After each reply to an accepted check, the learner must have a non-checking move that preserves the result or a forced win within two moves. Every reason of an accepted row is checked on the board, and the misconception of every wrong move follows from what the move does.
 
 **Rules checked by the other files.** `pilot-i07.test.ts`: structure, prompts, arrows, reuse, near duplicates, two unexposed check forms, every claim of the cards, and the three faster attacks (every reply is mated, no
 other first move mates within five moves). `pilot-i07-task.test.ts`: every table of the line `i07l4-04` and of the task, and sound replies of the opponent. `pilot-i07-texts.test.ts`: every text names the moves it relies on in the learner's
@@ -704,7 +704,7 @@ notation, no text for a wrong answer names a right move, and neutral prompts do 
 | i06.m3 | Any quiet preparing move is enough | i06l1-02 | the wrong quiet move in each of the choices i06l1-07, i06l2-06 and i06-c01 (at least one reply saves the General) |
 | i07.m1 | Any move that stops the threat is fine | i07l1-01, i07l4-01 | 155 table rows and options in 31 items: the move stops the threat without a check, and the opponent still mates or wins material |
 | i07.m2 | A counter-attack always beats defence | i07l3-04 | 93 table rows and options in 25 items: the move makes a threat of its own, but the opponent's threat comes first |
-| i07.m3 | Any trade helps the defender | i07l2-04 | the exchange that leaves the attacker on the board in i07l2-06, i07l2-07 (two options), i07l4-05, i07-c04, i07-c05 and i07-c16 |
+| i07.m3 | Any trade helps the defender | i07l2-04 | a capture that still loses: i07l2-06, i07l2-07 (two options), i07l4-05, i07-c04, i07-c05 and i07-c16 (there the second Chariot mates after the first is taken) |
 
 ### Check pool
 

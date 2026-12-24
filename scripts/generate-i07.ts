@@ -8,7 +8,7 @@
 //        trade = some even trade is wrong (i07.m3)
 //   npx tsx scripts/generate-i07.ts faster <family> <profile> [--from N] [--seconds S]     threatened with mate, the learner mates first by checks
 //   npx tsx scripts/generate-i07.ts show <seed> ...                                        board and facts of single positions
-//   npx tsx scripts/generate-i07.ts deep [--part K/N]                                      every accepted move ten plies deep (DECISIONS D20 no. 10): nothing is lost,
+//   npx tsx scripts/generate-i07.ts deep [--part K/N]                                      the accepted moves ten plies deep (DECISIONS D20 no. 10; which ones: plan §7): nothing is lost,
 //        but for one Soldier in the places the script lists. About 18 minutes of CPU, so run the parts 0/8 … 7/8 at the same time (about 4 minutes)
 // <family>: arena | fork | i06. Seeds are described in src/content/i07-patterns.ts.
 import { readdirSync, readFileSync } from 'node:fs';
@@ -159,7 +159,7 @@ function plan() {
 }
 
 /** Accepted moves that lose one Soldier within ten plies. No text says more about them than "no immediate loss". */
-const ONE_SOLDIER = ['i07l1-08 g5-e4', 'i07l1-09 e9-d9', 'i07l2-01 g9-g8'];
+const ONE_SOLDIER: Readonly<Record<string, readonly string[]>> = { 'i07l1-08': ['g5-e4'], 'i07l1-09': ['e9-d9'], 'i07l2-01': ['g9-g8'] };
 /** The accepted moves of an item with their positions. A faster attack has none, and the two cards from the old lessons show positions that are lost in the long run. */
 function acceptedOf(it: Item): { p: Position; move: string }[] {
   if (it.kind === 'race' || (it.kind === 'card' && it.from.includes('#'))) return [];
@@ -168,32 +168,35 @@ function acceptedOf(it: Item): { p: Position; move: string }[] {
   const stops = (m: Move) => !hasForcedWin(makeMove(p, m), 1) && !hasForcedWin(makeMove(p, m), 2);
   return (it.kind === 'defend' ? legalMoves(p).filter(stops).map(key) : factsOf(p, 400_000)!.accepted).map((move) => ({ p, move }));
 }
-/** The verdicts of the unit look six to eight plies ahead; here nothing may be lost after every accepted move within ten. */
+/** Can the opponent win more than `lost` points within ten plies, the learner's `move` included? Points count from before that move. */
+function loses(p: Position, move: string, lost: number): boolean {
+  const r = searchAtLeast(makeMove(p, mv(p, move)), lost + 0.25 - bal(p), { depth: 9, maxNodes: 60_000_000 });
+  if (!r.complete) throw new Error(`${move}: the search stopped at its node limit`);
+  return r.value;
+}
+/** The verdicts of the unit look six to eight plies ahead; here nothing may be lost after any accepted move within ten, but for the Soldiers listed above. */
 function deep() {
   const t0 = Date.now(),
     [k, n] = (text('part') ?? '0/1').split('/').map(Number);
   let bad = 0,
     moves = 0;
-  const seen: string[] = [];
-  /** Can the opponent win more than `lost` points within ten plies, counted from before the learner's move? */
-  const wins = (p: Position, move: string, lost: number) => {
-    const r = searchAtLeast(makeMove(p, mv(p, move)), lost + 0.25 - bal(p), { depth: 9, maxNodes: 60_000_000 });
-    if (!r.complete) throw new Error(`${move}: the search stopped at its node limit`);
-    return r.value;
+  const problem = (what: string) => {
+    bad++;
+    console.log(`!! ${what}`);
   };
   ITEMS.forEach((it, i) => {
     if (i % n !== k) return;
-    for (const { p, move } of acceptedOf(it)) {
-      const name = `${it.id} ${move}`,
-        soldier = ONE_SOLDIER.includes(name);
+    const accepted = acceptedOf(it),
+      listed = ONE_SOLDIER[it.id] ?? [];
+    for (const move of listed) if (!accepted.some((x) => x.move === move)) problem(`${it.id} ${move}: listed, but not an accepted move`);
+    for (const { p, move } of accepted) {
       moves++;
-      if (soldier) seen.push(name);
-      if (!wins(p, move, soldier ? 1 : 0)) continue;
-      bad++;
-      console.log(`!! ${name}: the opponent wins ${soldier ? 'more than one point' : 'material'} within ten plies`);
+      const some = loses(p, move, 0);
+      if (some && !listed.includes(move)) problem(`${it.id} ${move}: the opponent wins material within ten plies`);
+      if (!some && listed.includes(move)) problem(`${it.id} ${move}: listed, but nothing is lost`);
+      if (some && loses(p, move, 1)) problem(`${it.id} ${move}: the opponent wins more than one point within ten plies`);
     }
   });
-  if (n === 1 && seen.length !== ONE_SOLDIER.length) { bad++; console.log(`!! not an accepted move any more: ${ONE_SOLDIER.filter((x) => !seen.includes(x))}`); }
   console.log(`deep: ${moves} accepted moves (part ${k}/${n}), ${bad} problems, ${((Date.now() - t0) / 1000).toFixed(1)} s`);
   if (bad) process.exitCode = 1;
 }
