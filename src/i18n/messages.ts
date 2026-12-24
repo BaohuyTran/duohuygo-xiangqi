@@ -6661,8 +6661,8 @@ export const messages = {
     vi: 'Đỏ đi P5.4 ăn Tốt đầu của bạn. Chẳng hạn, nếu bạn đi S4.5, Đỏ có thể đi P5-9 ăn thêm một Tốt.',
   },
   'i09l1-07.c': {
-    en: 'Lifting the Chariot leaves the central Soldier undefended against C5+4.',
-    vi: 'Nhấc Xe bỏ trống Tốt đầu, để Đỏ đi P5.4 ăn Tốt.',
+    en: 'Lifting the Chariot does nothing to guard the central Soldier. Red takes it with C5+4.',
+    vi: 'Nhấc Xe không giúp giữ Tốt đầu. Đỏ đi P5.4 ăn Tốt.',
   },
   'i09l2.title': {
     en: 'Developing the rest',
@@ -6693,8 +6693,8 @@ export const messages = {
     vi: 'Đỏ đi B7.1. Hãy tiến Tốt lộ 3 hoặc 7 mà không mất quân.',
   },
   'i09.r.step': {
-    en: 'Advancing the Soldier makes room for a Horse on that file.',
-    vi: 'Tiến Tốt mở đường cho Mã trên lộ này.',
+    en: 'Advancing the Soldier clears the way for a Horse to move forward from that file.',
+    vi: 'Tiến Tốt mở đường cho Mã từ lộ này tiến lên.',
   },
   'i09l2-03.hint2': {
     en: 'Which Soldier could Red take as soon as it steps forward?',
@@ -7057,8 +7057,8 @@ export const messages = {
     vi: 'Bạn đưa Mã ra khỏi đường ăn của Pháo và củng cố trung lộ.',
   },
   'i09l4-03.key': {
-    en: 'If Red shifts the Cannon with C5=3, you can play P7+1 to free your other Horse.',
-    vi: 'Nếu Đỏ bình Pháo bằng P5-3, bạn có thể đi B7.1 mở đường cho Mã kia.',
+    en: 'If Red shifts the Cannon with C5=3, you can play P7+1. If Red takes the Soldier with C3+3, H7+8 sets up your Horse to win a Soldier back on file 9.',
+    vi: 'Nếu Đỏ bình Pháo bằng P5-3, bạn có thể đi B7.1. Nếu Đỏ đi P3.3 ăn Tốt, bạn có thể đi M7.8 để Mã chuẩn bị ăn lại Tốt ở lộ 9.',
   },
   'i09l4-03.error': {
     en: 'Check the lines of Red’s Cannon and Chariot before developing.',
@@ -7177,8 +7177,8 @@ export const messages = {
     vi: 'Tiến Tốt lộ 7 mở đường cho Mã trên lộ này.',
   },
   'i09.r.plan.h7i7': {
-    en: 'Your Cannon leaves file 8 open for a Chariot.',
-    vi: 'Pháo rời lộ 8, mở đường cho Xe.',
+    en: 'Your Cannon leaves file 8, so a Chariot can use it later.',
+    vi: 'Pháo rời lộ 8 để sau này Xe có thể hoạt động trên lộ đó.',
   },
   'i09.r.plan.c9e7': {
     en: 'Your file-3 Elephant strengthens the centre.',
@@ -7197,8 +7197,8 @@ export const messages = {
     vi: 'Mã lộ 3 lên bờ sông, khống chế các điểm bên kia sông.',
   },
   'i09-c01.p': {
-    en: 'Red wants to use the Cannon to take your central Soldier. What’s true here?',
-    vi: 'Đỏ định dùng Pháo ăn Tốt đầu của bạn. Ở thế này, nhận định nào đúng?',
+    en: 'Red’s central Cannon is aimed at your central Soldier. What’s true here?',
+    vi: 'Pháo đầu của Đỏ đang nhắm vào Tốt đầu của bạn. Ở thế này, nhận định nào đúng?',
   },
   'i09-c01.a.t': {
     en: 'The file-3 Horse can take back, so Red gives up a Cannon for a Soldier.',
@@ -7457,8 +7457,8 @@ export const messages = {
     vi: 'Đến lượt Đen. Trong các nước này, nước nào tốt nhất?',
   },
   'i09-c12.a': {
-    en: 'P3+1 frees your other Horse and leaves the Cannon protected.',
-    vi: 'B3.1 mở đường cho Mã còn lại mà Pháo vẫn có quân giữ.',
+    en: 'P3+1 frees your file-3 Horse and leaves the Cannon protected.',
+    vi: 'B3.1 mở đường cho Mã lộ 3 mà Pháo vẫn có quân giữ.',
   },
   'i09-c12.b': {
     en: 'H7+6 lets Red take the Horse with R4+4.',
@@ -7505,8 +7505,8 @@ export const messages = {
     vi: 'Đỏ đi M2.3. Hãy lên Tượng giữa mà không mất quân.',
   },
   'i09-c14.early': {
-    en: 'Advancing the file-7 Soldier works too. The line shown advances the file-3 Soldier first, then brings an Elephant to the centre.',
-    vi: 'Tiến Tốt lộ 7 cũng được. Trong phương án minh họa, bạn tiến Tốt lộ 3 trước rồi lên Tượng giữa.',
+    en: 'Advancing the file-7 Soldier instead of the file-3 Soldier works too. Red can take your file-3 Soldier, but you can win a Soldier back a few moves later.',
+    vi: 'Thay vì tiến Tốt lộ 3, bạn cũng có thể tiến Tốt lộ 7. Đỏ có thể ăn Tốt lộ 3 của bạn, nhưng vài nước sau bạn có thể ăn lại một Tốt.',
   },
   'i09-c14.purpose': {
     en: 'Advancing the Soldier makes room for your Horse. On file 3, it also saves the Soldier from Red’s Chariot.',

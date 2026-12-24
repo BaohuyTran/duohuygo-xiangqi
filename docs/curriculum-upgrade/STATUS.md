@@ -33,6 +33,11 @@ Procedure: [DRIVER.md](./DRIVER.md) · Work items: [BACKLOG.md](./BACKLOG.md) ·
 
 ## Completed work and evidence
 
+- 2026-12-24 — **S3.7.b** `i09` (Screen Horses plans as Black): `reviewed`, records `reviews/i09.json`. Four lessons (8 cards, 20 practice items with the task `i09-g1`) and the check pool `i09-check` (16 items, 3 critical). Black only (02 i09).
+  Plan with every table: `i09-plan.md`. Decisions: D22. Proofs: `pilot-i09-unit.test.ts`, `pilot-i09-lessons.test.ts`, `pilot-i09-pool.test.ts`, `pilot-i09-task.test.ts`, `pilot-i09-texts.test.ts`; `scripts/generate-i09.ts deep` searches 288 accepted moves
+  8 plies deep and none loses a Soldier (three standard Horse moves of the task are a declared exception). Texts by Codex. Reviews (author not the reviewer): wording by an independent Codex reviewer, approved after two rounds of changes; content approved at attempt 2 (attempt 1: a false
+  prompt, a wrong reason, texts about a Horse that is not there, a check item too close to a lesson); code approved at attempt 2. `i09-g1` passes §5.7 at 20 seeds (item 3 n/a by ruling D).
+  Follow-up (8), minor, for a later version: the boards of `i09-c02` / `i09-c09` and of `i09-c15` / `i09-c16` show each other's move; the continuation in `i09-c10.key` depends on Red.
 - 2026-12-24 — **S3.7.a** `i08` (Central Cannon plans as Red): `reviewed`, records `reviews/i08.json`. The pilot lesson `i08l3` with `i08-g1` is joined by `i08l1`, `i08l2` and
   `i08l4` (7 cards, 16 practice items) and the check pool `i08-check` (16 items, 3 critical). Red only (02 i08). Plan with every table: `i08-plan.md`. Decisions: D21. Proofs: `pilot-i08-unit.test.ts`,
   `pilot-i08-lessons.test.ts`, `pilot-i08-pool.test.ts`, `pilot-i08-texts.test.ts`; `scripts/generate-i08.ts deep` searches the 169 accepted moves 8 plies deep. Texts by Codex.

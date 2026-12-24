@@ -52,7 +52,7 @@ const LINES: Record<string, string[]> = {
   'i09l3-07.tempt': ['h9-i9 h6-h7'],
   'i09l4-01.text': ['start: ~h2-e2 ~h9-g7 ~h0-g2 ~i9-h9 ~i0-h0 ~g6-g5 ~b2-c2 b9-a7'],
   'i09l4-02.text': ['start: ~h2-e2 ~h9-g7 ~h0-g2 ~b9-c7 i0-i1 i9-h9'],
-  'i09l4-03.key': ['~b9-c7 e2-g2 g6-g5'],
+  'i09l4-03.key': ['~b9-c7 e2-g2 g6-g5 g2-g5 g7-h5'],
   'i09l4-03.tempt': ['a9-a8 b2-b9'],
   'i09l4-04.key': ['~b9-a7 h0-h6 b7-c7'],
   'i09l4-04.tempt': ['b9-c7 c2-c6'],
