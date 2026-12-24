@@ -7,5 +7,5 @@ const spots = lessonItems.filter((e) => e.type !== 'play').flatMap(spotsOf);
 
 describe('i09 tables: lessons', () => {
   it.each(spots.map((s) => [s.name, s] as const))('%s', (_name, s) => checkSpot(s), 120_000);
-  it('covers every position', () => expect(spots).toHaveLength(25));
+  it('covers every position', () => expect(spots).toHaveLength(26));
 });

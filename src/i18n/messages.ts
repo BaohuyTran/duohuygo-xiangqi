@@ -6588,6 +6588,10 @@ export const messages = {
     en: 'Complete the Screen Horses safely.',
     vi: 'Hãy hoàn thành thế Bình phong mã mà không mất quân.',
   },
+  'i09.r.trade': {
+    en: 'This capture doesn’t accomplish the task.',
+    vi: 'Nước ăn quân này chưa đạt mục tiêu của bài.',
+  },
   'i09.r.hangs': {
     en: 'Red can take one of your pieces at once.',
     vi: 'Đỏ có thể ăn ngay một quân của bạn.',
@@ -6609,8 +6613,8 @@ export const messages = {
     vi: 'Giờ cả hai Mã cùng giữ Tốt đầu.',
   },
   'i09l1-05.key': {
-    en: 'If Red lifts a Chariot with R9+1, you can play P1+1 with the centre covered.',
-    vi: 'Nếu Đỏ nhấc Xe bằng X9.1, bạn có thể đi B1.1 vì trung lộ đã có Mã giữ.',
+    en: 'If Red plays C5=3, you can play P7+1. If Red takes the Soldier with C3+3, your Horse can reach the riverbank with H7+6.',
+    vi: 'Nếu Đỏ đi P5-3, bạn có thể đáp B7.1. Nếu Đỏ đi P3.3 ăn Tốt, bạn có thể đưa Mã lên sát sông bằng M7.6.',
   },
   'i09l1-05.error': {
     en: 'Check both the Horse’s destination and the line of Red’s Cannon.',
@@ -6623,10 +6627,6 @@ export const messages = {
   'i09l1-06.p': {
     en: 'Bring out a Horse or Chariot without losing material.',
     vi: 'Hãy ra Mã hoặc Xe mà không mất quân.',
-  },
-  'i09.r.trade': {
-    en: 'This capture doesn’t accomplish the task.',
-    vi: 'Nước ăn quân này chưa đạt mục tiêu của bài.',
   },
   'i09l1-06.hint': {
     en: 'What can Red’s central Cannon take now?',
@@ -7069,8 +7069,8 @@ export const messages = {
     vi: 'Sau X1.1, Đỏ có thể đi P8.7 ăn Mã.',
   },
   'i09l4-04.p': {
-    en: 'Develop your second Horse safely against the Five-Seven Cannons.',
-    vi: 'Đỏ bố trí Pháo ở lộ 5 và 7. Hãy ra Mã thứ hai an toàn.',
+    en: 'Against the Five-Seven Cannons, the usual point for your second Horse would cost you a Soldier. Where can you develop it safely?',
+    vi: 'Đỏ bố trí Pháo ở lộ 5 và 7 nên nếu ra Mã thứ hai như thường lệ, bạn sẽ mất Tốt. Bạn có thể đưa Mã đến đâu cho an toàn?',
   },
   'i09l4-04.r.b9a7': {
     en: 'The edge Horse can cover your file-3 Soldier once your Cannon clears its path.',
@@ -7159,6 +7159,30 @@ export const messages = {
   'i09l4-06.tempt': {
     en: 'R1=2 puts your Chariot on the same file as Red’s advanced Cannon. Red takes it with C8+4.',
     vi: 'X1-2 đưa Xe đến cùng lộ với Pháo Đỏ đã qua sông. Đỏ đi P8.4 ăn Xe.',
+  },
+  'i09.p.step': {
+    en: 'Advance your file-3 or file-7 Soldier without losing anything.',
+    vi: 'Hãy tiến Tốt lộ 3 hoặc 7 mà không mất quân.',
+  },
+  'i09l4-07.hint': {
+    en: 'What still blocks each Horse’s path forward?',
+    vi: 'Hãy nhìn ngay trước mỗi Mã. Quân nào vẫn đang cản chân Mã?',
+  },
+  'i09l4-07.purpose': {
+    en: 'Red’s Chariot took a different route, but the job is the same. Advancing either Soldier makes room for the Horse behind it.',
+    vi: 'Đỏ ra Xe theo cách khác, nhưng việc bạn cần làm vẫn như cũ. Tiến Tốt nào trong hai Tốt này cũng mở đường cho Mã phía sau.',
+  },
+  'i09l4-07.key': {
+    en: 'For example, after P3+1, if Red plays H8+9, you can reply with P1+1.',
+    vi: 'Ví dụ, sau B3.1, nếu Đỏ đi M8.9, bạn có thể đáp B1.1.',
+  },
+  'i09l4-07.error': {
+    en: 'Check what Red can take in reply and what you’d lose in the exchange.',
+    vi: 'Hãy xem Đỏ có thể ăn quân nào khi đáp lại và bạn có bị thiệt quân sau khi đổi không.',
+  },
+  'i09l4-07.tempt': {
+    en: 'R1=2 puts your Chariot in the line of Red’s Cannon. Red can take it with C8+7.',
+    vi: 'X1-2 đưa Xe vào tầm Pháo Đỏ. Đỏ có thể đi P8.7 ăn Xe.',
   },
   'i09-g1.p': {
     en: 'You play Black against the Central Cannon. Set up the Screen Horses, bring out your pieces and lose nothing.',
@@ -7315,10 +7339,6 @@ export const messages = {
   'i09-c05.tempt': {
     en: 'R1=2 lets Red take your Chariot with C8+7.',
     vi: 'Sau X1-2, Đỏ có thể đi P8.7 ăn Xe.',
-  },
-  'i09.p.step': {
-    en: 'Advance your file-3 or file-7 Soldier without losing anything.',
-    vi: 'Hãy tiến Tốt lộ 3 hoặc 7 mà không mất quân.',
   },
   'i09-c06.purpose': {
     en: 'The step frees a Horse without offering Red a Soldier.',

@@ -19,7 +19,7 @@ npx tsx scripts/verify-practical.ts i09 --runs 20      # the task i09-g1 (about 
 
 ## 1. Summary
 
-- **Lessons:** four, Black only (02 i09), 8 cards and 20 practice items (5 per lesson, with the task `i09-g1`).
+- **Lessons:** four, Black only (02 i09), 8 cards and 21 practice items (5, 5, 5 and 6, the last with the task `i09-g1`).
 - **Check pool:** 16 items, 4 per lesson: 9 decisions, 3 lines, 3 choices, 1 select-squares. Two forms of 6 own + 2 earlier items.
 - **Deviations:** every line has two different replies of Red at its first Red move. The task has three set-ups of Red.
 - **Positions:** every position is a sequence of moves from the start position. Three share a position with an older item: `i09l2-05` (the notation exercise `b01l4-09`), `i09l2-03` (the start of the full game `b10-g2`)
@@ -51,7 +51,7 @@ Moves are in ICCS squares. Learners see the traditional notation. "after …" is
 | i09l1-02 | learn | h2-e2 h9-g7 b0-c2 b9-c7 c3-c4 g6-g5 |  |  |
 | i09l1-03 | select-squares G2 | h2-e2 h9-g7 b0-c2 b9-c7 e2-e6 |  |  |
 | i09l1-04 | choice G2 | h2-e2 b9-c7 h0-g2 h9-g7 i0-i1 | a (right) · b i09.m1 · c i09.m2 |  |
-| i09l1-05 | decision G1 | h2-e2 b9-c7 b0-c2 | h9-g7 | a9-b9 hangs |
+| i09l1-05 | decision G1 | h2-e2 b9-c7 c3-c4 | h9-g7 | a9-b9 hangs |
 | i09l1-06 | decision G1 | h2-e2 h9-i7 h0-g2 | b9-c7 | a9-a8 hangs, a9-a7 hangs, b9-a7 hangs, i9-h9 hangs, i9-i8 hangs |
 | i09l1-07 | choice G0 | h2-e2 b9-a7 b0-c2 | h9-g7 (right) · c9-e7 i09.m1 · i9-i8 i09.m3 |  |
 | i09l2-01 | learn | h2-e2 h9-g7 h0-g2 i9-h9 b0-c2 b9-c7 |  |  |
@@ -79,11 +79,12 @@ Moves are in ICCS squares. Learners see the traditional notation. "after …" is
 | i09l4-03 | line G2 | h2-e2 h9-g7 i0-i1 | b9-c7 | a9-a8 hangs |
 |  |  |  | after b9-c7 i1-d1: a9-a7 i9-h9 i9-i8 i9-i7 | a9-b9 hangs, a9-a8 later |
 |  |  |  | after b9-c7 i1-f1: a9-a8 a9-a7 i9-h9 i9-i8 i9-i7 | a9-b9 hangs |
-| i09l4-04 | decision G1 | h2-e2 h9-g7 h0-g2 i9-h9 i0-h0 g6-g5 b2-c2 | b9-a7 | b9-c7 hangs |
+| i09l4-04 | decision G2 | h2-e2 h9-g7 h0-g2 i9-h9 i0-h0 g6-g5 b2-c2 | b9-a7 | b9-c7 hangs |
 | i09l4-05 | decision G1 | h2-e2 h9-g7 h0-g2 b9-c7 e3-e4 | c9-e7 g9-e7 | e6-e5 hangs |
 | i09l4-06 | line G1 | h2-e2 b9-c7 b2-b5 | h9-g7 | a9-b9 hangs |
 |  |  |  | after h9-g7 h0-g2: c9-e7 g9-e7 | a9-b9 hangs |
 |  |  |  | after h9-g7 b0-c2: c9-e7 g9-e7 | a9-b9 hangs |
+| i09l4-07 | decision G0 | h2-e2 h9-g7 i0-i1 b9-c7 i1-f1 i9-h9 h0-g2 | c6-c5 g6-g5 | b7-b0 loses, a9-b9 hangs |
 
 ## 4. The task i09-g1
 

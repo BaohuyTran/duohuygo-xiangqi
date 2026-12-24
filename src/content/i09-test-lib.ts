@@ -53,7 +53,7 @@ export const GOAL: Record<string, Ask> = {
   'i09l1-05': ASK.horse, 'i09l1-06': either(ASK.horse, ASK.edge, ASK.chariot),
   'i09l2-03': ASK.chariot, 'i09l2-03+': ASK.step, 'i09l2-04': ASK.elephant, 'i09l2-04+': ASK.chariot, 'i09l2-05': ASK.step, 'i09l2-06': ASK.block, 'i09l2-07': ASK.chariot,
   'i09l3-04': ASK.jump, 'i09l3-04+': ASK.elephant, 'i09l3-05': ASK.offer, 'i09l3-06': ASK.jump, 'i09l3-07': either(ASK.jump, ASK.offer),
-  'i09l4-03': ASK.horse, 'i09l4-03+': ASK.chariot, 'i09l4-04': either(ASK.horse, ASK.edge), 'i09l4-05': ASK.elephant, 'i09l4-06': ASK.horse, 'i09l4-06+': ASK.elephant,
+  'i09l4-03': ASK.horse, 'i09l4-03+': ASK.chariot, 'i09l4-04': either(ASK.horse, ASK.edge), 'i09l4-05': ASK.elephant, 'i09l4-06': ASK.horse, 'i09l4-06+': ASK.elephant, 'i09l4-07': ASK.step,
   'i09-c02': either(ASK.horse, ASK.edge), 'i09-c04': ASK.take,
   'i09-c05': ASK.horse, 'i09-c05+h9-g7 i0-i1': ASK.chariot, 'i09-c05+h9-g7 h0-g2': ASK.step, 'i09-c06': ASK.step, 'i09-c07': ASK.chariot, 'i09-c08': ASK.elephant,
   'i09-c09': ASK.jump, 'i09-c09+': ASK.elephant, 'i09-c10': ASK.file, 'i09-c11': ASK.safe, 'i09-c13': ASK.block, 'i09-c14': ASK.step, 'i09-c14+': ASK.elephant, 'i09-c15': ASK.safe,
@@ -91,7 +91,8 @@ const CLAIM: Record<string, (s: Spot, k: string) => boolean> = {
   'i09.r.wins': ({ p }, k) => !!p.board[mv(p, k).to] && gains(p, k, 6),
   'i09.r.trade': ({ p }, k) => !!p.board[mv(p, k).to] && keeps(p, k, 6) && !gains(p, k, 6),
   'i09.r.quiet': ({ p }, k) => ['advisor', 'general', 'elephant'].includes(type(p, k)) || Number(k[4]) > rank(k),
-  'i09.r.loses': (s, k) => forcing(s.p, k) && !keeps(s.p, k, 4) && wrong(s, k),
+  // a capture or check that costs more than it wins, at once or (proven in LATE) a few moves later
+  'i09.r.loses': (s, k) => forcing(s.p, k) && wrong(s, k),
   // the very next move takes something for good; what Black can win back first is lost `later`
   'i09.r.hangs': (s, k) => !keeps(s.p, k, 2) && !keeps(s.p, k, 4) && wrong(s, k),
   'i09.r.later': (s, k) => (keeps(s.p, k, 2) || keeps(s.p, k, 4)) && wrong(s, k),

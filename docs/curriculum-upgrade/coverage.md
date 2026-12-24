@@ -367,7 +367,7 @@ check pools `i01-check.json` to `i09-check.json` in `src/content/assessment`.
 | i06 | reviewed (S3.6.b) | 5 | 7 | 33 | 0 | 3 | 10 | 0 | 16 | 4 | 0 | 0 | 15 (45 %) | 6 (18 %) | 10 | 12 | 9 | 2 (`i06l4-08`, `i06l5-10`) | TC 25, DE 8 |
 | i07 | reviewed (S3.6.c) | 4 | 7 | 26 | 0 | 3 | 6 | 0 | 2 | 13 | 1 | 1 | 15 (58 %) | 9 (35 %) | 8 | 9 | 8 | 1 (task `i07-g1`) | DE 24, TC 2 |
 | i08 | reviewed (S2.15 + S3.7.a) | 4 | 9 | 22 | 1 | 4 | 0 | 0 | 0 | 8 | 8 | 1 | 0 (Red only, 02 i08) | 19 (86 %) | 8 | 9 | 4 | 1 (task `i08-g1`) | OD 16, PA 6 |
-| i09 | reviewed (S3.7.b) | 4 | 8 | 20 | 1 | 3 | 0 | 0 | 0 | 10 | 5 | 1 | 20 (100 %, Black only, 02 i09) | 20 (100 %) | 7 | 9 | 3 | 1 (task `i09-g1`) | OD 15, DE 5 |
+| i09 | reviewed (S3.7.b) | 4 | 8 | 21 | 1 | 3 | 0 | 0 | 0 | 11 | 5 | 1 | 21 (100 %, Black only, 02 i09) | 21 (100 %) | 8 | 8 | 4 | 1 (task `i09-g1`) | OD 16, DE 5 |
 
 ### Per lesson
 
@@ -663,7 +663,7 @@ check pool, the transfer items and the G0 decisions do not say that there is a m
 | i09l1 | 2 | 5 | select-squares 1, choice 2, decision 2 | G2 G2 G1 G1 G0 | 5 | 5 | — (new) |
 | i09l2 | 2 | 5 | line 2, decision 3 | G2 G2 G1 G1 G0 | 5 | 5 | — (new) |
 | i09l3 | 2 | 5 | choice 1, line 1, decision 3 | G2 G2 G1 G1 G0 | 5 | 5 | — (new) |
-| i09l4 | 2 | 5 | line 2, decision 2, play 1 | G2 G1 G1 G1 TR | 5 | 5 | — (new) |
+| i09l4 | 2 | 6 | line 2, decision 3, play 1 | G2 G2 G1 G1 G0 TR | 6 | 6 | — (new) |
 
 i09 follows 02 i09: why both Horses guard the centre, the other pieces, counterplay, and the plan when Red deviates. Black only, the counterpart of i08. Every item with its moves and answers is in [i09-plan.md](./i09-plan.md); the decisions are in DECISIONS D22.
 
@@ -735,7 +735,7 @@ notation, no text for a wrong answer names a right move, and neutral prompts do 
 | i08.m3 | The Cannon alone makes an attack | i08l4-01 | one option in each of 8 choices |
 | i09.m1 | Black only defends | i09l3-01 | 92 table rows and options in 12 items: a safe move that only defends or goes back where the item asks for active play, or a passive move that leaves a piece |
 | i09.m2 | The Horses must never move again | i09l3-02 | one option each in i09l1-04 and i09-c01; the right moves of i09l3-04, i09l3-06 and i09-c09 answer it |
-| i09.m3 | A move that is normal in one line is good against every set-up of Red (added, D22 no. 3) | i09l4-01 | 52 table rows and options in 32 items: a natural move that this set-up punishes |
+| i09.m3 | A move that is normal in one line is good against every set-up of Red (added, D22 no. 3) | i09l4-01 | 53 table rows and options in 33 items: a natural move that this set-up punishes |
 
 ### Check pool
 

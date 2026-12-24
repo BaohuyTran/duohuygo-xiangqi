@@ -12,7 +12,7 @@
           "type": "learn",
           "id": "i09l1-01",
           "version": 1,
-          "status": "reviewed",
+          "status": "verified",
           "source": {
             "kind": "authored"
           },
@@ -30,7 +30,7 @@
           "type": "learn",
           "id": "i09l1-02",
           "version": 1,
-          "status": "reviewed",
+          "status": "verified",
           "source": {
             "kind": "authored"
           },
@@ -48,7 +48,7 @@
           "type": "select-squares",
           "id": "i09l1-03",
           "version": 1,
-          "status": "reviewed",
+          "status": "verified",
           "source": {
             "kind": "authored"
           },
@@ -70,7 +70,7 @@
           "type": "choice",
           "id": "i09l1-04",
           "version": 1,
-          "status": "reviewed",
+          "status": "verified",
           "source": {
             "kind": "authored"
           },
@@ -112,7 +112,7 @@
           "type": "decision",
           "id": "i09l1-05",
           "version": 1,
-          "status": "reviewed",
+          "status": "verified",
           "source": {
             "kind": "authored"
           },
@@ -124,7 +124,7 @@
           "misconceptions": [
             "i09.m3"
           ],
-          "fen": "r1bakabnr/9/1cn4c1/p1p1p1p1p/9/9/P1P1P1P1P/1CN1C4/9/R1BAKABNR b - - 3 2",
+          "fen": "r1bakabnr/9/1cn4c1/p1p1p1p1p/9/2P6/P3P1P1P/1C2C4/9/RNBAKABNR b - - 3 2",
           "prompt": "i09l1-05.p",
           "table": [
             {
@@ -188,6 +188,12 @@
               "source": "computed"
             },
             {
+              "move": "b7-b0",
+              "class": "dubious",
+              "source": "authored",
+              "reason": "i09.r.trade"
+            },
+            {
               "move": "c7-b9",
               "class": "dubious",
               "source": "computed"
@@ -249,7 +255,7 @@
             },
             {
               "move": "h7-h2",
-              "class": "dubious",
+              "class": "error",
               "source": "computed"
             },
             {
@@ -358,7 +364,7 @@
           "type": "decision",
           "id": "i09l1-06",
           "version": 1,
-          "status": "reviewed",
+          "status": "verified",
           "source": {
             "kind": "authored"
           },
@@ -636,7 +642,7 @@
           "type": "choice",
           "id": "i09l1-07",
           "version": 1,
-          "status": "reviewed",
+          "status": "verified",
           "source": {
             "kind": "authored"
           },
@@ -684,7 +690,7 @@
           "type": "learn",
           "id": "i09l2-01",
           "version": 1,
-          "status": "reviewed",
+          "status": "verified",
           "source": {
             "kind": "authored"
           },
@@ -701,7 +707,7 @@
           "type": "learn",
           "id": "i09l2-02",
           "version": 1,
-          "status": "reviewed",
+          "status": "verified",
           "source": {
             "kind": "authored"
           },
@@ -718,7 +724,7 @@
           "type": "line",
           "id": "i09l2-03",
           "version": 1,
-          "status": "reviewed",
+          "status": "verified",
           "source": {
             "kind": "authored"
           },
@@ -1482,7 +1488,7 @@
           "type": "line",
           "id": "i09l2-04",
           "version": 1,
-          "status": "reviewed",
+          "status": "verified",
           "source": {
             "kind": "authored"
           },
@@ -2203,7 +2209,7 @@
           "type": "decision",
           "id": "i09l2-05",
           "version": 1,
-          "status": "reviewed",
+          "status": "verified",
           "source": {
             "kind": "authored"
           },
@@ -2452,7 +2458,7 @@
           "type": "decision",
           "id": "i09l2-06",
           "version": 1,
-          "status": "reviewed",
+          "status": "verified",
           "source": {
             "kind": "authored"
           },
@@ -2705,7 +2711,7 @@
           "type": "decision",
           "id": "i09l2-07",
           "version": 1,
-          "status": "reviewed",
+          "status": "verified",
           "source": {
             "kind": "authored"
           },
@@ -2944,7 +2950,7 @@
           "type": "learn",
           "id": "i09l3-01",
           "version": 1,
-          "status": "reviewed",
+          "status": "verified",
           "source": {
             "kind": "authored"
           },
@@ -2964,7 +2970,7 @@
           "type": "learn",
           "id": "i09l3-02",
           "version": 1,
-          "status": "reviewed",
+          "status": "verified",
           "source": {
             "kind": "authored"
           },
@@ -2985,7 +2991,7 @@
           "type": "choice",
           "id": "i09l3-03",
           "version": 1,
-          "status": "reviewed",
+          "status": "verified",
           "source": {
             "kind": "authored"
           },
@@ -3026,7 +3032,7 @@
           "type": "line",
           "id": "i09l3-04",
           "version": 1,
-          "status": "reviewed",
+          "status": "verified",
           "source": {
             "kind": "authored"
           },
@@ -3796,7 +3802,7 @@
           "type": "decision",
           "id": "i09l3-05",
           "version": 1,
-          "status": "reviewed",
+          "status": "verified",
           "source": {
             "kind": "authored"
           },
@@ -4018,7 +4024,7 @@
           "type": "decision",
           "id": "i09l3-06",
           "version": 1,
-          "status": "reviewed",
+          "status": "verified",
           "source": {
             "kind": "authored"
           },
@@ -4301,7 +4307,7 @@
           "type": "decision",
           "id": "i09l3-07",
           "version": 1,
-          "status": "reviewed",
+          "status": "verified",
           "source": {
             "kind": "authored"
           },
@@ -4558,7 +4564,7 @@
           "type": "learn",
           "id": "i09l4-01",
           "version": 1,
-          "status": "reviewed",
+          "status": "verified",
           "source": {
             "kind": "authored"
           },
@@ -4579,7 +4585,7 @@
           "type": "learn",
           "id": "i09l4-02",
           "version": 1,
-          "status": "reviewed",
+          "status": "verified",
           "source": {
             "kind": "authored"
           },
@@ -4597,7 +4603,7 @@
           "type": "line",
           "id": "i09l4-03",
           "version": 1,
-          "status": "reviewed",
+          "status": "verified",
           "source": {
             "kind": "authored"
           },
@@ -5367,12 +5373,12 @@
           "type": "decision",
           "id": "i09l4-04",
           "version": 1,
-          "status": "reviewed",
+          "status": "verified",
           "source": {
             "kind": "authored"
           },
           "side": "black",
-          "assist": "G1",
+          "assist": "G2",
           "strand": "OD",
           "nature": "quiet",
           "critical": false,
@@ -5615,7 +5621,7 @@
           "type": "decision",
           "id": "i09l4-05",
           "version": 1,
-          "status": "reviewed",
+          "status": "verified",
           "source": {
             "kind": "authored"
           },
@@ -5873,7 +5879,7 @@
           "type": "line",
           "id": "i09l4-06",
           "version": 1,
-          "status": "reviewed",
+          "status": "verified",
           "source": {
             "kind": "authored"
           },
@@ -6582,10 +6588,253 @@
           }
         },
         {
+          "type": "decision",
+          "id": "i09l4-07",
+          "version": 1,
+          "status": "verified",
+          "source": {
+            "kind": "authored"
+          },
+          "side": "black",
+          "assist": "G0",
+          "strand": "OD",
+          "nature": "quiet",
+          "critical": false,
+          "misconceptions": [
+            "i09.m3"
+          ],
+          "fen": "r1bakabr1/9/1cn3nc1/p1p1p1p1p/9/9/P1P1P1P1P/1C2C1N2/5R3/RNBAKAB2 b - - 7 4",
+          "prompt": "i09.p.step",
+          "table": [
+            {
+              "move": "a6-a5",
+              "class": "dubious",
+              "source": "computed"
+            },
+            {
+              "move": "c6-c5",
+              "class": "target",
+              "source": "authored",
+              "reason": "i09.r.step"
+            },
+            {
+              "move": "e6-e5",
+              "class": "dubious",
+              "source": "computed"
+            },
+            {
+              "move": "g6-g5",
+              "class": "target",
+              "source": "authored",
+              "reason": "i09.r.step"
+            },
+            {
+              "move": "i6-i5",
+              "class": "dubious",
+              "source": "computed"
+            },
+            {
+              "move": "b7-a7",
+              "class": "dubious",
+              "source": "computed"
+            },
+            {
+              "move": "b7-b8",
+              "class": "dubious",
+              "source": "computed"
+            },
+            {
+              "move": "b7-b9",
+              "class": "dubious",
+              "source": "computed"
+            },
+            {
+              "move": "b7-b6",
+              "class": "dubious",
+              "source": "computed"
+            },
+            {
+              "move": "b7-b5",
+              "class": "dubious",
+              "source": "computed"
+            },
+            {
+              "move": "b7-b4",
+              "class": "dubious",
+              "source": "computed"
+            },
+            {
+              "move": "b7-b3",
+              "class": "dubious",
+              "source": "computed"
+            },
+            {
+              "move": "b7-b0",
+              "class": "error",
+              "source": "authored",
+              "reason": "i09.r.loses"
+            },
+            {
+              "move": "c7-b9",
+              "class": "dubious",
+              "source": "computed"
+            },
+            {
+              "move": "c7-e8",
+              "class": "dubious",
+              "source": "computed"
+            },
+            {
+              "move": "g7-e8",
+              "class": "dubious",
+              "source": "computed"
+            },
+            {
+              "move": "h7-i7",
+              "class": "dubious",
+              "source": "computed"
+            },
+            {
+              "move": "h7-h8",
+              "class": "dubious",
+              "source": "computed"
+            },
+            {
+              "move": "h7-h6",
+              "class": "dubious",
+              "source": "computed"
+            },
+            {
+              "move": "h7-h5",
+              "class": "dubious",
+              "source": "computed"
+            },
+            {
+              "move": "h7-h4",
+              "class": "dubious",
+              "source": "computed"
+            },
+            {
+              "move": "h7-h3",
+              "class": "dubious",
+              "source": "computed"
+            },
+            {
+              "move": "h7-h2",
+              "class": "error",
+              "source": "computed"
+            },
+            {
+              "move": "h7-h1",
+              "class": "dubious",
+              "source": "computed"
+            },
+            {
+              "move": "h7-h0",
+              "class": "dubious",
+              "source": "computed"
+            },
+            {
+              "move": "a9-b9",
+              "class": "error",
+              "source": "authored",
+              "reason": "i09.r.hangs",
+              "misconception": "i09.m3"
+            },
+            {
+              "move": "a9-a8",
+              "class": "dubious",
+              "source": "computed"
+            },
+            {
+              "move": "a9-a7",
+              "class": "dubious",
+              "source": "computed"
+            },
+            {
+              "move": "c9-e7",
+              "class": "dubious",
+              "source": "computed"
+            },
+            {
+              "move": "c9-a7",
+              "class": "dubious",
+              "source": "computed"
+            },
+            {
+              "move": "d9-e8",
+              "class": "dubious",
+              "source": "computed"
+            },
+            {
+              "move": "e9-e8",
+              "class": "dubious",
+              "source": "computed"
+            },
+            {
+              "move": "f9-e8",
+              "class": "dubious",
+              "source": "computed"
+            },
+            {
+              "move": "g9-i7",
+              "class": "dubious",
+              "source": "computed"
+            },
+            {
+              "move": "g9-e7",
+              "class": "dubious",
+              "source": "computed"
+            },
+            {
+              "move": "h9-i9",
+              "class": "dubious",
+              "source": "computed"
+            },
+            {
+              "move": "h9-h8",
+              "class": "dubious",
+              "source": "computed"
+            }
+          ],
+          "objective": {
+            "kind": "any",
+            "of": [
+              {
+                "kind": "reach",
+                "piece": "c6",
+                "squares": [
+                  "c5"
+                ]
+              },
+              {
+                "kind": "reach",
+                "piece": "g6",
+                "squares": [
+                  "g5"
+                ]
+              }
+            ]
+          },
+          "hints": {
+            "idea": "i09l4-07.hint",
+            "move": "c6-c5"
+          },
+          "feedback": {
+            "purpose": "i09l4-07.purpose",
+            "keyReply": "i09l4-07.key",
+            "commonError": "i09l4-07.error",
+            "temptingAlternative": {
+              "move": "a9-b9",
+              "text": "i09l4-07.tempt"
+            }
+          }
+        },
+        {
           "type": "play",
           "id": "i09-g1",
           "version": 1,
-          "status": "reviewed",
+          "status": "verified",
           "source": {
             "kind": "authored"
           },

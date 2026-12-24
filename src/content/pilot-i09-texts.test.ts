@@ -17,7 +17,7 @@ const named = (ref: string, l: 'en' | 'vi') => [...new Set(text(ref, l).match(MO
 /** A line each text relies on, from the exercise's position (`start:` from the start position); `~` = played, not named. */
 const LINES: Record<string, string[]> = {
   'i09l1-02.text': ['start: ~h2-e2 ~h9-g7 ~b0-c2 ~b9-c7 ~c3-c4 g6-g5'],
-  'i09l1-05.key': ['~h9-g7 a0-a1 a6-a5'],
+  'i09l1-05.key': ['~h9-g7 e2-g2 g6-g5 g2-g5 g7-f5'],
   'i09l1-05.tempt': ['a9-b9 b2-b9'],
   'i09l1-06.key': ['~b9-c7 g0-i2 a6-a5'],
   'i09l1-06.tempt': ['i9-h9 e2-e6'],
@@ -62,6 +62,8 @@ const LINES: Record<string, string[]> = {
   'i09l4-06.b0c2': ['~h9-g7 b0-c2'],
   'i09l4-06.key': ['~h9-g7 e2-c2 c6-c5'],
   'i09l4-06.tempt': ['a9-b9 b5-b9'],
+  'i09l4-07.key': ['c6-c5 b0-a2 a6-a5'],
+  'i09l4-07.tempt': ['a9-b9 b2-b9'],
   'i09-c02.key': ['~b9-c7 c0-a2 a6-a5'],
   'i09-c02.tempt': ['b9-a7 b2-b6 a6-a5 b6-g6'],
   'i09-c04.key': ['~g7-e6 a0-a1 a6-a5'],

@@ -100,8 +100,8 @@ describe('normalize', () => {
     // + the 33 items of unit i07 (S3.6.c: 4 lessons, 7 learn cards + 26 practice items with the task i07-g1; the cards u9l3#0 and u11l3#0 it reuses join the legacy groups
     //   with their exercises, the two repaired exercises and the unit pool items differ).
     // + the 23 new items of unit i08 (S3.7.a: i08l1, i08l2, i08l4: 7 learn cards + 16 practice items; i08l3 + i08-g1 are the pilot).
-    // + the 28 items of unit i09 (S3.7.b: 4 lessons, 8 learn cards + 19 practice items + the task i09-g1).
-    expect(entries).toHaveLength(807);
+    // + the 29 items of unit i09 (S3.7.b: 4 lessons, 8 learn cards + 19 practice items + the task i09-g1).
+    expect(entries).toHaveLength(808);
     const isNew = (ref: string) => /^[biaem]\d\d/.test(ref);
     // i08-g1 (S2.15, `line` → `play` from the initial position) joins the same intended group.
     // b01 (S3.1.a) adds three intended learn cards of the initial position: b01l1-01 and b01l2-01 reuse u1l1#1 and

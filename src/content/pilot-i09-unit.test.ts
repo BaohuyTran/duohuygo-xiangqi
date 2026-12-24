@@ -34,7 +34,7 @@ describe('unit i09 (S3.7.b)', () => {
       ['select-squares G2', 'choice G2', 'decision G1', 'decision G1', 'choice G0'],
       ['line G2', 'line G2', 'decision G1', 'decision G1', 'decision G0'],
       ['choice G2', 'line G2', 'decision G1', 'decision G1', 'decision G0'],
-      ['line G2', 'decision G1', 'decision G1', 'line G1', 'play TR'],
+      ['line G2', 'decision G2', 'decision G1', 'line G1', 'decision G0', 'play TR'],
     ]);
     const cards = lessonItems.filter((e) => e.type === 'learn');
     expect(Object.fromEntries(cards.filter((e) => e.misconceptions?.length).map((e) => [e.id, e.misconceptions]))).toEqual({ 'i09l3-01': ['i09.m1'], 'i09l3-02': ['i09.m2'], 'i09l4-01': ['i09.m3'] });
