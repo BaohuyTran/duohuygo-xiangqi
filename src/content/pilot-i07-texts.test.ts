@@ -85,14 +85,16 @@ describe('cards', () => {
     names(ref, p, 'g9-e8', 'the only move that stops it');
     namesSome(ref, after(p, 'g9-e8'), punishers(p, 'g9-e8'), 'the start of the next mate');
   });
-  it('i07l1-05: the two moves of the threat', () => {
+  it('i07l1-05: the first check, both answers of the General and the mate after each', () => {
     const { p, ref } = card('i07l1-05'),
       o = flip(p);
     names(ref, o, 'd3-b2', 'the first check');
-    const replies = legalMoves(after(o, 'd3-b2')).map(keyOf);
-    expect(replies).toContain('d1-e1');
-    if (replies.length > 1) names(ref, after(o, 'd3-b2'), 'd1-e1', 'the reply');
-    names(ref, line(o, 'd3-b2', 'd1-e1'), 'a0-a1', 'the mate');
+    const z = after(o, 'd3-b2');
+    expect(legalMoves(z).map(keyOf).sort()).toEqual(['d1-d0', 'd1-e1']);
+    names(ref, z, 'd1-e1', 'the step to the middle');
+    names(ref, after(z, 'd1-e1'), 'a0-a1', 'the mate after it');
+    names(ref, z, 'd1-d0', 'the capture of the Soldier');
+    names(ref, after(z, 'd1-d0'), 'a0-c0', 'the mate after it');
     // the next exercise of the same family is solved by d2-e1
     hides(ref, p, ['d2-e1'], [[], []]);
   });

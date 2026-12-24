@@ -2,7 +2,7 @@
 // structure, sources, check forms, the threat arrows, the cards and the faster attacks. The defences are in pilot-i07-defence.test.ts, the line and
 // the practical task in pilot-i07-task.test.ts, the texts in pilot-i07-texts.test.ts.
 import { describe, expect, it } from 'vitest';
-import { forcedWinMoves, hasForcedWin, isGeneralAttacked, legalMoves, makeMove, opposite, toFen } from '../engine';
+import { forcedWinMoves, hasForcedWin, isGeneralAttacked, legalMoves, makeMove, opposite, squareName, toFen, type Position } from '../engine';
 import { assembleCheckForm } from '../assessment/checks';
 import { positionOf } from '../lessons/answers';
 import { bestCombinationReplies, winningMoves } from '../lessons/combination';
@@ -10,11 +10,12 @@ import { flip, gives } from './i04-patterns';
 import { escapes, GENERATOR_VERSION as I06_VERSION, holds, isQuiet, matesIn1, sample as sampleI06 } from './i06-patterns';
 import { GENERATOR_VERSION, sample } from './i07-patterns';
 import { nearDuplicate } from './near-duplicate';
+import { moveScore, searchScore } from './proof-search';
 import { normalKey } from './normalize';
 import { poolFiles } from './pools';
 import { allUnits } from './index';
 import type { AssessmentItem, CombinationExercise, Exercise, LearnExercise, MoveExercise } from './types';
-import { i07, lessonItems, practice, unitPool, pool, own, byId, keyOf, mv, after, keepsOver, threatened, classesOf, misconceptionOf } from './i07-test-lib';
+import { i07, lessonItems, practice, unitPool, pool, own, byId, keyOf, mv, after, bal, keepsOver, threatened, classesOf, misconceptionOf } from './i07-test-lib';
 
 const step = (s: { from: string; to: string }) => `${s.from}-${s.to}`;
 const races = own.filter((e) => e.type === 'combination') as CombinationExercise[];
@@ -142,13 +143,23 @@ function verdicts(id: string, threat: string) {
   return { p, t, classes, right: [...classes].filter(([, c]) => c.cls === 'target').map(([k]) => k) };
 }
 
+/** The position after a line of moves, and the moves that end on a point (captures when an enemy piece stands there). */
+const play = (p: Position, ...line: string[]) => line.reduce(after, p);
+const onto = (p: Position, point: string) => legalMoves(p).filter((m) => squareName(m.to) === point).map(keyOf);
+const typeOn = (p: Position, k: string) => p.board[mv(p, k).to]?.type;
+
+// A card is read, not solved, so nothing else would notice a false sentence: each test proves every statement of its text (`<id>.text`).
 describe('i07 cards', () => {
   it('i07l1-01 (i07.m1): one move stops the mate in one, and then mate in two follows: the defence comes too late', () => {
     const e = byId('i07l1-01') as LearnExercise,
       p = positionOf(e);
     expect(matesIn1(flip(p)).map((m) => m.move)).toEqual([step(e.threat!)]);
     expect(legalMoves(p).filter((m) => !hasForcedWin(makeMove(p, m), 1)).map(keyOf)).toEqual(['g9-e8']);
-    expect(hasForcedWin(after(p, 'g9-e8'), 2)).toBe(true);
+    // the General can step to the middle when the old threat comes, but another check forces mate
+    expect(legalMoves(play(p, 'g9-e8', step(e.threat!))).map(keyOf)).toContain('f1-e1');
+    const z = after(p, 'g9-e8');
+    expect(gives(z, mv(z, 'b3-b1'))).toBe(true);
+    expect(forcedWinMoves(z, 2).map(keyOf)).toContain('b3-b1');
   });
   it('i07l1-05: no mate in one, but the Horse check forces mate in two; only two moves stop it', () => {
     const e = byId('i07l1-05') as LearnExercise,
@@ -157,6 +168,10 @@ describe('i07 cards', () => {
     expect(matesIn1(o)).toEqual([]);
     expect(forcedWinMoves(o, 2).map(keyOf)).toEqual([step(e.threat!)]);
     expect(gives(o, mv(o, 'd3-b2'))).toBe(true);
+    // the General has two answers to the check, and each one is mated in its own way
+    const z = after(o, 'd3-b2');
+    expect(Object.fromEntries(legalMoves(z).map((m) => [keyOf(m), matesIn1(makeMove(z, m)).map((x) => x.move)]))).toEqual({ 'd1-e1': ['a0-a1'], 'd1-d0': ['a0-c0'] });
+    expect([typeOn(z, 'd1-d0'), typeOn(after(z, 'd1-d0'), 'a0-c0')]).toEqual(['soldier', 'elephant']);
     expect(legalMoves(p).filter((m) => !hasForcedWin(makeMove(p, m), 1) && !hasForcedWin(makeMove(p, m), 2)).map(keyOf).sort()).toEqual(['d1-d0', 'd2-e1']);
   });
   it('i07l2-01: taking the attacking Chariot, an even exchange, is the only defence', () => {
@@ -165,6 +180,11 @@ describe('i07 cards', () => {
     expect([p.board[mv(p, 'g9-g8').from]!.type, p.board[mv(p, 'g9-g8').to]!.type]).toEqual(['chariot', 'chariot']);
     // the Advisor move stops the mate in one only: g8-e8+ takes it, and mate follows
     expect(classes.get('f9-e8')).toEqual({ cls: 'error', mate: 2 });
+    // the second Chariot cuts off the escape: without it the threat is no mate. It is taken back, and the last Chariot alone does not mate within ten plies
+    const o = flip(p);
+    expect(matesIn1({ ...o, board: o.board.map((x, i) => (squareName(i) === 'g8' ? null : x)) })).toEqual([]);
+    expect(onto(after(p, 'g9-g8'), 'g8')).toEqual(['d8-g8']);
+    expect(keepsOver(p, 'g9-g8', 10, -1.5, 400_000)).toBe(true);
   }, 120000);
   it('i07l2-04 (i07.m3): two trades of Chariots; one removes the attacker, the other one loses', () => {
     const { p, t, classes, right } = verdicts('i07l2-04', 'mate1 a8-a9');
@@ -172,18 +192,34 @@ describe('i07 cards', () => {
     for (const k of ['a9-a8', 'b5-b8']) expect([p.board[mv(p, k).from]!.type, p.board[mv(p, k).to]!.type], k).toEqual(['chariot', 'chariot']);
     expect(classes.get('b5-b8')!.cls).toBe('error');
     expect(misconceptionOf(p, 'b5-b8', t, classes.get('b5-b8')!.mate)).toBe('i07.m3');
+    expect(onto(after(p, 'a9-a8'), 'a8')).toEqual(['b8-a8']);
+    // after the wrong one the attacker takes the Chariot with check; the General's step loses the Advisor, the only other answer the second Chariot
+    const z = play(p, 'b5-b8', 'a8-a9');
+    expect([typeOn(after(p, 'b5-b8'), 'a8-a9'), isGeneralAttacked(z.board, z.turn), legalMoves(z).map(keyOf).sort()]).toEqual(['chariot', true, ['b8-b9', 'e9-e8']]);
+    expect([typeOn(after(z, 'e9-e8'), 'a9-f9'), onto(play(z, 'e9-e8', 'a9-f9'), 'f9'), onto(after(z, 'b8-b9'), 'b9')]).toEqual(['advisor', [], ['a9-b9']]);
   }, 120000);
-  it('i07l3-01: the counter-threat: mate follows if the Elephant takes the Cannon, and every other answer loses material', () => {
-    const e = byId('i07l3-01') as LearnExercise,
-      p = positionOf(e),
-      t = threatened(p, 'capture g9-i7 (i7)');
-    expect(step(e.threat!)).toBe(t.moves[0]);
+  it('i07l3-01: the counter-threat: mate if the Elephant takes the Cannon, a loss of material after the best answer; moving the Cannon wins less', () => {
+    const { p, right } = verdicts('i07l3-01', 'capture g9-i7 (i7)');
     expect(isQuiet(p, mv(p, 'i6-c6'))).toBe(true);
+    // the Cannon can simply move away, but that wins less than the counter-threat
+    const gain = (k: string) => moveScore(p, mv(p, k), 6) - bal(p);
+    const cannon = right.filter((k) => k.startsWith('i7-'));
+    expect(cannon.sort()).toEqual(['i7-e7', 'i7-g7', 'i7-h7', 'i7-i8', 'i7-i9']);
+    for (const k of cannon) expect(gain(k), k).toBeLessThan(gain('i6-c6'));
     const q = after(p, 'i6-c6');
     expect(matesIn1(flip(q)).map((m) => m.move)).toEqual(['c6-c9']);
     expect(matesIn1(after(q, 'g9-i7')).map((m) => m.move)).toEqual(['c6-c9']);
     // whatever the opponent answers, ten plies on the learner is at least 2 points up
     expect(keepsOver(p, 'i6-c6', 10, 1.5)).toBe(true);
+    // d9-e9 is the best answer: every other one is mated or loses the Chariot (9 points)
+    const ahead = (r: string) => searchScore(after(q, r), 4) - bal(p);
+    expect(ahead('d9-e9')).toBeLessThan(9);
+    for (const r of legalMoves(q).map(keyOf)) if (r !== 'd9-e9') expect(ahead(r), r).toBeGreaterThanOrEqual(9);
+    // then the Cannon is out of reach and attacks the Chariot, which the General protected until it moved
+    const hit = (z: Position) => play(flip(after(z, 'i7-i8')), 'i8-d8');
+    expect(typeOn(flip(play(q, 'd9-e9', 'i7-i8')), 'i8-d8')).toBe('chariot');
+    expect(onto(play(q, 'd9-e9', 'i7-i8'), 'i8')).toEqual([]);
+    expect([onto(hit(flip(q)), 'd8'), onto(hit(after(q, 'd9-e9')), 'd8')]).toEqual([['d9-d8'], []]);
   }, 120000);
   it('i07l3-04 (i07.m2): every counter-attack is too slow; only two quiet guards hold', () => {
     const { p, t, classes, right } = verdicts('i07l3-04', 'mate1 h6-f6');
@@ -191,12 +227,20 @@ describe('i07 cards', () => {
     const slow = [...classes].filter(([k, c]) => c.cls === 'error' && misconceptionOf(p, k, t, c.mate) === 'i07.m2');
     expect(slow.length).toBeGreaterThanOrEqual(10);
     for (const [k, c] of slow) expect(c.mate, k).toBe(1);
+    expect(slow.map(([k]) => k)).toContain('i1-i0');
+    expect(gives(p, mv(p, 'i1-i0'))).toBe(false);
+    expect(matesIn1(after(p, 'i1-i0')).map((m) => m.move)).toContain('h6-f6');
+    expect([onto(play(p, 'i1-f1', 'h6-f6'), 'f6'), onto(play(p, 'g2-f2', 'h6-f6'), 'f6')]).toEqual([['f1-f6'], ['f2-f6']]);
   }, 120000);
   it('i07l4-01 (i07.m1): six moves stop the mate, five of them lose material', () => {
     const { p, t, classes, right } = verdicts('i07l4-01', 'mate1 d6-f7');
     expect(right).toEqual(['d9-d7']);
     expect([...classes].filter(([k, c]) => c.cls === 'error' && misconceptionOf(p, k, t, c.mate) === 'i07.m1')).toHaveLength(5);
     expect([...classes.values()].filter((c) => c.mate !== 1)).toHaveLength(6);
+    // five of them open an exit; the sixth takes the Horse and is taken. After the right one the Chariot stands in front of the General and meets the next check
+    for (const k of ['d9-a9', 'd9-b9', 'd9-c9', 'd9-d8', 'd9-d7']) expect(legalMoves(play(p, k, 'd6-f7')).map(keyOf), k).toContain('e9-d9');
+    expect([typeOn(p, 'd9-d6'), onto(after(p, 'd9-d6'), 'd6')]).toEqual(['horse', ['f6-d6']]);
+    expect(onto(play(p, 'd9-d7', 'd6-f7', 'e9-d9', 'f6-d6'), 'd6')).toEqual(['d7-d6']);
   }, 120000);
 });
 

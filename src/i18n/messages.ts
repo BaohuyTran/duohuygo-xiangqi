@@ -9851,8 +9851,8 @@ export const messages = {
     vi: 'Với mỗi cách đỡ chiếu bí, hãy tìm nước chiếu hoặc bắt quân tiếp theo của đối phương.',
   },
   'i07.h.race': {
-    en: 'Your opponent threatens mate next move. Keep checking. Which check leaves just one reply?',
-    vi: 'Đối phương dọa chiếu bí ngay nước tới. Hãy chiếu liên tiếp. Nước chiếu nào chỉ có một cách đỡ?',
+    en: 'Your opponent threatens mate next move. Keep checking. Which check lets you mate next move, whatever the reply?',
+    vi: 'Đối phương dọa chiếu bí ngay nước tới. Hãy chiếu liên tiếp. Nước chiếu nào giúp bạn chiếu bí ngay nước sau, dù đối phương đỡ thế nào?',
   },
   'i07.h.time': {
     en: 'Can one piece escape with check, giving you time to meet the other threat?',
@@ -9963,8 +9963,8 @@ export const messages = {
     vi: 'Đi Sĩ nước nào, chẳng hạn S5.6, cũng mở lối cho Tướng thoát khi Mã chiếu M1.3. X2-7 chuẩn bị bắt Mã khi Mã chiếu. X2-6 và X2.2 đều chiếu trước.',
   },
   'i07l1-05.text': {
-    en: 'Look two moves ahead. Which check comes first? Where can your General go? Here H4+2 checks. Your General must step to the middle with K6=5. Then R1-1 mates.',
-    vi: 'Hãy tính trước hai nước. Đối phương sẽ chiếu nước nào trước? Tướng bạn đi đâu được? Ở đây M4.2 chiếu, buộc Tướng vào giữa cung bằng Tg6-5. Sau đó X1/1 chiếu bí.',
+    en: 'Look two moves ahead. Which check comes first? Where can your General go? After H4+2 checks, you have two choices. If you step to the middle with K6=5, R1-1 mates. If you take the Soldier with K6-1, R1=3 takes your Elephant with mate.',
+    vi: 'Hãy tính trước hai nước. Đối phương sẽ chiếu nước nào trước? Tướng bạn đi đâu được? Khi Mã chiếu M4.2, bạn có hai cách đỡ. Nếu Tướng đi vào giữa cung bằng Tg6-5, Xe chiếu bí bằng X1/1. Nếu Tướng lùi bắt Tốt bằng Tg6/1, Xe bắt Tượng và chiếu bí bằng X1-3.',
   },
   'i07l1-06.tempt': {
     en: 'A4+5 blocks your General’s way to the middle, so H4+2 mates at once.',

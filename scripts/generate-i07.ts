@@ -26,6 +26,12 @@ const args = process.argv.slice(2);
 const opt = (name: string, d: number) => (args.includes(`--${name}`) ? Number(args[args.indexOf(`--${name}`) + 1]) : d);
 const text = (name: string) => (args.includes(`--${name}`) ? args[args.indexOf(`--${name}`) + 1] : undefined);
 const [mode, family, profile] = args;
+/** `--part K/N`: every Nth item from K on (0…N−1); without it, every item. A typing error must not look like a clean run. */
+function part(): [number, number] {
+  const [, k, n] = /^(\d+)\/([1-9]\d*)$/.exec(text('part') ?? '0/1') ?? [];
+  if (n === undefined || Number(k) >= Number(n)) throw new Error('--part K/N needs two whole numbers with K < N, for example 0/8');
+  return [Number(k), Number(n)];
+}
 
 const LETTER = { general: 'k', advisor: 'a', elephant: 'e', horse: 'h', chariot: 'r', cannon: 'c', soldier: 'p' } as const;
 const size = (p: Position) => p.board.filter(Boolean).length;
@@ -122,7 +128,7 @@ function replay(row: string, problem: (text: string) => void): number {
 function plan() {
   const t0 = Date.now();
   const doc = readFileSync('docs/curriculum-upgrade/i07-plan.md', 'utf8');
-  const [k, n] = (text('part') ?? '0/1').split('/').map(Number);
+  const [k, n] = part();
   const drafts = new Map<string, Draft>(),
     keys = new Set<string>();
   let bad = 0;
@@ -177,7 +183,7 @@ function loses(p: Position, move: string, lost: number): boolean {
 /** The verdicts of the unit look six to eight plies ahead; here nothing may be lost after any accepted move within ten, but for the Soldiers listed above. */
 function deep() {
   const t0 = Date.now(),
-    [k, n] = (text('part') ?? '0/1').split('/').map(Number);
+    [k, n] = part();
   let bad = 0,
     moves = 0;
   const problem = (what: string) => {
