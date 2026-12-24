@@ -176,7 +176,7 @@ describe('i07 cards', () => {
   it('i07l3-01: the counter-threat: mate follows if the Elephant takes the Cannon, and every other answer loses material', () => {
     const e = byId('i07l3-01') as LearnExercise,
       p = positionOf(e),
-      t = threatened(p, 'capture g9-i7 (i7)', true);
+      t = threatened(p, 'capture g9-i7 (i7)');
     expect(step(e.threat!)).toBe(t.moves[0]);
     expect(isQuiet(p, mv(p, 'i6-c6'))).toBe(true);
     const q = after(p, 'i6-c6');

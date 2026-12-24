@@ -9,7 +9,7 @@
 //   npx tsx scripts/generate-i07.ts faster <family> <profile> [--from N] [--seconds S]     threatened with mate, the learner mates first by checks
 //   npx tsx scripts/generate-i07.ts show <seed> ...                                        board and facts of single positions
 //   npx tsx scripts/generate-i07.ts deep [--part K/N]                                      every accepted move ten plies deep (DECISIONS D20 no. 10): nothing is lost,
-//        but for one Soldier in the places the script lists. About 15 minutes of CPU, so run the parts 0/8 … 7/8 at the same time (about 3 minutes)
+//        but for one Soldier in the places the script lists. About 18 minutes of CPU, so run the parts 0/8 … 7/8 at the same time (about 4 minutes)
 // <family>: arena | fork | i06. Seeds are described in src/content/i07-patterns.ts.
 import { readdirSync, readFileSync } from 'node:fs';
 import type { Unit } from '../src/content/types';

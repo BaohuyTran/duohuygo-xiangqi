@@ -272,8 +272,8 @@ Two consequences for texts and cards:
 The implementer decided these points while building the unit. The independent content review checks the result. The item tables are in `i07-plan.md`.
 
 1. **Old rows (05 §4).** `u9l3` and `u11l3` ask only whether the mate is stopped. Under the rule of the course (a defence also keeps the material) every stored answer loses, and no other
-   move of these positions is better. `i07l1` keeps both cards at their positions and one exercise of each lesson with a repair: `u9l3#5` (a Red Soldier added on d5) and `u11l3#1` (a Horse
-   and an Elephant moved). `u9l3#1`–`#4` and `u11l3#2` are not used. T2 holds, and the planned `LEGACY_MAP` targets do not change. For a07: `u11l3#3` and `#4` run into a mate in three, so
+   move of these positions is better. `i07l1` keeps both cards at their positions and one exercise of each lesson with a repair: `u9l3#5` (a Red Soldier added on d5) and `u11l3#1` (a Chariot
+   in place of the Horse on f3, an Elephant moved). `u9l3#1`–`#4` and `u11l3#2` are not used. T2 holds, and the planned `LEGACY_MAP` targets do not change. For a07: `u11l3#3` and `#4` run into a mate in three, so
    its pool cannot take them as they are.
 2. **Threat arrow.** 02 asks for "`move` (`defend`) with the threat shown as an arrow". The new optional field `threat` (`ExerciseMeta`) is a move of the opponent. The board draws it as an arrow and a line under the prompt
    names it in the learner's notation, also for screen readers. Both show until the learner moves, and again for a retry. The validator allows it on cards and on `move`, `decision` and `combination` items at G2 only. From G1 on the learner has to
@@ -290,3 +290,6 @@ The implementer decided these points while building the unit. The independent co
 8. **The last position of the task.** `i07-g1` ends with a counter-threat, as `a07-g1` does. Its last tree node uses the holding predicate as objective. A sound move without a threat is `dubious` there, and `R5` alone cannot reach the pass mark without
    the threat.
 9. **Shared code.** The defence rule, the longer look and the reasons moved from `pilot-i06-defence.test.ts` to `i06-test-lib.ts`, so both units are proven with the same functions. The assertions of `i06` did not change.
+10. **Ten plies.** The rule of `i06` looks six plies ahead and checks the verdicts at eight. The content review found accepted defences of `i07` that lose material at nine or ten plies, although their feedback says that nothing is lost.
+   So every accepted move of `i07` is also searched ten plies deep: it may lose one Soldier at most, and nothing where a text says so. Four positions were replaced. The check is a command (`scripts/generate-i07.ts deep`), not a test,
+   because it takes about 18 minutes of CPU.

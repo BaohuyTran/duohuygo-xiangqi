@@ -658,10 +658,10 @@ check pool, the transfer items and the G0 decisions do not say that there is a m
 
 | Lesson | Learn | Practice | Types | Ladder (non-learn, in order) | Black | Quiet | Reuse (05 §4) |
 | --- | ---: | ---: | --- | --- | ---: | ---: | --- |
-| i07l1 | 2 | 7 | move 4 (`defend`), decision 3 | G2 G2 G1 G1 G1 G0 G0 | 4 | 3 | `u9l3#0`, `u11l3#0` (cards), `u9l3#5`, `u11l3#1` (repaired) |
+| i07l1 | 2 | 7 | move 4 (`defend`), decision 3 | G2 G2 G1 G1 G1 G0 G0 | 4 | 2 | `u9l3#0`, `u11l3#0` (cards), `u9l3#5`, `u11l3#1` (repaired) |
 | i07l2 | 2 | 6 | move 2 (`defend`), decision 3, choice 1 | G2 G2 G1 G1 G0 G0 | 3 | 1 | — (new) |
 | i07l3 | 2 | 6 | combination 2, decision 3, choice 1 | G2 G2 G1 G1 G0 G0 | 4 | 1 | — (new) |
-| i07l4 | 1 | 7 | decision 4, line 1, choice 1, play 1 | G2 G2 G1 G1 G0 G0 TR | 4 | 6 | — (new) |
+| i07l4 | 1 | 7 | decision 4, line 1, choice 1, play 1 | G2 G2 G1 G1 G0 G0 TR | 4 | 5 | — (new) |
 
 i07 follows 02 i07: stop threats of one and two moves, defend by exchanging the attacker, answer with a bigger threat, and choose the defence that also stands later (strands DE and TC, both
 colours). Transfer is the hold task `i07-g1`. Three more decisions are the unit pool `i07-p01`–`-p03`. Every item with its source and engine facts is in [i07-plan.md](./i07-plan.md) §3 and §5; the decisions are in DECISIONS D20.
@@ -671,12 +671,12 @@ colours). Transfer is the hold task `i07-g1`. Three more decisions are the unit 
 
 **Threat arrow.** The cards and the eight G2 items show the opponent's threat (field `threat`): an arrow on the board and a line under the prompt that names the move, both until the learner moves. The tests prove that it is the threat the engine finds.
 
-**Sources.** 37 positions come from seeds of `src/content/i06-patterns.ts` (generator `i06-patterns`), 11 from `src/content/i07-patterns.ts` (`arena`: two attacking armies of nearly equal material; `fork`: a piece of the
+**Sources.** 38 positions come from seeds of `src/content/i06-patterns.ts` (generator `i06-patterns`), 10 from `src/content/i07-patterns.ts` (`arena`: two attacking armies of nearly equal material; `fork`: a piece of the
 opponent attacks two strong pieces), 4 from the old lessons. `scripts/generate-i07.ts` searches seeds and proves the plan again, `scripts/i07-items.ts` holds the items, `scripts/build-i07.ts` writes both content files.
 
 **Rules checked by `pilot-i07-defence.test.ts`.** The opponent has exactly one clear threat (mate in one, mate in two, or a fork that wins at least 2 points), and the learner has no win of its own. The class of every legal move follows the
 rule of i06: gains count from before the move, `error` = a forced mate within 2 or a loss of ≥ 1 at 6 plies, accepted = nothing lost at 4 and 6 plies, and the verdicts still hold at 8 plies. At most a third of the legal moves
-are accepted. After each reply to an accepted check, the learner must have a non-checking move that preserves the result or a forced win within two moves. Every reason of an accepted row is checked on the board, and the misconception of every wrong move follows from what the move does.
+are accepted. A script searches every accepted move ten plies deep (`generate-i07.ts deep`, D20 no. 10). After each reply to an accepted check, the learner must have a non-checking move that preserves the result or a forced win within two moves. Every reason of an accepted row is checked on the board, and the misconception of every wrong move follows from what the move does.
 
 **Rules checked by the other files.** `pilot-i07.test.ts`: structure, prompts, arrows, reuse, near duplicates, two unexposed check forms, every claim of the cards, and the three faster attacks (every reply is mated, no
 other first move mates within five moves). `pilot-i07-task.test.ts`: every table of the line `i07l4-04` and of the task, and sound replies of the opponent. `pilot-i07-texts.test.ts`: every text names the moves it relies on in the learner's
@@ -702,9 +702,9 @@ notation, no text for a wrong answer names a right move, and neutral prompts do 
 | i06.m1 | The attack needs a check every move | i06l1-02 | the two wrong checks in each of the choices i06l1-07, i06l2-06 and i06-c01 (the opponent escapes, blocks the check or takes the checking piece) |
 | i06.m2 | Defending means moving the General | i06l5-02 | all wrong options of i06l5-05 and i06-c12, one of i06-c06; the wrong General steps in the tables of i06l5-07, -08, -10 and i06-c03, -c05, -c11, -c13 to -c16 |
 | i06.m3 | Any quiet preparing move is enough | i06l1-02 | the wrong quiet move in each of the choices i06l1-07, i06l2-06 and i06-c01 (at least one reply saves the General) |
-| i07.m1 | Any move that stops the threat is fine | i07l1-01, i07l4-01 | 153 table rows and options in 31 items: the move stops the threat without a check, and the opponent still mates or wins material |
-| i07.m2 | A counter-attack always beats defence | i07l3-04 | 79 table rows and options in 24 items: the move makes a threat of its own, but the opponent's threat comes first |
-| i07.m3 | Any trade helps the defender | i07l2-04 | the exchange that leaves the attacker on the board in i07l2-06, i07l2-07 (two options), i07-c04 and i07-c05 |
+| i07.m1 | Any move that stops the threat is fine | i07l1-01, i07l4-01 | 155 table rows and options in 31 items: the move stops the threat without a check, and the opponent still mates or wins material |
+| i07.m2 | A counter-attack always beats defence | i07l3-04 | 93 table rows and options in 25 items: the move makes a threat of its own, but the opponent's threat comes first |
+| i07.m3 | Any trade helps the defender | i07l2-04 | the exchange that leaves the attacker on the board in i07l2-06, i07l2-07 (two options), i07l4-05, i07-c04, i07-c05 and i07-c16 |
 
 ### Check pool
 

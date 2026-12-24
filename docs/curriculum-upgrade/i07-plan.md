@@ -88,7 +88,7 @@ Lesson and unit-pool decisions also have an explanation with the moves of their 
 | i07l1-03 | move, defend 2 · G2 | Black | `i06:2029:rh:def` | 8p −1; threat b3-b9#; holds g7-g0+ (check), e9-f9 (step), e9-d9 (step); too slow g7-g4 g7-g3; 13 legal | – | The General steps aside and can leave the back rank when the check comes: `e9-f9 b3-b9+ f9-f8`, `e9-d9 b3-b9+ d9-d8`. The check `g7-g0+ e0-e1` holds too. |
 | i07l1-04 | move, defend 2 · G1 | Black | `i06:1380:tr:def` | 13p −1; threat i7-g8#; holds b3-f3+ (check), b3-g3 (guard), b3-b1+ (check), e8-f9 (exit), e8-f7 (file), e8-d7 (exit); too slow b3-b0 e7-g9 e7-g5; 24 legal; tempting b3-b0 (then i7-g8#) | – | Three kinds of answer. An Advisor move opens an exit: `e8-f9 i7-g8+ e9-e8`, `e8-f7 i7-g8+ e9-f9`, `e8-d7 i7-g8+ e9-e8`. The Chariot takes the Horse when it checks: `b3-g3 i7-g8+ g3-g8`. Checks first: `b3-f3+`, `b3-b1+`. Tempting `b3-b0 i7-g8#`. |
 | i07l1-05 | learn | Red | `u11l3#0` | 12p −3; threat d3-b2+ and mate in two; stops it d1-d0 (error), d2-e1 (error); 15 legal | – | Card, position of the old card. Shows the threat `d3-b2+ d1-e1 a0-a1#` and asks the two questions "which check, and where can the General go?". Its two stopping moves lose 5 points, so the text names none of them. |
-| i07l1-06 | move, defend 2 · G1 quiet | Red | `u11l3#1` | 12p −3; threat d3-b2+ and mate in two; stops it d2-e1; 12 legal; tempting f0-e1 (then d3-b2#) | – | Old position with two pieces moved (§4). `d2-e1` leaves the Horse alone between the Generals, so it cannot give the check on b2 any more. Tempting `f0-e1 d3-b2#`: the Advisor closes the General's exit. |
+| i07l1-06 | move, defend 2 · G1 | Red | `u11l3#1` | 12p +2; threat d3-b2+ and mate in two; stops it d2-e1, h3-e3; 19 legal; tempting f0-e1 (then d3-b2#) | – | Old position with two pieces changed (§4). `d2-e1` leaves the Horse alone between the Generals, so it cannot give the check on b2 any more. `h3-e3` takes the Soldier that closes the middle: `h3-e3 d3-b2+ d1-e1 a0-a1+ e1-e2`. Tempting `f0-e1 d3-b2#`: the Advisor closes the General's exit. |
 | i07l1-07 | decision · G1 | Red | `i06:356:mix:def:black` | 14p −1; threat h3-f2+ and mate in two; holds d0-e1 (guard), f0-e1 (guard), d5-e5+ (check), d5-d1 (later in the line); stops it but loses d5-f5 d5-g5 d5-h5; too slow d5-c5 d5-d9; 22 legal; tempting d5-f5 (loses material) | `i07.m1`, `i07.m2` | Threat `h3-f2+ e0-e1 h2-h1#`. An Advisor takes the Horse when it checks: `d0-e1 h3-f2+ e1-f2`, `f0-e1 h3-f2+ e1-f2`. `d5-d1 h3-f2+ d1-f1` comes back to stand on the Horse's leg. `d5-e5+` checks first. Tempting `d5-f5 h3-f2+ f5-f2 h2-f2`: takes the Horse and loses the Chariot. |
 | i07l1-08 | decision · G0 quiet | Black | `i06:6571:mix:def` | 14p 0; threat b2-d2#; holds g5-e4 (guard); stops it but loses c5-c4 g5-f3 g5-e6 a9-a8 a9-a7 a9-a6 a9-a4 f9-e8; 17 legal; tempting a9-a4 (mate in two) | `i07.m1` | `g5-e4 b2-d2+ e4-d2+`: the Horse guards the mating point. Tempting `a9-a4 b2-d2+ a4-d4 d2-d4#`. |
 | i07l1-09 | decision · G0 quiet | Black | `i06:75:mix:def` | 11p −1; threat b6-b9+ and mate in two; holds e9-d9 (step); stops it but loses c8-d8 c8-e8 c8-b8 c8-c9 f9-e8; 14 legal; tempting c8-b8 (loses material) | `i07.m1` | Threat `b6-b9+ c8-c9 b9-c9#`: the Elephant must stay between the Generals and the Chariot is taken with mate. `e9-d9 b6-b9+ e7-c9`: with the General off the file the Elephant can block. Tempting `c8-b8 b6-b8`. |
@@ -110,7 +110,7 @@ Lesson and unit-pool decisions also have an explanation with the moves of their 
 
 | Id | Type · assist | Side | Source | Engine facts | Misconceptions | Notes |
 | --- | --- | --- | --- | --- | --- | --- |
-| i07l3-01 | learn | Red | `arena:3097:lean` | 14p +0.5; threat b1-a1 (a1); holds c6-c7 (counter: b1-a1 g9-g8#), g9-g8+ (check); stops it but loses a1-b3 c6-c9 g9-h9 g9-g2; 31 legal | – | Card. The Horse on a1 is attacked. `c6-c7 b1-a1 g9-g8#`: the quiet Cannon move threatens mate, so there is no time to take. The check `g9-g8+` holds too; the text does not mention it. |
+| i07l3-01 | learn | Red | `i06:6578:mix` | 10p +1.5; threat g9-i7 (i7); holds i6-h6 (guard), i6-c6 (counter: g9-i7 c6-c9#), i6-b6 (counter: g9-i7 b6-b9#), i6-a6 (counter: g9-i7 a6-a9#), i7-h7 (away), i7-g7 (away), i7-e7 (away), i7-i8 (away), i7-i9+ (check); stops it but loses i7-f7; too slow i6-g6 i6-f6 i6-e6; 27 legal | – | Card. The Cannon on i7 is attacked. `i6-c6 g9-i7 c6-c9#`: the quiet Chariot move threatens mate, so there is no time to take. The best answer is `i6-c6 d9-e9 i7-i8`: the General leaves its Chariot without protection, and the Cannon, now safe, attacks it over the Advisor. Whatever the opponent answers, the learner is at least 2 points up ten plies later. Moving the Cannon away holds the balance but wins nothing; the text says so. |
 | i07l3-02 | combination · G2 | Red | `arena:100730:duel` | 12p +0.5; threat b4-b0#; first g8-d8+ d9-e9 h8-e8#, the only reply | – | Both sides threaten mate. `g8-d8+ d9-e9 h8-e8#`: two checks, and the opponent never gets to play `b4-b0#`. |
 | i07l3-03 | decision · G2 quiet | Black | `fork:2927:rhlean:black` | 10p +4; threat fork f2-e1 d3-e1 d3-b2 (e1 b2); holds b2-c2 (counter: f2-e1 c2-c0#), b2-d2 (counter: f2-e1 d2-d3), b2-b0 (counter: f2-e1 b0-c0#); too slow f7-e8 e9-f9 e9-d9; 18 legal | `i07.m2` | The Horse on e1 and the Chariot are attacked at once. `b2-c2 f2-e1 c2-c0#` and `b2-b0 f2-e1 b0-c0#` mate on the back rank; `b2-d2 f2-e1 d2-d3` wins a Horse for the Horse. |
 | i07l3-04 | learn | Black | `arena:7126:duel:black` | 11p +1; threat h6-f6#; holds i1-f1 (guard), g2-f2 (guard); stops it but loses g2-g6 g2-g7 d9-e8 f9-e8; too slow i1-h1 i1-e1 i1-c1 i1-b1 i1-a1 i1-i0 g2-h2 g2-e2 g2-c2 g2-b2 g2-a2 g2-g5 g2-g0 c5-c4; 31 legal | `i07.m2` | Card for `i07.m2`: 14 moves make a threat of their own, and all of them are mated at once, for example `i1-i0 h6-f6#`. The two moves that hold are quiet: `i1-f1 h6-f6+ f1-f6`, `g2-f2 h6-f6+ f2-f6`. |
@@ -127,7 +127,7 @@ Lesson and unit-pool decisions also have an explanation with the moves of their 
 | i07l4-02 | decision · G2 quiet | Black | `i06:10197:mix:def` | 9p −2; threat h4-h8#; holds f9-g9 (exit); stops it but loses f8-e8 f9-h9 f9-i9 f9-e9 f9-d9 f9-c9 f9-b9 f9-a9; 12 legal | `i07.m1` | Every Chariot move opens an exit: after `f9-g9 h4-h8+ f8-f9` the Chariot stands beside the General and shields it. The others lose material: `f9-e9 h4-h8+ f8-f9 h8-h9+` (the same on d9 and a9), `f9-h9 h4-h9`, `f9-b9 a7-b9`, `f9-c9 a7-c8`, `f9-i9 h4-h8+ f8-f9 h8-h7`. |
 | i07l4-03 | decision · G2 quiet | Red | `i06:6838:mix:def:black` | 11p 0; threat c0-c1#; holds e1-f1 (step); stops it but loses e1-d1 h2-d2 h2-c2 b4-c4 b4-d4 b4-b1; too slow h2-e2 h2-h7 b4-e4 b4-b7 b4-b0; 36 legal | `i07.m1`, `i07.m2` | `e1-f1 c0-c1+ f0-e1`: the General protects the attacked Advisor and that Advisor can block. A move that only guards the mating point loses the Advisor: `h2-d2 c0-f0`. |
 | i07l4-04 | line · G1 quiet | Black | `i06:6992:mix:def` | 12p +2; threat g6-g9#; holds g9-i7; 9 legal · after g9-i7 g6-c6: threat c6-c9+ and mate in two; holds c9-e7; 10 legal | `i07.m1` | Line of two threats. `g9-i7 g6-g9+ i7-g9`: the Elephant can return and take the Chariot. After `g9-i7 g6-c6` the same threat comes on the other side: `g9-i7 g6-c6 c9-e7 c6-c9+ e7-c9`. Tempting `f8-h8 g6-g9+`: an exit for the General, but the Elephant is lost. |
-| i07l4-05 | decision · G1 quiet | Red | `i06:6585:mix:def:black` | 15p 0; threat c2-c0#; holds c0-e2 (guard), b7-b0 (guard); stops it but loses c0-a2 e0-f0 e0-d0 g0-e2 b7-c7 b7-d7; 31 legal; tempting g0-e2 (loses material) | `i07.m1` | `c0-e2 c2-c0+ e2-c0` and `b7-b0 c2-c0+ b0-c0`. Tempting `g0-e2 c2-c0+`: the other Elephant goes to the same point, and the one on c0 is lost. |
+| i07l4-05 | decision · G1 | Red | `i06:4311:mix:def:black` | 14p +0.5; threat g4-g0#; holds g0-i2 (guard), g0-e2 (guard), a6-a8+ (check); stops it but loses c0-e2 e0-f0 e0-d0 c6-e6; too slow a6-a5 c6-d6 c6-f6 c6-g6 c6-h6 c6-c7 c6-c8 c6-c9 c6-c5 c6-c4 c6-c3 c6-c2 c6-c1; wrong trade c0-a2; 26 legal; tempting c0-e2 (loses material) | `i07.m1`, `i07.m2`, `i07.m3` | The attacked Elephant steps away and can come back to take the Chariot: `g0-e2 g4-g0+ e2-g0`, `g0-i2 g4-g0+ i2-g0`. The check `a6-a8+ e8-e9 g0-i2` works too. Tempting `c0-e2 a2-a0+`: the other Elephant guards the same point, but it opens the back rank, and mate follows (`c0-e2 g4-g0+ e2-g0 a2-a0+ c6-c0 a0-c0#`). Wrong trade `c0-a2 g4-g0#`. |
 | i07l4-06 | choice · G0 quiet | Black | `i06:6100:mixfull:def` | 16p +2; threat g7-g8#; holds f1-g1 (guard); stops it but loses b3-g3 f9-g9 f9-h9 f9-i9 f9-e9; too slow b3-b7; 29 legal; right f1-g1; wrong b3-g3 (loses material) [i07.m1], f9-g9 (loses material) [i07.m1], b3-b7 (then g7-g8#) [i07.m2] | `i07.m1`, `i07.m2` | `f1-g1 g7-g8+ g1-g8`: the attacked Cannon leaves and guards the mating point from behind the Chariot. Wrong: `b3-g3 g7-h7 g3-g1+ d1-d2 f9-g9 h0-f1` (the new threat, then the Cannon is lost), `f9-g9 g7-g9` (both `i07.m1`), `b3-b7 g7-g8#` (`i07.m2`). |
 | i07l4-07 | decision · G0 quiet | Red | `arena:6533:duel` | 16p +1.5; threat b4-d4#; holds a7-a3 (back); stops it but loses d1-d0 e1-f2 e1-f0 e1-d0 a7-d7 a7-a4; too slow a7-a0; 27 legal; tempting a7-a4 (loses material) | `i07.m1`, `i07.m2` | `a7-a3 b4-d4+ a3-d3`: the Chariot blocks one move later. Tempting `a7-a4 b6-a4`: it guards the point and is taken by the Horse. |
 | i07-g1 | play, hold · TR | Black | `i06:61735:rr:def` | 14p +0.5; threat f7-f8#; holds f8-f7; 23 legal, 1 pass the guard · after f8-f7 f6-f7: threat f7-f8#; holds e8-d8; 19 legal, 1 pass the guard · after f8-f7 f6-f7 e8-d8 f7-f8: in check; holds d9-e8, f9-e8; 3 legal, 2 pass the guard · after f8-f7 f6-f7 e8-d8 f7-f8 d9-e8 h9-h8: threat f8-f5+; holds e5-g5, e5-h5, e5-d5, e5-c5, e7-g6, d8-d9; counter-threat e5-h5, e7-g6; 22 legal, 7 pass the guard · after f8-f7 f6-f7 e8-d8 f7-f8 f9-e8 h9-h8: threat f8-f5+; holds e5-g5, e5-h5, e5-d5, e5-c5, e7-g6; counter-threat e5-h5, e7-g6; 21 legal, 6 pass the guard | – | Hold task. See §6 for all lines. |
@@ -144,9 +144,9 @@ Lesson and unit-pool decisions also have an explanation with the moves of their 
 
 | Id | Cards | Tagged wrong answers in lessons and unit pool | In the check pool |
 | --- | --- | --- | --- |
-| `i07.m1` any move that stops the threat is fine | i07l1-01, i07l4-01 | 86 in 17 items | 67 in 14 items |
-| `i07.m2` a counter-attack always beats defence | i07l3-04 | 43 in 13 items | 36 in 11 items |
-| `i07.m3` any trade helps the defender | i07l2-04 | 3 in 2 items (i07l2-06, i07l2-07) | 2 in 2 items (i07-c04, i07-c05) |
+| `i07.m1` any move that stops the threat is fine | i07l1-01, i07l4-01 | 84 in 17 items | 71 in 14 items |
+| `i07.m2` a counter-attack always beats defence | i07l3-04 | 56 in 14 items | 37 in 11 items |
+| `i07.m3` any trade helps the defender | i07l2-04 | 4 in 3 items (i07l2-06, i07l2-07, i07l4-05) | 3 in 3 items (i07-c04, i07-c05, i07-c16) |
 
 The numbers count table rows and choice options. The tag of a wrong move follows from the board (§8), so no text can call a move "too slow" that is really a bad trade.
 Three things keep the lessons from teaching a wrong shortcut:
@@ -169,7 +169,7 @@ defence (§7). Under that rule every stored answer loses, and no other move of t
 | `u9l3#4` | `d5-d7+` | two mating threats; `d5-d7+ e8-d7 i2-g0 f1-h1` leaves no legal move | dropped | – |
 | `u9l3#5` | `c3-f3+` | stops two moves, then mate in three: `c3-f3+ f9-e9 f3-d3 d1-f1 g0-i2 g2-f2#` | repaired: a Red Soldier on d5 | i07l1-02 |
 | `u11l3#0` | card | the threat `d3-b2+ d1-e1 a0-a1#` | kept, new text | i07l1-05 |
-| `u11l3#1` | `d1-d0` | both moves that stop the mate lose 5 points: `d1-d0 a0-c0+ d0-d1`, `d2-e1 e3-f3 e1-d0 a0-c0` | repaired: Horse f3 to h8, Elephant c0 to g4; now only `d2-e1` holds | i07l1-06 |
+| `u11l3#1` | `d1-d0` | both moves that stop the mate lose 5 points: `d1-d0 a0-c0+ d0-d1`, `d2-e1 e3-f3 e1-d0 a0-c0` | repaired: a Chariot on h3 in place of the Horse f3, Elephant c0 to g4; now two moves hold | i07l1-06 |
 | `u11l3#2` | `e1-d1` | loses 6.5 points: `e1-d1 h5-e5 d0-e1 f4-d5 b6-d5 e5-d5+` | dropped | – |
 | `u11l3#3` | `a0-a3` | mate in three: `a0-a3 h3-h2+ e2-e1 b4-c2+ e1-d1 f0-d0#` | not i07 (05 §4: a07 pool) | – |
 | `u11l3#4` | `d8-d9+` | mate in three: `d8-d9+ e9-e8 f2-f1 b0-d1 f0-g0 g4-f4#` | not i07 (05 §4: a07 pool) | – |
@@ -211,7 +211,7 @@ objectives, at least 3 Black items, 2 quiet items and 2 critical items of the un
 | i07-c13 | decision · G0 critical quiet | Black | `i06:8403:mix:def` | 13p 0; threat h5-h8#; holds i9-i8 (guard); stops it but loses d4-f4 e7-c9 e7-c5 e8-d8 i9-h9; too slow d4-d9 g9-i7 i9-i5; 29 legal; tempting i9-h9 (loses material) | `i07.m1`, `i07.m2` | `i9-i8 h5-h8+ i8-h8`. Tempting `i9-h9 h5-h9`: the guard from the wrong point is lost. |
 | i07-c14 | choice · G0 critical | Red | `i06:9772:mix:def:black` | 12p −2; threat g2-f2#; holds c0-e2 (file), i0-i9+ (check); stops it but loses f0-f1 g0-e2 i0-i1 i0-i2; 18 legal; right c0-e2; wrong g0-e2 (loses material) [i07.m1], i0-i1 (loses material) [i07.m1], f0-f1 (loses material) [i07.m1] | `i07.m1` | `c0-e2 g2-f2+ f0-e0`: the Elephant leaves the Soldier's reach and closes the central file, so the General can step there. (`i0-i9+` holds as well and is not offered.) The three wrong moves stop the mate and lose an Elephant: `g0-e2 c1-c0`, `i0-i1 g2-g0+`, `f0-f1 c1-c0`. |
 | i07-c15 | decision · G0 critical quiet | Black | `i06:3328:mix:def` | 12p 0; threat f5-f9#; holds d8-b8 (exit), d8-a8 (exit); stops it but loses d8-c8 e8-f6 e8-g7 d9-e9; too slow e8-d6; 13 legal; tempting d8-c8 (loses material) | `i07.m1`, `i07.m2` | `d8-b8 f5-f9+ d9-d8`, `d8-a8 f5-f9+ d9-d8`: the Chariot opens an exit from a point where it cannot be attacked. Tempting `d8-c8 f5-f7`. |
-| i07-c16 | decision · G0 critical quiet | Red | `i06:4272:mixfull:def:black` | 19p +1; threat e4-f4#; holds a7-f7 (guard); stops it but loses d0-e1 h0-e0 h0-h2 h0-h3 h0-h4; too slow h0-h9; 46 legal; tempting h0-h2 (loses material) | `i07.m1`, `i07.m2` | `a7-f7 e4-f4+ f7-f4`. Tempting `h0-h2 b6-b1+ d0-e1 e4-e1+ f1-f2 b1-b2#`: it stops the first mate, and a second attack follows. |
+| i07-c16 | decision · G0 critical quiet | Red | `i06:77250:rrfull:def:black` | 21p +1.5; threat a0-b0#; holds d1-b1 (guard); stops it but loses d0-e0 d1-c1 d1-a1 d1-d2 d1-d3 d1-d4 d1-d5 d1-d6 d1-d7; too slow b0-c0 a8-c9; wrong trade b0-a0; 22 legal; tempting d0-e0 (loses material) | `i07.m1`, `i07.m2`, `i07.m3` | `d1-b1 a0-b0+ b1-b0`: the second Chariot protects the first. Tempting `d0-e0 a0-b0+ e1-d0 b0-b8`: the General is out of the way, but the Chariot is lost. Taking first fails: `b0-a0 a4-a0#`. |
 
 **No slower mate.** The three faster attacks (i07l3-02, i07l3-05, i07-c09) reject every other first move. No other first move forces mate within five moves: after each one the
 opponent mates first, or a reply rules out a forced mate within four more moves.
@@ -252,6 +252,11 @@ within two. A position with an accepted check that fails this is not used. (Exam
 
 **A `defend` item** is used only when every move that stops the mate within two is sound, because its judge looks only for the mate. All six have `depth: 2`.
 
+**Ten plies deep.** The verdicts look at most eight plies ahead, and a defence can fail just behind that. So every accepted move of the unit (90 in all: the tables, the positions of the choices, the `defend` items, both
+trees and the five new cards) is searched ten plies deep: nothing is lost, but for one Soldier after `g5-e4` in i07l1-08, `e9-d9` in i07l1-09 and the exchange on the card i07l2-01, and no text says more there than "no immediate loss".
+The two cards from the old lessons are left out; they show positions that are lost in the long run. `npx tsx scripts/generate-i07.ts deep` proves this again. It takes about 18 minutes of CPU, too much for the test
+suite, so run its parts at the same time (`--part 0/8` to `--part 7/8`, about 4 minutes). Run it after changing a position. The first version of four items failed it (i07l1-06, i07l3-01, i07l4-05, i07-c16); they were replaced.
+
 ## 8. Classifiers and candidates
 
 **Threat** (`threatOf`): `mate1` = exactly one move mates. `mate2` = exactly one first move forces mate in two. `capture` / `fork` = every move that wins at least 2 points within four plies takes
@@ -263,7 +268,7 @@ from this way, and the test proves each reason again as a fact of the board.
 
 | Accepted moves of the 28 tables | guard | exchange | check | step | counter | later in the line | exit | back |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
-| 42 rows | 10 | 8 | 6 | 5 | 5 | 4 | 3 | 1 |
+| 43 rows | 10 | 8 | 7 | 5 | 5 | 4 | 3 | 1 |
 
 **Tag of a wrong move**, the first that fits: `i07.m3` when the move loses despite taking a Chariot, Horse or Cannon worth at least the capturing piece's value minus half a point. `i07.m2` when it does not stop
 the threat and makes one of its own. `i07.m1` when it stops the threat without a check. The reason says the same and adds whether mate or a loss of material follows (`i07.r.trade`, `.slow`,
@@ -273,8 +278,8 @@ the threat and makes one of its own. `i07.m1` when it stops the threat without a
 
 | Family | Positions | Used |
 | --- | --- | ---: |
-| `i06:<n>:<profile>:def[:black]` | the library of i06: the learner defends against one of its patterns | 37 |
-| `arena:<n>:<lean, duel, full>[:black]` | two armies of nearly equal material, both attacking | 6 |
+| `i06:<n>:<profile>:def[:black]` | the library of i06: the learner defends against one of its patterns (i07l3-01 is a seed without `:def`, where the learner attacks) | 38 |
+| `arena:<n>:<lean, duel, full>[:black]` | two armies of nearly equal material, both attacking | 5 |
 | `fork:<n>:<profile>[:black]` | an i06 position in which a piece of the defender attacks two strong pieces at once | 5 |
 | old rows | two unchanged, two repaired (§4) | 4 |
 
@@ -328,6 +333,7 @@ DECISIONS D20 has the reasons.
 4. Critical: only items with a threatened mate in one.
 5. An accepted check has to settle the matter (§7).
 6. Lesson and unit-pool decisions have an explanation of their own, check-pool decisions do not (§2).
+7. Every accepted move is also searched ten plies deep, by a script (§7).
 7. No other first move of the faster attacks forces mate within five moves (§5).
 8. The last position of the task is judged by the level's guard and the counter-threat (§6).
 
