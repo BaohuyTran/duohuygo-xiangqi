@@ -649,7 +649,7 @@
             "i09.m1",
             "i09.m3"
           ],
-          "fen": "r1bakabnr/9/nc5c1/p1p1p1p1p/9/9/P1P1P1P1P/1C2C1N2/9/RNBAKAB1R b - - 3 2",
+          "fen": "r1bakabnr/9/nc5c1/p1p1p1p1p/9/9/P1P1P1P1P/1CN1C4/9/R1BAKABNR b - - 3 2",
           "prompt": "i09l1-07.p",
           "options": [
             {
@@ -2603,9 +2603,9 @@
             },
             {
               "move": "h7-h1",
-              "class": "target",
+              "class": "error",
               "source": "authored",
-              "reason": "i09.r.block"
+              "reason": "i09.r.later"
             },
             {
               "move": "a9-b9",
@@ -2995,7 +2995,6 @@
           "nature": "quiet",
           "critical": false,
           "misconceptions": [
-            "i09.m1",
             "i09.m3"
           ],
           "fen": "r2akabr1/9/1cn1b1nc1/p1p1p3p/6p2/9/P1P1P1P1P/1CN1C1N2/3R5/2BAKABR1 b - - 11 6",
@@ -3012,7 +3011,7 @@
               "move": "h9-i9",
               "correct": false,
               "feedback": "i09l3-03.b",
-              "misconception": "i09.m1"
+              "misconception": "i09.m3"
             },
             {
               "id": "c",
@@ -4114,9 +4113,9 @@
             },
             {
               "move": "c7-b5",
-              "class": "target",
+              "class": "error",
               "source": "authored",
-              "reason": "i09.r.jump"
+              "reason": "i09.r.later"
             },
             {
               "move": "c7-e8",
@@ -4262,6 +4261,7 @@
               "source": "computed"
             }
           ],
+          "alternatives": false,
           "objective": {
             "kind": "any",
             "of": [
@@ -4311,7 +4311,8 @@
           "nature": "quiet",
           "critical": true,
           "misconceptions": [
-            "i09.m1"
+            "i09.m1",
+            "i09.m3"
           ],
           "fen": "r1bakabr1/9/1cn3nc1/p1p1p2Rp/6p2/9/P1P1P1P1P/1CN1C1N2/9/R1BAKAB2 b - - 9 5",
           "prompt": "i09.p.counter",
@@ -4495,7 +4496,7 @@
               "class": "error",
               "source": "authored",
               "reason": "i09.r.hangs",
-              "misconception": "i09.m1"
+              "misconception": "i09.m3"
             },
             {
               "move": "h9-h8",
@@ -5884,7 +5885,7 @@
           "misconceptions": [
             "i09.m3"
           ],
-          "fen": "r1bakabnr/9/1cn4c1/pCp1p1p1p/9/9/P1P1P1P1P/4C4/9/RNBAKABNR b - - 3 2",
+          "fen": "r1bakabnr/9/1cn4c1/p1p1p1p1p/1C7/9/P1P1P1P1P/4C4/9/RNBAKABNR b - - 3 2",
           "prompt": "i09l4-06.p",
           "root": {
             "kind": "learner",
@@ -5896,10 +5897,8 @@
               },
               {
                 "move": "c6-c5",
-                "class": "error",
-                "source": "authored",
-                "reason": "i09.r.hangs",
-                "misconception": "i09.m3"
+                "class": "dubious",
+                "source": "computed"
               },
               {
                 "move": "e6-e5",
@@ -5932,6 +5931,11 @@
                 "source": "computed"
               },
               {
+                "move": "b7-b6",
+                "class": "dubious",
+                "source": "computed"
+              },
+              {
                 "move": "b7-b0",
                 "class": "dubious",
                 "source": "authored",
@@ -5939,7 +5943,7 @@
               },
               {
                 "move": "c7-b9",
-                "class": "error",
+                "class": "dubious",
                 "source": "computed"
               },
               {
@@ -5969,7 +5973,7 @@
               },
               {
                 "move": "h7-d7",
-                "class": "error",
+                "class": "dubious",
                 "source": "computed"
               },
               {
@@ -6010,7 +6014,9 @@
               {
                 "move": "a9-b9",
                 "class": "error",
-                "source": "computed"
+                "source": "authored",
+                "reason": "i09.r.hangs",
+                "misconception": "i09.m3"
               },
               {
                 "move": "a9-a8",
@@ -6109,14 +6115,12 @@
                         },
                         {
                           "move": "c6-c5",
-                          "class": "error",
-                          "source": "authored",
-                          "reason": "i09.r.hangs",
-                          "misconception": "i09.m3"
+                          "class": "dubious",
+                          "source": "computed"
                         },
                         {
                           "move": "e6-e5",
-                          "class": "error",
+                          "class": "dubious",
                           "source": "computed"
                         },
                         {
@@ -6141,6 +6145,11 @@
                         },
                         {
                           "move": "b7-b9",
+                          "class": "dubious",
+                          "source": "computed"
+                        },
+                        {
+                          "move": "b7-b6",
                           "class": "dubious",
                           "source": "computed"
                         },
@@ -6223,7 +6232,9 @@
                         {
                           "move": "a9-b9",
                           "class": "error",
-                          "source": "computed"
+                          "source": "authored",
+                          "reason": "i09.r.hangs",
+                          "misconception": "i09.m3"
                         },
                         {
                           "move": "a9-a8",
@@ -6347,7 +6358,7 @@
                         },
                         {
                           "move": "e6-e5",
-                          "class": "error",
+                          "class": "dubious",
                           "source": "computed"
                         },
                         {
@@ -6372,6 +6383,11 @@
                         },
                         {
                           "move": "b7-b9",
+                          "class": "dubious",
+                          "source": "computed"
+                        },
+                        {
+                          "move": "b7-b6",
                           "class": "dubious",
                           "source": "computed"
                         },
@@ -6443,7 +6459,9 @@
                         {
                           "move": "a9-b9",
                           "class": "error",
-                          "source": "computed"
+                          "source": "authored",
+                          "reason": "i09.r.hangs",
+                          "misconception": "i09.m3"
                         },
                         {
                           "move": "a9-a8",
@@ -6558,7 +6576,7 @@
             "keyReply": "i09l4-06.key",
             "commonError": "i09l4-06.error",
             "temptingAlternative": {
-              "move": "c6-c5",
+              "move": "a9-b9",
               "text": "i09l4-06.tempt"
             }
           }
@@ -7047,9 +7065,9 @@
                         },
                         {
                           "move": "b9-a7",
-                          "class": "target",
+                          "class": "error",
                           "source": "authored",
-                          "reason": "i09.r.horse"
+                          "reason": "i09.r.later"
                         },
                         {
                           "move": "c9-e7",
@@ -7513,9 +7531,9 @@
                                             },
                                             {
                                               "move": "b9-a7",
-                                              "class": "target",
+                                              "class": "error",
                                               "source": "authored",
-                                              "reason": "i09.r.horse"
+                                              "reason": "i09.r.later"
                                             },
                                             {
                                               "move": "c9-e7",
@@ -9188,9 +9206,9 @@
                         },
                         {
                           "move": "i9-i8",
-                          "class": "target",
+                          "class": "error",
                           "source": "authored",
-                          "reason": "i09.r.chariot"
+                          "reason": "i09.r.later"
                         },
                         {
                           "move": "i9-i7",
@@ -9616,9 +9634,9 @@
                                             },
                                             {
                                               "move": "b9-a7",
-                                              "class": "target",
+                                              "class": "error",
                                               "source": "authored",
-                                              "reason": "i09.r.horse"
+                                              "reason": "i09.r.later"
                                             },
                                             {
                                               "move": "c9-e7",
@@ -12633,9 +12651,9 @@
                                                       },
                                                       {
                                                         "move": "a9-a7",
-                                                        "class": "target",
+                                                        "class": "error",
                                                         "source": "authored",
-                                                        "reason": "i09.r.chariot"
+                                                        "reason": "i09.r.later"
                                                       },
                                                       {
                                                         "move": "d9-e8",
@@ -12830,9 +12848,9 @@
                                                                 },
                                                                 {
                                                                   "move": "a9-a7",
-                                                                  "class": "target",
+                                                                  "class": "error",
                                                                   "source": "authored",
-                                                                  "reason": "i09.r.chariot"
+                                                                  "reason": "i09.r.later"
                                                                 },
                                                                 {
                                                                   "move": "d9-e8",

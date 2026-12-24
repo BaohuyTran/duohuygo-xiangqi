@@ -82,7 +82,7 @@ export const LESSONS: Record<string, Item[]> = {
     { id: 'i09l1-04', kind: 'choice', seq: 'h2-e2 b9-c7 h0-g2 h9-g7 i0-i1', assist: 'G2', options: [{}, { tag: M1 }, { tag: M2 }] },
     { id: 'i09l1-05', kind: 'decision', seq: 'h2-e2 b9-c7 b0-c2', assist: 'G1', goal: 'horse', tempt: 'a9-b9', hint: 'h9-g7' },
     { id: 'i09l1-06', kind: 'decision', seq: 'h2-e2 h9-i7 h0-g2', assist: 'G1', goal: 'dev', tempt: 'i9-h9', hint: 'b9-c7' },
-    { id: 'i09l1-07', kind: 'choice', seq: 'h2-e2 b9-a7 h0-g2', assist: 'G0', options: [{ move: 'h9-g7' }, { move: 'c9-e7', tag: M1 }, { move: 'i9-i8', tag: M3 }] },
+    { id: 'i09l1-07', kind: 'choice', seq: 'h2-e2 b9-a7 b0-c2', assist: 'G0', options: [{ move: 'h9-g7' }, { move: 'c9-e7', tag: M1 }, { move: 'i9-i8', tag: M3 }] },
   ],
   i09l2: [
     { id: 'i09l2-01', kind: 'card', seq: `${S} b0-c2 b9-c7`, highlight: ['h9', 'h7', 'g7'] },
@@ -96,11 +96,11 @@ export const LESSONS: Record<string, Item[]> = {
   i09l3: [
     { id: 'i09l3-01', kind: 'card', seq: `${R} h0-h6 h7-i7`, highlight: ['h9', 'h6', 'i7'], misconceptions: [M1] },
     { id: 'i09l3-02', kind: 'card', seq: `${R} a0-a1 g7-f5`, highlight: ['f5', 'g5', 'd4', 'c7'], misconceptions: [M2] },
-    { id: 'i09l3-03', kind: 'choice', seq: `${R} a0-a1 c9-e7 a1-d1`, assist: 'G2', strand: 'DE', options: [{ move: 'g7-f5' }, { move: 'h9-i9', tag: M1 }, { move: 'a9-b9', tag: M3 }] },
+    { id: 'i09l3-03', kind: 'choice', seq: `${R} a0-a1 c9-e7 a1-d1`, assist: 'G2', strand: 'DE', options: [{ move: 'g7-f5' }, { move: 'h9-i9', tag: M3 }, { move: 'a9-b9', tag: M3 }] },
     { id: 'i09l3-04', kind: 'line', seq: `${R} c3-c4`, assist: 'G2', strand: 'DE', goal: 'jump', tempt: 'g7-h5', tree: { 'g7-f5': { 'h0-h5': { goal: 'elephant', tree: { 'c9-e7': null } }, 'h0-h6': { goal: 'elephant', tree: { 'c9-e7': null } } } } },
     { id: 'i09l3-05', kind: 'decision', seq: `${R} h0-h6 c9-e7 a0-a1`, assist: 'G1', strand: 'DE', goal: { attack: 'h6' }, tempt: 'g5-g4', hint: 'h7-i7' },
     { id: 'i09l3-06', kind: 'decision', seq: `${R} a0-a1 c6-c5 a1-f1`, assist: 'G1', strand: 'DE', goal: 'jump', tempt: 'g7-f5', hint: 'c7-d5' },
-    { id: 'i09l3-07', kind: 'decision', seq: `${R} h0-h6`, assist: 'G0', prompt: 'counter', strand: 'DE', goal: { counter: 'h6' }, tempt: 'h9-i9', tag: M1, hint: 'h7-i7', critical: true },
+    { id: 'i09l3-07', kind: 'decision', seq: `${R} h0-h6`, assist: 'G0', prompt: 'counter', strand: 'DE', goal: { counter: 'h6' }, tempt: 'h9-i9', hint: 'h7-i7', critical: true },
   ],
   i09l4: [
     { id: 'i09l4-01', kind: 'card', seq: `${S} i0-h0 g6-g5 b2-c2 b9-a7`, highlight: ['a7', 'b7', 'c2', 'c6'], misconceptions: [M3] },
@@ -108,7 +108,7 @@ export const LESSONS: Record<string, Item[]> = {
     { id: 'i09l4-03', kind: 'line', seq: 'h2-e2 h9-g7 i0-i1', assist: 'G2', goal: 'horse', tempt: 'a9-a8', tree: { 'b9-c7': { 'i1-d1': { goal: 'chariot', tree: { 'i9-h9': null } }, 'i1-f1': { goal: 'chariot', tree: { 'i9-h9': null } } } } },
     { id: 'i09l4-04', kind: 'decision', seq: `${S} i0-h0 g6-g5 b2-c2`, assist: 'G1', goal: 'horse-any', own: ['b9-a7'], tempt: 'b9-c7', hint: 'b9-a7' },
     { id: 'i09l4-05', kind: 'decision', seq: 'h2-e2 h9-g7 h0-g2 b9-c7 e3-e4', assist: 'G1', goal: 'elephant', tempt: 'e6-e5', hint: 'c9-e7' },
-    { id: 'i09l4-06', kind: 'line', seq: 'h2-e2 b9-c7 b2-b6', assist: 'G1', goal: 'horse', tempt: 'c6-c5', tree: { 'h9-g7': { 'h0-g2': { goal: 'elephant', tree: { 'c9-e7': null } }, 'b0-c2': { goal: 'elephant', tree: { 'c9-e7': null } } } } },
+    { id: 'i09l4-06', kind: 'line', seq: 'h2-e2 b9-c7 b2-b5', assist: 'G1', goal: 'horse', tempt: 'a9-b9', tree: { 'h9-g7': { 'h0-g2': { goal: 'elephant', tree: { 'c9-e7': null } }, 'b0-c2': { goal: 'elephant', tree: { 'c9-e7': null } } } } },
     {
       id: 'i09-g1', kind: 'play', seq: 'h2-e2', goal: 'dev', tempt: 'a9-a8',
       sound: ['c6-c5', 'g6-g5', 'c9-e7', 'g9-e7', 'g7-f5', 'c7-d5', 'h7-i7', 'h7-h3'],
@@ -129,21 +129,21 @@ export const LESSONS: Record<string, Item[]> = {
 };
 
 export const CHECKS: Item[] = [
-  { id: 'i09-c01', kind: 'choice', seq: 'h2-e2 h9-g7 h0-g2 b9-c7 b2-c2', objective: 'i09l1', options: [{}, { tag: M1 }, { tag: M2 }] },
+  { id: 'i09-c01', kind: 'choice', seq: 'h2-e2 b9-c7 b0-c2 h9-i7 h0-g2', objective: 'i09l1', options: [{}, { tag: M1 }, { tag: M3 }, { tag: M2 }] },
   { id: 'i09-c02', kind: 'decision', seq: `${S} g3-g4 c6-c5 b0-c2`, objective: 'i09l1', prompt: 'horse', goal: 'horse-any', tempt: 'b9-a7' },
   { id: 'i09-c03', kind: 'select', seq: 'h2-e2 b9-c7 b0-c2 h7-f7 h0-g2 h9-g7 e2-e6', objective: 'i09l1', query: { kind: 'can-capture', target: 'e6' } },
   { id: 'i09-c04', kind: 'decision', seq: 'h2-e2 h9-g7 b0-c2 b9-a7 e2-e6', objective: 'i09l1', prompt: 'best', goal: { take: 'e6' }, tempt: 'i9-h9', tactic: true },
   { id: 'i09-c05', kind: 'line', seq: 'h2-e2 b9-c7 b0-a2', objective: 'i09l2', goal: 'horse', tempt: 'a9-b9', tree: { 'h9-g7': { 'i0-i1': { goal: 'chariot', tree: { 'i9-h9': null } }, 'h0-g2': { goal: 'step', tree: { 'g6-g5': null } } } } },
   { id: 'i09-c06', kind: 'decision', seq: 'h2-e2 b9-c7 g3-g4 h9-g7 h0-g2', objective: 'i09l2', prompt: 'step', goal: 'step', tempt: 'g6-g5' },
   { id: 'i09-c07', kind: 'decision', seq: `${R} h0-h4`, objective: 'i09l2', prompt: 'chariot', goal: 'chariot', tempt: 'a9-b9', critical: true },
-  { id: 'i09-c08', kind: 'decision', seq: 'h2-e2 h9-g7 g3-g4', objective: 'i09l2', prompt: 'elephant', goal: 'elephant', tempt: 'g9-e7' },
-  { id: 'i09-c09', kind: 'line', seq: `${S} g3-g4 c6-c5 b0-c2 b9-c7 i0-h0`, objective: 'i09l3', strand: 'DE', goal: 'jump', tempt: 'c7-b5', tree: { 'c7-d5': { 'h0-h6': { goal: 'elephant', tree: { 'c9-e7': null } }, 'c3-c4': { goal: 'elephant', tree: { 'c9-e7': null } } } } },
+  { id: 'i09-c08', kind: 'decision', seq: 'h2-e2 b9-c7 b0-c2 h9-g7 h0-g2 g6-g5 b2-b6', objective: 'i09l2', prompt: 'elephant', goal: 'elephant', tempt: 'e6-e5' },
+  { id: 'i09-c09', kind: 'line', seq: `${S} g3-g4 c6-c5 b0-c2 b9-c7 i0-h0`, objective: 'i09l3', strand: 'DE', goal: 'jump', tempt: 'c7-b5', tree: { 'c7-d5': { 'h0-h6': { goal: 'elephant', tree: { 'c9-e7': null } }, 'b2-b6': { goal: 'elephant', tree: { 'c9-e7': null } } } } },
   { id: 'i09-c10', kind: 'decision', seq: `${R} h0-h6 h7-i7 h6-g6`, objective: 'i09l3', prompt: 'file', strand: 'DE', goal: { file: 'h9' }, tempt: 'h9-h2' },
   { id: 'i09-c11', kind: 'decision', seq: `${R} h0-h6 g7-f5 h6-f6`, objective: 'i09l3', prompt: 'safe', strand: 'DE', goal: 'safe', tempt: 'd9-e8', tag: M1, critical: true },
-  { id: 'i09-c12', kind: 'choice', seq: `${R} a0-a1 c9-e7 a1-f1`, objective: 'i09l3', strand: 'DE', options: [{ move: 'c6-c5' }, { move: 'g7-f5', tag: M3 }, { move: 'h9-i9', tag: M1 }] },
+  { id: 'i09-c12', kind: 'choice', seq: `${R} a0-a1 c9-e7 a1-f1`, objective: 'i09l3', strand: 'DE', options: [{ move: 'c6-c5' }, { move: 'g7-f5', tag: M3 }, { move: 'h9-i9', tag: M3 }] },
   { id: 'i09-c13', kind: 'decision', seq: `${S} i0-h0 g6-g5 b2-c2 b9-a7 b0-a2`, objective: 'i09l4', prompt: 'block', goal: { block: 'h0' }, tempt: 'h7-i7' },
-  { id: 'i09-c14', kind: 'line', seq: 'h2-e2 h9-g7 i0-i2', objective: 'i09l4', goal: 'horse', tempt: 'a9-a8', tree: { 'b9-c7': { 'i2-f2': { goal: 'elephant', tree: { 'c9-e7': null } }, 'h0-g2': { goal: 'elephant', tree: { 'c9-e7': null } } } } },
-  { id: 'i09-c15', kind: 'decision', seq: 'h2-e2 h9-g7 b2-b6', objective: 'i09l4', prompt: 'horse', goal: 'horse-any', tempt: 'a9-a8', critical: true },
+  { id: 'i09-c14', kind: 'line', seq: 'h2-e2 h9-g7 i0-i1 b9-c7 i1-d1 i9-h9 d1-d6', objective: 'i09l4', goal: 'step', tempt: 'c9-e7', tree: { 'c6-c5': { 'b0-c2': { goal: 'elephant', tree: { 'c9-e7': null } }, 'h0-g2': { goal: 'elephant', tree: { 'c9-e7': null } } } } },
+  { id: 'i09-c15', kind: 'decision', seq: 'h2-e2 h9-g7 h0-i2 b9-c7 i0-h0', objective: 'i09l4', prompt: 'safe', goal: 'safe', tempt: 'g6-g5', critical: true },
   { id: 'i09-c16', kind: 'choice', seq: 'h2-e2 h9-g7 h0-i2 i9-h9 i0-h0 g6-g5 h0-h6', objective: 'i09l4', options: [{ move: 'b9-c7' }, { move: 'c9-e7', tag: M1 }, { move: 'a9-a8', tag: M3 }] },
 ];
 export const ITEMS: Item[] = [...Object.values(LESSONS).flat(), ...CHECKS];
@@ -159,7 +159,7 @@ const keepsGain = (p: Position, k: string) => !!p.board[mv(p, k).to] && !searchA
 const active = (g: Goal) => g === 'jump' || (typeof g === 'object' && !('take' in g) && !('file' in g));
 const passive = (p: Position, k: string) => ['advisor', 'general', 'elephant'].includes(p.board[mv(p, k).from]!.type) || Number(k[4]) > Number(k[1]);
 
-/** The class of a move and its reason `i09.r.<reason>` (rule: i09-plan.md §2). A loss at 4 or 6 plies that is won back by the eighth is none. */
+/** The class of a move and its reason `i09.r.<reason>` (rule: i09-plan.md §2). What counts is the eighth ply: a loss before it that is won back is none. */
 function rowOf(it: Item, p: Position, k: string, goal: Goal): any {
   const known = !!it.sound?.includes(k);
   const row = (cls: string, reason?: string, tag?: string) => ({ move: k, class: cls, source: reason ? 'authored' : 'computed', ...(reason ? { reason: reason.startsWith('i09') ? reason : `i09.r.${reason}` } : {}), ...(tag ? { misconception: tag } : {}) });
@@ -173,7 +173,7 @@ function rowOf(it: Item, p: Position, k: string, goal: Goal): any {
   if (wanted || known || force || tempting) {
     // the task: a Horse that completes the Screen Horses is the standard move even where Red can go after a Soldier with C8=7 (i09-plan.md §2)
     const standard = it.kind === 'play' && ['b9-c7', 'h9-g7'].includes(k) && keeps(p, k, 6, 2);
-    const holds = standard || (keeps(p, k, 4) && keeps(p, k, 6)) || keeps(p, k, 8);
+    const holds = standard || keeps(p, k, 8);
     if (!holds) return row('error', lost(), tag);
     if (wanted) return row('target', it.own?.includes(k) ? `${it.id}.r.${k.replace('-', '')}` : typeof goal === 'object' ? ('counter' in goal ? (p.board[mv(p, k).from]!.type === 'horse' ? 'jump' : 'offer') : 'file' in goal ? 'file' : 'attack' in goal ? 'offer' : 'block' in goal ? 'block' : 'take') : goal === 'dev' ? (p.board[mv(p, k).from]!.type === 'horse' ? 'horse' : 'chariot') : REASON[goal]);
     if (known) return row('sound', `plan.${k.replace('-', '')}`);

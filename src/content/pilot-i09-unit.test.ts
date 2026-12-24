@@ -166,10 +166,10 @@ describe('i09 choices and the task', () => {
       for (const o of e.options) for (const depth of o.correct ? [4, 6] : [4, 6, 8]) expect(keeps(p, o.move!, depth), `${e.id} ${o.move} ${depth}`).toBe(o.correct);
     }
   }, 120_000);
-  it('about the structure: two Horses guard the central Soldier, and C5+4 loses the Cannon', () => {
-    for (const id of ['i09l1-04', 'i09-c01']) {
+  it('about the structure: two Horses (in i09-c01 one Horse) guard the central Soldier, and C5+4 loses the Cannon', () => {
+    for (const [id, by] of [['i09l1-04', ['c7', 'g7']], ['i09-c01', ['c7']]] as const) {
       const p = positionOf(byId(id));
-      expect(guards(p, 'e6'), id).toEqual(['c7', 'g7']);
+      expect(guards(p, 'e6'), id).toEqual(by);
       expect(keeps(red(p), 'e2-e6', 4, 2), id).toBe(false);
     }
   });
