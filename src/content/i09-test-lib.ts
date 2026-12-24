@@ -55,7 +55,7 @@ export const GOAL: Record<string, Ask> = {
   'i09l3-04': ASK.jump, 'i09l3-04+': ASK.elephant, 'i09l3-05': ASK.offer, 'i09l3-06': ASK.jump, 'i09l3-07': either(ASK.jump, ASK.offer),
   'i09l4-03': ASK.horse, 'i09l4-03+': ASK.chariot, 'i09l4-04': either(ASK.horse, ASK.edge), 'i09l4-05': ASK.elephant, 'i09l4-06': ASK.horse, 'i09l4-06+': ASK.elephant,
   'i09-c02': either(ASK.horse, ASK.edge), 'i09-c04': ASK.take,
-  'i09-c05': ASK.horse, 'i09-c05+h9-g7 b0-c2': ASK.chariot, 'i09-c05+h9-g7 h0-g2': ASK.step, 'i09-c06': ASK.step, 'i09-c07': ASK.chariot, 'i09-c08': ASK.elephant,
+  'i09-c05': ASK.horse, 'i09-c05+h9-g7 i0-i1': ASK.chariot, 'i09-c05+h9-g7 h0-g2': ASK.step, 'i09-c06': ASK.step, 'i09-c07': ASK.chariot, 'i09-c08': ASK.elephant,
   'i09-c09': ASK.jump, 'i09-c09+': ASK.elephant, 'i09-c10': ASK.file, 'i09-c11': ASK.safe, 'i09-c13': ASK.block, 'i09-c14': ASK.horse, 'i09-c14+': ASK.elephant, 'i09-c15': either(ASK.horse, ASK.edge),
 };
 /** The known plans that the task accepts beside a developing Horse or Chariot. */

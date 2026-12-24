@@ -7,5 +7,5 @@ const spots = pool.flatMap(spotsOf);
 
 describe('i09 tables: check pool', () => {
   it.each(spots.map((s) => [s.name, s] as const))('%s', (_name, s) => checkSpot(s), 120_000);
-  it('covers every position', () => expect(spots).toHaveLength(20));
+  it('covers every position', () => expect(spots).toHaveLength(18));
 });

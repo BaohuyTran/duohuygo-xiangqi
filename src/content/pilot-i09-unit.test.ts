@@ -151,10 +151,13 @@ describe('i09 cards', () => {
     expect(guards(black(p), 'e6')).toEqual(expect.arrayContaining(['c7']));
     expect(moves(black(p)).filter((k) => k.startsWith('f5') && Number(k[4]) < 5).length).toBeGreaterThanOrEqual(2);
   });
-  it('i09l4-01 (i09.m3): the Cannon of Red on the seventh file aims at the point in front of the Horse; at the edge the Horse guards that Soldier', () => {
+  it('i09l4-01 (i09.m3): with the Horse behind the Soldier C7+4 wins it; with the Horse at the edge C2+5 attacks a Horse, and the edge Horse the Cannon', () => {
     const p = card('i09l4-01');
-    expect(guards(black(p), 'c6')).toContain('a7');
-    expect(moves(p)).toContain('c2-c6');
+    expect(guards(black(p), 'c6')).toEqual([]);
+    const q = after(p, 'c2-c6', 'b7-b2');
+    expect(moves(black(q))).toEqual(expect.arrayContaining(['a7-c6', 'b2-g2']));
+    expect(keeps(p, 'c2-c6', 4)).toBe(false);
+    expect(gains(play('h2-e2 h9-g7 h0-g2 i9-h9 i0-h0 g6-g5 b2-c2 b9-c7'), 'c2-c6', 6)).toBe(true);
   });
   it('i09l4-02: against the lifted Chariot the same set-up stands', () => {
     const p = card('i09l4-02');
@@ -177,7 +180,7 @@ describe('i09 choices and the task', () => {
     }
   });
   it('i09-g1: scripted opening, then a partner; R6 + R1, L = 6; Red has three set-ups; both reference orders stay on the tree against the main replies', () => {
-    expect(task).toMatchObject({ task: 'opening', lineShare: 6, cap: 8, rubrics: [{ rubric: 'R6', weight: 50 }, { rubric: 'R1', weight: 50 }] });
+    expect(task).toMatchObject({ task: 'opening', lineShare: 6, cap: 10, rubrics: [{ rubric: 'R6', weight: 50 }, { rubric: 'R1', weight: 50 }] });
     const root = task.tree!.next!;
     expect(Object.keys(root)).toEqual(['h9-g7', 'b9-c7']);
     const first = root['h9-g7'];

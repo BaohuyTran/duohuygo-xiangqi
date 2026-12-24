@@ -169,7 +169,7 @@ function rowOf(it: Item, p: Position, k: string, goal: Goal): any {
   const tempting = k === it.tempt;
   const tag = tempting ? (it.tag ?? M3) : undefined;
   const lost = () => (force ? 'loses' : !keeps(p, k, 2) ? 'hangs' : 'later');
-  if (!guardOk(it.id, p, k)) return force || wanted || tempting ? row('error', lost(), tag) : row('error');
+  if (!guardOk(it.id, p, k)) return force || wanted || tempting ? row('error', force && keeps(p, k, 4) ? 'trade' : lost(), tag) : row('error');
   if (wanted || known || force || tempting) {
     const holds = (keeps(p, k, 4) && keeps(p, k, 6)) || keeps(p, k, 8);
     if (!holds) return row('error', lost(), tag);
@@ -290,7 +290,7 @@ export function draft(it: Item, given: Given = {}): Draft {
     if (it.hint) body.hints = { idea: `${it.id}.hint`, move: it.hint };
   } else if (it.kind === 'play') {
     body = {
-      task: 'opening', cap: 8, rubrics: [{ rubric: 'R6', weight: 50 }, { rubric: 'R1', weight: 50 }], objective: predicateOf(it.goal!, p), development: { n: 6, target: 4 }, lineShare: 6,
+      task: 'opening', cap: 10, rubrics: [{ rubric: 'R6', weight: 50 }, { rubric: 'R1', weight: 50 }], objective: predicateOf(it.goal!, p), development: { n: 6, target: 4 }, lineShare: 6,
       tree: nodeOf(it, p, it.goal!, treeOf(it), [], d, given), reference: it.reference,
     };
   } else body = { root: nodeOf(it, p, it.goal!, it.tree, [], d, given) };
