@@ -1000,7 +1000,7 @@ function validateLine(ex: Obj, start: Position, checkKey: (field: string, value:
 
 const META_FIELDS = ['id', 'version', 'status', 'source', 'side', 'strand', 'nature', 'critical', 'misconceptions', 'assist', 'feedback'];
 const PLAY_FIELDS = [
-  'type', 'prompt', 'task', 'cap', 'tree', 'rubrics', 'objective', 'holding', 'development', 'lineShare', 'safetyGate', 'passMark',
+  'type', 'prompt', 'task', 'cap', 'tree', 'rubrics', 'objective', 'plan', 'holding', 'development', 'lineShare', 'safetyGate', 'passMark',
   'guard', 'measured', 'f2b', 'resistance', 'reference', 'explanation',
 ];
 
@@ -1027,8 +1027,9 @@ function leafScore(ex: PlayExercise, start: Position, moves: readonly Move[]): n
   for (const m of moves) record = appendMove(record, m);
   values.R2 = ex.development ? r2(developmentFacts(record, ex.development.n, ex.development.target)) : 0;
   const pred = (p: Predicate) => evaluatePredicate(p, { before: start, moves, side, limits });
-  if (ex.objective) {
-    const met = pred(ex.objective);
+  const goal = ex.plan ?? ex.objective;
+  if (goal) {
+    const met = pred(goal);
     if (met === null) return null;
     values.R3 = r3({ objectiveMet: met, r1: 100, mobilityStart: mobility(start.board, side), mobilityEnd: mobility(end.board, side) });
   } else values.R3 = 0;
@@ -1077,6 +1078,9 @@ function validatePlay(ex: Obj, start: Position, checkKey: (field: string, value:
   }
   if (used.has('R3') && ex.objective === undefined) problems.push('R3 needs an "objective" predicate');
   if (ex.objective !== undefined) problems.push(...predicateErrors(ex.objective, start, 'objective'));
+  // `plan`: only where `objective` already means something else, one move of the line share.
+  if (ex.plan !== undefined && !(used.has('R3') && used.has('R6'))) problems.push('"plan" is the R3 predicate of a task that also scores R6 (else "objective" is)');
+  if (ex.plan !== undefined) problems.push(...predicateErrors(ex.plan, start, 'plan'));
   if (used.has('R5') && ex.holding === undefined) problems.push('R5 needs a "holding" predicate (without it R5 is at most 70, below the pass mark)');
   if (ex.holding !== undefined) {
     if (!isObj(ex.holding)) problems.push('"holding" must be { "predicate", "when"?: "end" | "any-move" }');
@@ -1114,7 +1118,7 @@ function validatePlay(ex: Obj, start: Position, checkKey: (field: string, value:
     else if (f5.every((t) => t === 'R1')) problems.push('opening tasks must not reduce to R1 alone under F5');
   }
   // F5: only own-side predicates in R3 (03 §5.2 F5 item 3).
-  if (ex.task === 'opening' && used.has('R3') && usesThreat(ex.objective)) problems.push('opening tasks (F5) may use only own-side predicates in R3: no "threat"');
+  if (ex.task === 'opening' && used.has('R3') && (usesThreat(ex.objective) || usesThreat(ex.plan))) problems.push('opening tasks (F5) may use only own-side predicates in R3: no "threat"');
   if (problems.length) return problems;
 
   const side = (ex.side ?? 'red') as 'red' | 'black';
@@ -1254,6 +1258,11 @@ function validateReview(ex: Obj, start: Position, checkKey: (field: string, valu
 function validateChoice(ex: Obj, pos: Position, checkKey: (field: string, value: unknown, optional?: boolean) => void): string[] {
   const problems: string[] = [];
   if (ex.multi !== undefined && typeof ex.multi !== 'boolean') problems.push('"multi" must be true or false');
+  if (ex.highlight !== undefined) {
+    const marked = Array.isArray(ex.highlight) ? ex.highlight : [];
+    if (marked.length === 0 || new Set(marked).size !== marked.length || !marked.every((s) => isSquareName(s) && pos.board[parseSquare(s)])) problems.push('"highlight" must be a non-empty list of squares with a piece on them');
+    if (ex.assist !== 'G2') problems.push('"highlight" gives help: only G2 choices may mark pieces');
+  }
   const options = ex.options;
   if (!Array.isArray(options) || options.length < 3 || options.length > 4) return [...problems, '"options" must list 3 or 4 options'];
   const ids = new Set<string>();

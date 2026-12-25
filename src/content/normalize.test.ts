@@ -102,7 +102,8 @@ describe('normalize', () => {
     // + the 23 new items of unit i08 (S3.7.a: i08l1, i08l2, i08l4: 7 learn cards + 16 practice items; i08l3 + i08-g1 are the pilot).
     // + the 29 items of unit i09 (S3.7.b: 4 lessons, 8 learn cards + 20 practice items + the task i09-g1).
     // + the 35 items of unit i10 (S3.7.c: 4 lessons, 9 learn cards + 25 practice items + the task i10-g1; every position is its own).
-    expect(entries).toHaveLength(843);
+    // + the 30 items of unit i11 (S3.7.d: 4 lessons, 8 learn cards + 20 practice items + the tasks i11-g1 and i11-g2; every position is its own).
+    expect(entries).toHaveLength(873);
     const isNew = (ref: string) => /^[biaem]\d\d/.test(ref);
     // i08-g1 (S2.15, `line` → `play` from the initial position) joins the same intended group.
     // b01 (S3.1.a) adds three intended learn cards of the initial position: b01l1-01 and b01l2-01 reuse u1l1#1 and

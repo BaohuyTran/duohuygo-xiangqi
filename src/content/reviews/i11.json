@@ -1,0 +1,1845 @@
+{
+  "unit": "i11",
+  "records": [
+    {
+      "id": "i11l1-01",
+      "version": 1,
+      "contentHash": "17df47e27b3e0ad0c58eda354cd5e96a84d6c10d75dd54f7d822f57319aa0b97",
+      "author": "implementer-S3.7.d",
+      "checks": [
+        {
+          "name": "content validator + pool validator + release test + pilot-i11-unit + pilot-i11-lessons + pilot-i11-pool + pilot-i11-task + pilot-i11-texts",
+          "tool": "npx vitest run src/content",
+          "result": "pass",
+          "at": "2026-12-25"
+        }
+      ],
+      "reviews": [
+        {
+          "role": "wording-reviewer",
+          "by": "codex-wording-reviewer-S3.7.d",
+          "at": "2026-12-25",
+          "verdict": "approve",
+          "scope": [
+            "en",
+            "vi"
+          ],
+          "notes": "Codex wording review, independent of the Codex copywriter. Attempt 1 (159 texts): changes requested (four cards claimed more than the board shows or read like a fixed order of moves, a Vietnamese prompt left out that the Chariot advanced; two shared prompts were questioned and kept with reasons, because they have to say what is graded). Attempt 2 (texts changed after both reviews): all accepted except two prompts, which had to name the marked Advisor and the marked Elephant. Attempt 3: approve, final form of all 160 texts."
+        },
+        {
+          "role": "content-reviewer",
+          "by": "content-reviewer-S3.7.d",
+          "at": "2026-12-25",
+          "verdict": "approve",
+          "scope": [
+            "chess",
+            "en",
+            "vi",
+            "assessment"
+          ],
+          "notes": "Attempt 1: changes requested (the guided line i11l3-03 ended after two of its three right first moves with a text about another move; two choices marked pieces that neither prompt nor options named; minor: a reason that counted two attackers where three attack, a Vietnamese card that stated the checklist as a law, an exchange called even that leaves a small gain). The reviewer's own searches of all 43 positions (every legal move at 4 plies, the accepted, refused and job-doing moves at 6, accepted ones at 8) found no safe move that does the job and is refused, and no accepted move that is a Soldier down. Attempt 2: approve. Checked again: the two new positions of i11l3-03 with Black's replies, the marks and the changed texts against the board, and the class of C2+7 in i11-c15 (a full point down at 8 plies)."
+        }
+      ]
+    },
+    {
+      "id": "i11l1-02",
+      "version": 1,
+      "contentHash": "8a82dcdac9fc70057cd7e3e61a9332c53c13bb5021bf72f9d19f1ecc1797df47",
+      "author": "implementer-S3.7.d",
+      "checks": [
+        {
+          "name": "content validator + pool validator + release test + pilot-i11-unit + pilot-i11-lessons + pilot-i11-pool + pilot-i11-task + pilot-i11-texts",
+          "tool": "npx vitest run src/content",
+          "result": "pass",
+          "at": "2026-12-25"
+        }
+      ],
+      "reviews": [
+        {
+          "role": "wording-reviewer",
+          "by": "codex-wording-reviewer-S3.7.d",
+          "at": "2026-12-25",
+          "verdict": "approve",
+          "scope": [
+            "en",
+            "vi"
+          ],
+          "notes": "Codex wording review, independent of the Codex copywriter. Attempt 1 (159 texts): changes requested (four cards claimed more than the board shows or read like a fixed order of moves, a Vietnamese prompt left out that the Chariot advanced; two shared prompts were questioned and kept with reasons, because they have to say what is graded). Attempt 2 (texts changed after both reviews): all accepted except two prompts, which had to name the marked Advisor and the marked Elephant. Attempt 3: approve, final form of all 160 texts."
+        },
+        {
+          "role": "content-reviewer",
+          "by": "content-reviewer-S3.7.d",
+          "at": "2026-12-25",
+          "verdict": "approve",
+          "scope": [
+            "chess",
+            "en",
+            "vi",
+            "assessment"
+          ],
+          "notes": "Attempt 1: changes requested (the guided line i11l3-03 ended after two of its three right first moves with a text about another move; two choices marked pieces that neither prompt nor options named; minor: a reason that counted two attackers where three attack, a Vietnamese card that stated the checklist as a law, an exchange called even that leaves a small gain). The reviewer's own searches of all 43 positions (every legal move at 4 plies, the accepted, refused and job-doing moves at 6, accepted ones at 8) found no safe move that does the job and is refused, and no accepted move that is a Soldier down. Attempt 2: approve. Checked again: the two new positions of i11l3-03 with Black's replies, the marks and the changed texts against the board, and the class of C2+7 in i11-c15 (a full point down at 8 plies)."
+        }
+      ]
+    },
+    {
+      "id": "i11l1-03",
+      "version": 1,
+      "contentHash": "90fa82f5049ce3af6254979f115af369e15ea35db4904cbb47ac6cb91cca68c8",
+      "author": "implementer-S3.7.d",
+      "checks": [
+        {
+          "name": "content validator + pool validator + release test + pilot-i11-unit + pilot-i11-lessons + pilot-i11-pool + pilot-i11-task + pilot-i11-texts",
+          "tool": "npx vitest run src/content",
+          "result": "pass",
+          "at": "2026-12-25"
+        }
+      ],
+      "reviews": [
+        {
+          "role": "wording-reviewer",
+          "by": "codex-wording-reviewer-S3.7.d",
+          "at": "2026-12-25",
+          "verdict": "approve",
+          "scope": [
+            "en",
+            "vi"
+          ],
+          "notes": "Codex wording review, independent of the Codex copywriter. Attempt 1 (159 texts): changes requested (four cards claimed more than the board shows or read like a fixed order of moves, a Vietnamese prompt left out that the Chariot advanced; two shared prompts were questioned and kept with reasons, because they have to say what is graded). Attempt 2 (texts changed after both reviews): all accepted except two prompts, which had to name the marked Advisor and the marked Elephant. Attempt 3: approve, final form of all 160 texts."
+        },
+        {
+          "role": "content-reviewer",
+          "by": "content-reviewer-S3.7.d",
+          "at": "2026-12-25",
+          "verdict": "approve",
+          "scope": [
+            "chess",
+            "en",
+            "vi",
+            "assessment"
+          ],
+          "notes": "Attempt 1: changes requested (the guided line i11l3-03 ended after two of its three right first moves with a text about another move; two choices marked pieces that neither prompt nor options named; minor: a reason that counted two attackers where three attack, a Vietnamese card that stated the checklist as a law, an exchange called even that leaves a small gain). The reviewer's own searches of all 43 positions (every legal move at 4 plies, the accepted, refused and job-doing moves at 6, accepted ones at 8) found no safe move that does the job and is refused, and no accepted move that is a Soldier down. Attempt 2: approve. Checked again: the two new positions of i11l3-03 with Black's replies, the marks and the changed texts against the board, and the class of C2+7 in i11-c15 (a full point down at 8 plies)."
+        }
+      ]
+    },
+    {
+      "id": "i11l1-04",
+      "version": 1,
+      "contentHash": "96a19be4ad614cd24d60181b99a1f11c3b9ab4ad220423a19938e321c800d8ce",
+      "author": "implementer-S3.7.d",
+      "checks": [
+        {
+          "name": "content validator + pool validator + release test + pilot-i11-unit + pilot-i11-lessons + pilot-i11-pool + pilot-i11-task + pilot-i11-texts",
+          "tool": "npx vitest run src/content",
+          "result": "pass",
+          "at": "2026-12-25"
+        }
+      ],
+      "reviews": [
+        {
+          "role": "wording-reviewer",
+          "by": "codex-wording-reviewer-S3.7.d",
+          "at": "2026-12-25",
+          "verdict": "approve",
+          "scope": [
+            "en",
+            "vi"
+          ],
+          "notes": "Codex wording review, independent of the Codex copywriter. Attempt 1 (159 texts): changes requested (four cards claimed more than the board shows or read like a fixed order of moves, a Vietnamese prompt left out that the Chariot advanced; two shared prompts were questioned and kept with reasons, because they have to say what is graded). Attempt 2 (texts changed after both reviews): all accepted except two prompts, which had to name the marked Advisor and the marked Elephant. Attempt 3: approve, final form of all 160 texts."
+        },
+        {
+          "role": "content-reviewer",
+          "by": "content-reviewer-S3.7.d",
+          "at": "2026-12-25",
+          "verdict": "approve",
+          "scope": [
+            "chess",
+            "en",
+            "vi",
+            "assessment"
+          ],
+          "notes": "Attempt 1: changes requested (the guided line i11l3-03 ended after two of its three right first moves with a text about another move; two choices marked pieces that neither prompt nor options named; minor: a reason that counted two attackers where three attack, a Vietnamese card that stated the checklist as a law, an exchange called even that leaves a small gain). The reviewer's own searches of all 43 positions (every legal move at 4 plies, the accepted, refused and job-doing moves at 6, accepted ones at 8) found no safe move that does the job and is refused, and no accepted move that is a Soldier down. Attempt 2: approve. Checked again: the two new positions of i11l3-03 with Black's replies, the marks and the changed texts against the board, and the class of C2+7 in i11-c15 (a full point down at 8 plies)."
+        }
+      ]
+    },
+    {
+      "id": "i11l1-05",
+      "version": 1,
+      "contentHash": "63c8fee4a4045f8e7c88ecb17378efd7a7cdaa9c312ea494811ec0c5650ec52e",
+      "author": "implementer-S3.7.d",
+      "checks": [
+        {
+          "name": "content validator + pool validator + release test + pilot-i11-unit + pilot-i11-lessons + pilot-i11-pool + pilot-i11-task + pilot-i11-texts",
+          "tool": "npx vitest run src/content",
+          "result": "pass",
+          "at": "2026-12-25"
+        }
+      ],
+      "reviews": [
+        {
+          "role": "wording-reviewer",
+          "by": "codex-wording-reviewer-S3.7.d",
+          "at": "2026-12-25",
+          "verdict": "approve",
+          "scope": [
+            "en",
+            "vi"
+          ],
+          "notes": "Codex wording review, independent of the Codex copywriter. Attempt 1 (159 texts): changes requested (four cards claimed more than the board shows or read like a fixed order of moves, a Vietnamese prompt left out that the Chariot advanced; two shared prompts were questioned and kept with reasons, because they have to say what is graded). Attempt 2 (texts changed after both reviews): all accepted except two prompts, which had to name the marked Advisor and the marked Elephant. Attempt 3: approve, final form of all 160 texts."
+        },
+        {
+          "role": "content-reviewer",
+          "by": "content-reviewer-S3.7.d",
+          "at": "2026-12-25",
+          "verdict": "approve",
+          "scope": [
+            "chess",
+            "en",
+            "vi",
+            "assessment"
+          ],
+          "notes": "Attempt 1: changes requested (the guided line i11l3-03 ended after two of its three right first moves with a text about another move; two choices marked pieces that neither prompt nor options named; minor: a reason that counted two attackers where three attack, a Vietnamese card that stated the checklist as a law, an exchange called even that leaves a small gain). The reviewer's own searches of all 43 positions (every legal move at 4 plies, the accepted, refused and job-doing moves at 6, accepted ones at 8) found no safe move that does the job and is refused, and no accepted move that is a Soldier down. Attempt 2: approve. Checked again: the two new positions of i11l3-03 with Black's replies, the marks and the changed texts against the board, and the class of C2+7 in i11-c15 (a full point down at 8 plies)."
+        }
+      ]
+    },
+    {
+      "id": "i11l1-06",
+      "version": 1,
+      "contentHash": "58cd64f3809dffdde8ba2fe5fc88f61b26d94c564b75c9b83ec23626fa2351cc",
+      "author": "implementer-S3.7.d",
+      "checks": [
+        {
+          "name": "content validator + pool validator + release test + pilot-i11-unit + pilot-i11-lessons + pilot-i11-pool + pilot-i11-task + pilot-i11-texts",
+          "tool": "npx vitest run src/content",
+          "result": "pass",
+          "at": "2026-12-25"
+        }
+      ],
+      "reviews": [
+        {
+          "role": "wording-reviewer",
+          "by": "codex-wording-reviewer-S3.7.d",
+          "at": "2026-12-25",
+          "verdict": "approve",
+          "scope": [
+            "en",
+            "vi"
+          ],
+          "notes": "Codex wording review, independent of the Codex copywriter. Attempt 1 (159 texts): changes requested (four cards claimed more than the board shows or read like a fixed order of moves, a Vietnamese prompt left out that the Chariot advanced; two shared prompts were questioned and kept with reasons, because they have to say what is graded). Attempt 2 (texts changed after both reviews): all accepted except two prompts, which had to name the marked Advisor and the marked Elephant. Attempt 3: approve, final form of all 160 texts."
+        },
+        {
+          "role": "content-reviewer",
+          "by": "content-reviewer-S3.7.d",
+          "at": "2026-12-25",
+          "verdict": "approve",
+          "scope": [
+            "chess",
+            "en",
+            "vi",
+            "assessment"
+          ],
+          "notes": "Attempt 1: changes requested (the guided line i11l3-03 ended after two of its three right first moves with a text about another move; two choices marked pieces that neither prompt nor options named; minor: a reason that counted two attackers where three attack, a Vietnamese card that stated the checklist as a law, an exchange called even that leaves a small gain). The reviewer's own searches of all 43 positions (every legal move at 4 plies, the accepted, refused and job-doing moves at 6, accepted ones at 8) found no safe move that does the job and is refused, and no accepted move that is a Soldier down. Attempt 2: approve. Checked again: the two new positions of i11l3-03 with Black's replies, the marks and the changed texts against the board, and the class of C2+7 in i11-c15 (a full point down at 8 plies)."
+        }
+      ]
+    },
+    {
+      "id": "i11l1-07",
+      "version": 1,
+      "contentHash": "bbfe7f053b719720b40dfaa08b794aaf26cda62ffd9c38da34f61bb57db9535c",
+      "author": "implementer-S3.7.d",
+      "checks": [
+        {
+          "name": "content validator + pool validator + release test + pilot-i11-unit + pilot-i11-lessons + pilot-i11-pool + pilot-i11-task + pilot-i11-texts",
+          "tool": "npx vitest run src/content",
+          "result": "pass",
+          "at": "2026-12-25"
+        }
+      ],
+      "reviews": [
+        {
+          "role": "wording-reviewer",
+          "by": "codex-wording-reviewer-S3.7.d",
+          "at": "2026-12-25",
+          "verdict": "approve",
+          "scope": [
+            "en",
+            "vi"
+          ],
+          "notes": "Codex wording review, independent of the Codex copywriter. Attempt 1 (159 texts): changes requested (four cards claimed more than the board shows or read like a fixed order of moves, a Vietnamese prompt left out that the Chariot advanced; two shared prompts were questioned and kept with reasons, because they have to say what is graded). Attempt 2 (texts changed after both reviews): all accepted except two prompts, which had to name the marked Advisor and the marked Elephant. Attempt 3: approve, final form of all 160 texts."
+        },
+        {
+          "role": "content-reviewer",
+          "by": "content-reviewer-S3.7.d",
+          "at": "2026-12-25",
+          "verdict": "approve",
+          "scope": [
+            "chess",
+            "en",
+            "vi",
+            "assessment"
+          ],
+          "notes": "Attempt 1: changes requested (the guided line i11l3-03 ended after two of its three right first moves with a text about another move; two choices marked pieces that neither prompt nor options named; minor: a reason that counted two attackers where three attack, a Vietnamese card that stated the checklist as a law, an exchange called even that leaves a small gain). The reviewer's own searches of all 43 positions (every legal move at 4 plies, the accepted, refused and job-doing moves at 6, accepted ones at 8) found no safe move that does the job and is refused, and no accepted move that is a Soldier down. Attempt 2: approve. Checked again: the two new positions of i11l3-03 with Black's replies, the marks and the changed texts against the board, and the class of C2+7 in i11-c15 (a full point down at 8 plies)."
+        }
+      ]
+    },
+    {
+      "id": "i11l2-01",
+      "version": 1,
+      "contentHash": "b8e00945d9a68b4ebb7376419585e467f3439d22aa125766a7d2e59d7bd4a1f9",
+      "author": "implementer-S3.7.d",
+      "checks": [
+        {
+          "name": "content validator + pool validator + release test + pilot-i11-unit + pilot-i11-lessons + pilot-i11-pool + pilot-i11-task + pilot-i11-texts",
+          "tool": "npx vitest run src/content",
+          "result": "pass",
+          "at": "2026-12-25"
+        }
+      ],
+      "reviews": [
+        {
+          "role": "wording-reviewer",
+          "by": "codex-wording-reviewer-S3.7.d",
+          "at": "2026-12-25",
+          "verdict": "approve",
+          "scope": [
+            "en",
+            "vi"
+          ],
+          "notes": "Codex wording review, independent of the Codex copywriter. Attempt 1 (159 texts): changes requested (four cards claimed more than the board shows or read like a fixed order of moves, a Vietnamese prompt left out that the Chariot advanced; two shared prompts were questioned and kept with reasons, because they have to say what is graded). Attempt 2 (texts changed after both reviews): all accepted except two prompts, which had to name the marked Advisor and the marked Elephant. Attempt 3: approve, final form of all 160 texts."
+        },
+        {
+          "role": "content-reviewer",
+          "by": "content-reviewer-S3.7.d",
+          "at": "2026-12-25",
+          "verdict": "approve",
+          "scope": [
+            "chess",
+            "en",
+            "vi",
+            "assessment"
+          ],
+          "notes": "Attempt 1: changes requested (the guided line i11l3-03 ended after two of its three right first moves with a text about another move; two choices marked pieces that neither prompt nor options named; minor: a reason that counted two attackers where three attack, a Vietnamese card that stated the checklist as a law, an exchange called even that leaves a small gain). The reviewer's own searches of all 43 positions (every legal move at 4 plies, the accepted, refused and job-doing moves at 6, accepted ones at 8) found no safe move that does the job and is refused, and no accepted move that is a Soldier down. Attempt 2: approve. Checked again: the two new positions of i11l3-03 with Black's replies, the marks and the changed texts against the board, and the class of C2+7 in i11-c15 (a full point down at 8 plies)."
+        }
+      ]
+    },
+    {
+      "id": "i11l2-02",
+      "version": 1,
+      "contentHash": "06229f7555f2d8ba800a21bfe61cf4a903a1eb357ec2da0936e37a11cdcd8bd1",
+      "author": "implementer-S3.7.d",
+      "checks": [
+        {
+          "name": "content validator + pool validator + release test + pilot-i11-unit + pilot-i11-lessons + pilot-i11-pool + pilot-i11-task + pilot-i11-texts",
+          "tool": "npx vitest run src/content",
+          "result": "pass",
+          "at": "2026-12-25"
+        }
+      ],
+      "reviews": [
+        {
+          "role": "wording-reviewer",
+          "by": "codex-wording-reviewer-S3.7.d",
+          "at": "2026-12-25",
+          "verdict": "approve",
+          "scope": [
+            "en",
+            "vi"
+          ],
+          "notes": "Codex wording review, independent of the Codex copywriter. Attempt 1 (159 texts): changes requested (four cards claimed more than the board shows or read like a fixed order of moves, a Vietnamese prompt left out that the Chariot advanced; two shared prompts were questioned and kept with reasons, because they have to say what is graded). Attempt 2 (texts changed after both reviews): all accepted except two prompts, which had to name the marked Advisor and the marked Elephant. Attempt 3: approve, final form of all 160 texts."
+        },
+        {
+          "role": "content-reviewer",
+          "by": "content-reviewer-S3.7.d",
+          "at": "2026-12-25",
+          "verdict": "approve",
+          "scope": [
+            "chess",
+            "en",
+            "vi",
+            "assessment"
+          ],
+          "notes": "Attempt 1: changes requested (the guided line i11l3-03 ended after two of its three right first moves with a text about another move; two choices marked pieces that neither prompt nor options named; minor: a reason that counted two attackers where three attack, a Vietnamese card that stated the checklist as a law, an exchange called even that leaves a small gain). The reviewer's own searches of all 43 positions (every legal move at 4 plies, the accepted, refused and job-doing moves at 6, accepted ones at 8) found no safe move that does the job and is refused, and no accepted move that is a Soldier down. Attempt 2: approve. Checked again: the two new positions of i11l3-03 with Black's replies, the marks and the changed texts against the board, and the class of C2+7 in i11-c15 (a full point down at 8 plies)."
+        }
+      ]
+    },
+    {
+      "id": "i11l2-03",
+      "version": 1,
+      "contentHash": "922bee1cbc6d3b7570f7a8a19cb15029f5e0beb2b95f811fdcbdf7955f497aab",
+      "author": "implementer-S3.7.d",
+      "checks": [
+        {
+          "name": "content validator + pool validator + release test + pilot-i11-unit + pilot-i11-lessons + pilot-i11-pool + pilot-i11-task + pilot-i11-texts",
+          "tool": "npx vitest run src/content",
+          "result": "pass",
+          "at": "2026-12-25"
+        }
+      ],
+      "reviews": [
+        {
+          "role": "wording-reviewer",
+          "by": "codex-wording-reviewer-S3.7.d",
+          "at": "2026-12-25",
+          "verdict": "approve",
+          "scope": [
+            "en",
+            "vi"
+          ],
+          "notes": "Codex wording review, independent of the Codex copywriter. Attempt 1 (159 texts): changes requested (four cards claimed more than the board shows or read like a fixed order of moves, a Vietnamese prompt left out that the Chariot advanced; two shared prompts were questioned and kept with reasons, because they have to say what is graded). Attempt 2 (texts changed after both reviews): all accepted except two prompts, which had to name the marked Advisor and the marked Elephant. Attempt 3: approve, final form of all 160 texts."
+        },
+        {
+          "role": "content-reviewer",
+          "by": "content-reviewer-S3.7.d",
+          "at": "2026-12-25",
+          "verdict": "approve",
+          "scope": [
+            "chess",
+            "en",
+            "vi",
+            "assessment"
+          ],
+          "notes": "Attempt 1: changes requested (the guided line i11l3-03 ended after two of its three right first moves with a text about another move; two choices marked pieces that neither prompt nor options named; minor: a reason that counted two attackers where three attack, a Vietnamese card that stated the checklist as a law, an exchange called even that leaves a small gain). The reviewer's own searches of all 43 positions (every legal move at 4 plies, the accepted, refused and job-doing moves at 6, accepted ones at 8) found no safe move that does the job and is refused, and no accepted move that is a Soldier down. Attempt 2: approve. Checked again: the two new positions of i11l3-03 with Black's replies, the marks and the changed texts against the board, and the class of C2+7 in i11-c15 (a full point down at 8 plies)."
+        }
+      ]
+    },
+    {
+      "id": "i11l2-04",
+      "version": 1,
+      "contentHash": "86392380345ede2e3ce9a9d00e2364b43a4af9cfb3ddefa61a25d7f9d3d339db",
+      "author": "implementer-S3.7.d",
+      "checks": [
+        {
+          "name": "content validator + pool validator + release test + pilot-i11-unit + pilot-i11-lessons + pilot-i11-pool + pilot-i11-task + pilot-i11-texts",
+          "tool": "npx vitest run src/content",
+          "result": "pass",
+          "at": "2026-12-25"
+        }
+      ],
+      "reviews": [
+        {
+          "role": "wording-reviewer",
+          "by": "codex-wording-reviewer-S3.7.d",
+          "at": "2026-12-25",
+          "verdict": "approve",
+          "scope": [
+            "en",
+            "vi"
+          ],
+          "notes": "Codex wording review, independent of the Codex copywriter. Attempt 1 (159 texts): changes requested (four cards claimed more than the board shows or read like a fixed order of moves, a Vietnamese prompt left out that the Chariot advanced; two shared prompts were questioned and kept with reasons, because they have to say what is graded). Attempt 2 (texts changed after both reviews): all accepted except two prompts, which had to name the marked Advisor and the marked Elephant. Attempt 3: approve, final form of all 160 texts."
+        },
+        {
+          "role": "content-reviewer",
+          "by": "content-reviewer-S3.7.d",
+          "at": "2026-12-25",
+          "verdict": "approve",
+          "scope": [
+            "chess",
+            "en",
+            "vi",
+            "assessment"
+          ],
+          "notes": "Attempt 1: changes requested (the guided line i11l3-03 ended after two of its three right first moves with a text about another move; two choices marked pieces that neither prompt nor options named; minor: a reason that counted two attackers where three attack, a Vietnamese card that stated the checklist as a law, an exchange called even that leaves a small gain). The reviewer's own searches of all 43 positions (every legal move at 4 plies, the accepted, refused and job-doing moves at 6, accepted ones at 8) found no safe move that does the job and is refused, and no accepted move that is a Soldier down. Attempt 2: approve. Checked again: the two new positions of i11l3-03 with Black's replies, the marks and the changed texts against the board, and the class of C2+7 in i11-c15 (a full point down at 8 plies)."
+        }
+      ]
+    },
+    {
+      "id": "i11l2-05",
+      "version": 1,
+      "contentHash": "74b5fdd028d023de9bdccf013b58912d1c697ffa5bfd8d62d249b681c6c21a0f",
+      "author": "implementer-S3.7.d",
+      "checks": [
+        {
+          "name": "content validator + pool validator + release test + pilot-i11-unit + pilot-i11-lessons + pilot-i11-pool + pilot-i11-task + pilot-i11-texts",
+          "tool": "npx vitest run src/content",
+          "result": "pass",
+          "at": "2026-12-25"
+        }
+      ],
+      "reviews": [
+        {
+          "role": "wording-reviewer",
+          "by": "codex-wording-reviewer-S3.7.d",
+          "at": "2026-12-25",
+          "verdict": "approve",
+          "scope": [
+            "en",
+            "vi"
+          ],
+          "notes": "Codex wording review, independent of the Codex copywriter. Attempt 1 (159 texts): changes requested (four cards claimed more than the board shows or read like a fixed order of moves, a Vietnamese prompt left out that the Chariot advanced; two shared prompts were questioned and kept with reasons, because they have to say what is graded). Attempt 2 (texts changed after both reviews): all accepted except two prompts, which had to name the marked Advisor and the marked Elephant. Attempt 3: approve, final form of all 160 texts."
+        },
+        {
+          "role": "content-reviewer",
+          "by": "content-reviewer-S3.7.d",
+          "at": "2026-12-25",
+          "verdict": "approve",
+          "scope": [
+            "chess",
+            "en",
+            "vi",
+            "assessment"
+          ],
+          "notes": "Attempt 1: changes requested (the guided line i11l3-03 ended after two of its three right first moves with a text about another move; two choices marked pieces that neither prompt nor options named; minor: a reason that counted two attackers where three attack, a Vietnamese card that stated the checklist as a law, an exchange called even that leaves a small gain). The reviewer's own searches of all 43 positions (every legal move at 4 plies, the accepted, refused and job-doing moves at 6, accepted ones at 8) found no safe move that does the job and is refused, and no accepted move that is a Soldier down. Attempt 2: approve. Checked again: the two new positions of i11l3-03 with Black's replies, the marks and the changed texts against the board, and the class of C2+7 in i11-c15 (a full point down at 8 plies)."
+        }
+      ]
+    },
+    {
+      "id": "i11l2-06",
+      "version": 1,
+      "contentHash": "d4e9acd9c02746ebfc94c77256c9ba09b1e34733cd94eb3d3d0edc2e68aa5c3a",
+      "author": "implementer-S3.7.d",
+      "checks": [
+        {
+          "name": "content validator + pool validator + release test + pilot-i11-unit + pilot-i11-lessons + pilot-i11-pool + pilot-i11-task + pilot-i11-texts",
+          "tool": "npx vitest run src/content",
+          "result": "pass",
+          "at": "2026-12-25"
+        }
+      ],
+      "reviews": [
+        {
+          "role": "wording-reviewer",
+          "by": "codex-wording-reviewer-S3.7.d",
+          "at": "2026-12-25",
+          "verdict": "approve",
+          "scope": [
+            "en",
+            "vi"
+          ],
+          "notes": "Codex wording review, independent of the Codex copywriter. Attempt 1 (159 texts): changes requested (four cards claimed more than the board shows or read like a fixed order of moves, a Vietnamese prompt left out that the Chariot advanced; two shared prompts were questioned and kept with reasons, because they have to say what is graded). Attempt 2 (texts changed after both reviews): all accepted except two prompts, which had to name the marked Advisor and the marked Elephant. Attempt 3: approve, final form of all 160 texts."
+        },
+        {
+          "role": "content-reviewer",
+          "by": "content-reviewer-S3.7.d",
+          "at": "2026-12-25",
+          "verdict": "approve",
+          "scope": [
+            "chess",
+            "en",
+            "vi",
+            "assessment"
+          ],
+          "notes": "Attempt 1: changes requested (the guided line i11l3-03 ended after two of its three right first moves with a text about another move; two choices marked pieces that neither prompt nor options named; minor: a reason that counted two attackers where three attack, a Vietnamese card that stated the checklist as a law, an exchange called even that leaves a small gain). The reviewer's own searches of all 43 positions (every legal move at 4 plies, the accepted, refused and job-doing moves at 6, accepted ones at 8) found no safe move that does the job and is refused, and no accepted move that is a Soldier down. Attempt 2: approve. Checked again: the two new positions of i11l3-03 with Black's replies, the marks and the changed texts against the board, and the class of C2+7 in i11-c15 (a full point down at 8 plies)."
+        }
+      ]
+    },
+    {
+      "id": "i11l2-07",
+      "version": 1,
+      "contentHash": "8e116859a1718d1045909e9de59230b7179455073a1375c84292e43c99dd0f7b",
+      "author": "implementer-S3.7.d",
+      "checks": [
+        {
+          "name": "content validator + pool validator + release test + pilot-i11-unit + pilot-i11-lessons + pilot-i11-pool + pilot-i11-task + pilot-i11-texts",
+          "tool": "npx vitest run src/content",
+          "result": "pass",
+          "at": "2026-12-25"
+        }
+      ],
+      "reviews": [
+        {
+          "role": "wording-reviewer",
+          "by": "codex-wording-reviewer-S3.7.d",
+          "at": "2026-12-25",
+          "verdict": "approve",
+          "scope": [
+            "en",
+            "vi"
+          ],
+          "notes": "Codex wording review, independent of the Codex copywriter. Attempt 1 (159 texts): changes requested (four cards claimed more than the board shows or read like a fixed order of moves, a Vietnamese prompt left out that the Chariot advanced; two shared prompts were questioned and kept with reasons, because they have to say what is graded). Attempt 2 (texts changed after both reviews): all accepted except two prompts, which had to name the marked Advisor and the marked Elephant. Attempt 3: approve, final form of all 160 texts."
+        },
+        {
+          "role": "content-reviewer",
+          "by": "content-reviewer-S3.7.d",
+          "at": "2026-12-25",
+          "verdict": "approve",
+          "scope": [
+            "chess",
+            "en",
+            "vi",
+            "assessment"
+          ],
+          "notes": "Attempt 1: changes requested (the guided line i11l3-03 ended after two of its three right first moves with a text about another move; two choices marked pieces that neither prompt nor options named; minor: a reason that counted two attackers where three attack, a Vietnamese card that stated the checklist as a law, an exchange called even that leaves a small gain). The reviewer's own searches of all 43 positions (every legal move at 4 plies, the accepted, refused and job-doing moves at 6, accepted ones at 8) found no safe move that does the job and is refused, and no accepted move that is a Soldier down. Attempt 2: approve. Checked again: the two new positions of i11l3-03 with Black's replies, the marks and the changed texts against the board, and the class of C2+7 in i11-c15 (a full point down at 8 plies)."
+        }
+      ]
+    },
+    {
+      "id": "i11l3-01",
+      "version": 1,
+      "contentHash": "b2f6ec3ac80ccb0668e5bff1a14aaf08b81715d1dde915c400223cebbd7088a1",
+      "author": "implementer-S3.7.d",
+      "checks": [
+        {
+          "name": "content validator + pool validator + release test + pilot-i11-unit + pilot-i11-lessons + pilot-i11-pool + pilot-i11-task + pilot-i11-texts",
+          "tool": "npx vitest run src/content",
+          "result": "pass",
+          "at": "2026-12-25"
+        }
+      ],
+      "reviews": [
+        {
+          "role": "wording-reviewer",
+          "by": "codex-wording-reviewer-S3.7.d",
+          "at": "2026-12-25",
+          "verdict": "approve",
+          "scope": [
+            "en",
+            "vi"
+          ],
+          "notes": "Codex wording review, independent of the Codex copywriter. Attempt 1 (159 texts): changes requested (four cards claimed more than the board shows or read like a fixed order of moves, a Vietnamese prompt left out that the Chariot advanced; two shared prompts were questioned and kept with reasons, because they have to say what is graded). Attempt 2 (texts changed after both reviews): all accepted except two prompts, which had to name the marked Advisor and the marked Elephant. Attempt 3: approve, final form of all 160 texts."
+        },
+        {
+          "role": "content-reviewer",
+          "by": "content-reviewer-S3.7.d",
+          "at": "2026-12-25",
+          "verdict": "approve",
+          "scope": [
+            "chess",
+            "en",
+            "vi",
+            "assessment"
+          ],
+          "notes": "Attempt 1: changes requested (the guided line i11l3-03 ended after two of its three right first moves with a text about another move; two choices marked pieces that neither prompt nor options named; minor: a reason that counted two attackers where three attack, a Vietnamese card that stated the checklist as a law, an exchange called even that leaves a small gain). The reviewer's own searches of all 43 positions (every legal move at 4 plies, the accepted, refused and job-doing moves at 6, accepted ones at 8) found no safe move that does the job and is refused, and no accepted move that is a Soldier down. Attempt 2: approve. Checked again: the two new positions of i11l3-03 with Black's replies, the marks and the changed texts against the board, and the class of C2+7 in i11-c15 (a full point down at 8 plies)."
+        }
+      ]
+    },
+    {
+      "id": "i11l3-02",
+      "version": 1,
+      "contentHash": "01a67436c1a3731174f607b21b069b211765140f7df1d1d09c91b73cfb95e5fa",
+      "author": "implementer-S3.7.d",
+      "checks": [
+        {
+          "name": "content validator + pool validator + release test + pilot-i11-unit + pilot-i11-lessons + pilot-i11-pool + pilot-i11-task + pilot-i11-texts",
+          "tool": "npx vitest run src/content",
+          "result": "pass",
+          "at": "2026-12-25"
+        }
+      ],
+      "reviews": [
+        {
+          "role": "wording-reviewer",
+          "by": "codex-wording-reviewer-S3.7.d",
+          "at": "2026-12-25",
+          "verdict": "approve",
+          "scope": [
+            "en",
+            "vi"
+          ],
+          "notes": "Codex wording review, independent of the Codex copywriter. Attempt 1 (159 texts): changes requested (four cards claimed more than the board shows or read like a fixed order of moves, a Vietnamese prompt left out that the Chariot advanced; two shared prompts were questioned and kept with reasons, because they have to say what is graded). Attempt 2 (texts changed after both reviews): all accepted except two prompts, which had to name the marked Advisor and the marked Elephant. Attempt 3: approve, final form of all 160 texts."
+        },
+        {
+          "role": "content-reviewer",
+          "by": "content-reviewer-S3.7.d",
+          "at": "2026-12-25",
+          "verdict": "approve",
+          "scope": [
+            "chess",
+            "en",
+            "vi",
+            "assessment"
+          ],
+          "notes": "Attempt 1: changes requested (the guided line i11l3-03 ended after two of its three right first moves with a text about another move; two choices marked pieces that neither prompt nor options named; minor: a reason that counted two attackers where three attack, a Vietnamese card that stated the checklist as a law, an exchange called even that leaves a small gain). The reviewer's own searches of all 43 positions (every legal move at 4 plies, the accepted, refused and job-doing moves at 6, accepted ones at 8) found no safe move that does the job and is refused, and no accepted move that is a Soldier down. Attempt 2: approve. Checked again: the two new positions of i11l3-03 with Black's replies, the marks and the changed texts against the board, and the class of C2+7 in i11-c15 (a full point down at 8 plies)."
+        }
+      ]
+    },
+    {
+      "id": "i11l3-03",
+      "version": 1,
+      "contentHash": "14f9eabc243fb26e6e7cb377f067ae577237a9455342047b9fe918b7fdab3dc4",
+      "author": "implementer-S3.7.d",
+      "checks": [
+        {
+          "name": "content validator + pool validator + release test + pilot-i11-unit + pilot-i11-lessons + pilot-i11-pool + pilot-i11-task + pilot-i11-texts",
+          "tool": "npx vitest run src/content",
+          "result": "pass",
+          "at": "2026-12-25"
+        }
+      ],
+      "reviews": [
+        {
+          "role": "wording-reviewer",
+          "by": "codex-wording-reviewer-S3.7.d",
+          "at": "2026-12-25",
+          "verdict": "approve",
+          "scope": [
+            "en",
+            "vi"
+          ],
+          "notes": "Codex wording review, independent of the Codex copywriter. Attempt 1 (159 texts): changes requested (four cards claimed more than the board shows or read like a fixed order of moves, a Vietnamese prompt left out that the Chariot advanced; two shared prompts were questioned and kept with reasons, because they have to say what is graded). Attempt 2 (texts changed after both reviews): all accepted except two prompts, which had to name the marked Advisor and the marked Elephant. Attempt 3: approve, final form of all 160 texts."
+        },
+        {
+          "role": "content-reviewer",
+          "by": "content-reviewer-S3.7.d",
+          "at": "2026-12-25",
+          "verdict": "approve",
+          "scope": [
+            "chess",
+            "en",
+            "vi",
+            "assessment"
+          ],
+          "notes": "Attempt 1: changes requested (the guided line i11l3-03 ended after two of its three right first moves with a text about another move; two choices marked pieces that neither prompt nor options named; minor: a reason that counted two attackers where three attack, a Vietnamese card that stated the checklist as a law, an exchange called even that leaves a small gain). The reviewer's own searches of all 43 positions (every legal move at 4 plies, the accepted, refused and job-doing moves at 6, accepted ones at 8) found no safe move that does the job and is refused, and no accepted move that is a Soldier down. Attempt 2: approve. Checked again: the two new positions of i11l3-03 with Black's replies, the marks and the changed texts against the board, and the class of C2+7 in i11-c15 (a full point down at 8 plies)."
+        }
+      ]
+    },
+    {
+      "id": "i11l3-04",
+      "version": 1,
+      "contentHash": "7a27ab6579971fdeb63b8ea6c80da11f2753eed5fe52693dcdca729874c8eaa9",
+      "author": "implementer-S3.7.d",
+      "checks": [
+        {
+          "name": "content validator + pool validator + release test + pilot-i11-unit + pilot-i11-lessons + pilot-i11-pool + pilot-i11-task + pilot-i11-texts",
+          "tool": "npx vitest run src/content",
+          "result": "pass",
+          "at": "2026-12-25"
+        }
+      ],
+      "reviews": [
+        {
+          "role": "wording-reviewer",
+          "by": "codex-wording-reviewer-S3.7.d",
+          "at": "2026-12-25",
+          "verdict": "approve",
+          "scope": [
+            "en",
+            "vi"
+          ],
+          "notes": "Codex wording review, independent of the Codex copywriter. Attempt 1 (159 texts): changes requested (four cards claimed more than the board shows or read like a fixed order of moves, a Vietnamese prompt left out that the Chariot advanced; two shared prompts were questioned and kept with reasons, because they have to say what is graded). Attempt 2 (texts changed after both reviews): all accepted except two prompts, which had to name the marked Advisor and the marked Elephant. Attempt 3: approve, final form of all 160 texts."
+        },
+        {
+          "role": "content-reviewer",
+          "by": "content-reviewer-S3.7.d",
+          "at": "2026-12-25",
+          "verdict": "approve",
+          "scope": [
+            "chess",
+            "en",
+            "vi",
+            "assessment"
+          ],
+          "notes": "Attempt 1: changes requested (the guided line i11l3-03 ended after two of its three right first moves with a text about another move; two choices marked pieces that neither prompt nor options named; minor: a reason that counted two attackers where three attack, a Vietnamese card that stated the checklist as a law, an exchange called even that leaves a small gain). The reviewer's own searches of all 43 positions (every legal move at 4 plies, the accepted, refused and job-doing moves at 6, accepted ones at 8) found no safe move that does the job and is refused, and no accepted move that is a Soldier down. Attempt 2: approve. Checked again: the two new positions of i11l3-03 with Black's replies, the marks and the changed texts against the board, and the class of C2+7 in i11-c15 (a full point down at 8 plies)."
+        }
+      ]
+    },
+    {
+      "id": "i11l3-05",
+      "version": 1,
+      "contentHash": "065b5b7b70a29dc10bf4e0bb012bff727d19f826fd6fd655aaf5de6f0dbe1d88",
+      "author": "implementer-S3.7.d",
+      "checks": [
+        {
+          "name": "content validator + pool validator + release test + pilot-i11-unit + pilot-i11-lessons + pilot-i11-pool + pilot-i11-task + pilot-i11-texts",
+          "tool": "npx vitest run src/content",
+          "result": "pass",
+          "at": "2026-12-25"
+        }
+      ],
+      "reviews": [
+        {
+          "role": "wording-reviewer",
+          "by": "codex-wording-reviewer-S3.7.d",
+          "at": "2026-12-25",
+          "verdict": "approve",
+          "scope": [
+            "en",
+            "vi"
+          ],
+          "notes": "Codex wording review, independent of the Codex copywriter. Attempt 1 (159 texts): changes requested (four cards claimed more than the board shows or read like a fixed order of moves, a Vietnamese prompt left out that the Chariot advanced; two shared prompts were questioned and kept with reasons, because they have to say what is graded). Attempt 2 (texts changed after both reviews): all accepted except two prompts, which had to name the marked Advisor and the marked Elephant. Attempt 3: approve, final form of all 160 texts."
+        },
+        {
+          "role": "content-reviewer",
+          "by": "content-reviewer-S3.7.d",
+          "at": "2026-12-25",
+          "verdict": "approve",
+          "scope": [
+            "chess",
+            "en",
+            "vi",
+            "assessment"
+          ],
+          "notes": "Attempt 1: changes requested (the guided line i11l3-03 ended after two of its three right first moves with a text about another move; two choices marked pieces that neither prompt nor options named; minor: a reason that counted two attackers where three attack, a Vietnamese card that stated the checklist as a law, an exchange called even that leaves a small gain). The reviewer's own searches of all 43 positions (every legal move at 4 plies, the accepted, refused and job-doing moves at 6, accepted ones at 8) found no safe move that does the job and is refused, and no accepted move that is a Soldier down. Attempt 2: approve. Checked again: the two new positions of i11l3-03 with Black's replies, the marks and the changed texts against the board, and the class of C2+7 in i11-c15 (a full point down at 8 plies)."
+        }
+      ]
+    },
+    {
+      "id": "i11l3-06",
+      "version": 1,
+      "contentHash": "6152f68dba2a9658781c5712e2734970caab4955492d4975c8a50b2325222561",
+      "author": "implementer-S3.7.d",
+      "checks": [
+        {
+          "name": "content validator + pool validator + release test + pilot-i11-unit + pilot-i11-lessons + pilot-i11-pool + pilot-i11-task + pilot-i11-texts",
+          "tool": "npx vitest run src/content",
+          "result": "pass",
+          "at": "2026-12-25"
+        }
+      ],
+      "reviews": [
+        {
+          "role": "wording-reviewer",
+          "by": "codex-wording-reviewer-S3.7.d",
+          "at": "2026-12-25",
+          "verdict": "approve",
+          "scope": [
+            "en",
+            "vi"
+          ],
+          "notes": "Codex wording review, independent of the Codex copywriter. Attempt 1 (159 texts): changes requested (four cards claimed more than the board shows or read like a fixed order of moves, a Vietnamese prompt left out that the Chariot advanced; two shared prompts were questioned and kept with reasons, because they have to say what is graded). Attempt 2 (texts changed after both reviews): all accepted except two prompts, which had to name the marked Advisor and the marked Elephant. Attempt 3: approve, final form of all 160 texts."
+        },
+        {
+          "role": "content-reviewer",
+          "by": "content-reviewer-S3.7.d",
+          "at": "2026-12-25",
+          "verdict": "approve",
+          "scope": [
+            "chess",
+            "en",
+            "vi",
+            "assessment"
+          ],
+          "notes": "Attempt 1: changes requested (the guided line i11l3-03 ended after two of its three right first moves with a text about another move; two choices marked pieces that neither prompt nor options named; minor: a reason that counted two attackers where three attack, a Vietnamese card that stated the checklist as a law, an exchange called even that leaves a small gain). The reviewer's own searches of all 43 positions (every legal move at 4 plies, the accepted, refused and job-doing moves at 6, accepted ones at 8) found no safe move that does the job and is refused, and no accepted move that is a Soldier down. Attempt 2: approve. Checked again: the two new positions of i11l3-03 with Black's replies, the marks and the changed texts against the board, and the class of C2+7 in i11-c15 (a full point down at 8 plies)."
+        }
+      ]
+    },
+    {
+      "id": "i11l3-07",
+      "version": 1,
+      "contentHash": "796b5c36b2963be9d19ea3f282d25da08ac5b866da733092e6b6c42424cdffa6",
+      "author": "implementer-S3.7.d",
+      "checks": [
+        {
+          "name": "content validator + pool validator + release test + pilot-i11-unit + pilot-i11-lessons + pilot-i11-pool + pilot-i11-task + pilot-i11-texts",
+          "tool": "npx vitest run src/content",
+          "result": "pass",
+          "at": "2026-12-25"
+        }
+      ],
+      "reviews": [
+        {
+          "role": "wording-reviewer",
+          "by": "codex-wording-reviewer-S3.7.d",
+          "at": "2026-12-25",
+          "verdict": "approve",
+          "scope": [
+            "en",
+            "vi"
+          ],
+          "notes": "Codex wording review, independent of the Codex copywriter. Attempt 1 (159 texts): changes requested (four cards claimed more than the board shows or read like a fixed order of moves, a Vietnamese prompt left out that the Chariot advanced; two shared prompts were questioned and kept with reasons, because they have to say what is graded). Attempt 2 (texts changed after both reviews): all accepted except two prompts, which had to name the marked Advisor and the marked Elephant. Attempt 3: approve, final form of all 160 texts."
+        },
+        {
+          "role": "content-reviewer",
+          "by": "content-reviewer-S3.7.d",
+          "at": "2026-12-25",
+          "verdict": "approve",
+          "scope": [
+            "chess",
+            "en",
+            "vi",
+            "assessment"
+          ],
+          "notes": "Attempt 1: changes requested (the guided line i11l3-03 ended after two of its three right first moves with a text about another move; two choices marked pieces that neither prompt nor options named; minor: a reason that counted two attackers where three attack, a Vietnamese card that stated the checklist as a law, an exchange called even that leaves a small gain). The reviewer's own searches of all 43 positions (every legal move at 4 plies, the accepted, refused and job-doing moves at 6, accepted ones at 8) found no safe move that does the job and is refused, and no accepted move that is a Soldier down. Attempt 2: approve. Checked again: the two new positions of i11l3-03 with Black's replies, the marks and the changed texts against the board, and the class of C2+7 in i11-c15 (a full point down at 8 plies)."
+        }
+      ]
+    },
+    {
+      "id": "i11-g1",
+      "version": 1,
+      "contentHash": "5533177109a2b6ef47728d2f900954cabf3f1fd3b976b12e0c862d7c14a322c7",
+      "author": "implementer-S3.7.d",
+      "checks": [
+        {
+          "name": "content validator + pool validator + release test + pilot-i11-unit + pilot-i11-lessons + pilot-i11-pool + pilot-i11-task + pilot-i11-texts",
+          "tool": "npx vitest run src/content",
+          "result": "pass",
+          "at": "2026-12-25"
+        }
+      ],
+      "reviews": [
+        {
+          "role": "wording-reviewer",
+          "by": "codex-wording-reviewer-S3.7.d",
+          "at": "2026-12-25",
+          "verdict": "approve",
+          "scope": [
+            "en",
+            "vi"
+          ],
+          "notes": "Codex wording review, independent of the Codex copywriter. Attempt 1 (159 texts): changes requested (four cards claimed more than the board shows or read like a fixed order of moves, a Vietnamese prompt left out that the Chariot advanced; two shared prompts were questioned and kept with reasons, because they have to say what is graded). Attempt 2 (texts changed after both reviews): all accepted except two prompts, which had to name the marked Advisor and the marked Elephant. Attempt 3: approve, final form of all 160 texts."
+        },
+        {
+          "role": "content-reviewer",
+          "by": "content-reviewer-S3.7.d",
+          "at": "2026-12-25",
+          "verdict": "approve",
+          "scope": [
+            "chess",
+            "en",
+            "vi",
+            "assessment"
+          ],
+          "notes": "Attempt 1: changes requested (the guided line i11l3-03 ended after two of its three right first moves with a text about another move; two choices marked pieces that neither prompt nor options named; minor: a reason that counted two attackers where three attack, a Vietnamese card that stated the checklist as a law, an exchange called even that leaves a small gain). The reviewer's own searches of all 43 positions (every legal move at 4 plies, the accepted, refused and job-doing moves at 6, accepted ones at 8) found no safe move that does the job and is refused, and no accepted move that is a Soldier down. Attempt 2: approve. Checked again: the two new positions of i11l3-03 with Black's replies, the marks and the changed texts against the board, and the class of C2+7 in i11-c15 (a full point down at 8 plies)."
+        }
+      ]
+    },
+    {
+      "id": "i11l4-01",
+      "version": 1,
+      "contentHash": "8d2ebed763b274413afebd3515cd05a2246bf8e6ab2c0774113248849ac91961",
+      "author": "implementer-S3.7.d",
+      "checks": [
+        {
+          "name": "content validator + pool validator + release test + pilot-i11-unit + pilot-i11-lessons + pilot-i11-pool + pilot-i11-task + pilot-i11-texts",
+          "tool": "npx vitest run src/content",
+          "result": "pass",
+          "at": "2026-12-25"
+        }
+      ],
+      "reviews": [
+        {
+          "role": "wording-reviewer",
+          "by": "codex-wording-reviewer-S3.7.d",
+          "at": "2026-12-25",
+          "verdict": "approve",
+          "scope": [
+            "en",
+            "vi"
+          ],
+          "notes": "Codex wording review, independent of the Codex copywriter. Attempt 1 (159 texts): changes requested (four cards claimed more than the board shows or read like a fixed order of moves, a Vietnamese prompt left out that the Chariot advanced; two shared prompts were questioned and kept with reasons, because they have to say what is graded). Attempt 2 (texts changed after both reviews): all accepted except two prompts, which had to name the marked Advisor and the marked Elephant. Attempt 3: approve, final form of all 160 texts."
+        },
+        {
+          "role": "content-reviewer",
+          "by": "content-reviewer-S3.7.d",
+          "at": "2026-12-25",
+          "verdict": "approve",
+          "scope": [
+            "chess",
+            "en",
+            "vi",
+            "assessment"
+          ],
+          "notes": "Attempt 1: changes requested (the guided line i11l3-03 ended after two of its three right first moves with a text about another move; two choices marked pieces that neither prompt nor options named; minor: a reason that counted two attackers where three attack, a Vietnamese card that stated the checklist as a law, an exchange called even that leaves a small gain). The reviewer's own searches of all 43 positions (every legal move at 4 plies, the accepted, refused and job-doing moves at 6, accepted ones at 8) found no safe move that does the job and is refused, and no accepted move that is a Soldier down. Attempt 2: approve. Checked again: the two new positions of i11l3-03 with Black's replies, the marks and the changed texts against the board, and the class of C2+7 in i11-c15 (a full point down at 8 plies)."
+        }
+      ]
+    },
+    {
+      "id": "i11l4-02",
+      "version": 1,
+      "contentHash": "5afc10eb53f7bfec538081d74a70f6b9749b98db290acf3ef6d8fffab5a0767e",
+      "author": "implementer-S3.7.d",
+      "checks": [
+        {
+          "name": "content validator + pool validator + release test + pilot-i11-unit + pilot-i11-lessons + pilot-i11-pool + pilot-i11-task + pilot-i11-texts",
+          "tool": "npx vitest run src/content",
+          "result": "pass",
+          "at": "2026-12-25"
+        }
+      ],
+      "reviews": [
+        {
+          "role": "wording-reviewer",
+          "by": "codex-wording-reviewer-S3.7.d",
+          "at": "2026-12-25",
+          "verdict": "approve",
+          "scope": [
+            "en",
+            "vi"
+          ],
+          "notes": "Codex wording review, independent of the Codex copywriter. Attempt 1 (159 texts): changes requested (four cards claimed more than the board shows or read like a fixed order of moves, a Vietnamese prompt left out that the Chariot advanced; two shared prompts were questioned and kept with reasons, because they have to say what is graded). Attempt 2 (texts changed after both reviews): all accepted except two prompts, which had to name the marked Advisor and the marked Elephant. Attempt 3: approve, final form of all 160 texts."
+        },
+        {
+          "role": "content-reviewer",
+          "by": "content-reviewer-S3.7.d",
+          "at": "2026-12-25",
+          "verdict": "approve",
+          "scope": [
+            "chess",
+            "en",
+            "vi",
+            "assessment"
+          ],
+          "notes": "Attempt 1: changes requested (the guided line i11l3-03 ended after two of its three right first moves with a text about another move; two choices marked pieces that neither prompt nor options named; minor: a reason that counted two attackers where three attack, a Vietnamese card that stated the checklist as a law, an exchange called even that leaves a small gain). The reviewer's own searches of all 43 positions (every legal move at 4 plies, the accepted, refused and job-doing moves at 6, accepted ones at 8) found no safe move that does the job and is refused, and no accepted move that is a Soldier down. Attempt 2: approve. Checked again: the two new positions of i11l3-03 with Black's replies, the marks and the changed texts against the board, and the class of C2+7 in i11-c15 (a full point down at 8 plies)."
+        }
+      ]
+    },
+    {
+      "id": "i11l4-03",
+      "version": 1,
+      "contentHash": "867dc7418d4538c7e59dad1cc9ca006e98c3de73383842437cdd8581d39598ed",
+      "author": "implementer-S3.7.d",
+      "checks": [
+        {
+          "name": "content validator + pool validator + release test + pilot-i11-unit + pilot-i11-lessons + pilot-i11-pool + pilot-i11-task + pilot-i11-texts",
+          "tool": "npx vitest run src/content",
+          "result": "pass",
+          "at": "2026-12-25"
+        }
+      ],
+      "reviews": [
+        {
+          "role": "wording-reviewer",
+          "by": "codex-wording-reviewer-S3.7.d",
+          "at": "2026-12-25",
+          "verdict": "approve",
+          "scope": [
+            "en",
+            "vi"
+          ],
+          "notes": "Codex wording review, independent of the Codex copywriter. Attempt 1 (159 texts): changes requested (four cards claimed more than the board shows or read like a fixed order of moves, a Vietnamese prompt left out that the Chariot advanced; two shared prompts were questioned and kept with reasons, because they have to say what is graded). Attempt 2 (texts changed after both reviews): all accepted except two prompts, which had to name the marked Advisor and the marked Elephant. Attempt 3: approve, final form of all 160 texts."
+        },
+        {
+          "role": "content-reviewer",
+          "by": "content-reviewer-S3.7.d",
+          "at": "2026-12-25",
+          "verdict": "approve",
+          "scope": [
+            "chess",
+            "en",
+            "vi",
+            "assessment"
+          ],
+          "notes": "Attempt 1: changes requested (the guided line i11l3-03 ended after two of its three right first moves with a text about another move; two choices marked pieces that neither prompt nor options named; minor: a reason that counted two attackers where three attack, a Vietnamese card that stated the checklist as a law, an exchange called even that leaves a small gain). The reviewer's own searches of all 43 positions (every legal move at 4 plies, the accepted, refused and job-doing moves at 6, accepted ones at 8) found no safe move that does the job and is refused, and no accepted move that is a Soldier down. Attempt 2: approve. Checked again: the two new positions of i11l3-03 with Black's replies, the marks and the changed texts against the board, and the class of C2+7 in i11-c15 (a full point down at 8 plies)."
+        }
+      ]
+    },
+    {
+      "id": "i11l4-04",
+      "version": 1,
+      "contentHash": "9b511efba25ee1124e5467e5d0d7fc081560bd6c2d99f1391148acba8deed0be",
+      "author": "implementer-S3.7.d",
+      "checks": [
+        {
+          "name": "content validator + pool validator + release test + pilot-i11-unit + pilot-i11-lessons + pilot-i11-pool + pilot-i11-task + pilot-i11-texts",
+          "tool": "npx vitest run src/content",
+          "result": "pass",
+          "at": "2026-12-25"
+        }
+      ],
+      "reviews": [
+        {
+          "role": "wording-reviewer",
+          "by": "codex-wording-reviewer-S3.7.d",
+          "at": "2026-12-25",
+          "verdict": "approve",
+          "scope": [
+            "en",
+            "vi"
+          ],
+          "notes": "Codex wording review, independent of the Codex copywriter. Attempt 1 (159 texts): changes requested (four cards claimed more than the board shows or read like a fixed order of moves, a Vietnamese prompt left out that the Chariot advanced; two shared prompts were questioned and kept with reasons, because they have to say what is graded). Attempt 2 (texts changed after both reviews): all accepted except two prompts, which had to name the marked Advisor and the marked Elephant. Attempt 3: approve, final form of all 160 texts."
+        },
+        {
+          "role": "content-reviewer",
+          "by": "content-reviewer-S3.7.d",
+          "at": "2026-12-25",
+          "verdict": "approve",
+          "scope": [
+            "chess",
+            "en",
+            "vi",
+            "assessment"
+          ],
+          "notes": "Attempt 1: changes requested (the guided line i11l3-03 ended after two of its three right first moves with a text about another move; two choices marked pieces that neither prompt nor options named; minor: a reason that counted two attackers where three attack, a Vietnamese card that stated the checklist as a law, an exchange called even that leaves a small gain). The reviewer's own searches of all 43 positions (every legal move at 4 plies, the accepted, refused and job-doing moves at 6, accepted ones at 8) found no safe move that does the job and is refused, and no accepted move that is a Soldier down. Attempt 2: approve. Checked again: the two new positions of i11l3-03 with Black's replies, the marks and the changed texts against the board, and the class of C2+7 in i11-c15 (a full point down at 8 plies)."
+        }
+      ]
+    },
+    {
+      "id": "i11l4-05",
+      "version": 1,
+      "contentHash": "66d18a77d737a2444eb62d7519349a66f6c3f7444a2999838e739a69532bfb0b",
+      "author": "implementer-S3.7.d",
+      "checks": [
+        {
+          "name": "content validator + pool validator + release test + pilot-i11-unit + pilot-i11-lessons + pilot-i11-pool + pilot-i11-task + pilot-i11-texts",
+          "tool": "npx vitest run src/content",
+          "result": "pass",
+          "at": "2026-12-25"
+        }
+      ],
+      "reviews": [
+        {
+          "role": "wording-reviewer",
+          "by": "codex-wording-reviewer-S3.7.d",
+          "at": "2026-12-25",
+          "verdict": "approve",
+          "scope": [
+            "en",
+            "vi"
+          ],
+          "notes": "Codex wording review, independent of the Codex copywriter. Attempt 1 (159 texts): changes requested (four cards claimed more than the board shows or read like a fixed order of moves, a Vietnamese prompt left out that the Chariot advanced; two shared prompts were questioned and kept with reasons, because they have to say what is graded). Attempt 2 (texts changed after both reviews): all accepted except two prompts, which had to name the marked Advisor and the marked Elephant. Attempt 3: approve, final form of all 160 texts."
+        },
+        {
+          "role": "content-reviewer",
+          "by": "content-reviewer-S3.7.d",
+          "at": "2026-12-25",
+          "verdict": "approve",
+          "scope": [
+            "chess",
+            "en",
+            "vi",
+            "assessment"
+          ],
+          "notes": "Attempt 1: changes requested (the guided line i11l3-03 ended after two of its three right first moves with a text about another move; two choices marked pieces that neither prompt nor options named; minor: a reason that counted two attackers where three attack, a Vietnamese card that stated the checklist as a law, an exchange called even that leaves a small gain). The reviewer's own searches of all 43 positions (every legal move at 4 plies, the accepted, refused and job-doing moves at 6, accepted ones at 8) found no safe move that does the job and is refused, and no accepted move that is a Soldier down. Attempt 2: approve. Checked again: the two new positions of i11l3-03 with Black's replies, the marks and the changed texts against the board, and the class of C2+7 in i11-c15 (a full point down at 8 plies)."
+        }
+      ]
+    },
+    {
+      "id": "i11l4-06",
+      "version": 1,
+      "contentHash": "58d9f6730448dfe77225eef007c512544c21d2c4c3d534a8e73a8a52f038b575",
+      "author": "implementer-S3.7.d",
+      "checks": [
+        {
+          "name": "content validator + pool validator + release test + pilot-i11-unit + pilot-i11-lessons + pilot-i11-pool + pilot-i11-task + pilot-i11-texts",
+          "tool": "npx vitest run src/content",
+          "result": "pass",
+          "at": "2026-12-25"
+        }
+      ],
+      "reviews": [
+        {
+          "role": "wording-reviewer",
+          "by": "codex-wording-reviewer-S3.7.d",
+          "at": "2026-12-25",
+          "verdict": "approve",
+          "scope": [
+            "en",
+            "vi"
+          ],
+          "notes": "Codex wording review, independent of the Codex copywriter. Attempt 1 (159 texts): changes requested (four cards claimed more than the board shows or read like a fixed order of moves, a Vietnamese prompt left out that the Chariot advanced; two shared prompts were questioned and kept with reasons, because they have to say what is graded). Attempt 2 (texts changed after both reviews): all accepted except two prompts, which had to name the marked Advisor and the marked Elephant. Attempt 3: approve, final form of all 160 texts."
+        },
+        {
+          "role": "content-reviewer",
+          "by": "content-reviewer-S3.7.d",
+          "at": "2026-12-25",
+          "verdict": "approve",
+          "scope": [
+            "chess",
+            "en",
+            "vi",
+            "assessment"
+          ],
+          "notes": "Attempt 1: changes requested (the guided line i11l3-03 ended after two of its three right first moves with a text about another move; two choices marked pieces that neither prompt nor options named; minor: a reason that counted two attackers where three attack, a Vietnamese card that stated the checklist as a law, an exchange called even that leaves a small gain). The reviewer's own searches of all 43 positions (every legal move at 4 plies, the accepted, refused and job-doing moves at 6, accepted ones at 8) found no safe move that does the job and is refused, and no accepted move that is a Soldier down. Attempt 2: approve. Checked again: the two new positions of i11l3-03 with Black's replies, the marks and the changed texts against the board, and the class of C2+7 in i11-c15 (a full point down at 8 plies)."
+        }
+      ]
+    },
+    {
+      "id": "i11l4-07",
+      "version": 1,
+      "contentHash": "2c5d83f67b9a124f357a576a6948d12f3588c659f283b144b2a02e91cf5cb228",
+      "author": "implementer-S3.7.d",
+      "checks": [
+        {
+          "name": "content validator + pool validator + release test + pilot-i11-unit + pilot-i11-lessons + pilot-i11-pool + pilot-i11-task + pilot-i11-texts",
+          "tool": "npx vitest run src/content",
+          "result": "pass",
+          "at": "2026-12-25"
+        }
+      ],
+      "reviews": [
+        {
+          "role": "wording-reviewer",
+          "by": "codex-wording-reviewer-S3.7.d",
+          "at": "2026-12-25",
+          "verdict": "approve",
+          "scope": [
+            "en",
+            "vi"
+          ],
+          "notes": "Codex wording review, independent of the Codex copywriter. Attempt 1 (159 texts): changes requested (four cards claimed more than the board shows or read like a fixed order of moves, a Vietnamese prompt left out that the Chariot advanced; two shared prompts were questioned and kept with reasons, because they have to say what is graded). Attempt 2 (texts changed after both reviews): all accepted except two prompts, which had to name the marked Advisor and the marked Elephant. Attempt 3: approve, final form of all 160 texts."
+        },
+        {
+          "role": "content-reviewer",
+          "by": "content-reviewer-S3.7.d",
+          "at": "2026-12-25",
+          "verdict": "approve",
+          "scope": [
+            "chess",
+            "en",
+            "vi",
+            "assessment"
+          ],
+          "notes": "Attempt 1: changes requested (the guided line i11l3-03 ended after two of its three right first moves with a text about another move; two choices marked pieces that neither prompt nor options named; minor: a reason that counted two attackers where three attack, a Vietnamese card that stated the checklist as a law, an exchange called even that leaves a small gain). The reviewer's own searches of all 43 positions (every legal move at 4 plies, the accepted, refused and job-doing moves at 6, accepted ones at 8) found no safe move that does the job and is refused, and no accepted move that is a Soldier down. Attempt 2: approve. Checked again: the two new positions of i11l3-03 with Black's replies, the marks and the changed texts against the board, and the class of C2+7 in i11-c15 (a full point down at 8 plies)."
+        }
+      ]
+    },
+    {
+      "id": "i11-g2",
+      "version": 1,
+      "contentHash": "aa7c28c15fa38252460d81c989d1de5b4742e4b3fc252edcf547d395dbd5839b",
+      "author": "implementer-S3.7.d",
+      "checks": [
+        {
+          "name": "content validator + pool validator + release test + pilot-i11-unit + pilot-i11-lessons + pilot-i11-pool + pilot-i11-task + pilot-i11-texts",
+          "tool": "npx vitest run src/content",
+          "result": "pass",
+          "at": "2026-12-25"
+        }
+      ],
+      "reviews": [
+        {
+          "role": "wording-reviewer",
+          "by": "codex-wording-reviewer-S3.7.d",
+          "at": "2026-12-25",
+          "verdict": "approve",
+          "scope": [
+            "en",
+            "vi"
+          ],
+          "notes": "Codex wording review, independent of the Codex copywriter. Attempt 1 (159 texts): changes requested (four cards claimed more than the board shows or read like a fixed order of moves, a Vietnamese prompt left out that the Chariot advanced; two shared prompts were questioned and kept with reasons, because they have to say what is graded). Attempt 2 (texts changed after both reviews): all accepted except two prompts, which had to name the marked Advisor and the marked Elephant. Attempt 3: approve, final form of all 160 texts."
+        },
+        {
+          "role": "content-reviewer",
+          "by": "content-reviewer-S3.7.d",
+          "at": "2026-12-25",
+          "verdict": "approve",
+          "scope": [
+            "chess",
+            "en",
+            "vi",
+            "assessment"
+          ],
+          "notes": "Attempt 1: changes requested (the guided line i11l3-03 ended after two of its three right first moves with a text about another move; two choices marked pieces that neither prompt nor options named; minor: a reason that counted two attackers where three attack, a Vietnamese card that stated the checklist as a law, an exchange called even that leaves a small gain). The reviewer's own searches of all 43 positions (every legal move at 4 plies, the accepted, refused and job-doing moves at 6, accepted ones at 8) found no safe move that does the job and is refused, and no accepted move that is a Soldier down. Attempt 2: approve. Checked again: the two new positions of i11l3-03 with Black's replies, the marks and the changed texts against the board, and the class of C2+7 in i11-c15 (a full point down at 8 plies)."
+        }
+      ]
+    },
+    {
+      "id": "i11-c01",
+      "version": 1,
+      "contentHash": "b9437fa3735ad4f54ae93146dce4f5aaf8d37aaeaf6e223f971fb655318b0089",
+      "author": "implementer-S3.7.d",
+      "checks": [
+        {
+          "name": "content validator + pool validator + release test + pilot-i11-unit + pilot-i11-lessons + pilot-i11-pool + pilot-i11-task + pilot-i11-texts",
+          "tool": "npx vitest run src/content",
+          "result": "pass",
+          "at": "2026-12-25"
+        }
+      ],
+      "reviews": [
+        {
+          "role": "wording-reviewer",
+          "by": "codex-wording-reviewer-S3.7.d",
+          "at": "2026-12-25",
+          "verdict": "approve",
+          "scope": [
+            "en",
+            "vi"
+          ],
+          "notes": "Codex wording review, independent of the Codex copywriter. Attempt 1 (159 texts): changes requested (four cards claimed more than the board shows or read like a fixed order of moves, a Vietnamese prompt left out that the Chariot advanced; two shared prompts were questioned and kept with reasons, because they have to say what is graded). Attempt 2 (texts changed after both reviews): all accepted except two prompts, which had to name the marked Advisor and the marked Elephant. Attempt 3: approve, final form of all 160 texts."
+        },
+        {
+          "role": "content-reviewer",
+          "by": "content-reviewer-S3.7.d",
+          "at": "2026-12-25",
+          "verdict": "approve",
+          "scope": [
+            "chess",
+            "en",
+            "vi",
+            "assessment"
+          ],
+          "notes": "Attempt 1: changes requested (the guided line i11l3-03 ended after two of its three right first moves with a text about another move; two choices marked pieces that neither prompt nor options named; minor: a reason that counted two attackers where three attack, a Vietnamese card that stated the checklist as a law, an exchange called even that leaves a small gain). The reviewer's own searches of all 43 positions (every legal move at 4 plies, the accepted, refused and job-doing moves at 6, accepted ones at 8) found no safe move that does the job and is refused, and no accepted move that is a Soldier down. Attempt 2: approve. Checked again: the two new positions of i11l3-03 with Black's replies, the marks and the changed texts against the board, and the class of C2+7 in i11-c15 (a full point down at 8 plies)."
+        }
+      ]
+    },
+    {
+      "id": "i11-c02",
+      "version": 1,
+      "contentHash": "b53d8bf9603fbff3b097a3e11cb3869d1f75b480437d26ae3614b282194774a9",
+      "author": "implementer-S3.7.d",
+      "checks": [
+        {
+          "name": "content validator + pool validator + release test + pilot-i11-unit + pilot-i11-lessons + pilot-i11-pool + pilot-i11-task + pilot-i11-texts",
+          "tool": "npx vitest run src/content",
+          "result": "pass",
+          "at": "2026-12-25"
+        }
+      ],
+      "reviews": [
+        {
+          "role": "wording-reviewer",
+          "by": "codex-wording-reviewer-S3.7.d",
+          "at": "2026-12-25",
+          "verdict": "approve",
+          "scope": [
+            "en",
+            "vi"
+          ],
+          "notes": "Codex wording review, independent of the Codex copywriter. Attempt 1 (159 texts): changes requested (four cards claimed more than the board shows or read like a fixed order of moves, a Vietnamese prompt left out that the Chariot advanced; two shared prompts were questioned and kept with reasons, because they have to say what is graded). Attempt 2 (texts changed after both reviews): all accepted except two prompts, which had to name the marked Advisor and the marked Elephant. Attempt 3: approve, final form of all 160 texts."
+        },
+        {
+          "role": "content-reviewer",
+          "by": "content-reviewer-S3.7.d",
+          "at": "2026-12-25",
+          "verdict": "approve",
+          "scope": [
+            "chess",
+            "en",
+            "vi",
+            "assessment"
+          ],
+          "notes": "Attempt 1: changes requested (the guided line i11l3-03 ended after two of its three right first moves with a text about another move; two choices marked pieces that neither prompt nor options named; minor: a reason that counted two attackers where three attack, a Vietnamese card that stated the checklist as a law, an exchange called even that leaves a small gain). The reviewer's own searches of all 43 positions (every legal move at 4 plies, the accepted, refused and job-doing moves at 6, accepted ones at 8) found no safe move that does the job and is refused, and no accepted move that is a Soldier down. Attempt 2: approve. Checked again: the two new positions of i11l3-03 with Black's replies, the marks and the changed texts against the board, and the class of C2+7 in i11-c15 (a full point down at 8 plies)."
+        }
+      ]
+    },
+    {
+      "id": "i11-c03",
+      "version": 1,
+      "contentHash": "3f63e1fc3b498e5b1b397d2a08d1f44b23e2eda4f8b9045f39b06a66332b5195",
+      "author": "implementer-S3.7.d",
+      "checks": [
+        {
+          "name": "content validator + pool validator + release test + pilot-i11-unit + pilot-i11-lessons + pilot-i11-pool + pilot-i11-task + pilot-i11-texts",
+          "tool": "npx vitest run src/content",
+          "result": "pass",
+          "at": "2026-12-25"
+        }
+      ],
+      "reviews": [
+        {
+          "role": "wording-reviewer",
+          "by": "codex-wording-reviewer-S3.7.d",
+          "at": "2026-12-25",
+          "verdict": "approve",
+          "scope": [
+            "en",
+            "vi"
+          ],
+          "notes": "Codex wording review, independent of the Codex copywriter. Attempt 1 (159 texts): changes requested (four cards claimed more than the board shows or read like a fixed order of moves, a Vietnamese prompt left out that the Chariot advanced; two shared prompts were questioned and kept with reasons, because they have to say what is graded). Attempt 2 (texts changed after both reviews): all accepted except two prompts, which had to name the marked Advisor and the marked Elephant. Attempt 3: approve, final form of all 160 texts."
+        },
+        {
+          "role": "content-reviewer",
+          "by": "content-reviewer-S3.7.d",
+          "at": "2026-12-25",
+          "verdict": "approve",
+          "scope": [
+            "chess",
+            "en",
+            "vi",
+            "assessment"
+          ],
+          "notes": "Attempt 1: changes requested (the guided line i11l3-03 ended after two of its three right first moves with a text about another move; two choices marked pieces that neither prompt nor options named; minor: a reason that counted two attackers where three attack, a Vietnamese card that stated the checklist as a law, an exchange called even that leaves a small gain). The reviewer's own searches of all 43 positions (every legal move at 4 plies, the accepted, refused and job-doing moves at 6, accepted ones at 8) found no safe move that does the job and is refused, and no accepted move that is a Soldier down. Attempt 2: approve. Checked again: the two new positions of i11l3-03 with Black's replies, the marks and the changed texts against the board, and the class of C2+7 in i11-c15 (a full point down at 8 plies)."
+        }
+      ]
+    },
+    {
+      "id": "i11-c04",
+      "version": 1,
+      "contentHash": "735fa2baa7cc732d46380111d018d1d9750ca143bccfd57ef8de2a50f70a64a9",
+      "author": "implementer-S3.7.d",
+      "checks": [
+        {
+          "name": "content validator + pool validator + release test + pilot-i11-unit + pilot-i11-lessons + pilot-i11-pool + pilot-i11-task + pilot-i11-texts",
+          "tool": "npx vitest run src/content",
+          "result": "pass",
+          "at": "2026-12-25"
+        }
+      ],
+      "reviews": [
+        {
+          "role": "wording-reviewer",
+          "by": "codex-wording-reviewer-S3.7.d",
+          "at": "2026-12-25",
+          "verdict": "approve",
+          "scope": [
+            "en",
+            "vi"
+          ],
+          "notes": "Codex wording review, independent of the Codex copywriter. Attempt 1 (159 texts): changes requested (four cards claimed more than the board shows or read like a fixed order of moves, a Vietnamese prompt left out that the Chariot advanced; two shared prompts were questioned and kept with reasons, because they have to say what is graded). Attempt 2 (texts changed after both reviews): all accepted except two prompts, which had to name the marked Advisor and the marked Elephant. Attempt 3: approve, final form of all 160 texts."
+        },
+        {
+          "role": "content-reviewer",
+          "by": "content-reviewer-S3.7.d",
+          "at": "2026-12-25",
+          "verdict": "approve",
+          "scope": [
+            "chess",
+            "en",
+            "vi",
+            "assessment"
+          ],
+          "notes": "Attempt 1: changes requested (the guided line i11l3-03 ended after two of its three right first moves with a text about another move; two choices marked pieces that neither prompt nor options named; minor: a reason that counted two attackers where three attack, a Vietnamese card that stated the checklist as a law, an exchange called even that leaves a small gain). The reviewer's own searches of all 43 positions (every legal move at 4 plies, the accepted, refused and job-doing moves at 6, accepted ones at 8) found no safe move that does the job and is refused, and no accepted move that is a Soldier down. Attempt 2: approve. Checked again: the two new positions of i11l3-03 with Black's replies, the marks and the changed texts against the board, and the class of C2+7 in i11-c15 (a full point down at 8 plies)."
+        }
+      ]
+    },
+    {
+      "id": "i11-c05",
+      "version": 1,
+      "contentHash": "079914175a49a7bc25ede4ec5b9297b631d07833e369014948a46ce5ef6a7b93",
+      "author": "implementer-S3.7.d",
+      "checks": [
+        {
+          "name": "content validator + pool validator + release test + pilot-i11-unit + pilot-i11-lessons + pilot-i11-pool + pilot-i11-task + pilot-i11-texts",
+          "tool": "npx vitest run src/content",
+          "result": "pass",
+          "at": "2026-12-25"
+        }
+      ],
+      "reviews": [
+        {
+          "role": "wording-reviewer",
+          "by": "codex-wording-reviewer-S3.7.d",
+          "at": "2026-12-25",
+          "verdict": "approve",
+          "scope": [
+            "en",
+            "vi"
+          ],
+          "notes": "Codex wording review, independent of the Codex copywriter. Attempt 1 (159 texts): changes requested (four cards claimed more than the board shows or read like a fixed order of moves, a Vietnamese prompt left out that the Chariot advanced; two shared prompts were questioned and kept with reasons, because they have to say what is graded). Attempt 2 (texts changed after both reviews): all accepted except two prompts, which had to name the marked Advisor and the marked Elephant. Attempt 3: approve, final form of all 160 texts."
+        },
+        {
+          "role": "content-reviewer",
+          "by": "content-reviewer-S3.7.d",
+          "at": "2026-12-25",
+          "verdict": "approve",
+          "scope": [
+            "chess",
+            "en",
+            "vi",
+            "assessment"
+          ],
+          "notes": "Attempt 1: changes requested (the guided line i11l3-03 ended after two of its three right first moves with a text about another move; two choices marked pieces that neither prompt nor options named; minor: a reason that counted two attackers where three attack, a Vietnamese card that stated the checklist as a law, an exchange called even that leaves a small gain). The reviewer's own searches of all 43 positions (every legal move at 4 plies, the accepted, refused and job-doing moves at 6, accepted ones at 8) found no safe move that does the job and is refused, and no accepted move that is a Soldier down. Attempt 2: approve. Checked again: the two new positions of i11l3-03 with Black's replies, the marks and the changed texts against the board, and the class of C2+7 in i11-c15 (a full point down at 8 plies)."
+        }
+      ]
+    },
+    {
+      "id": "i11-c06",
+      "version": 1,
+      "contentHash": "4f1ca608f3e82164a61b4625bafbfc7684e3ea2ff7752add15b1fe3dfccf4097",
+      "author": "implementer-S3.7.d",
+      "checks": [
+        {
+          "name": "content validator + pool validator + release test + pilot-i11-unit + pilot-i11-lessons + pilot-i11-pool + pilot-i11-task + pilot-i11-texts",
+          "tool": "npx vitest run src/content",
+          "result": "pass",
+          "at": "2026-12-25"
+        }
+      ],
+      "reviews": [
+        {
+          "role": "wording-reviewer",
+          "by": "codex-wording-reviewer-S3.7.d",
+          "at": "2026-12-25",
+          "verdict": "approve",
+          "scope": [
+            "en",
+            "vi"
+          ],
+          "notes": "Codex wording review, independent of the Codex copywriter. Attempt 1 (159 texts): changes requested (four cards claimed more than the board shows or read like a fixed order of moves, a Vietnamese prompt left out that the Chariot advanced; two shared prompts were questioned and kept with reasons, because they have to say what is graded). Attempt 2 (texts changed after both reviews): all accepted except two prompts, which had to name the marked Advisor and the marked Elephant. Attempt 3: approve, final form of all 160 texts."
+        },
+        {
+          "role": "content-reviewer",
+          "by": "content-reviewer-S3.7.d",
+          "at": "2026-12-25",
+          "verdict": "approve",
+          "scope": [
+            "chess",
+            "en",
+            "vi",
+            "assessment"
+          ],
+          "notes": "Attempt 1: changes requested (the guided line i11l3-03 ended after two of its three right first moves with a text about another move; two choices marked pieces that neither prompt nor options named; minor: a reason that counted two attackers where three attack, a Vietnamese card that stated the checklist as a law, an exchange called even that leaves a small gain). The reviewer's own searches of all 43 positions (every legal move at 4 plies, the accepted, refused and job-doing moves at 6, accepted ones at 8) found no safe move that does the job and is refused, and no accepted move that is a Soldier down. Attempt 2: approve. Checked again: the two new positions of i11l3-03 with Black's replies, the marks and the changed texts against the board, and the class of C2+7 in i11-c15 (a full point down at 8 plies)."
+        }
+      ]
+    },
+    {
+      "id": "i11-c07",
+      "version": 1,
+      "contentHash": "3105a3605d728b7eb1f8b9190087ebaad6543a51a7bb43e19ceb38f003dd1394",
+      "author": "implementer-S3.7.d",
+      "checks": [
+        {
+          "name": "content validator + pool validator + release test + pilot-i11-unit + pilot-i11-lessons + pilot-i11-pool + pilot-i11-task + pilot-i11-texts",
+          "tool": "npx vitest run src/content",
+          "result": "pass",
+          "at": "2026-12-25"
+        }
+      ],
+      "reviews": [
+        {
+          "role": "wording-reviewer",
+          "by": "codex-wording-reviewer-S3.7.d",
+          "at": "2026-12-25",
+          "verdict": "approve",
+          "scope": [
+            "en",
+            "vi"
+          ],
+          "notes": "Codex wording review, independent of the Codex copywriter. Attempt 1 (159 texts): changes requested (four cards claimed more than the board shows or read like a fixed order of moves, a Vietnamese prompt left out that the Chariot advanced; two shared prompts were questioned and kept with reasons, because they have to say what is graded). Attempt 2 (texts changed after both reviews): all accepted except two prompts, which had to name the marked Advisor and the marked Elephant. Attempt 3: approve, final form of all 160 texts."
+        },
+        {
+          "role": "content-reviewer",
+          "by": "content-reviewer-S3.7.d",
+          "at": "2026-12-25",
+          "verdict": "approve",
+          "scope": [
+            "chess",
+            "en",
+            "vi",
+            "assessment"
+          ],
+          "notes": "Attempt 1: changes requested (the guided line i11l3-03 ended after two of its three right first moves with a text about another move; two choices marked pieces that neither prompt nor options named; minor: a reason that counted two attackers where three attack, a Vietnamese card that stated the checklist as a law, an exchange called even that leaves a small gain). The reviewer's own searches of all 43 positions (every legal move at 4 plies, the accepted, refused and job-doing moves at 6, accepted ones at 8) found no safe move that does the job and is refused, and no accepted move that is a Soldier down. Attempt 2: approve. Checked again: the two new positions of i11l3-03 with Black's replies, the marks and the changed texts against the board, and the class of C2+7 in i11-c15 (a full point down at 8 plies)."
+        }
+      ]
+    },
+    {
+      "id": "i11-c08",
+      "version": 1,
+      "contentHash": "65b676fca6846acc945d1e7864137b804c9e0e727eaa06e2dc002276003192f9",
+      "author": "implementer-S3.7.d",
+      "checks": [
+        {
+          "name": "content validator + pool validator + release test + pilot-i11-unit + pilot-i11-lessons + pilot-i11-pool + pilot-i11-task + pilot-i11-texts",
+          "tool": "npx vitest run src/content",
+          "result": "pass",
+          "at": "2026-12-25"
+        }
+      ],
+      "reviews": [
+        {
+          "role": "wording-reviewer",
+          "by": "codex-wording-reviewer-S3.7.d",
+          "at": "2026-12-25",
+          "verdict": "approve",
+          "scope": [
+            "en",
+            "vi"
+          ],
+          "notes": "Codex wording review, independent of the Codex copywriter. Attempt 1 (159 texts): changes requested (four cards claimed more than the board shows or read like a fixed order of moves, a Vietnamese prompt left out that the Chariot advanced; two shared prompts were questioned and kept with reasons, because they have to say what is graded). Attempt 2 (texts changed after both reviews): all accepted except two prompts, which had to name the marked Advisor and the marked Elephant. Attempt 3: approve, final form of all 160 texts."
+        },
+        {
+          "role": "content-reviewer",
+          "by": "content-reviewer-S3.7.d",
+          "at": "2026-12-25",
+          "verdict": "approve",
+          "scope": [
+            "chess",
+            "en",
+            "vi",
+            "assessment"
+          ],
+          "notes": "Attempt 1: changes requested (the guided line i11l3-03 ended after two of its three right first moves with a text about another move; two choices marked pieces that neither prompt nor options named; minor: a reason that counted two attackers where three attack, a Vietnamese card that stated the checklist as a law, an exchange called even that leaves a small gain). The reviewer's own searches of all 43 positions (every legal move at 4 plies, the accepted, refused and job-doing moves at 6, accepted ones at 8) found no safe move that does the job and is refused, and no accepted move that is a Soldier down. Attempt 2: approve. Checked again: the two new positions of i11l3-03 with Black's replies, the marks and the changed texts against the board, and the class of C2+7 in i11-c15 (a full point down at 8 plies)."
+        }
+      ]
+    },
+    {
+      "id": "i11-c09",
+      "version": 1,
+      "contentHash": "756f5c25c8ebbf0b608feb6d70ab0f5d2bd97e49f78b78321f3b43cdb2abab3c",
+      "author": "implementer-S3.7.d",
+      "checks": [
+        {
+          "name": "content validator + pool validator + release test + pilot-i11-unit + pilot-i11-lessons + pilot-i11-pool + pilot-i11-task + pilot-i11-texts",
+          "tool": "npx vitest run src/content",
+          "result": "pass",
+          "at": "2026-12-25"
+        }
+      ],
+      "reviews": [
+        {
+          "role": "wording-reviewer",
+          "by": "codex-wording-reviewer-S3.7.d",
+          "at": "2026-12-25",
+          "verdict": "approve",
+          "scope": [
+            "en",
+            "vi"
+          ],
+          "notes": "Codex wording review, independent of the Codex copywriter. Attempt 1 (159 texts): changes requested (four cards claimed more than the board shows or read like a fixed order of moves, a Vietnamese prompt left out that the Chariot advanced; two shared prompts were questioned and kept with reasons, because they have to say what is graded). Attempt 2 (texts changed after both reviews): all accepted except two prompts, which had to name the marked Advisor and the marked Elephant. Attempt 3: approve, final form of all 160 texts."
+        },
+        {
+          "role": "content-reviewer",
+          "by": "content-reviewer-S3.7.d",
+          "at": "2026-12-25",
+          "verdict": "approve",
+          "scope": [
+            "chess",
+            "en",
+            "vi",
+            "assessment"
+          ],
+          "notes": "Attempt 1: changes requested (the guided line i11l3-03 ended after two of its three right first moves with a text about another move; two choices marked pieces that neither prompt nor options named; minor: a reason that counted two attackers where three attack, a Vietnamese card that stated the checklist as a law, an exchange called even that leaves a small gain). The reviewer's own searches of all 43 positions (every legal move at 4 plies, the accepted, refused and job-doing moves at 6, accepted ones at 8) found no safe move that does the job and is refused, and no accepted move that is a Soldier down. Attempt 2: approve. Checked again: the two new positions of i11l3-03 with Black's replies, the marks and the changed texts against the board, and the class of C2+7 in i11-c15 (a full point down at 8 plies)."
+        }
+      ]
+    },
+    {
+      "id": "i11-c10",
+      "version": 1,
+      "contentHash": "1a708f4cfb9068bed05ecd3e28ffb506ffba70999c140cd6229eb06820e76cfa",
+      "author": "implementer-S3.7.d",
+      "checks": [
+        {
+          "name": "content validator + pool validator + release test + pilot-i11-unit + pilot-i11-lessons + pilot-i11-pool + pilot-i11-task + pilot-i11-texts",
+          "tool": "npx vitest run src/content",
+          "result": "pass",
+          "at": "2026-12-25"
+        }
+      ],
+      "reviews": [
+        {
+          "role": "wording-reviewer",
+          "by": "codex-wording-reviewer-S3.7.d",
+          "at": "2026-12-25",
+          "verdict": "approve",
+          "scope": [
+            "en",
+            "vi"
+          ],
+          "notes": "Codex wording review, independent of the Codex copywriter. Attempt 1 (159 texts): changes requested (four cards claimed more than the board shows or read like a fixed order of moves, a Vietnamese prompt left out that the Chariot advanced; two shared prompts were questioned and kept with reasons, because they have to say what is graded). Attempt 2 (texts changed after both reviews): all accepted except two prompts, which had to name the marked Advisor and the marked Elephant. Attempt 3: approve, final form of all 160 texts."
+        },
+        {
+          "role": "content-reviewer",
+          "by": "content-reviewer-S3.7.d",
+          "at": "2026-12-25",
+          "verdict": "approve",
+          "scope": [
+            "chess",
+            "en",
+            "vi",
+            "assessment"
+          ],
+          "notes": "Attempt 1: changes requested (the guided line i11l3-03 ended after two of its three right first moves with a text about another move; two choices marked pieces that neither prompt nor options named; minor: a reason that counted two attackers where three attack, a Vietnamese card that stated the checklist as a law, an exchange called even that leaves a small gain). The reviewer's own searches of all 43 positions (every legal move at 4 plies, the accepted, refused and job-doing moves at 6, accepted ones at 8) found no safe move that does the job and is refused, and no accepted move that is a Soldier down. Attempt 2: approve. Checked again: the two new positions of i11l3-03 with Black's replies, the marks and the changed texts against the board, and the class of C2+7 in i11-c15 (a full point down at 8 plies)."
+        }
+      ]
+    },
+    {
+      "id": "i11-c11",
+      "version": 1,
+      "contentHash": "bf4eb585aeea28a64097819fc703f999ceadea0a5135ea1cf5d57dfe9fd36e0f",
+      "author": "implementer-S3.7.d",
+      "checks": [
+        {
+          "name": "content validator + pool validator + release test + pilot-i11-unit + pilot-i11-lessons + pilot-i11-pool + pilot-i11-task + pilot-i11-texts",
+          "tool": "npx vitest run src/content",
+          "result": "pass",
+          "at": "2026-12-25"
+        }
+      ],
+      "reviews": [
+        {
+          "role": "wording-reviewer",
+          "by": "codex-wording-reviewer-S3.7.d",
+          "at": "2026-12-25",
+          "verdict": "approve",
+          "scope": [
+            "en",
+            "vi"
+          ],
+          "notes": "Codex wording review, independent of the Codex copywriter. Attempt 1 (159 texts): changes requested (four cards claimed more than the board shows or read like a fixed order of moves, a Vietnamese prompt left out that the Chariot advanced; two shared prompts were questioned and kept with reasons, because they have to say what is graded). Attempt 2 (texts changed after both reviews): all accepted except two prompts, which had to name the marked Advisor and the marked Elephant. Attempt 3: approve, final form of all 160 texts."
+        },
+        {
+          "role": "content-reviewer",
+          "by": "content-reviewer-S3.7.d",
+          "at": "2026-12-25",
+          "verdict": "approve",
+          "scope": [
+            "chess",
+            "en",
+            "vi",
+            "assessment"
+          ],
+          "notes": "Attempt 1: changes requested (the guided line i11l3-03 ended after two of its three right first moves with a text about another move; two choices marked pieces that neither prompt nor options named; minor: a reason that counted two attackers where three attack, a Vietnamese card that stated the checklist as a law, an exchange called even that leaves a small gain). The reviewer's own searches of all 43 positions (every legal move at 4 plies, the accepted, refused and job-doing moves at 6, accepted ones at 8) found no safe move that does the job and is refused, and no accepted move that is a Soldier down. Attempt 2: approve. Checked again: the two new positions of i11l3-03 with Black's replies, the marks and the changed texts against the board, and the class of C2+7 in i11-c15 (a full point down at 8 plies)."
+        }
+      ]
+    },
+    {
+      "id": "i11-c12",
+      "version": 1,
+      "contentHash": "c4554fba9a7f12c86303e006a9d61fb6720a5c63fe90b03f482ae3d49c306ce7",
+      "author": "implementer-S3.7.d",
+      "checks": [
+        {
+          "name": "content validator + pool validator + release test + pilot-i11-unit + pilot-i11-lessons + pilot-i11-pool + pilot-i11-task + pilot-i11-texts",
+          "tool": "npx vitest run src/content",
+          "result": "pass",
+          "at": "2026-12-25"
+        }
+      ],
+      "reviews": [
+        {
+          "role": "wording-reviewer",
+          "by": "codex-wording-reviewer-S3.7.d",
+          "at": "2026-12-25",
+          "verdict": "approve",
+          "scope": [
+            "en",
+            "vi"
+          ],
+          "notes": "Codex wording review, independent of the Codex copywriter. Attempt 1 (159 texts): changes requested (four cards claimed more than the board shows or read like a fixed order of moves, a Vietnamese prompt left out that the Chariot advanced; two shared prompts were questioned and kept with reasons, because they have to say what is graded). Attempt 2 (texts changed after both reviews): all accepted except two prompts, which had to name the marked Advisor and the marked Elephant. Attempt 3: approve, final form of all 160 texts."
+        },
+        {
+          "role": "content-reviewer",
+          "by": "content-reviewer-S3.7.d",
+          "at": "2026-12-25",
+          "verdict": "approve",
+          "scope": [
+            "chess",
+            "en",
+            "vi",
+            "assessment"
+          ],
+          "notes": "Attempt 1: changes requested (the guided line i11l3-03 ended after two of its three right first moves with a text about another move; two choices marked pieces that neither prompt nor options named; minor: a reason that counted two attackers where three attack, a Vietnamese card that stated the checklist as a law, an exchange called even that leaves a small gain). The reviewer's own searches of all 43 positions (every legal move at 4 plies, the accepted, refused and job-doing moves at 6, accepted ones at 8) found no safe move that does the job and is refused, and no accepted move that is a Soldier down. Attempt 2: approve. Checked again: the two new positions of i11l3-03 with Black's replies, the marks and the changed texts against the board, and the class of C2+7 in i11-c15 (a full point down at 8 plies)."
+        }
+      ]
+    },
+    {
+      "id": "i11-c13",
+      "version": 1,
+      "contentHash": "c8d07906c6a204f9c0901930afdc19752f6ea9bba9c60f4e247da52d19974077",
+      "author": "implementer-S3.7.d",
+      "checks": [
+        {
+          "name": "content validator + pool validator + release test + pilot-i11-unit + pilot-i11-lessons + pilot-i11-pool + pilot-i11-task + pilot-i11-texts",
+          "tool": "npx vitest run src/content",
+          "result": "pass",
+          "at": "2026-12-25"
+        }
+      ],
+      "reviews": [
+        {
+          "role": "wording-reviewer",
+          "by": "codex-wording-reviewer-S3.7.d",
+          "at": "2026-12-25",
+          "verdict": "approve",
+          "scope": [
+            "en",
+            "vi"
+          ],
+          "notes": "Codex wording review, independent of the Codex copywriter. Attempt 1 (159 texts): changes requested (four cards claimed more than the board shows or read like a fixed order of moves, a Vietnamese prompt left out that the Chariot advanced; two shared prompts were questioned and kept with reasons, because they have to say what is graded). Attempt 2 (texts changed after both reviews): all accepted except two prompts, which had to name the marked Advisor and the marked Elephant. Attempt 3: approve, final form of all 160 texts."
+        },
+        {
+          "role": "content-reviewer",
+          "by": "content-reviewer-S3.7.d",
+          "at": "2026-12-25",
+          "verdict": "approve",
+          "scope": [
+            "chess",
+            "en",
+            "vi",
+            "assessment"
+          ],
+          "notes": "Attempt 1: changes requested (the guided line i11l3-03 ended after two of its three right first moves with a text about another move; two choices marked pieces that neither prompt nor options named; minor: a reason that counted two attackers where three attack, a Vietnamese card that stated the checklist as a law, an exchange called even that leaves a small gain). The reviewer's own searches of all 43 positions (every legal move at 4 plies, the accepted, refused and job-doing moves at 6, accepted ones at 8) found no safe move that does the job and is refused, and no accepted move that is a Soldier down. Attempt 2: approve. Checked again: the two new positions of i11l3-03 with Black's replies, the marks and the changed texts against the board, and the class of C2+7 in i11-c15 (a full point down at 8 plies)."
+        }
+      ]
+    },
+    {
+      "id": "i11-c14",
+      "version": 1,
+      "contentHash": "f27de3c17bbe52966467e76e04978151f7655303587802850d03930f6573a8da",
+      "author": "implementer-S3.7.d",
+      "checks": [
+        {
+          "name": "content validator + pool validator + release test + pilot-i11-unit + pilot-i11-lessons + pilot-i11-pool + pilot-i11-task + pilot-i11-texts",
+          "tool": "npx vitest run src/content",
+          "result": "pass",
+          "at": "2026-12-25"
+        }
+      ],
+      "reviews": [
+        {
+          "role": "wording-reviewer",
+          "by": "codex-wording-reviewer-S3.7.d",
+          "at": "2026-12-25",
+          "verdict": "approve",
+          "scope": [
+            "en",
+            "vi"
+          ],
+          "notes": "Codex wording review, independent of the Codex copywriter. Attempt 1 (159 texts): changes requested (four cards claimed more than the board shows or read like a fixed order of moves, a Vietnamese prompt left out that the Chariot advanced; two shared prompts were questioned and kept with reasons, because they have to say what is graded). Attempt 2 (texts changed after both reviews): all accepted except two prompts, which had to name the marked Advisor and the marked Elephant. Attempt 3: approve, final form of all 160 texts."
+        },
+        {
+          "role": "content-reviewer",
+          "by": "content-reviewer-S3.7.d",
+          "at": "2026-12-25",
+          "verdict": "approve",
+          "scope": [
+            "chess",
+            "en",
+            "vi",
+            "assessment"
+          ],
+          "notes": "Attempt 1: changes requested (the guided line i11l3-03 ended after two of its three right first moves with a text about another move; two choices marked pieces that neither prompt nor options named; minor: a reason that counted two attackers where three attack, a Vietnamese card that stated the checklist as a law, an exchange called even that leaves a small gain). The reviewer's own searches of all 43 positions (every legal move at 4 plies, the accepted, refused and job-doing moves at 6, accepted ones at 8) found no safe move that does the job and is refused, and no accepted move that is a Soldier down. Attempt 2: approve. Checked again: the two new positions of i11l3-03 with Black's replies, the marks and the changed texts against the board, and the class of C2+7 in i11-c15 (a full point down at 8 plies)."
+        }
+      ]
+    },
+    {
+      "id": "i11-c15",
+      "version": 1,
+      "contentHash": "681bde9b9a9e28133e5fb6d2d1bd3091d9a4659a725c670b428e0d23caf464d3",
+      "author": "implementer-S3.7.d",
+      "checks": [
+        {
+          "name": "content validator + pool validator + release test + pilot-i11-unit + pilot-i11-lessons + pilot-i11-pool + pilot-i11-task + pilot-i11-texts",
+          "tool": "npx vitest run src/content",
+          "result": "pass",
+          "at": "2026-12-25"
+        }
+      ],
+      "reviews": [
+        {
+          "role": "wording-reviewer",
+          "by": "codex-wording-reviewer-S3.7.d",
+          "at": "2026-12-25",
+          "verdict": "approve",
+          "scope": [
+            "en",
+            "vi"
+          ],
+          "notes": "Codex wording review, independent of the Codex copywriter. Attempt 1 (159 texts): changes requested (four cards claimed more than the board shows or read like a fixed order of moves, a Vietnamese prompt left out that the Chariot advanced; two shared prompts were questioned and kept with reasons, because they have to say what is graded). Attempt 2 (texts changed after both reviews): all accepted except two prompts, which had to name the marked Advisor and the marked Elephant. Attempt 3: approve, final form of all 160 texts."
+        },
+        {
+          "role": "content-reviewer",
+          "by": "content-reviewer-S3.7.d",
+          "at": "2026-12-25",
+          "verdict": "approve",
+          "scope": [
+            "chess",
+            "en",
+            "vi",
+            "assessment"
+          ],
+          "notes": "Attempt 1: changes requested (the guided line i11l3-03 ended after two of its three right first moves with a text about another move; two choices marked pieces that neither prompt nor options named; minor: a reason that counted two attackers where three attack, a Vietnamese card that stated the checklist as a law, an exchange called even that leaves a small gain). The reviewer's own searches of all 43 positions (every legal move at 4 plies, the accepted, refused and job-doing moves at 6, accepted ones at 8) found no safe move that does the job and is refused, and no accepted move that is a Soldier down. Attempt 2: approve. Checked again: the two new positions of i11l3-03 with Black's replies, the marks and the changed texts against the board, and the class of C2+7 in i11-c15 (a full point down at 8 plies)."
+        }
+      ]
+    },
+    {
+      "id": "i11-c16",
+      "version": 1,
+      "contentHash": "6653d3919d9373478edc9b6e3a71e384109efe3348e0d737d2e5ec043617426c",
+      "author": "implementer-S3.7.d",
+      "checks": [
+        {
+          "name": "content validator + pool validator + release test + pilot-i11-unit + pilot-i11-lessons + pilot-i11-pool + pilot-i11-task + pilot-i11-texts",
+          "tool": "npx vitest run src/content",
+          "result": "pass",
+          "at": "2026-12-25"
+        }
+      ],
+      "reviews": [
+        {
+          "role": "wording-reviewer",
+          "by": "codex-wording-reviewer-S3.7.d",
+          "at": "2026-12-25",
+          "verdict": "approve",
+          "scope": [
+            "en",
+            "vi"
+          ],
+          "notes": "Codex wording review, independent of the Codex copywriter. Attempt 1 (159 texts): changes requested (four cards claimed more than the board shows or read like a fixed order of moves, a Vietnamese prompt left out that the Chariot advanced; two shared prompts were questioned and kept with reasons, because they have to say what is graded). Attempt 2 (texts changed after both reviews): all accepted except two prompts, which had to name the marked Advisor and the marked Elephant. Attempt 3: approve, final form of all 160 texts."
+        },
+        {
+          "role": "content-reviewer",
+          "by": "content-reviewer-S3.7.d",
+          "at": "2026-12-25",
+          "verdict": "approve",
+          "scope": [
+            "chess",
+            "en",
+            "vi",
+            "assessment"
+          ],
+          "notes": "Attempt 1: changes requested (the guided line i11l3-03 ended after two of its three right first moves with a text about another move; two choices marked pieces that neither prompt nor options named; minor: a reason that counted two attackers where three attack, a Vietnamese card that stated the checklist as a law, an exchange called even that leaves a small gain). The reviewer's own searches of all 43 positions (every legal move at 4 plies, the accepted, refused and job-doing moves at 6, accepted ones at 8) found no safe move that does the job and is refused, and no accepted move that is a Soldier down. Attempt 2: approve. Checked again: the two new positions of i11l3-03 with Black's replies, the marks and the changed texts against the board, and the class of C2+7 in i11-c15 (a full point down at 8 plies)."
+        }
+      ]
+    }
+  ]
+}

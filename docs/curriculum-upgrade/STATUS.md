@@ -7,7 +7,8 @@ Procedure: [DRIVER.md](./DRIVER.md) · Work items: [BACKLOG.md](./BACKLOG.md) ·
 - **Step:** 3 — Curriculum production (step 2 gate passed 2026-11-12; merged into `main`)
 - **Active items:** S3.7 Intermediate C (i08–i11), one unit per PR. REL-1 is live. S3.5 is complete: `i01` (#19), `i02` (#20), `i03` (#21) and
   `i04` (#22, `7f3b93c`, deployed 2026-12-22). S3.6 is complete: `i05` (#23, `fe1cd46`), `i06` (#25, `36c5eca`) and `i07` (#26, `1001a75`, deployed 2026-12-24).
-  S3.7.a `i08` is delivered (#27, `2b09044`, deployed 2026-12-24). S3.7.b `i09` is delivered (#28, `f0e09aa`, deployed 2026-12-25). S3.7.c `i10` is delivered by its own PR. The next item is `i11`.
+  S3.7.a `i08` is delivered (#27, `2b09044`, deployed 2026-12-24). S3.7.b `i09` is delivered (#28, `f0e09aa`, deployed 2026-12-25). S3.7.c `i10` is delivered (#29, `d1c6c62`, deployed
+  2026-12-25). S3.7.d `i11`, the last unit of the level, is delivered by its own PR. The next item is the level release S3.8, after its follow-ups (3) and (7) below.
 - **Open follow-ups:** (1) i03, non-blocking (any change alters approved hashes and needs an i03 re-review): the card / hint wording "take the
   front piece, attack the front piece" is repetitive; the accepted moves of `i03-c12` are deep wins from 5 plies; the contrast items `i03l1-09`,
   `i03-c04` and `i03-c05` share one idea. (2) The local UI checks (`ui:check`, the preview walkthrough, `offline:check`) do not run on the owner's
@@ -35,6 +36,12 @@ Procedure: [DRIVER.md](./DRIVER.md) · Work items: [BACKLOG.md](./BACKLOG.md) ·
 
 ## Completed work and evidence
 
+- 2026-12-25 — **S3.7.d** `i11` (from opening to middlegame): `reviewed`, records `reviews/i11.json` (46). Four lessons (8 cards, 22 practice items with the tasks `i11-g1` as Red and `i11-g2` as Black) and the check pool `i11-check` (16 items, 3
+  critical). The last unit of the Intermediate level. Both colours. New: a predicate about a target that the learner chooses (`attacks` without a named piece), a plan that is judged at the end of a game (`plan`, 03 R3), marked pieces in a guided
+  choice (`highlight`). Plan with every table: `i11-plan.md`. Decisions: D24. Proofs: `pilot-i11-unit.test.ts`, `pilot-i11-lessons.test.ts`, `pilot-i11-pool.test.ts`, `pilot-i11-task.test.ts`, `pilot-i11-texts.test.ts`. Texts by Codex. Reviews
+  (author not the reviewer): wording by an independent Codex reviewer, approved at attempt 3 (attempt 1: too strong or unproven claims in four cards, a Vietnamese prompt with less than the English one; attempt 2: two prompts did not name the marked
+  Advisor and Elephant). Chess and teaching approved at attempt 2 (attempt 1: after two of the three right first moves the guided line `i11l3-03` closed with a text about another move, so the line now goes on after each of them; two choices marked
+  pieces that no text named). Code approved at attempt 2 (attempt 1: no test read which option of five statement choices is the right one). Both tasks pass §5.7 at 20 seeds (item 3 n/a by ruling D).
 - 2026-12-25 — **S3.7.c** `i10` (elementary endgames): `reviewed`, records `reviews/i10.json` (51). Four lessons (9 cards, 26 practice items with the task `i10-g1`) and the check pool `i10-check` (16 items, 3 critical).
   Both colours, winning and holding (02 i10). New: complete endgame tables give the exact result of every move of every item (`src/content/endgame-table.ts`, test-only; `generate-i10.ts prove` checks all 1,208,558 positions), a combination may end
   without a legal move and without check (`ending: "stalemate"`), and guided items mark the points where the enemy General can go (`flightPoints`). Plan with every table: `i10-plan.md`. Decisions: D23. Proofs: `endgame-table.test.ts`,

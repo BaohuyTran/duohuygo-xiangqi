@@ -319,7 +319,8 @@ Each subsection: what exists (Verified), what is needed, the proposal, and open 
   - development count (pieces off their starting points; chariots left the corners; horses not blocked);
   - palace safety: defenders present (advisors/elephants), no open file towards the general for an enemy chariot
     or cannon with a screen;
-  - no own piece hanging; a named enemy piece attacked / restricted (its mobility reduced);
+  - no own piece hanging; a named enemy piece attacked / restricted (its mobility reduced); any enemy piece attacked by
+    ≥ N own pieces (`attacks` without `target`, S3.7.d: the learner chooses the target);
   - soldier structure facts (crossed soldiers, connected soldiers, a soldier's file blocked).
   These are facts, not judgements; the author chooses which facts express the objective.
 - **Layer 3 — author table (§5.3):** the reviewed classification overrides layers 1–2 for listed moves, with a

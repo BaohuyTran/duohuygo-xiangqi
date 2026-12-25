@@ -605,7 +605,8 @@ export async function finishTask(ex: PlayExercise, state: TaskState, deps: TurnD
     return isChecked(o) ? o.value : null;
   };
   if (needs.has('R3')) {
-    const met = ex.objective ? await predicate(ex.objective) : false;
+    const goal = ex.plan ?? ex.objective;
+    const met = goal ? await predicate(goal) : false;
     if (met === null) voids.push('fact-not-checked');
     values.R3 = r3({ objectiveMet: met === true, r1: r1Score, mobilityStart: mobility(start.board, learner), mobilityEnd: mobility(final.board, learner) });
   }
@@ -748,6 +749,12 @@ export async function referenceCandidates(ex: PlayExercise, record: play.GameRec
       cands = narrow(cands, (m) => !mated.has(moveKey(m)));
     }
   }
+  if (ex.plan) {
+    const plan = ex.plan;
+    const kept = await Promise.all(cands.map((move) => ask(deps, { kind: 'predicate', predicate: plan, before: position, moves: [move], side: position.turn })));
+    const holds = new Set(cands.filter((_, i) => { const v = kept[i]; return isChecked(v) && v.value; }));
+    cands = narrow(cands, (m) => holds.has(m));
+  }
   return cands;
 }
 
@@ -758,6 +765,8 @@ export async function referenceCandidates(ex: PlayExercise, record: play.GameRec
  * opponent a perpetual-check win (`handsOverRepetitionWin`) are left out of the policy's candidates. A competent learner
  * also applies the safety routine: moves failing the task's level guard, then moves allowing a forced mate within
  * REFERENCE_MATE_GUARD, are left out too (`referenceCandidates`). With nothing filtered, seed and choice are unchanged.
+ * In a task with a `plan` the prompt says what the last position must show, so this player chooses among the safe moves
+ * after which the plan holds, when there are any. Tasks without `plan` are played as before.
  */
 export function referenceLearner(line: readonly string[] = [], options: { mateGuard?: number } = {}): SimLearner {
   const mateK = options.mateGuard ?? REFERENCE_MATE_GUARD;

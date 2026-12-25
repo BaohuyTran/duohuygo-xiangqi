@@ -552,6 +552,26 @@ describe('content validator: the marked points of the opponent’s General (`fli
   });
 });
 
+describe('content validator: pieces marked on a guided choice (`highlight`, S3.7.d)', () => {
+  const errors = (item: unknown) => validateUnits(newCourseUnit(item)).join('\n');
+  const guided = { ...choiceFixture(), assist: 'G2' };
+
+  it('accepts marks on pieces of either side', () => {
+    expect(errors({ ...guided, highlight: ['e0', 'e9'] })).toBe('');
+  });
+
+  it.each([
+    ['at G1, where it would give the answer away', { ...choiceFixture(), assist: 'G1', highlight: ['e0'] }, /"highlight" gives help: only G2 choices/],
+    ['an empty list', { ...guided, highlight: [] }, /"highlight" must be a non-empty list of squares with a piece on them/],
+    ['one string', { ...guided, highlight: 'e0' }, /"highlight" must be/],
+    ['a point without a piece', { ...guided, highlight: ['e0', 'e5'] }, /"highlight" must be/],
+    ['a square off the board', { ...guided, highlight: ['j0'] }, /"highlight" must be/],
+    ['the same piece twice', { ...guided, highlight: ['e0', 'e0'] }, /"highlight" must be/],
+  ])('rejects %s', (_name, item, pattern) => {
+    expect(errors(item)).toMatch(pattern);
+  });
+});
+
 describe('content validator: decisions, choices, queries and goal "safe" (S2.7)', () => {
   const errors = (...items: unknown[]) => validateUnits(newCourseUnit(...items));
   const decision = (patch: Partial<DecisionExercise> = {}) => ({ ...decisionFixture(), ...patch });

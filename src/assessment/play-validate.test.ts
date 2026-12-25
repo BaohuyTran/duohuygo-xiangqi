@@ -25,6 +25,16 @@ describe('validator: play tasks and reviews (S2.12)', () => {
     expect(errors({ ...hold, cap: 0 })).toMatch(/"cap" must be an integer 1–80/);
   });
 
+  it('"plan" is the R3 predicate of a task that scores R6 too: shape-checked, own-side only (i11)', () => {
+    const both = { ...openingFixture(), rubrics: [{ rubric: 'R6', weight: 40 }, { rubric: 'R3', weight: 35 }, { rubric: 'R1', weight: 25 }] };
+    expect(errors({ ...both, plan: { kind: 'attacks', min: 2 } })).toBe('');
+    expect(errors({ ...both, objective: undefined, plan: { kind: 'attacks', min: 2 } })).toMatch(/R3 needs an "objective" predicate/);
+    expect(errors({ ...both, plan: { kind: 'attacks' } })).toMatch(/plan\.target: must be a square name/);
+    expect(errors({ ...both, plan: { kind: 'not', of: { kind: 'threat' } } })).toMatch(/own-side predicates/);
+    expect(errors({ ...openingFixture(), plan: { kind: 'attacks', min: 2 } })).toMatch(/"plan" is the R3 predicate of a task that also scores R6/);
+    expect(errors({ ...holdFixture(), plan: { kind: 'attacks', min: 2 } })).toMatch(/"plan" is the R3 predicate/);
+  }, 60_000);
+
   it('hold and convert tasks need a verified threat of the opponent at the start', () => {
     const quiet = { ...holdFixture(), tree: undefined, pieces: { e0: 'K', d0: 'A', a2: 'R', f9: 'k', d7: 'n' } };
     expect(errors(quiet)).toMatch(/start from a verified threat/);

@@ -349,6 +349,11 @@ export type ChoiceExercise = PositionSpec & ExerciseMeta & {
   prompt: string;
   multi?: boolean;
   options: ChoiceOption[];
+  /**
+   * Pieces marked on the board: the features the question is about (02 i11). It is help, so only G2 items may have it, and
+   * the prompt or the options must also name the pieces (a mark has no text).
+   */
+  highlight?: string[];
   explanation?: string;
 };
 
@@ -503,6 +508,12 @@ export type PlayExercise = PositionSpec & ExerciseMeta & {
   /** R3's objective predicate (judged at the end, `before` = the start position, `moves` = the whole game); also the
    * objective of the default class off the tree (line share). */
   objective?: Predicate;
+  /**
+   * R3's predicate when a task also scores line share (02 i11: R6 + R3): there `objective` says what ONE move does ("brings
+   * out a piece or joins the attack on a target") and `plan` what the position shows at the END ("two pieces attack one
+   * target"). Judged like R3's `objective`, which it replaces.
+   */
+  plan?: Predicate;
   /**
    * R5's holding predicate (03 §5.3): `end` = judged at the end like `objective`; `any-move` = after some learner move
    * (`before` = the position before that move, `moves` = [that move]; e.g. `threat { created: true }` = counterplay).

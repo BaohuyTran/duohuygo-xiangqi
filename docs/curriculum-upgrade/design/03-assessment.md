@@ -267,7 +267,9 @@ in its main form:
      whole task, as everywhere.
   3. *R3 terms* (`i11-g1`, `i11-g2`) use only **own-side** predicates under F5 (placement and mobility of the learner's
      pieces; a chosen target attacked by at least two learner pieces), evaluated at the end of the task. Predicates
-     that need the opponent's resistance are not used against `safe-sparring`.
+     that need the opponent's resistance are not used against `safe-sparring`. *As built (S3.7.d, D24 no. 3):* both tasks
+     use "at least two own pieces attack one enemy piece" (`attacks {min: 2}`), stored in the field `plan`, because
+     `objective` already grades each single move for the line share.
   4. No result, R4 or R5 term is earned against `safe-sparring`. The §5.7 guard runs on the F5 version of each task; a
      task that fails it stays practice only and the pool supplies another.
 
@@ -442,7 +444,8 @@ Every task used as application evidence must pass these automated checks (conten
 script), otherwise it is practice only:
 
 1. **Achievable:** a reference run (authored line, or a deeper search playing the learner's side) passes for every
-   validation seed.
+   validation seed. In a task with a `plan` (S3.7.d) the simulated player chooses, once its authored line is over, among
+   the safe moves that keep the plan, when there are any: the prompt tells the learner the same (D24 no. 9).
 2. **Naive learners fail.** N1 = random legal moves; N2 = **safe shuffler**, random among moves passing the level's
    safety guard (*h*, *k*). N1 must fail ≥ 90 % of seeded runs of every task; N2 must fail ≥ 80 % of seeded runs of
    every task, including R1-only, R2, R5 tasks and `xb` games. **Calibrated (S2.20, UA6): rates unchanged.** Rates
@@ -481,6 +484,7 @@ Failed-run reports (local only, no network) help reviewers find false failures.
 | Form | Cap | Requirement on the reference path | Pilot evidence |
 | --- | --- | --- | --- |
 | F5 opening (R6) | 8 (*L* = 6 counted moves) | reaches *L*; line-share gate | `b09-g1`, `i08-g1`: cap 8, pass §5.7 at 20 and 50 seeds |
+| F5 opening with a plan (R6 + R3 + R1) | 8 (*L* = 6 counted moves) | reaches *L*; line-share gate; the plan predicate holds at the end (without it at most 72 points) | `i11-g1`, `i11-g2` (S3.7.d): cap 8, pass §5.7 at 20 seeds (reference and second plan 20/20 each, N1 and N2 never pass; N2 void 4/20 and 3/20) |
 | F1 plan (R3) | 4–8, bounded by the tree | ≥ 3 selective learner nodes (ruling F) | `a03-g1`: cap 4, 3 selective nodes per path |
 | F1 hold (R5) | 4–8, bounded by the tree | ≥ 3 narrow positions | `a07-g1`: cap 4, 3 narrow positions |
 | F1c convert (R4) | set per task: the reference line's mate plus margin | mates within the cap for every seed | `i10-g1` (S3.7.c): cap 12 for a win in 5 moves. 20 seeds: the reference passes 20/20 with 100 points, N1 and N2 fail 20/20 each, the second plan passes 20/20, no void run; item 3 n/a by ruling F |

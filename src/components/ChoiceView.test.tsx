@@ -1,7 +1,7 @@
 // @vitest-environment jsdom
 import { cleanup, fireEvent, render, screen, within } from '@testing-library/react';
 import { afterEach, describe, expect, it, vi } from 'vitest';
-import type { Exercise } from '../content/types';
+import type { ChoiceExercise, Exercise } from '../content/types';
 import { I18nProvider } from '../i18n/I18nProvider';
 import { translate } from '../i18n/messages';
 import { itemSeed, shuffleOptions } from '../lessons/choice';
@@ -50,6 +50,34 @@ describe('ChoiceView (through LessonPlayer)', () => {
     expect(screen.getByRole('radiogroup')).toBeTruthy();
     expect(option('a').textContent).toContain('H8+7');
     expect(option('b').textContent).toContain('R1+5');
+  });
+
+  it.each(['red', 'black'] as const)('marks the pieces that a guided question is about, and only with `highlight` (%s learner)', (side) => {
+    const at = (sq: string) => (side === 'red' ? sq : `${sq[0]}${9 - Number(sq[1])}`);
+    const swap = (l: string) => (side === 'red' ? l : l === l.toUpperCase() ? l.toLowerCase() : l.toUpperCase());
+    const red = choiceFixture() as ChoiceExercise & { pieces: Record<string, string> };
+    const item = {
+      ...red,
+      side,
+      turn: side,
+      pieces: Object.fromEntries(Object.entries(red.pieces).map(([sq, l]) => [at(sq), swap(l)])),
+      options: red.options.map((o) => ({ ...o, ...(o.move ? { move: o.move.split('-').map(at).join('-') } : {}) })),
+    } as ChoiceExercise;
+    /** The points with an amber square exactly on their cell, by the names of the cells. */
+    const amber = () => {
+      const centre = (r: Element) => [['x', 'width'], ['y', 'height']].map(([from, size]) => (Number(r.getAttribute(from)) + Number(r.getAttribute(size)) / 2).toFixed(2)).join();
+      const cells = new Map(screen.getAllByRole('gridcell').map((g) => [centre(g.querySelector('rect')!), g.getAttribute('aria-label')!.slice(0, 2)]));
+      return [...document.querySelectorAll('rect[fill="#f59e0b"]')].map((r) => cells.get(centre(r)));
+    };
+    renderChoice([{ ...item, assist: 'G2', highlight: ['b0', 'i0'].map(at) }]);
+    expect(screen.getByRole('grid').dataset.orientation).toBe(side);
+    expect(amber()).toEqual(['b0', 'i0'].map(at));
+    // The marks stay when an option is picked and its move is shown.
+    fireEvent.click(option('a'));
+    expect(amber()).toEqual(['b0', 'i0'].map(at));
+    cleanup();
+    renderChoice([item]);
+    expect(amber()).toEqual([]);
   });
 
   it('a wrong pick shows that option’s feedback, costs a heart and tags its misconception; then the key solves it', () => {
