@@ -84,7 +84,7 @@ Moves are in ICCS squares. Learners see the traditional notation. "after …" is
 | i09l4-06 | line G1 | h2-e2 b9-c7 b2-b5 | h9-g7 | a9-b9 hangs |
 |  |  |  | after h9-g7 h0-g2: c9-e7 g9-e7 | a9-b9 hangs |
 |  |  |  | after h9-g7 b0-c2: c9-e7 g9-e7 | a9-b9 hangs |
-| i09l4-07 | decision G0 | h2-e2 h9-g7 i0-i1 b9-c7 i1-f1 i9-h9 h0-g2 | c6-c5 g6-g5 | b7-b0 loses, a9-b9 hangs |
+| i09l4-07 | decision G0 | h2-e2 h9-g7 i0-i1 b9-c7 c3-c4 i9-h9 b0-c2 | g6-g5 | c6-c5 hangs |
 
 ## 4. The task i09-g1
 

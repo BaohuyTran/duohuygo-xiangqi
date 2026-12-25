@@ -6603,7 +6603,7 @@
           "misconceptions": [
             "i09.m3"
           ],
-          "fen": "r1bakabr1/9/1cn3nc1/p1p1p1p1p/9/9/P1P1P1P1P/1C2C1N2/5R3/RNBAKAB2 b - - 7 4",
+          "fen": "r1bakabr1/9/1cn3nc1/p1p1p1p1p/9/2P6/P3P1P1P/1CN1C4/8R/R1BAKABN1 b - - 7 4",
           "prompt": "i09.p.step",
           "table": [
             {
@@ -6613,9 +6613,10 @@
             },
             {
               "move": "c6-c5",
-              "class": "target",
+              "class": "error",
               "source": "authored",
-              "reason": "i09.r.step"
+              "reason": "i09.r.hangs",
+              "misconception": "i09.m3"
             },
             {
               "move": "e6-e5",
@@ -6660,19 +6661,13 @@
             },
             {
               "move": "b7-b4",
-              "class": "dubious",
+              "class": "error",
               "source": "computed"
             },
             {
               "move": "b7-b3",
               "class": "dubious",
               "source": "computed"
-            },
-            {
-              "move": "b7-b0",
-              "class": "error",
-              "source": "authored",
-              "reason": "i09.r.loses"
             },
             {
               "move": "c7-b9",
@@ -6721,7 +6716,7 @@
             },
             {
               "move": "h7-h2",
-              "class": "error",
+              "class": "dubious",
               "source": "computed"
             },
             {
@@ -6730,16 +6725,9 @@
               "source": "computed"
             },
             {
-              "move": "h7-h0",
-              "class": "dubious",
-              "source": "computed"
-            },
-            {
               "move": "a9-b9",
               "class": "error",
-              "source": "authored",
-              "reason": "i09.r.hangs",
-              "misconception": "i09.m3"
+              "source": "computed"
             },
             {
               "move": "a9-a8",
@@ -6797,6 +6785,7 @@
               "source": "computed"
             }
           ],
+          "alternatives": false,
           "objective": {
             "kind": "any",
             "of": [
@@ -6818,14 +6807,14 @@
           },
           "hints": {
             "idea": "i09l4-07.hint",
-            "move": "c6-c5"
+            "move": "g6-g5"
           },
           "feedback": {
             "purpose": "i09l4-07.purpose",
             "keyReply": "i09l4-07.key",
             "commonError": "i09l4-07.error",
             "temptingAlternative": {
-              "move": "a9-b9",
+              "move": "c6-c5",
               "text": "i09l4-07.tempt"
             }
           }

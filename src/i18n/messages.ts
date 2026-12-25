@@ -7165,24 +7165,24 @@ export const messages = {
     vi: 'Hãy tiến Tốt lộ 3 hoặc 7 mà không mất quân.',
   },
   'i09l4-07.hint': {
-    en: 'What still blocks each Horse’s path forward?',
-    vi: 'Hãy nhìn ngay trước mỗi Mã. Quân nào vẫn đang cản chân Mã?',
+    en: 'Which Soldier can make room for the Horse behind it without letting a Red Soldier take it?',
+    vi: 'Bạn có thể tiến Tốt nào để mở đường cho Mã phía sau mà không bị Tốt Đỏ ăn?',
   },
   'i09l4-07.purpose': {
-    en: 'Red’s Chariot took a different route, but the job is the same. Advancing either Soldier makes room for the Horse behind it.',
-    vi: 'Đỏ ra Xe theo cách khác, nhưng việc bạn cần làm vẫn như cũ. Tiến Tốt nào trong hai Tốt này cũng mở đường cho Mã phía sau.',
+    en: 'Red brought a Chariot out early, but your plan is the same. Your file-7 Soldier makes room for the Horse behind it without coming face to face with a Red Soldier.',
+    vi: 'Đỏ ra Xe sớm, nhưng kế hoạch của bạn vẫn như cũ. Tốt lộ 7 tiến lên mở đường cho Mã phía sau mà không gặp Tốt Đỏ.',
   },
   'i09l4-07.key': {
-    en: 'For example, after P3+1, if Red plays H8+9, you can reply with P1+1.',
-    vi: 'Ví dụ, sau B3.1, nếu Đỏ đi M8.9, bạn có thể đáp B1.1.',
+    en: 'For example, if Red pulls the Chariot back with R1-1, you can continue with P1+1.',
+    vi: 'Chẳng hạn, nếu Đỏ lùi Xe bằng X1/1, bạn có thể đi tiếp B1.1.',
   },
   'i09l4-07.error': {
-    en: 'Check what Red can take in reply and what you’d lose in the exchange.',
-    vi: 'Hãy xem Đỏ có thể ăn quân nào khi đáp lại và bạn có bị thiệt quân sau khi đổi không.',
+    en: 'Before you advance a Soldier, check whether Red can take it straight away.',
+    vi: 'Trước khi tiến Tốt, hãy xem Đỏ có thể ăn ngay Tốt đó không.',
   },
   'i09l4-07.tempt': {
-    en: 'R1=2 puts your Chariot in the line of Red’s Cannon. Red can take it with C8+7.',
-    vi: 'X1-2 đưa Xe vào tầm Pháo Đỏ. Đỏ có thể đi P8.7 ăn Xe.',
+    en: 'If you play P3+1, Red takes your Soldier with P7+1.',
+    vi: 'Nếu bạn đi B3.1, Đỏ ăn Tốt của bạn bằng B7.1.',
   },
   'i09-g1.p': {
     en: 'You play Black against the Central Cannon. Set up the Screen Horses, bring out your pieces and lose nothing.',

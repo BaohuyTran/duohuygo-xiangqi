@@ -87,5 +87,5 @@ export const LATE: Record<string, string> = {
   'i09l4-03 b9-c7 i1-d1 a9-a8': 'e2-c2',
   'i09l4-04 b9-c7': 'c2-c6',
   'i09l4-05 e6-e5': 'e4-e5',
-  'i09l4-07 b7-b0': 'a0-b0',
+  'i09l4-07 c6-c5': 'c4-c5',
 };

@@ -109,7 +109,7 @@ export const LESSONS: Record<string, Item[]> = {
     { id: 'i09l4-04', kind: 'decision', seq: `${S} i0-h0 g6-g5 b2-c2`, assist: 'G2', goal: 'horse-any', own: ['b9-a7'], tempt: 'b9-c7', hint: 'b9-a7' },
     { id: 'i09l4-05', kind: 'decision', seq: 'h2-e2 h9-g7 h0-g2 b9-c7 e3-e4', assist: 'G1', goal: 'elephant', tempt: 'e6-e5', hint: 'c9-e7' },
     { id: 'i09l4-06', kind: 'line', seq: 'h2-e2 b9-c7 b2-b5', assist: 'G1', goal: 'horse', tempt: 'a9-b9', tree: { 'h9-g7': { 'h0-g2': { goal: 'elephant', tree: { 'c9-e7': null } }, 'b0-c2': { goal: 'elephant', tree: { 'c9-e7': null } } } } },
-    { id: 'i09l4-07', kind: 'decision', seq: 'h2-e2 h9-g7 i0-i1 b9-c7 i1-f1 i9-h9 h0-g2', assist: 'G0', prompt: 'step', goal: 'step', tempt: 'a9-b9', hint: 'c6-c5' },
+    { id: 'i09l4-07', kind: 'decision', seq: 'h2-e2 h9-g7 i0-i1 b9-c7 c3-c4 i9-h9 b0-c2', assist: 'G0', prompt: 'step', goal: 'step', tempt: 'c6-c5', hint: 'g6-g5' },
     {
       id: 'i09-g1', kind: 'play', seq: 'h2-e2', goal: 'dev', tempt: 'a9-a8',
       sound: ['c6-c5', 'g6-g5', 'c9-e7', 'g9-e7', 'g7-f5', 'c7-d5', 'h7-i7', 'h7-h3'],
