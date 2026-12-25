@@ -1,0 +1,940 @@
+{
+  "id": "i10-check",
+  "kind": "check",
+  "unit": "i10",
+  "primaryStrand": "DE",
+  "version": 1,
+  "items": [
+    {
+      "type": "decision",
+      "id": "i10-c01",
+      "version": 1,
+      "status": "reviewed",
+      "source": {
+        "kind": "generated",
+        "generator": "i10-endgames",
+        "generatorVersion": "1",
+        "seed": "Kd0 Pe6 kf7 af9"
+      },
+      "side": "red",
+      "assist": "G0",
+      "strand": "DE",
+      "nature": "quiet",
+      "critical": false,
+      "misconceptions": [
+        "i10.m1",
+        "i10.m2"
+      ],
+      "fen": "5a3/9/5k3/4P4/9/9/9/9/9/3K5 w - - 0 1",
+      "prompt": "a03.n.red",
+      "table": [
+        {
+          "move": "d0-e0",
+          "class": "target",
+          "source": "authored",
+          "reason": "i10.r.wins"
+        },
+        {
+          "move": "d0-d1",
+          "class": "error",
+          "source": "authored",
+          "reason": "i10.r.gone"
+        },
+        {
+          "move": "e6-e7",
+          "class": "error",
+          "source": "authored",
+          "reason": "i10.r.taken",
+          "misconception": "i10.m2"
+        },
+        {
+          "move": "e6-d6",
+          "class": "error",
+          "source": "authored",
+          "reason": "i10.r.gone",
+          "misconception": "i10.m1"
+        },
+        {
+          "move": "e6-f6",
+          "class": "error",
+          "source": "authored",
+          "reason": "i10.r.out",
+          "misconception": "i10.m2"
+        }
+      ],
+      "alternatives": false,
+      "feedback": {
+        "purpose": "i10.fb.win.purpose",
+        "keyReply": "i10.fb.win.key",
+        "commonError": "i10.fb.win.error",
+        "temptingAlternative": {
+          "move": "e6-e7",
+          "text": "i10.r.taken"
+        }
+      },
+      "unit": "i10",
+      "objective": "i10l1"
+    },
+    {
+      "type": "decision",
+      "id": "i10-c02",
+      "version": 1,
+      "status": "reviewed",
+      "source": {
+        "kind": "generated",
+        "generator": "i10-endgames",
+        "generatorVersion": "1",
+        "seed": "Kf0 Pd6 ke8 ad7 b"
+      },
+      "side": "black",
+      "assist": "G0",
+      "strand": "DE",
+      "nature": "quiet",
+      "critical": false,
+      "misconceptions": [
+        "i10.m1"
+      ],
+      "fen": "9/4k4/3a5/3P5/9/9/9/9/9/5K3 b - - 0 1",
+      "prompt": "a03.n.black",
+      "table": [
+        {
+          "move": "e8-d8",
+          "class": "target",
+          "source": "authored",
+          "reason": "i10.r.holds"
+        },
+        {
+          "move": "e8-e9",
+          "class": "error",
+          "source": "authored",
+          "reason": "i10.r.loses",
+          "misconception": "i10.m1"
+        },
+        {
+          "move": "e8-e7",
+          "class": "error",
+          "source": "authored",
+          "reason": "i10.r.loses"
+        }
+      ],
+      "alternatives": false,
+      "feedback": {
+        "purpose": "i10.fb.hold.purpose",
+        "keyReply": "i10.fb.hold.key",
+        "commonError": "i10.fb.hold.error",
+        "temptingAlternative": {
+          "move": "e8-e9",
+          "text": "i10.r.loses"
+        }
+      },
+      "unit": "i10",
+      "objective": "i10l1"
+    },
+    {
+      "type": "combination",
+      "id": "i10-c03",
+      "version": 1,
+      "status": "reviewed",
+      "source": {
+        "kind": "generated",
+        "generator": "i10-endgames",
+        "generatorVersion": "1",
+        "seed": "Kf1 Pc9,f8 kd8 ad7 swap"
+      },
+      "side": "black",
+      "assist": "G0",
+      "strand": "DE",
+      "nature": "tactic",
+      "critical": false,
+      "misconceptions": [
+        "i10.m2"
+      ],
+      "fen": "9/5k3/9/9/9/9/9/3A5/3K1p3/2p6 b - - 0 1",
+      "prompt": "a03.n.black",
+      "goal": "checkmate",
+      "moves": 3,
+      "ending": "stalemate",
+      "solution": [
+        {
+          "from": "f8",
+          "to": "e8"
+        },
+        {
+          "from": "d2",
+          "to": "e1"
+        },
+        {
+          "from": "f1",
+          "to": "e1"
+        },
+        {
+          "from": "d1",
+          "to": "d2"
+        },
+        {
+          "from": "e8",
+          "to": "e7"
+        }
+      ],
+      "feedback": {
+        "purpose": "i10.fb.win.purpose",
+        "keyReply": "i10.fb.win.key",
+        "commonError": "i10.fb.win.error",
+        "temptingAlternative": {
+          "move": "f1-e1",
+          "text": "i10.r.taken"
+        }
+      },
+      "unit": "i10",
+      "objective": "i10l1"
+    },
+    {
+      "type": "choice",
+      "id": "i10-c04",
+      "version": 1,
+      "status": "reviewed",
+      "source": {
+        "kind": "generated",
+        "generator": "i10-endgames",
+        "generatorVersion": "1",
+        "seed": "Kd0 Pc9,d8 ke9 ae8"
+      },
+      "side": "red",
+      "assist": "G0",
+      "strand": "DE",
+      "nature": "quiet",
+      "critical": false,
+      "misconceptions": [
+        "i10.m1",
+        "i10.m2"
+      ],
+      "fen": "2P1k4/3Pa4/9/9/9/9/9/9/9/3K5 w - - 0 1",
+      "prompt": "i01.n.c.red",
+      "options": [
+        {
+          "id": "a",
+          "move": "d0-e0",
+          "correct": true,
+          "feedback": "i10.r.wins"
+        },
+        {
+          "id": "b",
+          "move": "d8-e8",
+          "correct": false,
+          "feedback": "i10.r.taken",
+          "misconception": "i10.m2"
+        },
+        {
+          "id": "c",
+          "move": "c9-d9",
+          "correct": false,
+          "feedback": "i10.r.taken",
+          "misconception": "i10.m2"
+        },
+        {
+          "id": "d",
+          "move": "d8-c8",
+          "correct": false,
+          "feedback": "i10.r.gone",
+          "misconception": "i10.m1"
+        }
+      ],
+      "unit": "i10",
+      "objective": "i10l1"
+    },
+    {
+      "type": "decision",
+      "id": "i10-c05",
+      "version": 1,
+      "status": "reviewed",
+      "source": {
+        "kind": "generated",
+        "generator": "i10-endgames",
+        "generatorVersion": "1",
+        "seed": "Kf1 Pb8 kf9 af7"
+      },
+      "side": "red",
+      "assist": "G0",
+      "strand": "DE",
+      "nature": "quiet",
+      "critical": false,
+      "misconceptions": [
+        "i10.m3"
+      ],
+      "fen": "5k3/1P7/5a3/9/9/9/9/9/5K3/9 w - - 0 1",
+      "prompt": "a03.n.red",
+      "table": [
+        {
+          "move": "f1-e1",
+          "class": "error",
+          "source": "authored",
+          "reason": "i10.r.gone"
+        },
+        {
+          "move": "f1-f2",
+          "class": "error",
+          "source": "authored",
+          "reason": "i10.r.gone"
+        },
+        {
+          "move": "f1-f0",
+          "class": "error",
+          "source": "authored",
+          "reason": "i10.r.gone"
+        },
+        {
+          "move": "b8-b9",
+          "class": "error",
+          "source": "authored",
+          "reason": "i10.r.last",
+          "misconception": "i10.m3"
+        },
+        {
+          "move": "b8-a8",
+          "class": "error",
+          "source": "authored",
+          "reason": "i10.r.gone"
+        },
+        {
+          "move": "b8-c8",
+          "class": "target",
+          "source": "authored",
+          "reason": "i10.r.wins"
+        }
+      ],
+      "alternatives": false,
+      "feedback": {
+        "purpose": "i10.fb.win.purpose",
+        "keyReply": "i10.fb.win.key",
+        "commonError": "i10.fb.win.error",
+        "temptingAlternative": {
+          "move": "b8-b9",
+          "text": "i10.r.last"
+        }
+      },
+      "unit": "i10",
+      "objective": "i10l2"
+    },
+    {
+      "type": "decision",
+      "id": "i10-c06",
+      "version": 1,
+      "status": "reviewed",
+      "source": {
+        "kind": "generated",
+        "generator": "i10-endgames",
+        "generatorVersion": "1",
+        "seed": "Kf1 Pd6 ke7 af9,d7 b swap"
+      },
+      "side": "red",
+      "assist": "G0",
+      "strand": "DE",
+      "nature": "quiet",
+      "critical": true,
+      "misconceptions": [],
+      "fen": "9/5k3/9/9/9/9/3p5/3AK4/9/5A3 w - - 0 1",
+      "prompt": "a03.n.red",
+      "table": [
+        {
+          "move": "d2-e1",
+          "class": "target",
+          "source": "authored",
+          "reason": "i10.r.holds"
+        },
+        {
+          "move": "e2-e1",
+          "class": "error",
+          "source": "authored",
+          "reason": "i10.r.loses"
+        },
+        {
+          "move": "f0-e1",
+          "class": "error",
+          "source": "authored",
+          "reason": "i10.r.loses1"
+        }
+      ],
+      "alternatives": false,
+      "feedback": {
+        "purpose": "i10.fb.hold.purpose",
+        "keyReply": "i10.fb.hold.key",
+        "commonError": "i10.fb.hold.error",
+        "temptingAlternative": {
+          "move": "f0-e1",
+          "text": "i10.r.loses1"
+        }
+      },
+      "unit": "i10",
+      "objective": "i10l2"
+    },
+    {
+      "type": "combination",
+      "id": "i10-c07",
+      "version": 1,
+      "status": "reviewed",
+      "source": {
+        "kind": "generated",
+        "generator": "i10-endgames",
+        "generatorVersion": "1",
+        "seed": "Kf0 Pg9,c8 ke9 af7 swap"
+      },
+      "side": "black",
+      "assist": "G0",
+      "strand": "DE",
+      "nature": "tactic",
+      "critical": false,
+      "misconceptions": [
+        "i10.m2"
+      ],
+      "fen": "5k3/9/9/9/9/9/9/5A3/2p6/4K1p2 b - - 0 1",
+      "prompt": "a03.n.black",
+      "goal": "checkmate",
+      "moves": 2,
+      "ending": "stalemate",
+      "solution": [
+        {
+          "from": "c1",
+          "to": "d1"
+        },
+        {
+          "from": "f2",
+          "to": "e1"
+        },
+        {
+          "from": "f9",
+          "to": "e9"
+        }
+      ],
+      "feedback": {
+        "purpose": "i10.fb.win.purpose",
+        "keyReply": "i10.fb.win.key",
+        "commonError": "i10.fb.win.error",
+        "temptingAlternative": {
+          "move": "g0-f0",
+          "text": "i10.r.out"
+        }
+      },
+      "unit": "i10",
+      "objective": "i10l2"
+    },
+    {
+      "type": "decision",
+      "id": "i10-c08",
+      "version": 1,
+      "status": "reviewed",
+      "source": {
+        "kind": "generated",
+        "generator": "i10-endgames",
+        "generatorVersion": "1",
+        "seed": "Kf1 Pe6 kd8 be7"
+      },
+      "side": "red",
+      "assist": "G0",
+      "strand": "DE",
+      "nature": "tactic",
+      "critical": false,
+      "misconceptions": [],
+      "fen": "9/3k5/4b4/4P4/9/9/9/9/5K3/9 w - - 0 1",
+      "prompt": "a03.n.red",
+      "table": [
+        {
+          "move": "f1-e1",
+          "class": "error",
+          "source": "authored",
+          "reason": "i10.r.gone"
+        },
+        {
+          "move": "f1-f2",
+          "class": "error",
+          "source": "authored",
+          "reason": "i10.r.gone"
+        },
+        {
+          "move": "f1-f0",
+          "class": "error",
+          "source": "authored",
+          "reason": "i10.r.gone"
+        },
+        {
+          "move": "e6-e7",
+          "class": "target",
+          "source": "authored",
+          "reason": "i10.r.wins"
+        },
+        {
+          "move": "e6-d6",
+          "class": "error",
+          "source": "authored",
+          "reason": "i10.r.gone"
+        },
+        {
+          "move": "e6-f6",
+          "class": "error",
+          "source": "authored",
+          "reason": "i10.r.gone"
+        }
+      ],
+      "alternatives": false,
+      "feedback": {
+        "purpose": "i10.fb.win.purpose",
+        "keyReply": "i10.fb.win.key",
+        "commonError": "i10.fb.win.error",
+        "temptingAlternative": {
+          "move": "f1-e1",
+          "text": "i10.r.gone"
+        }
+      },
+      "unit": "i10",
+      "objective": "i10l2"
+    },
+    {
+      "type": "choice",
+      "id": "i10-c09",
+      "version": 1,
+      "status": "reviewed",
+      "source": {
+        "kind": "generated",
+        "generator": "i10-endgames",
+        "generatorVersion": "1",
+        "seed": "Kf1 Rd7 kf8 ae8,f7"
+      },
+      "side": "red",
+      "assist": "G0",
+      "strand": "DE",
+      "nature": "quiet",
+      "critical": true,
+      "misconceptions": [
+        "b08.m1",
+        "i10.m2"
+      ],
+      "fen": "9/4ak3/3R1a3/9/9/9/9/9/5K3/9 w - - 0 1",
+      "prompt": "i01.n.c.red",
+      "options": [
+        {
+          "id": "a",
+          "move": "d7-d8",
+          "correct": true,
+          "feedback": "i10.r.wins"
+        },
+        {
+          "id": "b",
+          "move": "d7-f7",
+          "correct": false,
+          "feedback": "i10.r.taken",
+          "misconception": "i10.m2"
+        },
+        {
+          "id": "c",
+          "move": "f1-e1",
+          "correct": false,
+          "feedback": "i10.r.hangs",
+          "misconception": "b08.m1"
+        }
+      ],
+      "unit": "i10",
+      "objective": "i10l3"
+    },
+    {
+      "type": "combination",
+      "id": "i10-c10",
+      "version": 1,
+      "status": "reviewed",
+      "source": {
+        "kind": "generated",
+        "generator": "i10-endgames",
+        "generatorVersion": "1",
+        "seed": "Kf1 Re5 kd7 af7 bc5 swap"
+      },
+      "side": "black",
+      "assist": "G0",
+      "strand": "DE",
+      "nature": "tactic",
+      "critical": false,
+      "misconceptions": [
+        "i10.m2"
+      ],
+      "fen": "9/5k3/9/9/9/2B1r4/9/3K1A3/9/9 b - - 0 1",
+      "prompt": "i10.n.win2.black",
+      "goal": "checkmate",
+      "moves": 2,
+      "solution": [
+        {
+          "from": "f8",
+          "to": "e8"
+        },
+        {
+          "from": "c4",
+          "to": "e2"
+        },
+        {
+          "from": "e4",
+          "to": "d4"
+        }
+      ],
+      "feedback": {
+        "purpose": "i10.fb.win.purpose",
+        "keyReply": "i10.fb.win.key",
+        "commonError": "i10.fb.win.error",
+        "temptingAlternative": {
+          "move": "e4-e2",
+          "text": "i10.r.taken"
+        }
+      },
+      "unit": "i10",
+      "objective": "i10l3"
+    },
+    {
+      "type": "combination",
+      "id": "i10-c11",
+      "version": 1,
+      "status": "reviewed",
+      "source": {
+        "kind": "generated",
+        "generator": "i10-endgames",
+        "generatorVersion": "1",
+        "seed": "Ke0 Rf7 kd8 bg5"
+      },
+      "side": "red",
+      "assist": "G0",
+      "strand": "DE",
+      "nature": "tactic",
+      "critical": false,
+      "misconceptions": [],
+      "fen": "9/3k5/5R3/9/6b2/9/9/9/9/4K4 w - - 0 1",
+      "prompt": "i10.n.win2.red",
+      "goal": "checkmate",
+      "moves": 2,
+      "solution": [
+        {
+          "from": "f7",
+          "to": "f6"
+        },
+        {
+          "from": "g5",
+          "to": "i7"
+        },
+        {
+          "from": "f6",
+          "to": "d6"
+        }
+      ],
+      "feedback": {
+        "purpose": "i10.fb.win.purpose",
+        "keyReply": "i10.fb.win.key",
+        "commonError": "i10.fb.win.error",
+        "temptingAlternative": {
+          "move": "f7-f8",
+          "text": "i10.r.slow"
+        }
+      },
+      "unit": "i10",
+      "objective": "i10l3"
+    },
+    {
+      "type": "choice",
+      "id": "i10-c12",
+      "version": 1,
+      "status": "reviewed",
+      "source": {
+        "kind": "generated",
+        "generator": "i10-endgames",
+        "generatorVersion": "1",
+        "seed": "Kf1 Re7 kd8 bg9 swap"
+      },
+      "side": "black",
+      "assist": "G0",
+      "strand": "DE",
+      "nature": "quiet",
+      "critical": true,
+      "misconceptions": [
+        "b08.m1",
+        "i10.m2"
+      ],
+      "fen": "9/5k3/9/9/9/9/9/4r4/3K5/6B2 b - - 0 1",
+      "prompt": "i01.n.c.black",
+      "options": [
+        {
+          "id": "a",
+          "move": "e2-g2",
+          "correct": true,
+          "feedback": "i10.r.wins"
+        },
+        {
+          "id": "b",
+          "move": "e2-e1",
+          "correct": false,
+          "feedback": "i10.r.taken",
+          "misconception": "i10.m2"
+        },
+        {
+          "id": "c",
+          "move": "e2-d2",
+          "correct": false,
+          "feedback": "i10.r.taken",
+          "misconception": "i10.m2"
+        },
+        {
+          "id": "d",
+          "move": "f8-e8",
+          "correct": false,
+          "feedback": "i10.r.hangs",
+          "misconception": "b08.m1"
+        }
+      ],
+      "unit": "i10",
+      "objective": "i10l3"
+    },
+    {
+      "type": "decision",
+      "id": "i10-c13",
+      "version": 1,
+      "status": "reviewed",
+      "source": {
+        "kind": "generated",
+        "generator": "i10-endgames",
+        "generatorVersion": "1",
+        "seed": "Kf0 Pe8,c7 ke7 af9"
+      },
+      "side": "red",
+      "assist": "G0",
+      "strand": "PA",
+      "nature": "quiet",
+      "critical": false,
+      "misconceptions": [
+        "i10.m2",
+        "i10.m3"
+      ],
+      "fen": "5a3/4P4/2P1k4/9/9/9/9/9/9/5K3 w - - 0 1",
+      "prompt": "a03.n.red",
+      "table": [
+        {
+          "move": "f0-f1",
+          "class": "error",
+          "source": "authored",
+          "reason": "i10.r.hangs"
+        },
+        {
+          "move": "c7-c8",
+          "class": "error",
+          "source": "authored",
+          "reason": "i10.r.hangs",
+          "misconception": "i10.m3"
+        },
+        {
+          "move": "c7-b7",
+          "class": "error",
+          "source": "authored",
+          "reason": "i10.r.hangs"
+        },
+        {
+          "move": "c7-d7",
+          "class": "error",
+          "source": "authored",
+          "reason": "i10.r.taken",
+          "misconception": "i10.m2"
+        },
+        {
+          "move": "e8-e9",
+          "class": "error",
+          "source": "authored",
+          "reason": "i10.r.last",
+          "misconception": "i10.m3"
+        },
+        {
+          "move": "e8-d8",
+          "class": "target",
+          "source": "authored",
+          "reason": "i10.r.wins"
+        },
+        {
+          "move": "e8-f8",
+          "class": "target",
+          "source": "authored",
+          "reason": "i10.r.wins"
+        }
+      ],
+      "feedback": {
+        "purpose": "i10.fb.win.purpose",
+        "keyReply": "i10.fb.win.key",
+        "commonError": "i10.fb.win.error",
+        "temptingAlternative": {
+          "move": "c7-d7",
+          "text": "i10.r.taken"
+        }
+      },
+      "unit": "i10",
+      "objective": "i10l4"
+    },
+    {
+      "type": "decision",
+      "id": "i10-c14",
+      "version": 1,
+      "status": "reviewed",
+      "source": {
+        "kind": "generated",
+        "generator": "i10-endgames",
+        "generatorVersion": "1",
+        "seed": "Kf1 Pf7 kf9 ae8 swap"
+      },
+      "side": "black",
+      "assist": "G0",
+      "strand": "DE",
+      "nature": "tactic",
+      "critical": false,
+      "misconceptions": [],
+      "fen": "9/5k3/9/9/9/9/9/5p3/4A4/5K3 b - - 0 1",
+      "prompt": "a03.n.black",
+      "table": [
+        {
+          "move": "f8-e8",
+          "class": "error",
+          "source": "authored",
+          "reason": "i10.r.hangs"
+        },
+        {
+          "move": "f8-f7",
+          "class": "error",
+          "source": "authored",
+          "reason": "i10.r.hangs"
+        },
+        {
+          "move": "f8-f9",
+          "class": "error",
+          "source": "authored",
+          "reason": "i10.r.hangs"
+        },
+        {
+          "move": "f2-f1",
+          "class": "target",
+          "source": "authored",
+          "reason": "i10.r.wins"
+        }
+      ],
+      "alternatives": false,
+      "feedback": {
+        "purpose": "i10.fb.win.purpose",
+        "keyReply": "i10.fb.win.key",
+        "commonError": "i10.fb.win.error",
+        "temptingAlternative": {
+          "move": "f8-e8",
+          "text": "i10.r.hangs"
+        }
+      },
+      "unit": "i10",
+      "objective": "i10l4"
+    },
+    {
+      "type": "choice",
+      "id": "i10-c15",
+      "version": 1,
+      "status": "reviewed",
+      "source": {
+        "kind": "generated",
+        "generator": "i10-endgames",
+        "generatorVersion": "1",
+        "seed": "Kf2 Pb9,f8 kd9 bi7"
+      },
+      "side": "red",
+      "assist": "G0",
+      "strand": "PA",
+      "nature": "quiet",
+      "critical": false,
+      "misconceptions": [
+        "i06.m3",
+        "i10.m2",
+        "i10.m3"
+      ],
+      "fen": "1P1k5/5P3/8b/9/9/9/9/5K3/9/9 w - - 0 1",
+      "prompt": "i01.n.c.red",
+      "options": [
+        {
+          "id": "a",
+          "move": "f8-e8",
+          "correct": true,
+          "feedback": "i10.r.wins"
+        },
+        {
+          "id": "b",
+          "move": "b9-c9",
+          "correct": false,
+          "feedback": "i10.r.out",
+          "misconception": "i10.m2"
+        },
+        {
+          "id": "c",
+          "move": "f8-f9",
+          "correct": false,
+          "feedback": "i10.r.last",
+          "misconception": "i10.m3"
+        },
+        {
+          "id": "d",
+          "move": "f2-e2",
+          "correct": false,
+          "feedback": "i10.r.gone",
+          "misconception": "i06.m3"
+        }
+      ],
+      "unit": "i10",
+      "objective": "i10l4"
+    },
+    {
+      "type": "combination",
+      "id": "i10-c16",
+      "version": 1,
+      "status": "reviewed",
+      "source": {
+        "kind": "generated",
+        "generator": "i10-endgames",
+        "generatorVersion": "1",
+        "seed": "Kf1 Pe8,d6 kd9 af9 swap"
+      },
+      "side": "black",
+      "assist": "G0",
+      "strand": "DE",
+      "nature": "tactic",
+      "critical": false,
+      "misconceptions": [
+        "i10.m2"
+      ],
+      "fen": "9/5k3/9/9/9/9/3p5/9/4p4/3K1A3 b - - 0 1",
+      "prompt": "i10.n.win3.black",
+      "goal": "checkmate",
+      "moves": 3,
+      "ending": "stalemate",
+      "solution": [
+        {
+          "from": "e1",
+          "to": "f1"
+        },
+        {
+          "from": "d0",
+          "to": "e0"
+        },
+        {
+          "from": "f1",
+          "to": "f0"
+        },
+        {
+          "from": "e0",
+          "to": "d0"
+        },
+        {
+          "from": "d3",
+          "to": "d2"
+        }
+      ],
+      "feedback": {
+        "purpose": "i10.fb.win.purpose",
+        "keyReply": "i10.fb.win.key",
+        "commonError": "i10.fb.win.error",
+        "temptingAlternative": {
+          "move": "e1-e0",
+          "text": "i10.r.taken"
+        }
+      },
+      "unit": "i10",
+      "objective": "i10l4"
+    }
+  ]
+}

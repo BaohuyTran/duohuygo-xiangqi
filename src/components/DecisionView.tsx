@@ -18,6 +18,7 @@ import { formatMove } from '../notation/format';
 import { moveSound, useSound } from '../sound';
 import { Board, type MarkTone } from './Board';
 import { FeedbackLine, FeedbackPanel, PrimaryButton, useOnwardKey, type HeartNote } from './FeedbackPanel';
+import { FlightLine, flightMarks } from './FlightLine';
 import { ThreatLine, threatMove } from './ThreatLine';
 import { useElementHeight } from './useElementHeight';
 
@@ -170,7 +171,8 @@ export function DecisionView({ exercise: ex, onFinished, onMistake, onAnswer, on
   const shownMove = reply ?? played;
   const before = reply ? afterLearner : start;
   const victim = shownMove ? before.board[shownMove.to] : null;
-  const marks = new Map<Square, MarkTone>();
+  const flight = flightMarks(ex, shown);
+  const marks = new Map<Square, MarkTone>(flight?.map((sq) => [sq, 'flight']));
   if (phase === 'answering' && hintMove) {
     if (hintStep >= 2) marks.set(hintMove.from, 'hint');
     if (hintStep >= 3) marks.set(hintMove.to, 'target');
@@ -224,6 +226,7 @@ export function DecisionView({ exercise: ex, onFinished, onMistake, onAnswer, on
         </h2>
         <p className="mb-3 text-sm font-semibold text-stone-500">{t('side.toMove', { side: t(`color.${side}`) })}</p>
         <ThreatLine threat={threat} start={start} played={shownMove !== null} />
+        <FlightLine points={flight} />
         <div className={`board-fit overflow-hidden rounded-xl shadow-md ${phase === 'error' || phase === 'illegal' ? 'feedback-shake' : ''}`}>
           <Board
             position={shown}

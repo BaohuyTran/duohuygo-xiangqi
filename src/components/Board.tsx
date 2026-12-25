@@ -21,9 +21,10 @@ const LABELS: Record<Piece['color'], Record<Piece['type'], string>> = {
 /**
  * zone: a highlighted area · target: a point to move to · pick: chosen by the user ·
  * good: correct · missed: should have been chosen · wrong: should not have been chosen ·
- * hint: a piece or point revealed by a hint.
+ * hint: a piece or point revealed by a hint · flight: where the enemy General could go, drawn like a zone but
+ * never under the colour of the last move (the General often can go back to the point it has just left).
  */
-export type MarkTone = 'zone' | 'target' | 'pick' | 'good' | 'missed' | 'wrong' | 'hint';
+export type MarkTone = 'zone' | 'target' | 'pick' | 'good' | 'missed' | 'wrong' | 'hint' | 'flight';
 
 export interface BoardProps {
   position: Position;
@@ -136,12 +137,13 @@ export function Board({
       {/* Area highlights sit under the grid lines. */}
       {marks &&
         [...marks].map(([sq, tone]) => {
-          if (tone !== 'zone') return null;
+          if (tone !== 'zone' && tone !== 'flight') return null;
           const { x, y } = at(sq);
           return <rect key={`z${sq}`} x={x - 4.6} y={y - 4.6} width="9.2" height="9.2" rx="2" fill="#f59e0b" opacity="0.35" />;
         })}
       {lastMove &&
         [lastMove.from, lastMove.to].map((sq) => {
+          if (marks?.get(sq) === 'flight') return null;
           const { x, y } = at(sq);
           return <rect key={`lm${sq}`} x={x - 4.8} y={y - 4.8} width="9.6" height="9.6" rx="1.5" fill="#2563eb" opacity="0.18" />;
         })}

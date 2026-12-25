@@ -1,0 +1,2045 @@
+{
+  "unit": "i10",
+  "records": [
+    {
+      "id": "i10l1-01",
+      "version": 1,
+      "contentHash": "2c5cc2477cb0c1026b59fd8ea758edd9e484ba98319c48c94a62fa488373ae02",
+      "author": "implementer-S3.7.c",
+      "checks": [
+        {
+          "name": "content validator + pool validator + release test + endgame-table + pilot-i10-unit + pilot-i10-lessons + pilot-i10-pool + pilot-i10-texts",
+          "tool": "npx vitest run src/content",
+          "result": "pass",
+          "at": "2026-12-25"
+        }
+      ],
+      "reviews": [
+        {
+          "role": "wording-reviewer",
+          "by": "codex-wording-reviewer-S3.7.c",
+          "at": "2026-12-25",
+          "verdict": "approve",
+          "scope": [
+            "en",
+            "vi"
+          ],
+          "notes": "Codex wording review, independent of the Codex copywriter. Attempt 1 (136 texts): changes requested (a false English hint, a prompt that promised a reply after the last move). Attempt 2 (138 texts, eight of them new or changed after the chess review): approve. The text of the card i10l1-10 was then shortened, because it hid the lower part of the board on a phone. The reviewer asked for one other English sentence, the copywriter adopted it, and the reviewer confirmed the final form of all 138 texts."
+        },
+        {
+          "role": "content-reviewer",
+          "by": "content-reviewer-S3.7.c",
+          "at": "2026-12-25",
+          "verdict": "approve",
+          "scope": [
+            "chess",
+            "en",
+            "vi",
+            "assessment"
+          ],
+          "notes": "Attempt 1: changes requested (the second plan of the task differed only in its last move; holding was graded but never taught; two texts showed one of two legal replies as forced; numbered prompts in the check without a correct reason in D23; a check choice that piece safety alone solved; restriction practised only with help; an advice text that assumed a loose piece). The reviewer's own solver confirmed every table row, option, line and hold. Attempt 2: approve. Checked again: the changed positions and texts with the reviewer's solver and the engine, the second plan of i10-g1 (it ends in checkmate, 20 of 20 runs pass), near duplicates (1,155 positions, none), misconception counts. One minor remark: the player shows the number of moves left above every combination, also in checks. It is recorded in D23 no. 6 and STATUS."
+        }
+      ]
+    },
+    {
+      "id": "i10l1-02",
+      "version": 1,
+      "contentHash": "d9d5bb54dd832ef6e7586db4c4ec265a25df134b9f53ebf8496513aa5cc28bd3",
+      "author": "implementer-S3.7.c",
+      "checks": [
+        {
+          "name": "content validator + pool validator + release test + endgame-table + pilot-i10-unit + pilot-i10-lessons + pilot-i10-pool + pilot-i10-texts",
+          "tool": "npx vitest run src/content",
+          "result": "pass",
+          "at": "2026-12-25"
+        }
+      ],
+      "reviews": [
+        {
+          "role": "wording-reviewer",
+          "by": "codex-wording-reviewer-S3.7.c",
+          "at": "2026-12-25",
+          "verdict": "approve",
+          "scope": [
+            "en",
+            "vi"
+          ],
+          "notes": "Codex wording review, independent of the Codex copywriter. Attempt 1 (136 texts): changes requested (a false English hint, a prompt that promised a reply after the last move). Attempt 2 (138 texts, eight of them new or changed after the chess review): approve. The text of the card i10l1-10 was then shortened, because it hid the lower part of the board on a phone. The reviewer asked for one other English sentence, the copywriter adopted it, and the reviewer confirmed the final form of all 138 texts."
+        },
+        {
+          "role": "content-reviewer",
+          "by": "content-reviewer-S3.7.c",
+          "at": "2026-12-25",
+          "verdict": "approve",
+          "scope": [
+            "chess",
+            "en",
+            "vi",
+            "assessment"
+          ],
+          "notes": "Attempt 1: changes requested (the second plan of the task differed only in its last move; holding was graded but never taught; two texts showed one of two legal replies as forced; numbered prompts in the check without a correct reason in D23; a check choice that piece safety alone solved; restriction practised only with help; an advice text that assumed a loose piece). The reviewer's own solver confirmed every table row, option, line and hold. Attempt 2: approve. Checked again: the changed positions and texts with the reviewer's solver and the engine, the second plan of i10-g1 (it ends in checkmate, 20 of 20 runs pass), near duplicates (1,155 positions, none), misconception counts. One minor remark: the player shows the number of moves left above every combination, also in checks. It is recorded in D23 no. 6 and STATUS."
+        }
+      ]
+    },
+    {
+      "id": "i10l1-10",
+      "version": 1,
+      "contentHash": "5761de6d4bc21f35bb61dde42b3c53d7cc21321faea350b294d299e05ad0f97a",
+      "author": "implementer-S3.7.c",
+      "checks": [
+        {
+          "name": "content validator + pool validator + release test + endgame-table + pilot-i10-unit + pilot-i10-lessons + pilot-i10-pool + pilot-i10-texts",
+          "tool": "npx vitest run src/content",
+          "result": "pass",
+          "at": "2026-12-25"
+        }
+      ],
+      "reviews": [
+        {
+          "role": "wording-reviewer",
+          "by": "codex-wording-reviewer-S3.7.c",
+          "at": "2026-12-25",
+          "verdict": "approve",
+          "scope": [
+            "en",
+            "vi"
+          ],
+          "notes": "Codex wording review, independent of the Codex copywriter. Attempt 1 (136 texts): changes requested (a false English hint, a prompt that promised a reply after the last move). Attempt 2 (138 texts, eight of them new or changed after the chess review): approve. The text of the card i10l1-10 was then shortened, because it hid the lower part of the board on a phone. The reviewer asked for one other English sentence, the copywriter adopted it, and the reviewer confirmed the final form of all 138 texts."
+        },
+        {
+          "role": "content-reviewer",
+          "by": "content-reviewer-S3.7.c",
+          "at": "2026-12-25",
+          "verdict": "approve",
+          "scope": [
+            "chess",
+            "en",
+            "vi",
+            "assessment"
+          ],
+          "notes": "Attempt 1: changes requested (the second plan of the task differed only in its last move; holding was graded but never taught; two texts showed one of two legal replies as forced; numbered prompts in the check without a correct reason in D23; a check choice that piece safety alone solved; restriction practised only with help; an advice text that assumed a loose piece). The reviewer's own solver confirmed every table row, option, line and hold. Attempt 2: approve. Checked again: the changed positions and texts with the reviewer's solver and the engine, the second plan of i10-g1 (it ends in checkmate, 20 of 20 runs pass), near duplicates (1,155 positions, none), misconception counts. One minor remark: the player shows the number of moves left above every combination, also in checks. It is recorded in D23 no. 6 and STATUS."
+        }
+      ]
+    },
+    {
+      "id": "i10l1-03",
+      "version": 1,
+      "contentHash": "fe5a4ab3a14050608979c0f8272d0914caa5d04e5812b0e6640faac6ce601987",
+      "author": "implementer-S3.7.c",
+      "checks": [
+        {
+          "name": "content validator + pool validator + release test + endgame-table + pilot-i10-unit + pilot-i10-lessons + pilot-i10-pool + pilot-i10-texts",
+          "tool": "npx vitest run src/content",
+          "result": "pass",
+          "at": "2026-12-25"
+        }
+      ],
+      "reviews": [
+        {
+          "role": "wording-reviewer",
+          "by": "codex-wording-reviewer-S3.7.c",
+          "at": "2026-12-25",
+          "verdict": "approve",
+          "scope": [
+            "en",
+            "vi"
+          ],
+          "notes": "Codex wording review, independent of the Codex copywriter. Attempt 1 (136 texts): changes requested (a false English hint, a prompt that promised a reply after the last move). Attempt 2 (138 texts, eight of them new or changed after the chess review): approve. The text of the card i10l1-10 was then shortened, because it hid the lower part of the board on a phone. The reviewer asked for one other English sentence, the copywriter adopted it, and the reviewer confirmed the final form of all 138 texts."
+        },
+        {
+          "role": "content-reviewer",
+          "by": "content-reviewer-S3.7.c",
+          "at": "2026-12-25",
+          "verdict": "approve",
+          "scope": [
+            "chess",
+            "en",
+            "vi",
+            "assessment"
+          ],
+          "notes": "Attempt 1: changes requested (the second plan of the task differed only in its last move; holding was graded but never taught; two texts showed one of two legal replies as forced; numbered prompts in the check without a correct reason in D23; a check choice that piece safety alone solved; restriction practised only with help; an advice text that assumed a loose piece). The reviewer's own solver confirmed every table row, option, line and hold. Attempt 2: approve. Checked again: the changed positions and texts with the reviewer's solver and the engine, the second plan of i10-g1 (it ends in checkmate, 20 of 20 runs pass), near duplicates (1,155 positions, none), misconception counts. One minor remark: the player shows the number of moves left above every combination, also in checks. It is recorded in D23 no. 6 and STATUS."
+        }
+      ]
+    },
+    {
+      "id": "i10l1-04",
+      "version": 1,
+      "contentHash": "bd92eb43d8b0d49cd3332c11696b03ed2f47349c50a12573f6f7eafbd182d841",
+      "author": "implementer-S3.7.c",
+      "checks": [
+        {
+          "name": "content validator + pool validator + release test + endgame-table + pilot-i10-unit + pilot-i10-lessons + pilot-i10-pool + pilot-i10-texts",
+          "tool": "npx vitest run src/content",
+          "result": "pass",
+          "at": "2026-12-25"
+        }
+      ],
+      "reviews": [
+        {
+          "role": "wording-reviewer",
+          "by": "codex-wording-reviewer-S3.7.c",
+          "at": "2026-12-25",
+          "verdict": "approve",
+          "scope": [
+            "en",
+            "vi"
+          ],
+          "notes": "Codex wording review, independent of the Codex copywriter. Attempt 1 (136 texts): changes requested (a false English hint, a prompt that promised a reply after the last move). Attempt 2 (138 texts, eight of them new or changed after the chess review): approve. The text of the card i10l1-10 was then shortened, because it hid the lower part of the board on a phone. The reviewer asked for one other English sentence, the copywriter adopted it, and the reviewer confirmed the final form of all 138 texts."
+        },
+        {
+          "role": "content-reviewer",
+          "by": "content-reviewer-S3.7.c",
+          "at": "2026-12-25",
+          "verdict": "approve",
+          "scope": [
+            "chess",
+            "en",
+            "vi",
+            "assessment"
+          ],
+          "notes": "Attempt 1: changes requested (the second plan of the task differed only in its last move; holding was graded but never taught; two texts showed one of two legal replies as forced; numbered prompts in the check without a correct reason in D23; a check choice that piece safety alone solved; restriction practised only with help; an advice text that assumed a loose piece). The reviewer's own solver confirmed every table row, option, line and hold. Attempt 2: approve. Checked again: the changed positions and texts with the reviewer's solver and the engine, the second plan of i10-g1 (it ends in checkmate, 20 of 20 runs pass), near duplicates (1,155 positions, none), misconception counts. One minor remark: the player shows the number of moves left above every combination, also in checks. It is recorded in D23 no. 6 and STATUS."
+        }
+      ]
+    },
+    {
+      "id": "i10l1-05",
+      "version": 1,
+      "contentHash": "64f9ef92c6060c5d4973a534906bc93c44213f0e98b5603306fa6b92d2b0ef75",
+      "author": "implementer-S3.7.c",
+      "checks": [
+        {
+          "name": "content validator + pool validator + release test + endgame-table + pilot-i10-unit + pilot-i10-lessons + pilot-i10-pool + pilot-i10-texts",
+          "tool": "npx vitest run src/content",
+          "result": "pass",
+          "at": "2026-12-25"
+        }
+      ],
+      "reviews": [
+        {
+          "role": "wording-reviewer",
+          "by": "codex-wording-reviewer-S3.7.c",
+          "at": "2026-12-25",
+          "verdict": "approve",
+          "scope": [
+            "en",
+            "vi"
+          ],
+          "notes": "Codex wording review, independent of the Codex copywriter. Attempt 1 (136 texts): changes requested (a false English hint, a prompt that promised a reply after the last move). Attempt 2 (138 texts, eight of them new or changed after the chess review): approve. The text of the card i10l1-10 was then shortened, because it hid the lower part of the board on a phone. The reviewer asked for one other English sentence, the copywriter adopted it, and the reviewer confirmed the final form of all 138 texts."
+        },
+        {
+          "role": "content-reviewer",
+          "by": "content-reviewer-S3.7.c",
+          "at": "2026-12-25",
+          "verdict": "approve",
+          "scope": [
+            "chess",
+            "en",
+            "vi",
+            "assessment"
+          ],
+          "notes": "Attempt 1: changes requested (the second plan of the task differed only in its last move; holding was graded but never taught; two texts showed one of two legal replies as forced; numbered prompts in the check without a correct reason in D23; a check choice that piece safety alone solved; restriction practised only with help; an advice text that assumed a loose piece). The reviewer's own solver confirmed every table row, option, line and hold. Attempt 2: approve. Checked again: the changed positions and texts with the reviewer's solver and the engine, the second plan of i10-g1 (it ends in checkmate, 20 of 20 runs pass), near duplicates (1,155 positions, none), misconception counts. One minor remark: the player shows the number of moves left above every combination, also in checks. It is recorded in D23 no. 6 and STATUS."
+        }
+      ]
+    },
+    {
+      "id": "i10l1-06",
+      "version": 1,
+      "contentHash": "9587bfbf71db991f6a6b091967f91415db4f77269427a1e215f88c5d95308ab7",
+      "author": "implementer-S3.7.c",
+      "checks": [
+        {
+          "name": "content validator + pool validator + release test + endgame-table + pilot-i10-unit + pilot-i10-lessons + pilot-i10-pool + pilot-i10-texts",
+          "tool": "npx vitest run src/content",
+          "result": "pass",
+          "at": "2026-12-25"
+        }
+      ],
+      "reviews": [
+        {
+          "role": "wording-reviewer",
+          "by": "codex-wording-reviewer-S3.7.c",
+          "at": "2026-12-25",
+          "verdict": "approve",
+          "scope": [
+            "en",
+            "vi"
+          ],
+          "notes": "Codex wording review, independent of the Codex copywriter. Attempt 1 (136 texts): changes requested (a false English hint, a prompt that promised a reply after the last move). Attempt 2 (138 texts, eight of them new or changed after the chess review): approve. The text of the card i10l1-10 was then shortened, because it hid the lower part of the board on a phone. The reviewer asked for one other English sentence, the copywriter adopted it, and the reviewer confirmed the final form of all 138 texts."
+        },
+        {
+          "role": "content-reviewer",
+          "by": "content-reviewer-S3.7.c",
+          "at": "2026-12-25",
+          "verdict": "approve",
+          "scope": [
+            "chess",
+            "en",
+            "vi",
+            "assessment"
+          ],
+          "notes": "Attempt 1: changes requested (the second plan of the task differed only in its last move; holding was graded but never taught; two texts showed one of two legal replies as forced; numbered prompts in the check without a correct reason in D23; a check choice that piece safety alone solved; restriction practised only with help; an advice text that assumed a loose piece). The reviewer's own solver confirmed every table row, option, line and hold. Attempt 2: approve. Checked again: the changed positions and texts with the reviewer's solver and the engine, the second plan of i10-g1 (it ends in checkmate, 20 of 20 runs pass), near duplicates (1,155 positions, none), misconception counts. One minor remark: the player shows the number of moves left above every combination, also in checks. It is recorded in D23 no. 6 and STATUS."
+        }
+      ]
+    },
+    {
+      "id": "i10l1-07",
+      "version": 1,
+      "contentHash": "d8ee9071cdef729ef413550f4126d13ed4d8d72a2f5f02a43117a579c2219829",
+      "author": "implementer-S3.7.c",
+      "checks": [
+        {
+          "name": "content validator + pool validator + release test + endgame-table + pilot-i10-unit + pilot-i10-lessons + pilot-i10-pool + pilot-i10-texts",
+          "tool": "npx vitest run src/content",
+          "result": "pass",
+          "at": "2026-12-25"
+        }
+      ],
+      "reviews": [
+        {
+          "role": "wording-reviewer",
+          "by": "codex-wording-reviewer-S3.7.c",
+          "at": "2026-12-25",
+          "verdict": "approve",
+          "scope": [
+            "en",
+            "vi"
+          ],
+          "notes": "Codex wording review, independent of the Codex copywriter. Attempt 1 (136 texts): changes requested (a false English hint, a prompt that promised a reply after the last move). Attempt 2 (138 texts, eight of them new or changed after the chess review): approve. The text of the card i10l1-10 was then shortened, because it hid the lower part of the board on a phone. The reviewer asked for one other English sentence, the copywriter adopted it, and the reviewer confirmed the final form of all 138 texts."
+        },
+        {
+          "role": "content-reviewer",
+          "by": "content-reviewer-S3.7.c",
+          "at": "2026-12-25",
+          "verdict": "approve",
+          "scope": [
+            "chess",
+            "en",
+            "vi",
+            "assessment"
+          ],
+          "notes": "Attempt 1: changes requested (the second plan of the task differed only in its last move; holding was graded but never taught; two texts showed one of two legal replies as forced; numbered prompts in the check without a correct reason in D23; a check choice that piece safety alone solved; restriction practised only with help; an advice text that assumed a loose piece). The reviewer's own solver confirmed every table row, option, line and hold. Attempt 2: approve. Checked again: the changed positions and texts with the reviewer's solver and the engine, the second plan of i10-g1 (it ends in checkmate, 20 of 20 runs pass), near duplicates (1,155 positions, none), misconception counts. One minor remark: the player shows the number of moves left above every combination, also in checks. It is recorded in D23 no. 6 and STATUS."
+        }
+      ]
+    },
+    {
+      "id": "i10l1-08",
+      "version": 1,
+      "contentHash": "f481895ff4e3f2744fb69b8c5e55f4739d70de33226028ea464335c5a553e4d2",
+      "author": "implementer-S3.7.c",
+      "checks": [
+        {
+          "name": "content validator + pool validator + release test + endgame-table + pilot-i10-unit + pilot-i10-lessons + pilot-i10-pool + pilot-i10-texts",
+          "tool": "npx vitest run src/content",
+          "result": "pass",
+          "at": "2026-12-25"
+        }
+      ],
+      "reviews": [
+        {
+          "role": "wording-reviewer",
+          "by": "codex-wording-reviewer-S3.7.c",
+          "at": "2026-12-25",
+          "verdict": "approve",
+          "scope": [
+            "en",
+            "vi"
+          ],
+          "notes": "Codex wording review, independent of the Codex copywriter. Attempt 1 (136 texts): changes requested (a false English hint, a prompt that promised a reply after the last move). Attempt 2 (138 texts, eight of them new or changed after the chess review): approve. The text of the card i10l1-10 was then shortened, because it hid the lower part of the board on a phone. The reviewer asked for one other English sentence, the copywriter adopted it, and the reviewer confirmed the final form of all 138 texts."
+        },
+        {
+          "role": "content-reviewer",
+          "by": "content-reviewer-S3.7.c",
+          "at": "2026-12-25",
+          "verdict": "approve",
+          "scope": [
+            "chess",
+            "en",
+            "vi",
+            "assessment"
+          ],
+          "notes": "Attempt 1: changes requested (the second plan of the task differed only in its last move; holding was graded but never taught; two texts showed one of two legal replies as forced; numbered prompts in the check without a correct reason in D23; a check choice that piece safety alone solved; restriction practised only with help; an advice text that assumed a loose piece). The reviewer's own solver confirmed every table row, option, line and hold. Attempt 2: approve. Checked again: the changed positions and texts with the reviewer's solver and the engine, the second plan of i10-g1 (it ends in checkmate, 20 of 20 runs pass), near duplicates (1,155 positions, none), misconception counts. One minor remark: the player shows the number of moves left above every combination, also in checks. It is recorded in D23 no. 6 and STATUS."
+        }
+      ]
+    },
+    {
+      "id": "i10l1-09",
+      "version": 1,
+      "contentHash": "6755d2fb21b7dfa6d1c7a61df116e844f3c4b3517cecfec99e8806f378288461",
+      "author": "implementer-S3.7.c",
+      "checks": [
+        {
+          "name": "content validator + pool validator + release test + endgame-table + pilot-i10-unit + pilot-i10-lessons + pilot-i10-pool + pilot-i10-texts",
+          "tool": "npx vitest run src/content",
+          "result": "pass",
+          "at": "2026-12-25"
+        }
+      ],
+      "reviews": [
+        {
+          "role": "wording-reviewer",
+          "by": "codex-wording-reviewer-S3.7.c",
+          "at": "2026-12-25",
+          "verdict": "approve",
+          "scope": [
+            "en",
+            "vi"
+          ],
+          "notes": "Codex wording review, independent of the Codex copywriter. Attempt 1 (136 texts): changes requested (a false English hint, a prompt that promised a reply after the last move). Attempt 2 (138 texts, eight of them new or changed after the chess review): approve. The text of the card i10l1-10 was then shortened, because it hid the lower part of the board on a phone. The reviewer asked for one other English sentence, the copywriter adopted it, and the reviewer confirmed the final form of all 138 texts."
+        },
+        {
+          "role": "content-reviewer",
+          "by": "content-reviewer-S3.7.c",
+          "at": "2026-12-25",
+          "verdict": "approve",
+          "scope": [
+            "chess",
+            "en",
+            "vi",
+            "assessment"
+          ],
+          "notes": "Attempt 1: changes requested (the second plan of the task differed only in its last move; holding was graded but never taught; two texts showed one of two legal replies as forced; numbered prompts in the check without a correct reason in D23; a check choice that piece safety alone solved; restriction practised only with help; an advice text that assumed a loose piece). The reviewer's own solver confirmed every table row, option, line and hold. Attempt 2: approve. Checked again: the changed positions and texts with the reviewer's solver and the engine, the second plan of i10-g1 (it ends in checkmate, 20 of 20 runs pass), near duplicates (1,155 positions, none), misconception counts. One minor remark: the player shows the number of moves left above every combination, also in checks. It is recorded in D23 no. 6 and STATUS."
+        }
+      ]
+    },
+    {
+      "id": "i10l2-01",
+      "version": 1,
+      "contentHash": "2d767672746d90846632d6f90888c02657c54871d706cfd3254a73c0edca9f7e",
+      "author": "implementer-S3.7.c",
+      "checks": [
+        {
+          "name": "content validator + pool validator + release test + endgame-table + pilot-i10-unit + pilot-i10-lessons + pilot-i10-pool + pilot-i10-texts",
+          "tool": "npx vitest run src/content",
+          "result": "pass",
+          "at": "2026-12-25"
+        }
+      ],
+      "reviews": [
+        {
+          "role": "wording-reviewer",
+          "by": "codex-wording-reviewer-S3.7.c",
+          "at": "2026-12-25",
+          "verdict": "approve",
+          "scope": [
+            "en",
+            "vi"
+          ],
+          "notes": "Codex wording review, independent of the Codex copywriter. Attempt 1 (136 texts): changes requested (a false English hint, a prompt that promised a reply after the last move). Attempt 2 (138 texts, eight of them new or changed after the chess review): approve. The text of the card i10l1-10 was then shortened, because it hid the lower part of the board on a phone. The reviewer asked for one other English sentence, the copywriter adopted it, and the reviewer confirmed the final form of all 138 texts."
+        },
+        {
+          "role": "content-reviewer",
+          "by": "content-reviewer-S3.7.c",
+          "at": "2026-12-25",
+          "verdict": "approve",
+          "scope": [
+            "chess",
+            "en",
+            "vi",
+            "assessment"
+          ],
+          "notes": "Attempt 1: changes requested (the second plan of the task differed only in its last move; holding was graded but never taught; two texts showed one of two legal replies as forced; numbered prompts in the check without a correct reason in D23; a check choice that piece safety alone solved; restriction practised only with help; an advice text that assumed a loose piece). The reviewer's own solver confirmed every table row, option, line and hold. Attempt 2: approve. Checked again: the changed positions and texts with the reviewer's solver and the engine, the second plan of i10-g1 (it ends in checkmate, 20 of 20 runs pass), near duplicates (1,155 positions, none), misconception counts. One minor remark: the player shows the number of moves left above every combination, also in checks. It is recorded in D23 no. 6 and STATUS."
+        }
+      ]
+    },
+    {
+      "id": "i10l2-02",
+      "version": 1,
+      "contentHash": "f6be508ffb40e3baf2389e9cf93e89bc34089e94e43bff86b22b81de241d77a5",
+      "author": "implementer-S3.7.c",
+      "checks": [
+        {
+          "name": "content validator + pool validator + release test + endgame-table + pilot-i10-unit + pilot-i10-lessons + pilot-i10-pool + pilot-i10-texts",
+          "tool": "npx vitest run src/content",
+          "result": "pass",
+          "at": "2026-12-25"
+        }
+      ],
+      "reviews": [
+        {
+          "role": "wording-reviewer",
+          "by": "codex-wording-reviewer-S3.7.c",
+          "at": "2026-12-25",
+          "verdict": "approve",
+          "scope": [
+            "en",
+            "vi"
+          ],
+          "notes": "Codex wording review, independent of the Codex copywriter. Attempt 1 (136 texts): changes requested (a false English hint, a prompt that promised a reply after the last move). Attempt 2 (138 texts, eight of them new or changed after the chess review): approve. The text of the card i10l1-10 was then shortened, because it hid the lower part of the board on a phone. The reviewer asked for one other English sentence, the copywriter adopted it, and the reviewer confirmed the final form of all 138 texts."
+        },
+        {
+          "role": "content-reviewer",
+          "by": "content-reviewer-S3.7.c",
+          "at": "2026-12-25",
+          "verdict": "approve",
+          "scope": [
+            "chess",
+            "en",
+            "vi",
+            "assessment"
+          ],
+          "notes": "Attempt 1: changes requested (the second plan of the task differed only in its last move; holding was graded but never taught; two texts showed one of two legal replies as forced; numbered prompts in the check without a correct reason in D23; a check choice that piece safety alone solved; restriction practised only with help; an advice text that assumed a loose piece). The reviewer's own solver confirmed every table row, option, line and hold. Attempt 2: approve. Checked again: the changed positions and texts with the reviewer's solver and the engine, the second plan of i10-g1 (it ends in checkmate, 20 of 20 runs pass), near duplicates (1,155 positions, none), misconception counts. One minor remark: the player shows the number of moves left above every combination, also in checks. It is recorded in D23 no. 6 and STATUS."
+        }
+      ]
+    },
+    {
+      "id": "i10l2-03",
+      "version": 1,
+      "contentHash": "9bb2b52e4aec8d7c00273071479a6048c3c50e50277e9ef477e578f069cd717b",
+      "author": "implementer-S3.7.c",
+      "checks": [
+        {
+          "name": "content validator + pool validator + release test + endgame-table + pilot-i10-unit + pilot-i10-lessons + pilot-i10-pool + pilot-i10-texts",
+          "tool": "npx vitest run src/content",
+          "result": "pass",
+          "at": "2026-12-25"
+        }
+      ],
+      "reviews": [
+        {
+          "role": "wording-reviewer",
+          "by": "codex-wording-reviewer-S3.7.c",
+          "at": "2026-12-25",
+          "verdict": "approve",
+          "scope": [
+            "en",
+            "vi"
+          ],
+          "notes": "Codex wording review, independent of the Codex copywriter. Attempt 1 (136 texts): changes requested (a false English hint, a prompt that promised a reply after the last move). Attempt 2 (138 texts, eight of them new or changed after the chess review): approve. The text of the card i10l1-10 was then shortened, because it hid the lower part of the board on a phone. The reviewer asked for one other English sentence, the copywriter adopted it, and the reviewer confirmed the final form of all 138 texts."
+        },
+        {
+          "role": "content-reviewer",
+          "by": "content-reviewer-S3.7.c",
+          "at": "2026-12-25",
+          "verdict": "approve",
+          "scope": [
+            "chess",
+            "en",
+            "vi",
+            "assessment"
+          ],
+          "notes": "Attempt 1: changes requested (the second plan of the task differed only in its last move; holding was graded but never taught; two texts showed one of two legal replies as forced; numbered prompts in the check without a correct reason in D23; a check choice that piece safety alone solved; restriction practised only with help; an advice text that assumed a loose piece). The reviewer's own solver confirmed every table row, option, line and hold. Attempt 2: approve. Checked again: the changed positions and texts with the reviewer's solver and the engine, the second plan of i10-g1 (it ends in checkmate, 20 of 20 runs pass), near duplicates (1,155 positions, none), misconception counts. One minor remark: the player shows the number of moves left above every combination, also in checks. It is recorded in D23 no. 6 and STATUS."
+        }
+      ]
+    },
+    {
+      "id": "i10l2-04",
+      "version": 1,
+      "contentHash": "08ed6b9a57fcb33f0938b2d5b4ebeae2311ef5452f6817022d7266213c158612",
+      "author": "implementer-S3.7.c",
+      "checks": [
+        {
+          "name": "content validator + pool validator + release test + endgame-table + pilot-i10-unit + pilot-i10-lessons + pilot-i10-pool + pilot-i10-texts",
+          "tool": "npx vitest run src/content",
+          "result": "pass",
+          "at": "2026-12-25"
+        }
+      ],
+      "reviews": [
+        {
+          "role": "wording-reviewer",
+          "by": "codex-wording-reviewer-S3.7.c",
+          "at": "2026-12-25",
+          "verdict": "approve",
+          "scope": [
+            "en",
+            "vi"
+          ],
+          "notes": "Codex wording review, independent of the Codex copywriter. Attempt 1 (136 texts): changes requested (a false English hint, a prompt that promised a reply after the last move). Attempt 2 (138 texts, eight of them new or changed after the chess review): approve. The text of the card i10l1-10 was then shortened, because it hid the lower part of the board on a phone. The reviewer asked for one other English sentence, the copywriter adopted it, and the reviewer confirmed the final form of all 138 texts."
+        },
+        {
+          "role": "content-reviewer",
+          "by": "content-reviewer-S3.7.c",
+          "at": "2026-12-25",
+          "verdict": "approve",
+          "scope": [
+            "chess",
+            "en",
+            "vi",
+            "assessment"
+          ],
+          "notes": "Attempt 1: changes requested (the second plan of the task differed only in its last move; holding was graded but never taught; two texts showed one of two legal replies as forced; numbered prompts in the check without a correct reason in D23; a check choice that piece safety alone solved; restriction practised only with help; an advice text that assumed a loose piece). The reviewer's own solver confirmed every table row, option, line and hold. Attempt 2: approve. Checked again: the changed positions and texts with the reviewer's solver and the engine, the second plan of i10-g1 (it ends in checkmate, 20 of 20 runs pass), near duplicates (1,155 positions, none), misconception counts. One minor remark: the player shows the number of moves left above every combination, also in checks. It is recorded in D23 no. 6 and STATUS."
+        }
+      ]
+    },
+    {
+      "id": "i10l2-05",
+      "version": 1,
+      "contentHash": "b51bbcbb71e6fcdc088cca2f54292d9134909bb1374b03c4e7a9e83ba2a0ef22",
+      "author": "implementer-S3.7.c",
+      "checks": [
+        {
+          "name": "content validator + pool validator + release test + endgame-table + pilot-i10-unit + pilot-i10-lessons + pilot-i10-pool + pilot-i10-texts",
+          "tool": "npx vitest run src/content",
+          "result": "pass",
+          "at": "2026-12-25"
+        }
+      ],
+      "reviews": [
+        {
+          "role": "wording-reviewer",
+          "by": "codex-wording-reviewer-S3.7.c",
+          "at": "2026-12-25",
+          "verdict": "approve",
+          "scope": [
+            "en",
+            "vi"
+          ],
+          "notes": "Codex wording review, independent of the Codex copywriter. Attempt 1 (136 texts): changes requested (a false English hint, a prompt that promised a reply after the last move). Attempt 2 (138 texts, eight of them new or changed after the chess review): approve. The text of the card i10l1-10 was then shortened, because it hid the lower part of the board on a phone. The reviewer asked for one other English sentence, the copywriter adopted it, and the reviewer confirmed the final form of all 138 texts."
+        },
+        {
+          "role": "content-reviewer",
+          "by": "content-reviewer-S3.7.c",
+          "at": "2026-12-25",
+          "verdict": "approve",
+          "scope": [
+            "chess",
+            "en",
+            "vi",
+            "assessment"
+          ],
+          "notes": "Attempt 1: changes requested (the second plan of the task differed only in its last move; holding was graded but never taught; two texts showed one of two legal replies as forced; numbered prompts in the check without a correct reason in D23; a check choice that piece safety alone solved; restriction practised only with help; an advice text that assumed a loose piece). The reviewer's own solver confirmed every table row, option, line and hold. Attempt 2: approve. Checked again: the changed positions and texts with the reviewer's solver and the engine, the second plan of i10-g1 (it ends in checkmate, 20 of 20 runs pass), near duplicates (1,155 positions, none), misconception counts. One minor remark: the player shows the number of moves left above every combination, also in checks. It is recorded in D23 no. 6 and STATUS."
+        }
+      ]
+    },
+    {
+      "id": "i10l2-06",
+      "version": 1,
+      "contentHash": "880c9f7121104429826feb083fdb8bc9a2696283f98df888b852a3a6660bcdf6",
+      "author": "implementer-S3.7.c",
+      "checks": [
+        {
+          "name": "content validator + pool validator + release test + endgame-table + pilot-i10-unit + pilot-i10-lessons + pilot-i10-pool + pilot-i10-texts",
+          "tool": "npx vitest run src/content",
+          "result": "pass",
+          "at": "2026-12-25"
+        }
+      ],
+      "reviews": [
+        {
+          "role": "wording-reviewer",
+          "by": "codex-wording-reviewer-S3.7.c",
+          "at": "2026-12-25",
+          "verdict": "approve",
+          "scope": [
+            "en",
+            "vi"
+          ],
+          "notes": "Codex wording review, independent of the Codex copywriter. Attempt 1 (136 texts): changes requested (a false English hint, a prompt that promised a reply after the last move). Attempt 2 (138 texts, eight of them new or changed after the chess review): approve. The text of the card i10l1-10 was then shortened, because it hid the lower part of the board on a phone. The reviewer asked for one other English sentence, the copywriter adopted it, and the reviewer confirmed the final form of all 138 texts."
+        },
+        {
+          "role": "content-reviewer",
+          "by": "content-reviewer-S3.7.c",
+          "at": "2026-12-25",
+          "verdict": "approve",
+          "scope": [
+            "chess",
+            "en",
+            "vi",
+            "assessment"
+          ],
+          "notes": "Attempt 1: changes requested (the second plan of the task differed only in its last move; holding was graded but never taught; two texts showed one of two legal replies as forced; numbered prompts in the check without a correct reason in D23; a check choice that piece safety alone solved; restriction practised only with help; an advice text that assumed a loose piece). The reviewer's own solver confirmed every table row, option, line and hold. Attempt 2: approve. Checked again: the changed positions and texts with the reviewer's solver and the engine, the second plan of i10-g1 (it ends in checkmate, 20 of 20 runs pass), near duplicates (1,155 positions, none), misconception counts. One minor remark: the player shows the number of moves left above every combination, also in checks. It is recorded in D23 no. 6 and STATUS."
+        }
+      ]
+    },
+    {
+      "id": "i10l2-07",
+      "version": 1,
+      "contentHash": "bc41e04c43160bf84f133238eb436ccb0ca7ee21f3475f3f016420dce34743ce",
+      "author": "implementer-S3.7.c",
+      "checks": [
+        {
+          "name": "content validator + pool validator + release test + endgame-table + pilot-i10-unit + pilot-i10-lessons + pilot-i10-pool + pilot-i10-texts",
+          "tool": "npx vitest run src/content",
+          "result": "pass",
+          "at": "2026-12-25"
+        }
+      ],
+      "reviews": [
+        {
+          "role": "wording-reviewer",
+          "by": "codex-wording-reviewer-S3.7.c",
+          "at": "2026-12-25",
+          "verdict": "approve",
+          "scope": [
+            "en",
+            "vi"
+          ],
+          "notes": "Codex wording review, independent of the Codex copywriter. Attempt 1 (136 texts): changes requested (a false English hint, a prompt that promised a reply after the last move). Attempt 2 (138 texts, eight of them new or changed after the chess review): approve. The text of the card i10l1-10 was then shortened, because it hid the lower part of the board on a phone. The reviewer asked for one other English sentence, the copywriter adopted it, and the reviewer confirmed the final form of all 138 texts."
+        },
+        {
+          "role": "content-reviewer",
+          "by": "content-reviewer-S3.7.c",
+          "at": "2026-12-25",
+          "verdict": "approve",
+          "scope": [
+            "chess",
+            "en",
+            "vi",
+            "assessment"
+          ],
+          "notes": "Attempt 1: changes requested (the second plan of the task differed only in its last move; holding was graded but never taught; two texts showed one of two legal replies as forced; numbered prompts in the check without a correct reason in D23; a check choice that piece safety alone solved; restriction practised only with help; an advice text that assumed a loose piece). The reviewer's own solver confirmed every table row, option, line and hold. Attempt 2: approve. Checked again: the changed positions and texts with the reviewer's solver and the engine, the second plan of i10-g1 (it ends in checkmate, 20 of 20 runs pass), near duplicates (1,155 positions, none), misconception counts. One minor remark: the player shows the number of moves left above every combination, also in checks. It is recorded in D23 no. 6 and STATUS."
+        }
+      ]
+    },
+    {
+      "id": "i10l2-08",
+      "version": 1,
+      "contentHash": "5ef566dc49b0d65426497c5af7f048e5a5d300afb126c9f4dc02ab4ca31f6a35",
+      "author": "implementer-S3.7.c",
+      "checks": [
+        {
+          "name": "content validator + pool validator + release test + endgame-table + pilot-i10-unit + pilot-i10-lessons + pilot-i10-pool + pilot-i10-texts",
+          "tool": "npx vitest run src/content",
+          "result": "pass",
+          "at": "2026-12-25"
+        }
+      ],
+      "reviews": [
+        {
+          "role": "wording-reviewer",
+          "by": "codex-wording-reviewer-S3.7.c",
+          "at": "2026-12-25",
+          "verdict": "approve",
+          "scope": [
+            "en",
+            "vi"
+          ],
+          "notes": "Codex wording review, independent of the Codex copywriter. Attempt 1 (136 texts): changes requested (a false English hint, a prompt that promised a reply after the last move). Attempt 2 (138 texts, eight of them new or changed after the chess review): approve. The text of the card i10l1-10 was then shortened, because it hid the lower part of the board on a phone. The reviewer asked for one other English sentence, the copywriter adopted it, and the reviewer confirmed the final form of all 138 texts."
+        },
+        {
+          "role": "content-reviewer",
+          "by": "content-reviewer-S3.7.c",
+          "at": "2026-12-25",
+          "verdict": "approve",
+          "scope": [
+            "chess",
+            "en",
+            "vi",
+            "assessment"
+          ],
+          "notes": "Attempt 1: changes requested (the second plan of the task differed only in its last move; holding was graded but never taught; two texts showed one of two legal replies as forced; numbered prompts in the check without a correct reason in D23; a check choice that piece safety alone solved; restriction practised only with help; an advice text that assumed a loose piece). The reviewer's own solver confirmed every table row, option, line and hold. Attempt 2: approve. Checked again: the changed positions and texts with the reviewer's solver and the engine, the second plan of i10-g1 (it ends in checkmate, 20 of 20 runs pass), near duplicates (1,155 positions, none), misconception counts. One minor remark: the player shows the number of moves left above every combination, also in checks. It is recorded in D23 no. 6 and STATUS."
+        }
+      ]
+    },
+    {
+      "id": "i10l3-01",
+      "version": 1,
+      "contentHash": "061b94b12a6f6c83431ed8dc901a141897ee0bebb93d23dafd1c77c92a832df1",
+      "author": "implementer-S3.7.c",
+      "checks": [
+        {
+          "name": "content validator + pool validator + release test + endgame-table + pilot-i10-unit + pilot-i10-lessons + pilot-i10-pool + pilot-i10-texts",
+          "tool": "npx vitest run src/content",
+          "result": "pass",
+          "at": "2026-12-25"
+        }
+      ],
+      "reviews": [
+        {
+          "role": "wording-reviewer",
+          "by": "codex-wording-reviewer-S3.7.c",
+          "at": "2026-12-25",
+          "verdict": "approve",
+          "scope": [
+            "en",
+            "vi"
+          ],
+          "notes": "Codex wording review, independent of the Codex copywriter. Attempt 1 (136 texts): changes requested (a false English hint, a prompt that promised a reply after the last move). Attempt 2 (138 texts, eight of them new or changed after the chess review): approve. The text of the card i10l1-10 was then shortened, because it hid the lower part of the board on a phone. The reviewer asked for one other English sentence, the copywriter adopted it, and the reviewer confirmed the final form of all 138 texts."
+        },
+        {
+          "role": "content-reviewer",
+          "by": "content-reviewer-S3.7.c",
+          "at": "2026-12-25",
+          "verdict": "approve",
+          "scope": [
+            "chess",
+            "en",
+            "vi",
+            "assessment"
+          ],
+          "notes": "Attempt 1: changes requested (the second plan of the task differed only in its last move; holding was graded but never taught; two texts showed one of two legal replies as forced; numbered prompts in the check without a correct reason in D23; a check choice that piece safety alone solved; restriction practised only with help; an advice text that assumed a loose piece). The reviewer's own solver confirmed every table row, option, line and hold. Attempt 2: approve. Checked again: the changed positions and texts with the reviewer's solver and the engine, the second plan of i10-g1 (it ends in checkmate, 20 of 20 runs pass), near duplicates (1,155 positions, none), misconception counts. One minor remark: the player shows the number of moves left above every combination, also in checks. It is recorded in D23 no. 6 and STATUS."
+        }
+      ]
+    },
+    {
+      "id": "i10l3-02",
+      "version": 1,
+      "contentHash": "e66d4351aebb04fc0462748073748f0db8d459ef5028890ad50689a7687814ea",
+      "author": "implementer-S3.7.c",
+      "checks": [
+        {
+          "name": "content validator + pool validator + release test + endgame-table + pilot-i10-unit + pilot-i10-lessons + pilot-i10-pool + pilot-i10-texts",
+          "tool": "npx vitest run src/content",
+          "result": "pass",
+          "at": "2026-12-25"
+        }
+      ],
+      "reviews": [
+        {
+          "role": "wording-reviewer",
+          "by": "codex-wording-reviewer-S3.7.c",
+          "at": "2026-12-25",
+          "verdict": "approve",
+          "scope": [
+            "en",
+            "vi"
+          ],
+          "notes": "Codex wording review, independent of the Codex copywriter. Attempt 1 (136 texts): changes requested (a false English hint, a prompt that promised a reply after the last move). Attempt 2 (138 texts, eight of them new or changed after the chess review): approve. The text of the card i10l1-10 was then shortened, because it hid the lower part of the board on a phone. The reviewer asked for one other English sentence, the copywriter adopted it, and the reviewer confirmed the final form of all 138 texts."
+        },
+        {
+          "role": "content-reviewer",
+          "by": "content-reviewer-S3.7.c",
+          "at": "2026-12-25",
+          "verdict": "approve",
+          "scope": [
+            "chess",
+            "en",
+            "vi",
+            "assessment"
+          ],
+          "notes": "Attempt 1: changes requested (the second plan of the task differed only in its last move; holding was graded but never taught; two texts showed one of two legal replies as forced; numbered prompts in the check without a correct reason in D23; a check choice that piece safety alone solved; restriction practised only with help; an advice text that assumed a loose piece). The reviewer's own solver confirmed every table row, option, line and hold. Attempt 2: approve. Checked again: the changed positions and texts with the reviewer's solver and the engine, the second plan of i10-g1 (it ends in checkmate, 20 of 20 runs pass), near duplicates (1,155 positions, none), misconception counts. One minor remark: the player shows the number of moves left above every combination, also in checks. It is recorded in D23 no. 6 and STATUS."
+        }
+      ]
+    },
+    {
+      "id": "i10l3-03",
+      "version": 1,
+      "contentHash": "476493bc52e33a58e510c0acacc86d50e3b34f9657716c21a0e06d901b8f8148",
+      "author": "implementer-S3.7.c",
+      "checks": [
+        {
+          "name": "content validator + pool validator + release test + endgame-table + pilot-i10-unit + pilot-i10-lessons + pilot-i10-pool + pilot-i10-texts",
+          "tool": "npx vitest run src/content",
+          "result": "pass",
+          "at": "2026-12-25"
+        }
+      ],
+      "reviews": [
+        {
+          "role": "wording-reviewer",
+          "by": "codex-wording-reviewer-S3.7.c",
+          "at": "2026-12-25",
+          "verdict": "approve",
+          "scope": [
+            "en",
+            "vi"
+          ],
+          "notes": "Codex wording review, independent of the Codex copywriter. Attempt 1 (136 texts): changes requested (a false English hint, a prompt that promised a reply after the last move). Attempt 2 (138 texts, eight of them new or changed after the chess review): approve. The text of the card i10l1-10 was then shortened, because it hid the lower part of the board on a phone. The reviewer asked for one other English sentence, the copywriter adopted it, and the reviewer confirmed the final form of all 138 texts."
+        },
+        {
+          "role": "content-reviewer",
+          "by": "content-reviewer-S3.7.c",
+          "at": "2026-12-25",
+          "verdict": "approve",
+          "scope": [
+            "chess",
+            "en",
+            "vi",
+            "assessment"
+          ],
+          "notes": "Attempt 1: changes requested (the second plan of the task differed only in its last move; holding was graded but never taught; two texts showed one of two legal replies as forced; numbered prompts in the check without a correct reason in D23; a check choice that piece safety alone solved; restriction practised only with help; an advice text that assumed a loose piece). The reviewer's own solver confirmed every table row, option, line and hold. Attempt 2: approve. Checked again: the changed positions and texts with the reviewer's solver and the engine, the second plan of i10-g1 (it ends in checkmate, 20 of 20 runs pass), near duplicates (1,155 positions, none), misconception counts. One minor remark: the player shows the number of moves left above every combination, also in checks. It is recorded in D23 no. 6 and STATUS."
+        }
+      ]
+    },
+    {
+      "id": "i10l3-04",
+      "version": 1,
+      "contentHash": "e3e954172adc1340f6d68c4ad9f46a6639ac045c3a365d860caf9e98d23f3f4c",
+      "author": "implementer-S3.7.c",
+      "checks": [
+        {
+          "name": "content validator + pool validator + release test + endgame-table + pilot-i10-unit + pilot-i10-lessons + pilot-i10-pool + pilot-i10-texts",
+          "tool": "npx vitest run src/content",
+          "result": "pass",
+          "at": "2026-12-25"
+        }
+      ],
+      "reviews": [
+        {
+          "role": "wording-reviewer",
+          "by": "codex-wording-reviewer-S3.7.c",
+          "at": "2026-12-25",
+          "verdict": "approve",
+          "scope": [
+            "en",
+            "vi"
+          ],
+          "notes": "Codex wording review, independent of the Codex copywriter. Attempt 1 (136 texts): changes requested (a false English hint, a prompt that promised a reply after the last move). Attempt 2 (138 texts, eight of them new or changed after the chess review): approve. The text of the card i10l1-10 was then shortened, because it hid the lower part of the board on a phone. The reviewer asked for one other English sentence, the copywriter adopted it, and the reviewer confirmed the final form of all 138 texts."
+        },
+        {
+          "role": "content-reviewer",
+          "by": "content-reviewer-S3.7.c",
+          "at": "2026-12-25",
+          "verdict": "approve",
+          "scope": [
+            "chess",
+            "en",
+            "vi",
+            "assessment"
+          ],
+          "notes": "Attempt 1: changes requested (the second plan of the task differed only in its last move; holding was graded but never taught; two texts showed one of two legal replies as forced; numbered prompts in the check without a correct reason in D23; a check choice that piece safety alone solved; restriction practised only with help; an advice text that assumed a loose piece). The reviewer's own solver confirmed every table row, option, line and hold. Attempt 2: approve. Checked again: the changed positions and texts with the reviewer's solver and the engine, the second plan of i10-g1 (it ends in checkmate, 20 of 20 runs pass), near duplicates (1,155 positions, none), misconception counts. One minor remark: the player shows the number of moves left above every combination, also in checks. It is recorded in D23 no. 6 and STATUS."
+        }
+      ]
+    },
+    {
+      "id": "i10l3-05",
+      "version": 1,
+      "contentHash": "9212e65a40aeefe561f478466c8fc47a1a0275d5813712d7f7143d06f8d1fa43",
+      "author": "implementer-S3.7.c",
+      "checks": [
+        {
+          "name": "content validator + pool validator + release test + endgame-table + pilot-i10-unit + pilot-i10-lessons + pilot-i10-pool + pilot-i10-texts",
+          "tool": "npx vitest run src/content",
+          "result": "pass",
+          "at": "2026-12-25"
+        }
+      ],
+      "reviews": [
+        {
+          "role": "wording-reviewer",
+          "by": "codex-wording-reviewer-S3.7.c",
+          "at": "2026-12-25",
+          "verdict": "approve",
+          "scope": [
+            "en",
+            "vi"
+          ],
+          "notes": "Codex wording review, independent of the Codex copywriter. Attempt 1 (136 texts): changes requested (a false English hint, a prompt that promised a reply after the last move). Attempt 2 (138 texts, eight of them new or changed after the chess review): approve. The text of the card i10l1-10 was then shortened, because it hid the lower part of the board on a phone. The reviewer asked for one other English sentence, the copywriter adopted it, and the reviewer confirmed the final form of all 138 texts."
+        },
+        {
+          "role": "content-reviewer",
+          "by": "content-reviewer-S3.7.c",
+          "at": "2026-12-25",
+          "verdict": "approve",
+          "scope": [
+            "chess",
+            "en",
+            "vi",
+            "assessment"
+          ],
+          "notes": "Attempt 1: changes requested (the second plan of the task differed only in its last move; holding was graded but never taught; two texts showed one of two legal replies as forced; numbered prompts in the check without a correct reason in D23; a check choice that piece safety alone solved; restriction practised only with help; an advice text that assumed a loose piece). The reviewer's own solver confirmed every table row, option, line and hold. Attempt 2: approve. Checked again: the changed positions and texts with the reviewer's solver and the engine, the second plan of i10-g1 (it ends in checkmate, 20 of 20 runs pass), near duplicates (1,155 positions, none), misconception counts. One minor remark: the player shows the number of moves left above every combination, also in checks. It is recorded in D23 no. 6 and STATUS."
+        }
+      ]
+    },
+    {
+      "id": "i10l3-06",
+      "version": 1,
+      "contentHash": "ba76b5c78e5b75744903b788449254fe4e92a1341331c44c8822f47f8ab9c2e1",
+      "author": "implementer-S3.7.c",
+      "checks": [
+        {
+          "name": "content validator + pool validator + release test + endgame-table + pilot-i10-unit + pilot-i10-lessons + pilot-i10-pool + pilot-i10-texts",
+          "tool": "npx vitest run src/content",
+          "result": "pass",
+          "at": "2026-12-25"
+        }
+      ],
+      "reviews": [
+        {
+          "role": "wording-reviewer",
+          "by": "codex-wording-reviewer-S3.7.c",
+          "at": "2026-12-25",
+          "verdict": "approve",
+          "scope": [
+            "en",
+            "vi"
+          ],
+          "notes": "Codex wording review, independent of the Codex copywriter. Attempt 1 (136 texts): changes requested (a false English hint, a prompt that promised a reply after the last move). Attempt 2 (138 texts, eight of them new or changed after the chess review): approve. The text of the card i10l1-10 was then shortened, because it hid the lower part of the board on a phone. The reviewer asked for one other English sentence, the copywriter adopted it, and the reviewer confirmed the final form of all 138 texts."
+        },
+        {
+          "role": "content-reviewer",
+          "by": "content-reviewer-S3.7.c",
+          "at": "2026-12-25",
+          "verdict": "approve",
+          "scope": [
+            "chess",
+            "en",
+            "vi",
+            "assessment"
+          ],
+          "notes": "Attempt 1: changes requested (the second plan of the task differed only in its last move; holding was graded but never taught; two texts showed one of two legal replies as forced; numbered prompts in the check without a correct reason in D23; a check choice that piece safety alone solved; restriction practised only with help; an advice text that assumed a loose piece). The reviewer's own solver confirmed every table row, option, line and hold. Attempt 2: approve. Checked again: the changed positions and texts with the reviewer's solver and the engine, the second plan of i10-g1 (it ends in checkmate, 20 of 20 runs pass), near duplicates (1,155 positions, none), misconception counts. One minor remark: the player shows the number of moves left above every combination, also in checks. It is recorded in D23 no. 6 and STATUS."
+        }
+      ]
+    },
+    {
+      "id": "i10l3-07",
+      "version": 1,
+      "contentHash": "7b8ddc61edd3edc91f6a50dbf1d88566304c7d8b32764b30ca7e4910034e0645",
+      "author": "implementer-S3.7.c",
+      "checks": [
+        {
+          "name": "content validator + pool validator + release test + endgame-table + pilot-i10-unit + pilot-i10-lessons + pilot-i10-pool + pilot-i10-texts",
+          "tool": "npx vitest run src/content",
+          "result": "pass",
+          "at": "2026-12-25"
+        }
+      ],
+      "reviews": [
+        {
+          "role": "wording-reviewer",
+          "by": "codex-wording-reviewer-S3.7.c",
+          "at": "2026-12-25",
+          "verdict": "approve",
+          "scope": [
+            "en",
+            "vi"
+          ],
+          "notes": "Codex wording review, independent of the Codex copywriter. Attempt 1 (136 texts): changes requested (a false English hint, a prompt that promised a reply after the last move). Attempt 2 (138 texts, eight of them new or changed after the chess review): approve. The text of the card i10l1-10 was then shortened, because it hid the lower part of the board on a phone. The reviewer asked for one other English sentence, the copywriter adopted it, and the reviewer confirmed the final form of all 138 texts."
+        },
+        {
+          "role": "content-reviewer",
+          "by": "content-reviewer-S3.7.c",
+          "at": "2026-12-25",
+          "verdict": "approve",
+          "scope": [
+            "chess",
+            "en",
+            "vi",
+            "assessment"
+          ],
+          "notes": "Attempt 1: changes requested (the second plan of the task differed only in its last move; holding was graded but never taught; two texts showed one of two legal replies as forced; numbered prompts in the check without a correct reason in D23; a check choice that piece safety alone solved; restriction practised only with help; an advice text that assumed a loose piece). The reviewer's own solver confirmed every table row, option, line and hold. Attempt 2: approve. Checked again: the changed positions and texts with the reviewer's solver and the engine, the second plan of i10-g1 (it ends in checkmate, 20 of 20 runs pass), near duplicates (1,155 positions, none), misconception counts. One minor remark: the player shows the number of moves left above every combination, also in checks. It is recorded in D23 no. 6 and STATUS."
+        }
+      ]
+    },
+    {
+      "id": "i10l3-08",
+      "version": 1,
+      "contentHash": "77169d88fde325e167ebe93bfa0a1d172d7ea912d7a12c0c56266d6c25ce4ec6",
+      "author": "implementer-S3.7.c",
+      "checks": [
+        {
+          "name": "content validator + pool validator + release test + endgame-table + pilot-i10-unit + pilot-i10-lessons + pilot-i10-pool + pilot-i10-texts",
+          "tool": "npx vitest run src/content",
+          "result": "pass",
+          "at": "2026-12-25"
+        }
+      ],
+      "reviews": [
+        {
+          "role": "wording-reviewer",
+          "by": "codex-wording-reviewer-S3.7.c",
+          "at": "2026-12-25",
+          "verdict": "approve",
+          "scope": [
+            "en",
+            "vi"
+          ],
+          "notes": "Codex wording review, independent of the Codex copywriter. Attempt 1 (136 texts): changes requested (a false English hint, a prompt that promised a reply after the last move). Attempt 2 (138 texts, eight of them new or changed after the chess review): approve. The text of the card i10l1-10 was then shortened, because it hid the lower part of the board on a phone. The reviewer asked for one other English sentence, the copywriter adopted it, and the reviewer confirmed the final form of all 138 texts."
+        },
+        {
+          "role": "content-reviewer",
+          "by": "content-reviewer-S3.7.c",
+          "at": "2026-12-25",
+          "verdict": "approve",
+          "scope": [
+            "chess",
+            "en",
+            "vi",
+            "assessment"
+          ],
+          "notes": "Attempt 1: changes requested (the second plan of the task differed only in its last move; holding was graded but never taught; two texts showed one of two legal replies as forced; numbered prompts in the check without a correct reason in D23; a check choice that piece safety alone solved; restriction practised only with help; an advice text that assumed a loose piece). The reviewer's own solver confirmed every table row, option, line and hold. Attempt 2: approve. Checked again: the changed positions and texts with the reviewer's solver and the engine, the second plan of i10-g1 (it ends in checkmate, 20 of 20 runs pass), near duplicates (1,155 positions, none), misconception counts. One minor remark: the player shows the number of moves left above every combination, also in checks. It is recorded in D23 no. 6 and STATUS."
+        }
+      ]
+    },
+    {
+      "id": "i10l4-01",
+      "version": 1,
+      "contentHash": "3896c98ed8bd36b54946fd2d1f544e7dd4f016fbad81993e8074323f0c03f66a",
+      "author": "implementer-S3.7.c",
+      "checks": [
+        {
+          "name": "content validator + pool validator + release test + endgame-table + pilot-i10-unit + pilot-i10-lessons + pilot-i10-pool + pilot-i10-texts",
+          "tool": "npx vitest run src/content",
+          "result": "pass",
+          "at": "2026-12-25"
+        }
+      ],
+      "reviews": [
+        {
+          "role": "wording-reviewer",
+          "by": "codex-wording-reviewer-S3.7.c",
+          "at": "2026-12-25",
+          "verdict": "approve",
+          "scope": [
+            "en",
+            "vi"
+          ],
+          "notes": "Codex wording review, independent of the Codex copywriter. Attempt 1 (136 texts): changes requested (a false English hint, a prompt that promised a reply after the last move). Attempt 2 (138 texts, eight of them new or changed after the chess review): approve. The text of the card i10l1-10 was then shortened, because it hid the lower part of the board on a phone. The reviewer asked for one other English sentence, the copywriter adopted it, and the reviewer confirmed the final form of all 138 texts."
+        },
+        {
+          "role": "content-reviewer",
+          "by": "content-reviewer-S3.7.c",
+          "at": "2026-12-25",
+          "verdict": "approve",
+          "scope": [
+            "chess",
+            "en",
+            "vi",
+            "assessment"
+          ],
+          "notes": "Attempt 1: changes requested (the second plan of the task differed only in its last move; holding was graded but never taught; two texts showed one of two legal replies as forced; numbered prompts in the check without a correct reason in D23; a check choice that piece safety alone solved; restriction practised only with help; an advice text that assumed a loose piece). The reviewer's own solver confirmed every table row, option, line and hold. Attempt 2: approve. Checked again: the changed positions and texts with the reviewer's solver and the engine, the second plan of i10-g1 (it ends in checkmate, 20 of 20 runs pass), near duplicates (1,155 positions, none), misconception counts. One minor remark: the player shows the number of moves left above every combination, also in checks. It is recorded in D23 no. 6 and STATUS."
+        }
+      ]
+    },
+    {
+      "id": "i10l4-02",
+      "version": 1,
+      "contentHash": "587616511c18ea87e4aa17e597f32b5eddcc811fadfd3d344d4746f2665b7a5e",
+      "author": "implementer-S3.7.c",
+      "checks": [
+        {
+          "name": "content validator + pool validator + release test + endgame-table + pilot-i10-unit + pilot-i10-lessons + pilot-i10-pool + pilot-i10-texts",
+          "tool": "npx vitest run src/content",
+          "result": "pass",
+          "at": "2026-12-25"
+        }
+      ],
+      "reviews": [
+        {
+          "role": "wording-reviewer",
+          "by": "codex-wording-reviewer-S3.7.c",
+          "at": "2026-12-25",
+          "verdict": "approve",
+          "scope": [
+            "en",
+            "vi"
+          ],
+          "notes": "Codex wording review, independent of the Codex copywriter. Attempt 1 (136 texts): changes requested (a false English hint, a prompt that promised a reply after the last move). Attempt 2 (138 texts, eight of them new or changed after the chess review): approve. The text of the card i10l1-10 was then shortened, because it hid the lower part of the board on a phone. The reviewer asked for one other English sentence, the copywriter adopted it, and the reviewer confirmed the final form of all 138 texts."
+        },
+        {
+          "role": "content-reviewer",
+          "by": "content-reviewer-S3.7.c",
+          "at": "2026-12-25",
+          "verdict": "approve",
+          "scope": [
+            "chess",
+            "en",
+            "vi",
+            "assessment"
+          ],
+          "notes": "Attempt 1: changes requested (the second plan of the task differed only in its last move; holding was graded but never taught; two texts showed one of two legal replies as forced; numbered prompts in the check without a correct reason in D23; a check choice that piece safety alone solved; restriction practised only with help; an advice text that assumed a loose piece). The reviewer's own solver confirmed every table row, option, line and hold. Attempt 2: approve. Checked again: the changed positions and texts with the reviewer's solver and the engine, the second plan of i10-g1 (it ends in checkmate, 20 of 20 runs pass), near duplicates (1,155 positions, none), misconception counts. One minor remark: the player shows the number of moves left above every combination, also in checks. It is recorded in D23 no. 6 and STATUS."
+        }
+      ]
+    },
+    {
+      "id": "i10l4-03",
+      "version": 1,
+      "contentHash": "42d01c31ff936ebd619147cce049ec5995686d302d966bd40dc7b668c5adb476",
+      "author": "implementer-S3.7.c",
+      "checks": [
+        {
+          "name": "content validator + pool validator + release test + endgame-table + pilot-i10-unit + pilot-i10-lessons + pilot-i10-pool + pilot-i10-texts",
+          "tool": "npx vitest run src/content",
+          "result": "pass",
+          "at": "2026-12-25"
+        }
+      ],
+      "reviews": [
+        {
+          "role": "wording-reviewer",
+          "by": "codex-wording-reviewer-S3.7.c",
+          "at": "2026-12-25",
+          "verdict": "approve",
+          "scope": [
+            "en",
+            "vi"
+          ],
+          "notes": "Codex wording review, independent of the Codex copywriter. Attempt 1 (136 texts): changes requested (a false English hint, a prompt that promised a reply after the last move). Attempt 2 (138 texts, eight of them new or changed after the chess review): approve. The text of the card i10l1-10 was then shortened, because it hid the lower part of the board on a phone. The reviewer asked for one other English sentence, the copywriter adopted it, and the reviewer confirmed the final form of all 138 texts."
+        },
+        {
+          "role": "content-reviewer",
+          "by": "content-reviewer-S3.7.c",
+          "at": "2026-12-25",
+          "verdict": "approve",
+          "scope": [
+            "chess",
+            "en",
+            "vi",
+            "assessment"
+          ],
+          "notes": "Attempt 1: changes requested (the second plan of the task differed only in its last move; holding was graded but never taught; two texts showed one of two legal replies as forced; numbered prompts in the check without a correct reason in D23; a check choice that piece safety alone solved; restriction practised only with help; an advice text that assumed a loose piece). The reviewer's own solver confirmed every table row, option, line and hold. Attempt 2: approve. Checked again: the changed positions and texts with the reviewer's solver and the engine, the second plan of i10-g1 (it ends in checkmate, 20 of 20 runs pass), near duplicates (1,155 positions, none), misconception counts. One minor remark: the player shows the number of moves left above every combination, also in checks. It is recorded in D23 no. 6 and STATUS."
+        }
+      ]
+    },
+    {
+      "id": "i10l4-04",
+      "version": 1,
+      "contentHash": "9d2c29cba302e0ebbd15502811a4098ced134a1caac4d54bf33dd06cecf1caa6",
+      "author": "implementer-S3.7.c",
+      "checks": [
+        {
+          "name": "content validator + pool validator + release test + endgame-table + pilot-i10-unit + pilot-i10-lessons + pilot-i10-pool + pilot-i10-texts",
+          "tool": "npx vitest run src/content",
+          "result": "pass",
+          "at": "2026-12-25"
+        }
+      ],
+      "reviews": [
+        {
+          "role": "wording-reviewer",
+          "by": "codex-wording-reviewer-S3.7.c",
+          "at": "2026-12-25",
+          "verdict": "approve",
+          "scope": [
+            "en",
+            "vi"
+          ],
+          "notes": "Codex wording review, independent of the Codex copywriter. Attempt 1 (136 texts): changes requested (a false English hint, a prompt that promised a reply after the last move). Attempt 2 (138 texts, eight of them new or changed after the chess review): approve. The text of the card i10l1-10 was then shortened, because it hid the lower part of the board on a phone. The reviewer asked for one other English sentence, the copywriter adopted it, and the reviewer confirmed the final form of all 138 texts."
+        },
+        {
+          "role": "content-reviewer",
+          "by": "content-reviewer-S3.7.c",
+          "at": "2026-12-25",
+          "verdict": "approve",
+          "scope": [
+            "chess",
+            "en",
+            "vi",
+            "assessment"
+          ],
+          "notes": "Attempt 1: changes requested (the second plan of the task differed only in its last move; holding was graded but never taught; two texts showed one of two legal replies as forced; numbered prompts in the check without a correct reason in D23; a check choice that piece safety alone solved; restriction practised only with help; an advice text that assumed a loose piece). The reviewer's own solver confirmed every table row, option, line and hold. Attempt 2: approve. Checked again: the changed positions and texts with the reviewer's solver and the engine, the second plan of i10-g1 (it ends in checkmate, 20 of 20 runs pass), near duplicates (1,155 positions, none), misconception counts. One minor remark: the player shows the number of moves left above every combination, also in checks. It is recorded in D23 no. 6 and STATUS."
+        }
+      ]
+    },
+    {
+      "id": "i10l4-05",
+      "version": 1,
+      "contentHash": "c57a1fd134cffcc22c5a353210212f1018105c575cbf750b4e2379038ffd97b1",
+      "author": "implementer-S3.7.c",
+      "checks": [
+        {
+          "name": "content validator + pool validator + release test + endgame-table + pilot-i10-unit + pilot-i10-lessons + pilot-i10-pool + pilot-i10-texts",
+          "tool": "npx vitest run src/content",
+          "result": "pass",
+          "at": "2026-12-25"
+        }
+      ],
+      "reviews": [
+        {
+          "role": "wording-reviewer",
+          "by": "codex-wording-reviewer-S3.7.c",
+          "at": "2026-12-25",
+          "verdict": "approve",
+          "scope": [
+            "en",
+            "vi"
+          ],
+          "notes": "Codex wording review, independent of the Codex copywriter. Attempt 1 (136 texts): changes requested (a false English hint, a prompt that promised a reply after the last move). Attempt 2 (138 texts, eight of them new or changed after the chess review): approve. The text of the card i10l1-10 was then shortened, because it hid the lower part of the board on a phone. The reviewer asked for one other English sentence, the copywriter adopted it, and the reviewer confirmed the final form of all 138 texts."
+        },
+        {
+          "role": "content-reviewer",
+          "by": "content-reviewer-S3.7.c",
+          "at": "2026-12-25",
+          "verdict": "approve",
+          "scope": [
+            "chess",
+            "en",
+            "vi",
+            "assessment"
+          ],
+          "notes": "Attempt 1: changes requested (the second plan of the task differed only in its last move; holding was graded but never taught; two texts showed one of two legal replies as forced; numbered prompts in the check without a correct reason in D23; a check choice that piece safety alone solved; restriction practised only with help; an advice text that assumed a loose piece). The reviewer's own solver confirmed every table row, option, line and hold. Attempt 2: approve. Checked again: the changed positions and texts with the reviewer's solver and the engine, the second plan of i10-g1 (it ends in checkmate, 20 of 20 runs pass), near duplicates (1,155 positions, none), misconception counts. One minor remark: the player shows the number of moves left above every combination, also in checks. It is recorded in D23 no. 6 and STATUS."
+        }
+      ]
+    },
+    {
+      "id": "i10l4-06",
+      "version": 1,
+      "contentHash": "998aa7f7eeb13bf49d80cd4c5f203c5cf77bdfdf02b320a7ea85a92f1c9947be",
+      "author": "implementer-S3.7.c",
+      "checks": [
+        {
+          "name": "content validator + pool validator + release test + endgame-table + pilot-i10-unit + pilot-i10-lessons + pilot-i10-pool + pilot-i10-texts",
+          "tool": "npx vitest run src/content",
+          "result": "pass",
+          "at": "2026-12-25"
+        }
+      ],
+      "reviews": [
+        {
+          "role": "wording-reviewer",
+          "by": "codex-wording-reviewer-S3.7.c",
+          "at": "2026-12-25",
+          "verdict": "approve",
+          "scope": [
+            "en",
+            "vi"
+          ],
+          "notes": "Codex wording review, independent of the Codex copywriter. Attempt 1 (136 texts): changes requested (a false English hint, a prompt that promised a reply after the last move). Attempt 2 (138 texts, eight of them new or changed after the chess review): approve. The text of the card i10l1-10 was then shortened, because it hid the lower part of the board on a phone. The reviewer asked for one other English sentence, the copywriter adopted it, and the reviewer confirmed the final form of all 138 texts."
+        },
+        {
+          "role": "content-reviewer",
+          "by": "content-reviewer-S3.7.c",
+          "at": "2026-12-25",
+          "verdict": "approve",
+          "scope": [
+            "chess",
+            "en",
+            "vi",
+            "assessment"
+          ],
+          "notes": "Attempt 1: changes requested (the second plan of the task differed only in its last move; holding was graded but never taught; two texts showed one of two legal replies as forced; numbered prompts in the check without a correct reason in D23; a check choice that piece safety alone solved; restriction practised only with help; an advice text that assumed a loose piece). The reviewer's own solver confirmed every table row, option, line and hold. Attempt 2: approve. Checked again: the changed positions and texts with the reviewer's solver and the engine, the second plan of i10-g1 (it ends in checkmate, 20 of 20 runs pass), near duplicates (1,155 positions, none), misconception counts. One minor remark: the player shows the number of moves left above every combination, also in checks. It is recorded in D23 no. 6 and STATUS."
+        }
+      ]
+    },
+    {
+      "id": "i10l4-07",
+      "version": 1,
+      "contentHash": "6340e8e6888ec1d2a9f80180586359b536f1150bbcb3e0b5440a0493e3504c62",
+      "author": "implementer-S3.7.c",
+      "checks": [
+        {
+          "name": "content validator + pool validator + release test + endgame-table + pilot-i10-unit + pilot-i10-lessons + pilot-i10-pool + pilot-i10-texts",
+          "tool": "npx vitest run src/content",
+          "result": "pass",
+          "at": "2026-12-25"
+        }
+      ],
+      "reviews": [
+        {
+          "role": "wording-reviewer",
+          "by": "codex-wording-reviewer-S3.7.c",
+          "at": "2026-12-25",
+          "verdict": "approve",
+          "scope": [
+            "en",
+            "vi"
+          ],
+          "notes": "Codex wording review, independent of the Codex copywriter. Attempt 1 (136 texts): changes requested (a false English hint, a prompt that promised a reply after the last move). Attempt 2 (138 texts, eight of them new or changed after the chess review): approve. The text of the card i10l1-10 was then shortened, because it hid the lower part of the board on a phone. The reviewer asked for one other English sentence, the copywriter adopted it, and the reviewer confirmed the final form of all 138 texts."
+        },
+        {
+          "role": "content-reviewer",
+          "by": "content-reviewer-S3.7.c",
+          "at": "2026-12-25",
+          "verdict": "approve",
+          "scope": [
+            "chess",
+            "en",
+            "vi",
+            "assessment"
+          ],
+          "notes": "Attempt 1: changes requested (the second plan of the task differed only in its last move; holding was graded but never taught; two texts showed one of two legal replies as forced; numbered prompts in the check without a correct reason in D23; a check choice that piece safety alone solved; restriction practised only with help; an advice text that assumed a loose piece). The reviewer's own solver confirmed every table row, option, line and hold. Attempt 2: approve. Checked again: the changed positions and texts with the reviewer's solver and the engine, the second plan of i10-g1 (it ends in checkmate, 20 of 20 runs pass), near duplicates (1,155 positions, none), misconception counts. One minor remark: the player shows the number of moves left above every combination, also in checks. It is recorded in D23 no. 6 and STATUS."
+        }
+      ]
+    },
+    {
+      "id": "i10l4-08",
+      "version": 1,
+      "contentHash": "67d0e558960b05572291f557e70933b523a2c54c0322fd01da0294f5aae8783c",
+      "author": "implementer-S3.7.c",
+      "checks": [
+        {
+          "name": "content validator + pool validator + release test + endgame-table + pilot-i10-unit + pilot-i10-lessons + pilot-i10-pool + pilot-i10-texts",
+          "tool": "npx vitest run src/content",
+          "result": "pass",
+          "at": "2026-12-25"
+        }
+      ],
+      "reviews": [
+        {
+          "role": "wording-reviewer",
+          "by": "codex-wording-reviewer-S3.7.c",
+          "at": "2026-12-25",
+          "verdict": "approve",
+          "scope": [
+            "en",
+            "vi"
+          ],
+          "notes": "Codex wording review, independent of the Codex copywriter. Attempt 1 (136 texts): changes requested (a false English hint, a prompt that promised a reply after the last move). Attempt 2 (138 texts, eight of them new or changed after the chess review): approve. The text of the card i10l1-10 was then shortened, because it hid the lower part of the board on a phone. The reviewer asked for one other English sentence, the copywriter adopted it, and the reviewer confirmed the final form of all 138 texts."
+        },
+        {
+          "role": "content-reviewer",
+          "by": "content-reviewer-S3.7.c",
+          "at": "2026-12-25",
+          "verdict": "approve",
+          "scope": [
+            "chess",
+            "en",
+            "vi",
+            "assessment"
+          ],
+          "notes": "Attempt 1: changes requested (the second plan of the task differed only in its last move; holding was graded but never taught; two texts showed one of two legal replies as forced; numbered prompts in the check without a correct reason in D23; a check choice that piece safety alone solved; restriction practised only with help; an advice text that assumed a loose piece). The reviewer's own solver confirmed every table row, option, line and hold. Attempt 2: approve. Checked again: the changed positions and texts with the reviewer's solver and the engine, the second plan of i10-g1 (it ends in checkmate, 20 of 20 runs pass), near duplicates (1,155 positions, none), misconception counts. One minor remark: the player shows the number of moves left above every combination, also in checks. It is recorded in D23 no. 6 and STATUS."
+        }
+      ]
+    },
+    {
+      "id": "i10-g1",
+      "version": 1,
+      "contentHash": "ae9e67ce3957ff2b92916caf01bcea5df63f5285995888fbaa91fabc6fe8ce97",
+      "author": "implementer-S3.7.c",
+      "checks": [
+        {
+          "name": "content validator + pool validator + release test + endgame-table + pilot-i10-unit + pilot-i10-lessons + pilot-i10-pool + pilot-i10-texts",
+          "tool": "npx vitest run src/content",
+          "result": "pass",
+          "at": "2026-12-25"
+        }
+      ],
+      "reviews": [
+        {
+          "role": "wording-reviewer",
+          "by": "codex-wording-reviewer-S3.7.c",
+          "at": "2026-12-25",
+          "verdict": "approve",
+          "scope": [
+            "en",
+            "vi"
+          ],
+          "notes": "Codex wording review, independent of the Codex copywriter. Attempt 1 (136 texts): changes requested (a false English hint, a prompt that promised a reply after the last move). Attempt 2 (138 texts, eight of them new or changed after the chess review): approve. The text of the card i10l1-10 was then shortened, because it hid the lower part of the board on a phone. The reviewer asked for one other English sentence, the copywriter adopted it, and the reviewer confirmed the final form of all 138 texts."
+        },
+        {
+          "role": "content-reviewer",
+          "by": "content-reviewer-S3.7.c",
+          "at": "2026-12-25",
+          "verdict": "approve",
+          "scope": [
+            "chess",
+            "en",
+            "vi",
+            "assessment"
+          ],
+          "notes": "Attempt 1: changes requested (the second plan of the task differed only in its last move; holding was graded but never taught; two texts showed one of two legal replies as forced; numbered prompts in the check without a correct reason in D23; a check choice that piece safety alone solved; restriction practised only with help; an advice text that assumed a loose piece). The reviewer's own solver confirmed every table row, option, line and hold. Attempt 2: approve. Checked again: the changed positions and texts with the reviewer's solver and the engine, the second plan of i10-g1 (it ends in checkmate, 20 of 20 runs pass), near duplicates (1,155 positions, none), misconception counts. One minor remark: the player shows the number of moves left above every combination, also in checks. It is recorded in D23 no. 6 and STATUS."
+        }
+      ]
+    },
+    {
+      "id": "i10-c01",
+      "version": 1,
+      "contentHash": "d871ac2d0b17f3eb8a1ed19c9265aa402f04d373830206d356e68a75206712f9",
+      "author": "implementer-S3.7.c",
+      "checks": [
+        {
+          "name": "content validator + pool validator + release test + endgame-table + pilot-i10-unit + pilot-i10-lessons + pilot-i10-pool + pilot-i10-texts",
+          "tool": "npx vitest run src/content",
+          "result": "pass",
+          "at": "2026-12-25"
+        }
+      ],
+      "reviews": [
+        {
+          "role": "wording-reviewer",
+          "by": "codex-wording-reviewer-S3.7.c",
+          "at": "2026-12-25",
+          "verdict": "approve",
+          "scope": [
+            "en",
+            "vi"
+          ],
+          "notes": "Codex wording review, independent of the Codex copywriter. Attempt 1 (136 texts): changes requested (a false English hint, a prompt that promised a reply after the last move). Attempt 2 (138 texts, eight of them new or changed after the chess review): approve. The text of the card i10l1-10 was then shortened, because it hid the lower part of the board on a phone. The reviewer asked for one other English sentence, the copywriter adopted it, and the reviewer confirmed the final form of all 138 texts."
+        },
+        {
+          "role": "content-reviewer",
+          "by": "content-reviewer-S3.7.c",
+          "at": "2026-12-25",
+          "verdict": "approve",
+          "scope": [
+            "chess",
+            "en",
+            "vi",
+            "assessment"
+          ],
+          "notes": "Attempt 1: changes requested (the second plan of the task differed only in its last move; holding was graded but never taught; two texts showed one of two legal replies as forced; numbered prompts in the check without a correct reason in D23; a check choice that piece safety alone solved; restriction practised only with help; an advice text that assumed a loose piece). The reviewer's own solver confirmed every table row, option, line and hold. Attempt 2: approve. Checked again: the changed positions and texts with the reviewer's solver and the engine, the second plan of i10-g1 (it ends in checkmate, 20 of 20 runs pass), near duplicates (1,155 positions, none), misconception counts. One minor remark: the player shows the number of moves left above every combination, also in checks. It is recorded in D23 no. 6 and STATUS."
+        }
+      ]
+    },
+    {
+      "id": "i10-c02",
+      "version": 1,
+      "contentHash": "62366a59d323c4636ae1ddc2c312bf78cfe840ea509d672c8b566bde06f2486a",
+      "author": "implementer-S3.7.c",
+      "checks": [
+        {
+          "name": "content validator + pool validator + release test + endgame-table + pilot-i10-unit + pilot-i10-lessons + pilot-i10-pool + pilot-i10-texts",
+          "tool": "npx vitest run src/content",
+          "result": "pass",
+          "at": "2026-12-25"
+        }
+      ],
+      "reviews": [
+        {
+          "role": "wording-reviewer",
+          "by": "codex-wording-reviewer-S3.7.c",
+          "at": "2026-12-25",
+          "verdict": "approve",
+          "scope": [
+            "en",
+            "vi"
+          ],
+          "notes": "Codex wording review, independent of the Codex copywriter. Attempt 1 (136 texts): changes requested (a false English hint, a prompt that promised a reply after the last move). Attempt 2 (138 texts, eight of them new or changed after the chess review): approve. The text of the card i10l1-10 was then shortened, because it hid the lower part of the board on a phone. The reviewer asked for one other English sentence, the copywriter adopted it, and the reviewer confirmed the final form of all 138 texts."
+        },
+        {
+          "role": "content-reviewer",
+          "by": "content-reviewer-S3.7.c",
+          "at": "2026-12-25",
+          "verdict": "approve",
+          "scope": [
+            "chess",
+            "en",
+            "vi",
+            "assessment"
+          ],
+          "notes": "Attempt 1: changes requested (the second plan of the task differed only in its last move; holding was graded but never taught; two texts showed one of two legal replies as forced; numbered prompts in the check without a correct reason in D23; a check choice that piece safety alone solved; restriction practised only with help; an advice text that assumed a loose piece). The reviewer's own solver confirmed every table row, option, line and hold. Attempt 2: approve. Checked again: the changed positions and texts with the reviewer's solver and the engine, the second plan of i10-g1 (it ends in checkmate, 20 of 20 runs pass), near duplicates (1,155 positions, none), misconception counts. One minor remark: the player shows the number of moves left above every combination, also in checks. It is recorded in D23 no. 6 and STATUS."
+        }
+      ]
+    },
+    {
+      "id": "i10-c03",
+      "version": 1,
+      "contentHash": "37302fbb0b7632261e68ee6c797f673ec71bc9328cfe8651cc6add824ba46cef",
+      "author": "implementer-S3.7.c",
+      "checks": [
+        {
+          "name": "content validator + pool validator + release test + endgame-table + pilot-i10-unit + pilot-i10-lessons + pilot-i10-pool + pilot-i10-texts",
+          "tool": "npx vitest run src/content",
+          "result": "pass",
+          "at": "2026-12-25"
+        }
+      ],
+      "reviews": [
+        {
+          "role": "wording-reviewer",
+          "by": "codex-wording-reviewer-S3.7.c",
+          "at": "2026-12-25",
+          "verdict": "approve",
+          "scope": [
+            "en",
+            "vi"
+          ],
+          "notes": "Codex wording review, independent of the Codex copywriter. Attempt 1 (136 texts): changes requested (a false English hint, a prompt that promised a reply after the last move). Attempt 2 (138 texts, eight of them new or changed after the chess review): approve. The text of the card i10l1-10 was then shortened, because it hid the lower part of the board on a phone. The reviewer asked for one other English sentence, the copywriter adopted it, and the reviewer confirmed the final form of all 138 texts."
+        },
+        {
+          "role": "content-reviewer",
+          "by": "content-reviewer-S3.7.c",
+          "at": "2026-12-25",
+          "verdict": "approve",
+          "scope": [
+            "chess",
+            "en",
+            "vi",
+            "assessment"
+          ],
+          "notes": "Attempt 1: changes requested (the second plan of the task differed only in its last move; holding was graded but never taught; two texts showed one of two legal replies as forced; numbered prompts in the check without a correct reason in D23; a check choice that piece safety alone solved; restriction practised only with help; an advice text that assumed a loose piece). The reviewer's own solver confirmed every table row, option, line and hold. Attempt 2: approve. Checked again: the changed positions and texts with the reviewer's solver and the engine, the second plan of i10-g1 (it ends in checkmate, 20 of 20 runs pass), near duplicates (1,155 positions, none), misconception counts. One minor remark: the player shows the number of moves left above every combination, also in checks. It is recorded in D23 no. 6 and STATUS."
+        }
+      ]
+    },
+    {
+      "id": "i10-c04",
+      "version": 1,
+      "contentHash": "9b786665caba8a6eeec7204326bd6a21b7154bd5c62f3ac6cd47d950ae58123c",
+      "author": "implementer-S3.7.c",
+      "checks": [
+        {
+          "name": "content validator + pool validator + release test + endgame-table + pilot-i10-unit + pilot-i10-lessons + pilot-i10-pool + pilot-i10-texts",
+          "tool": "npx vitest run src/content",
+          "result": "pass",
+          "at": "2026-12-25"
+        }
+      ],
+      "reviews": [
+        {
+          "role": "wording-reviewer",
+          "by": "codex-wording-reviewer-S3.7.c",
+          "at": "2026-12-25",
+          "verdict": "approve",
+          "scope": [
+            "en",
+            "vi"
+          ],
+          "notes": "Codex wording review, independent of the Codex copywriter. Attempt 1 (136 texts): changes requested (a false English hint, a prompt that promised a reply after the last move). Attempt 2 (138 texts, eight of them new or changed after the chess review): approve. The text of the card i10l1-10 was then shortened, because it hid the lower part of the board on a phone. The reviewer asked for one other English sentence, the copywriter adopted it, and the reviewer confirmed the final form of all 138 texts."
+        },
+        {
+          "role": "content-reviewer",
+          "by": "content-reviewer-S3.7.c",
+          "at": "2026-12-25",
+          "verdict": "approve",
+          "scope": [
+            "chess",
+            "en",
+            "vi",
+            "assessment"
+          ],
+          "notes": "Attempt 1: changes requested (the second plan of the task differed only in its last move; holding was graded but never taught; two texts showed one of two legal replies as forced; numbered prompts in the check without a correct reason in D23; a check choice that piece safety alone solved; restriction practised only with help; an advice text that assumed a loose piece). The reviewer's own solver confirmed every table row, option, line and hold. Attempt 2: approve. Checked again: the changed positions and texts with the reviewer's solver and the engine, the second plan of i10-g1 (it ends in checkmate, 20 of 20 runs pass), near duplicates (1,155 positions, none), misconception counts. One minor remark: the player shows the number of moves left above every combination, also in checks. It is recorded in D23 no. 6 and STATUS."
+        }
+      ]
+    },
+    {
+      "id": "i10-c05",
+      "version": 1,
+      "contentHash": "4d7bd400ce55b2a8367c0f6e08730886f50547624f13a436560739a141939d59",
+      "author": "implementer-S3.7.c",
+      "checks": [
+        {
+          "name": "content validator + pool validator + release test + endgame-table + pilot-i10-unit + pilot-i10-lessons + pilot-i10-pool + pilot-i10-texts",
+          "tool": "npx vitest run src/content",
+          "result": "pass",
+          "at": "2026-12-25"
+        }
+      ],
+      "reviews": [
+        {
+          "role": "wording-reviewer",
+          "by": "codex-wording-reviewer-S3.7.c",
+          "at": "2026-12-25",
+          "verdict": "approve",
+          "scope": [
+            "en",
+            "vi"
+          ],
+          "notes": "Codex wording review, independent of the Codex copywriter. Attempt 1 (136 texts): changes requested (a false English hint, a prompt that promised a reply after the last move). Attempt 2 (138 texts, eight of them new or changed after the chess review): approve. The text of the card i10l1-10 was then shortened, because it hid the lower part of the board on a phone. The reviewer asked for one other English sentence, the copywriter adopted it, and the reviewer confirmed the final form of all 138 texts."
+        },
+        {
+          "role": "content-reviewer",
+          "by": "content-reviewer-S3.7.c",
+          "at": "2026-12-25",
+          "verdict": "approve",
+          "scope": [
+            "chess",
+            "en",
+            "vi",
+            "assessment"
+          ],
+          "notes": "Attempt 1: changes requested (the second plan of the task differed only in its last move; holding was graded but never taught; two texts showed one of two legal replies as forced; numbered prompts in the check without a correct reason in D23; a check choice that piece safety alone solved; restriction practised only with help; an advice text that assumed a loose piece). The reviewer's own solver confirmed every table row, option, line and hold. Attempt 2: approve. Checked again: the changed positions and texts with the reviewer's solver and the engine, the second plan of i10-g1 (it ends in checkmate, 20 of 20 runs pass), near duplicates (1,155 positions, none), misconception counts. One minor remark: the player shows the number of moves left above every combination, also in checks. It is recorded in D23 no. 6 and STATUS."
+        }
+      ]
+    },
+    {
+      "id": "i10-c06",
+      "version": 1,
+      "contentHash": "33780a9e901563bedc607b3ced78399aa859f29ae5c92259a1e28ba05489c0ed",
+      "author": "implementer-S3.7.c",
+      "checks": [
+        {
+          "name": "content validator + pool validator + release test + endgame-table + pilot-i10-unit + pilot-i10-lessons + pilot-i10-pool + pilot-i10-texts",
+          "tool": "npx vitest run src/content",
+          "result": "pass",
+          "at": "2026-12-25"
+        }
+      ],
+      "reviews": [
+        {
+          "role": "wording-reviewer",
+          "by": "codex-wording-reviewer-S3.7.c",
+          "at": "2026-12-25",
+          "verdict": "approve",
+          "scope": [
+            "en",
+            "vi"
+          ],
+          "notes": "Codex wording review, independent of the Codex copywriter. Attempt 1 (136 texts): changes requested (a false English hint, a prompt that promised a reply after the last move). Attempt 2 (138 texts, eight of them new or changed after the chess review): approve. The text of the card i10l1-10 was then shortened, because it hid the lower part of the board on a phone. The reviewer asked for one other English sentence, the copywriter adopted it, and the reviewer confirmed the final form of all 138 texts."
+        },
+        {
+          "role": "content-reviewer",
+          "by": "content-reviewer-S3.7.c",
+          "at": "2026-12-25",
+          "verdict": "approve",
+          "scope": [
+            "chess",
+            "en",
+            "vi",
+            "assessment"
+          ],
+          "notes": "Attempt 1: changes requested (the second plan of the task differed only in its last move; holding was graded but never taught; two texts showed one of two legal replies as forced; numbered prompts in the check without a correct reason in D23; a check choice that piece safety alone solved; restriction practised only with help; an advice text that assumed a loose piece). The reviewer's own solver confirmed every table row, option, line and hold. Attempt 2: approve. Checked again: the changed positions and texts with the reviewer's solver and the engine, the second plan of i10-g1 (it ends in checkmate, 20 of 20 runs pass), near duplicates (1,155 positions, none), misconception counts. One minor remark: the player shows the number of moves left above every combination, also in checks. It is recorded in D23 no. 6 and STATUS."
+        }
+      ]
+    },
+    {
+      "id": "i10-c07",
+      "version": 1,
+      "contentHash": "0ecc7967b7055b0a6f4689ddae4d9fb4040d25c0c3ec1cb4369ae4c231985c98",
+      "author": "implementer-S3.7.c",
+      "checks": [
+        {
+          "name": "content validator + pool validator + release test + endgame-table + pilot-i10-unit + pilot-i10-lessons + pilot-i10-pool + pilot-i10-texts",
+          "tool": "npx vitest run src/content",
+          "result": "pass",
+          "at": "2026-12-25"
+        }
+      ],
+      "reviews": [
+        {
+          "role": "wording-reviewer",
+          "by": "codex-wording-reviewer-S3.7.c",
+          "at": "2026-12-25",
+          "verdict": "approve",
+          "scope": [
+            "en",
+            "vi"
+          ],
+          "notes": "Codex wording review, independent of the Codex copywriter. Attempt 1 (136 texts): changes requested (a false English hint, a prompt that promised a reply after the last move). Attempt 2 (138 texts, eight of them new or changed after the chess review): approve. The text of the card i10l1-10 was then shortened, because it hid the lower part of the board on a phone. The reviewer asked for one other English sentence, the copywriter adopted it, and the reviewer confirmed the final form of all 138 texts."
+        },
+        {
+          "role": "content-reviewer",
+          "by": "content-reviewer-S3.7.c",
+          "at": "2026-12-25",
+          "verdict": "approve",
+          "scope": [
+            "chess",
+            "en",
+            "vi",
+            "assessment"
+          ],
+          "notes": "Attempt 1: changes requested (the second plan of the task differed only in its last move; holding was graded but never taught; two texts showed one of two legal replies as forced; numbered prompts in the check without a correct reason in D23; a check choice that piece safety alone solved; restriction practised only with help; an advice text that assumed a loose piece). The reviewer's own solver confirmed every table row, option, line and hold. Attempt 2: approve. Checked again: the changed positions and texts with the reviewer's solver and the engine, the second plan of i10-g1 (it ends in checkmate, 20 of 20 runs pass), near duplicates (1,155 positions, none), misconception counts. One minor remark: the player shows the number of moves left above every combination, also in checks. It is recorded in D23 no. 6 and STATUS."
+        }
+      ]
+    },
+    {
+      "id": "i10-c08",
+      "version": 1,
+      "contentHash": "297e391633237561923faeb5f697d770a432792893790b165b721e43c53d8702",
+      "author": "implementer-S3.7.c",
+      "checks": [
+        {
+          "name": "content validator + pool validator + release test + endgame-table + pilot-i10-unit + pilot-i10-lessons + pilot-i10-pool + pilot-i10-texts",
+          "tool": "npx vitest run src/content",
+          "result": "pass",
+          "at": "2026-12-25"
+        }
+      ],
+      "reviews": [
+        {
+          "role": "wording-reviewer",
+          "by": "codex-wording-reviewer-S3.7.c",
+          "at": "2026-12-25",
+          "verdict": "approve",
+          "scope": [
+            "en",
+            "vi"
+          ],
+          "notes": "Codex wording review, independent of the Codex copywriter. Attempt 1 (136 texts): changes requested (a false English hint, a prompt that promised a reply after the last move). Attempt 2 (138 texts, eight of them new or changed after the chess review): approve. The text of the card i10l1-10 was then shortened, because it hid the lower part of the board on a phone. The reviewer asked for one other English sentence, the copywriter adopted it, and the reviewer confirmed the final form of all 138 texts."
+        },
+        {
+          "role": "content-reviewer",
+          "by": "content-reviewer-S3.7.c",
+          "at": "2026-12-25",
+          "verdict": "approve",
+          "scope": [
+            "chess",
+            "en",
+            "vi",
+            "assessment"
+          ],
+          "notes": "Attempt 1: changes requested (the second plan of the task differed only in its last move; holding was graded but never taught; two texts showed one of two legal replies as forced; numbered prompts in the check without a correct reason in D23; a check choice that piece safety alone solved; restriction practised only with help; an advice text that assumed a loose piece). The reviewer's own solver confirmed every table row, option, line and hold. Attempt 2: approve. Checked again: the changed positions and texts with the reviewer's solver and the engine, the second plan of i10-g1 (it ends in checkmate, 20 of 20 runs pass), near duplicates (1,155 positions, none), misconception counts. One minor remark: the player shows the number of moves left above every combination, also in checks. It is recorded in D23 no. 6 and STATUS."
+        }
+      ]
+    },
+    {
+      "id": "i10-c09",
+      "version": 1,
+      "contentHash": "e7b43d5bee786ccaf4bd5d852baf9a071a22a560dbd36cacae4410c1ae6e9808",
+      "author": "implementer-S3.7.c",
+      "checks": [
+        {
+          "name": "content validator + pool validator + release test + endgame-table + pilot-i10-unit + pilot-i10-lessons + pilot-i10-pool + pilot-i10-texts",
+          "tool": "npx vitest run src/content",
+          "result": "pass",
+          "at": "2026-12-25"
+        }
+      ],
+      "reviews": [
+        {
+          "role": "wording-reviewer",
+          "by": "codex-wording-reviewer-S3.7.c",
+          "at": "2026-12-25",
+          "verdict": "approve",
+          "scope": [
+            "en",
+            "vi"
+          ],
+          "notes": "Codex wording review, independent of the Codex copywriter. Attempt 1 (136 texts): changes requested (a false English hint, a prompt that promised a reply after the last move). Attempt 2 (138 texts, eight of them new or changed after the chess review): approve. The text of the card i10l1-10 was then shortened, because it hid the lower part of the board on a phone. The reviewer asked for one other English sentence, the copywriter adopted it, and the reviewer confirmed the final form of all 138 texts."
+        },
+        {
+          "role": "content-reviewer",
+          "by": "content-reviewer-S3.7.c",
+          "at": "2026-12-25",
+          "verdict": "approve",
+          "scope": [
+            "chess",
+            "en",
+            "vi",
+            "assessment"
+          ],
+          "notes": "Attempt 1: changes requested (the second plan of the task differed only in its last move; holding was graded but never taught; two texts showed one of two legal replies as forced; numbered prompts in the check without a correct reason in D23; a check choice that piece safety alone solved; restriction practised only with help; an advice text that assumed a loose piece). The reviewer's own solver confirmed every table row, option, line and hold. Attempt 2: approve. Checked again: the changed positions and texts with the reviewer's solver and the engine, the second plan of i10-g1 (it ends in checkmate, 20 of 20 runs pass), near duplicates (1,155 positions, none), misconception counts. One minor remark: the player shows the number of moves left above every combination, also in checks. It is recorded in D23 no. 6 and STATUS."
+        }
+      ]
+    },
+    {
+      "id": "i10-c10",
+      "version": 1,
+      "contentHash": "765079fd95d4222d437cf32931717e76066292bcc0110a70b7926dc2963a7d2b",
+      "author": "implementer-S3.7.c",
+      "checks": [
+        {
+          "name": "content validator + pool validator + release test + endgame-table + pilot-i10-unit + pilot-i10-lessons + pilot-i10-pool + pilot-i10-texts",
+          "tool": "npx vitest run src/content",
+          "result": "pass",
+          "at": "2026-12-25"
+        }
+      ],
+      "reviews": [
+        {
+          "role": "wording-reviewer",
+          "by": "codex-wording-reviewer-S3.7.c",
+          "at": "2026-12-25",
+          "verdict": "approve",
+          "scope": [
+            "en",
+            "vi"
+          ],
+          "notes": "Codex wording review, independent of the Codex copywriter. Attempt 1 (136 texts): changes requested (a false English hint, a prompt that promised a reply after the last move). Attempt 2 (138 texts, eight of them new or changed after the chess review): approve. The text of the card i10l1-10 was then shortened, because it hid the lower part of the board on a phone. The reviewer asked for one other English sentence, the copywriter adopted it, and the reviewer confirmed the final form of all 138 texts."
+        },
+        {
+          "role": "content-reviewer",
+          "by": "content-reviewer-S3.7.c",
+          "at": "2026-12-25",
+          "verdict": "approve",
+          "scope": [
+            "chess",
+            "en",
+            "vi",
+            "assessment"
+          ],
+          "notes": "Attempt 1: changes requested (the second plan of the task differed only in its last move; holding was graded but never taught; two texts showed one of two legal replies as forced; numbered prompts in the check without a correct reason in D23; a check choice that piece safety alone solved; restriction practised only with help; an advice text that assumed a loose piece). The reviewer's own solver confirmed every table row, option, line and hold. Attempt 2: approve. Checked again: the changed positions and texts with the reviewer's solver and the engine, the second plan of i10-g1 (it ends in checkmate, 20 of 20 runs pass), near duplicates (1,155 positions, none), misconception counts. One minor remark: the player shows the number of moves left above every combination, also in checks. It is recorded in D23 no. 6 and STATUS."
+        }
+      ]
+    },
+    {
+      "id": "i10-c11",
+      "version": 1,
+      "contentHash": "739d09f62830d87c9d1dfe2c02e1e666c57f5e0e1d9755fb7f26834225e4cd59",
+      "author": "implementer-S3.7.c",
+      "checks": [
+        {
+          "name": "content validator + pool validator + release test + endgame-table + pilot-i10-unit + pilot-i10-lessons + pilot-i10-pool + pilot-i10-texts",
+          "tool": "npx vitest run src/content",
+          "result": "pass",
+          "at": "2026-12-25"
+        }
+      ],
+      "reviews": [
+        {
+          "role": "wording-reviewer",
+          "by": "codex-wording-reviewer-S3.7.c",
+          "at": "2026-12-25",
+          "verdict": "approve",
+          "scope": [
+            "en",
+            "vi"
+          ],
+          "notes": "Codex wording review, independent of the Codex copywriter. Attempt 1 (136 texts): changes requested (a false English hint, a prompt that promised a reply after the last move). Attempt 2 (138 texts, eight of them new or changed after the chess review): approve. The text of the card i10l1-10 was then shortened, because it hid the lower part of the board on a phone. The reviewer asked for one other English sentence, the copywriter adopted it, and the reviewer confirmed the final form of all 138 texts."
+        },
+        {
+          "role": "content-reviewer",
+          "by": "content-reviewer-S3.7.c",
+          "at": "2026-12-25",
+          "verdict": "approve",
+          "scope": [
+            "chess",
+            "en",
+            "vi",
+            "assessment"
+          ],
+          "notes": "Attempt 1: changes requested (the second plan of the task differed only in its last move; holding was graded but never taught; two texts showed one of two legal replies as forced; numbered prompts in the check without a correct reason in D23; a check choice that piece safety alone solved; restriction practised only with help; an advice text that assumed a loose piece). The reviewer's own solver confirmed every table row, option, line and hold. Attempt 2: approve. Checked again: the changed positions and texts with the reviewer's solver and the engine, the second plan of i10-g1 (it ends in checkmate, 20 of 20 runs pass), near duplicates (1,155 positions, none), misconception counts. One minor remark: the player shows the number of moves left above every combination, also in checks. It is recorded in D23 no. 6 and STATUS."
+        }
+      ]
+    },
+    {
+      "id": "i10-c12",
+      "version": 1,
+      "contentHash": "f05623f2df560e2d9a8ac21d628276acb59539eac5ffa676542dbfaec3d27779",
+      "author": "implementer-S3.7.c",
+      "checks": [
+        {
+          "name": "content validator + pool validator + release test + endgame-table + pilot-i10-unit + pilot-i10-lessons + pilot-i10-pool + pilot-i10-texts",
+          "tool": "npx vitest run src/content",
+          "result": "pass",
+          "at": "2026-12-25"
+        }
+      ],
+      "reviews": [
+        {
+          "role": "wording-reviewer",
+          "by": "codex-wording-reviewer-S3.7.c",
+          "at": "2026-12-25",
+          "verdict": "approve",
+          "scope": [
+            "en",
+            "vi"
+          ],
+          "notes": "Codex wording review, independent of the Codex copywriter. Attempt 1 (136 texts): changes requested (a false English hint, a prompt that promised a reply after the last move). Attempt 2 (138 texts, eight of them new or changed after the chess review): approve. The text of the card i10l1-10 was then shortened, because it hid the lower part of the board on a phone. The reviewer asked for one other English sentence, the copywriter adopted it, and the reviewer confirmed the final form of all 138 texts."
+        },
+        {
+          "role": "content-reviewer",
+          "by": "content-reviewer-S3.7.c",
+          "at": "2026-12-25",
+          "verdict": "approve",
+          "scope": [
+            "chess",
+            "en",
+            "vi",
+            "assessment"
+          ],
+          "notes": "Attempt 1: changes requested (the second plan of the task differed only in its last move; holding was graded but never taught; two texts showed one of two legal replies as forced; numbered prompts in the check without a correct reason in D23; a check choice that piece safety alone solved; restriction practised only with help; an advice text that assumed a loose piece). The reviewer's own solver confirmed every table row, option, line and hold. Attempt 2: approve. Checked again: the changed positions and texts with the reviewer's solver and the engine, the second plan of i10-g1 (it ends in checkmate, 20 of 20 runs pass), near duplicates (1,155 positions, none), misconception counts. One minor remark: the player shows the number of moves left above every combination, also in checks. It is recorded in D23 no. 6 and STATUS."
+        }
+      ]
+    },
+    {
+      "id": "i10-c13",
+      "version": 1,
+      "contentHash": "fdd187f5c86096f49ba52dc18bfc3c0bbf40ea4610b89f43724202af4d123d87",
+      "author": "implementer-S3.7.c",
+      "checks": [
+        {
+          "name": "content validator + pool validator + release test + endgame-table + pilot-i10-unit + pilot-i10-lessons + pilot-i10-pool + pilot-i10-texts",
+          "tool": "npx vitest run src/content",
+          "result": "pass",
+          "at": "2026-12-25"
+        }
+      ],
+      "reviews": [
+        {
+          "role": "wording-reviewer",
+          "by": "codex-wording-reviewer-S3.7.c",
+          "at": "2026-12-25",
+          "verdict": "approve",
+          "scope": [
+            "en",
+            "vi"
+          ],
+          "notes": "Codex wording review, independent of the Codex copywriter. Attempt 1 (136 texts): changes requested (a false English hint, a prompt that promised a reply after the last move). Attempt 2 (138 texts, eight of them new or changed after the chess review): approve. The text of the card i10l1-10 was then shortened, because it hid the lower part of the board on a phone. The reviewer asked for one other English sentence, the copywriter adopted it, and the reviewer confirmed the final form of all 138 texts."
+        },
+        {
+          "role": "content-reviewer",
+          "by": "content-reviewer-S3.7.c",
+          "at": "2026-12-25",
+          "verdict": "approve",
+          "scope": [
+            "chess",
+            "en",
+            "vi",
+            "assessment"
+          ],
+          "notes": "Attempt 1: changes requested (the second plan of the task differed only in its last move; holding was graded but never taught; two texts showed one of two legal replies as forced; numbered prompts in the check without a correct reason in D23; a check choice that piece safety alone solved; restriction practised only with help; an advice text that assumed a loose piece). The reviewer's own solver confirmed every table row, option, line and hold. Attempt 2: approve. Checked again: the changed positions and texts with the reviewer's solver and the engine, the second plan of i10-g1 (it ends in checkmate, 20 of 20 runs pass), near duplicates (1,155 positions, none), misconception counts. One minor remark: the player shows the number of moves left above every combination, also in checks. It is recorded in D23 no. 6 and STATUS."
+        }
+      ]
+    },
+    {
+      "id": "i10-c14",
+      "version": 1,
+      "contentHash": "3cb38dea926592b7567b30e6e62f32da9fe6005a4829da4955568397137167ce",
+      "author": "implementer-S3.7.c",
+      "checks": [
+        {
+          "name": "content validator + pool validator + release test + endgame-table + pilot-i10-unit + pilot-i10-lessons + pilot-i10-pool + pilot-i10-texts",
+          "tool": "npx vitest run src/content",
+          "result": "pass",
+          "at": "2026-12-25"
+        }
+      ],
+      "reviews": [
+        {
+          "role": "wording-reviewer",
+          "by": "codex-wording-reviewer-S3.7.c",
+          "at": "2026-12-25",
+          "verdict": "approve",
+          "scope": [
+            "en",
+            "vi"
+          ],
+          "notes": "Codex wording review, independent of the Codex copywriter. Attempt 1 (136 texts): changes requested (a false English hint, a prompt that promised a reply after the last move). Attempt 2 (138 texts, eight of them new or changed after the chess review): approve. The text of the card i10l1-10 was then shortened, because it hid the lower part of the board on a phone. The reviewer asked for one other English sentence, the copywriter adopted it, and the reviewer confirmed the final form of all 138 texts."
+        },
+        {
+          "role": "content-reviewer",
+          "by": "content-reviewer-S3.7.c",
+          "at": "2026-12-25",
+          "verdict": "approve",
+          "scope": [
+            "chess",
+            "en",
+            "vi",
+            "assessment"
+          ],
+          "notes": "Attempt 1: changes requested (the second plan of the task differed only in its last move; holding was graded but never taught; two texts showed one of two legal replies as forced; numbered prompts in the check without a correct reason in D23; a check choice that piece safety alone solved; restriction practised only with help; an advice text that assumed a loose piece). The reviewer's own solver confirmed every table row, option, line and hold. Attempt 2: approve. Checked again: the changed positions and texts with the reviewer's solver and the engine, the second plan of i10-g1 (it ends in checkmate, 20 of 20 runs pass), near duplicates (1,155 positions, none), misconception counts. One minor remark: the player shows the number of moves left above every combination, also in checks. It is recorded in D23 no. 6 and STATUS."
+        }
+      ]
+    },
+    {
+      "id": "i10-c15",
+      "version": 1,
+      "contentHash": "789ed3380aa2008518377249dff28f582fdcb752ac629db6dc14c5b738883254",
+      "author": "implementer-S3.7.c",
+      "checks": [
+        {
+          "name": "content validator + pool validator + release test + endgame-table + pilot-i10-unit + pilot-i10-lessons + pilot-i10-pool + pilot-i10-texts",
+          "tool": "npx vitest run src/content",
+          "result": "pass",
+          "at": "2026-12-25"
+        }
+      ],
+      "reviews": [
+        {
+          "role": "wording-reviewer",
+          "by": "codex-wording-reviewer-S3.7.c",
+          "at": "2026-12-25",
+          "verdict": "approve",
+          "scope": [
+            "en",
+            "vi"
+          ],
+          "notes": "Codex wording review, independent of the Codex copywriter. Attempt 1 (136 texts): changes requested (a false English hint, a prompt that promised a reply after the last move). Attempt 2 (138 texts, eight of them new or changed after the chess review): approve. The text of the card i10l1-10 was then shortened, because it hid the lower part of the board on a phone. The reviewer asked for one other English sentence, the copywriter adopted it, and the reviewer confirmed the final form of all 138 texts."
+        },
+        {
+          "role": "content-reviewer",
+          "by": "content-reviewer-S3.7.c",
+          "at": "2026-12-25",
+          "verdict": "approve",
+          "scope": [
+            "chess",
+            "en",
+            "vi",
+            "assessment"
+          ],
+          "notes": "Attempt 1: changes requested (the second plan of the task differed only in its last move; holding was graded but never taught; two texts showed one of two legal replies as forced; numbered prompts in the check without a correct reason in D23; a check choice that piece safety alone solved; restriction practised only with help; an advice text that assumed a loose piece). The reviewer's own solver confirmed every table row, option, line and hold. Attempt 2: approve. Checked again: the changed positions and texts with the reviewer's solver and the engine, the second plan of i10-g1 (it ends in checkmate, 20 of 20 runs pass), near duplicates (1,155 positions, none), misconception counts. One minor remark: the player shows the number of moves left above every combination, also in checks. It is recorded in D23 no. 6 and STATUS."
+        }
+      ]
+    },
+    {
+      "id": "i10-c16",
+      "version": 1,
+      "contentHash": "0875ae625607ac8c5d605d4673fe993fe9086e0231f0195e8c78335b3b07d2a7",
+      "author": "implementer-S3.7.c",
+      "checks": [
+        {
+          "name": "content validator + pool validator + release test + endgame-table + pilot-i10-unit + pilot-i10-lessons + pilot-i10-pool + pilot-i10-texts",
+          "tool": "npx vitest run src/content",
+          "result": "pass",
+          "at": "2026-12-25"
+        }
+      ],
+      "reviews": [
+        {
+          "role": "wording-reviewer",
+          "by": "codex-wording-reviewer-S3.7.c",
+          "at": "2026-12-25",
+          "verdict": "approve",
+          "scope": [
+            "en",
+            "vi"
+          ],
+          "notes": "Codex wording review, independent of the Codex copywriter. Attempt 1 (136 texts): changes requested (a false English hint, a prompt that promised a reply after the last move). Attempt 2 (138 texts, eight of them new or changed after the chess review): approve. The text of the card i10l1-10 was then shortened, because it hid the lower part of the board on a phone. The reviewer asked for one other English sentence, the copywriter adopted it, and the reviewer confirmed the final form of all 138 texts."
+        },
+        {
+          "role": "content-reviewer",
+          "by": "content-reviewer-S3.7.c",
+          "at": "2026-12-25",
+          "verdict": "approve",
+          "scope": [
+            "chess",
+            "en",
+            "vi",
+            "assessment"
+          ],
+          "notes": "Attempt 1: changes requested (the second plan of the task differed only in its last move; holding was graded but never taught; two texts showed one of two legal replies as forced; numbered prompts in the check without a correct reason in D23; a check choice that piece safety alone solved; restriction practised only with help; an advice text that assumed a loose piece). The reviewer's own solver confirmed every table row, option, line and hold. Attempt 2: approve. Checked again: the changed positions and texts with the reviewer's solver and the engine, the second plan of i10-g1 (it ends in checkmate, 20 of 20 runs pass), near duplicates (1,155 positions, none), misconception counts. One minor remark: the player shows the number of moves left above every combination, also in checks. It is recorded in D23 no. 6 and STATUS."
+        }
+      ]
+    }
+  ]
+}

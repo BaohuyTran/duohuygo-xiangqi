@@ -340,6 +340,14 @@ export const messages = {
   'lesson.clear': { en: 'Clear', vi: 'Bỏ chọn' },
   'lesson.selected': { en: '{n} selected', vi: 'Đã chọn {n}' },
   'lesson.threat': { en: 'Your opponent threatens {move}.', vi: 'Đối phương dọa đi {move}.' },
+  'lesson.flightPoints': {
+    en: 'The board marks where the enemy General can go now ({n} in all).',
+    vi: 'Trên bàn cờ có đánh dấu {n} điểm Tướng đối phương có thể đến lúc này.',
+  },
+  'lesson.flightPoints.none': {
+    en: 'The enemy General has no point to go to now.',
+    vi: 'Lúc này Tướng đối phương không còn điểm nào có thể đến.',
+  },
   'lesson.type.learn': { en: 'New idea', vi: 'Kiến thức mới' },
   'lesson.type.select-squares': { en: 'Tap the points', vi: 'Chạm vào các điểm' },
   'lesson.type.move': { en: 'Make a move', vi: 'Đi một nước' },
@@ -361,6 +369,11 @@ export const messages = {
   'combination.wrong.mate.neutral': {
     en: 'That move doesn’t guarantee checkmate within the required number of moves. Try again.',
     vi: 'Nước này không đảm bảo chiếu bí trong số nước yêu cầu trước mọi cách đáp. Hãy thử lại.',
+  },
+  // A line that ends with "no legal move" (`ending: 'stalemate'`): a win, but no checkmate.
+  'combination.wrong.win': {
+    en: 'That move doesn’t guarantee a win in the required number of moves. Try again.',
+    vi: 'Nước này chưa đảm bảo thắng trong số nước yêu cầu. Hãy thử lại.',
   },
   'combination.wrong.material': {
     en: 'That doesn’t win material against the opponent’s best defence.',
@@ -7575,6 +7588,548 @@ export const messages = {
   'i09-c16.c': {
     en: 'Lifting the Chariot lets Red take your Horse with C8+7.',
     vi: 'Nếu bạn nhấc Xe, Đỏ có thể đi P8.7 ăn Mã.',
+  },
+
+  // ---------- New course: i10 "Elementary endgames" (S3.7.c; lessons, task i10-g1 and check pool i10-check) ----------
+  'i10.title': {
+    en: 'Elementary endgames',
+    vi: 'Cờ tàn cơ bản',
+  },
+  'i10.desc': {
+    en: 'Bring your General into play and take points away from the enemy General to win with just a few pieces.',
+    vi: 'Đưa Tướng vào cuộc, chặn các điểm Tướng đối phương có thể đến để thắng khi chỉ còn ít quân.',
+  },
+  'i10l1.title': {
+    en: 'The General as a fighter',
+    vi: 'Tướng tham chiến',
+  },
+  'i10l1-01.text': {
+    en: 'In the endgame your General fights too. The two Generals may never face each other on an open file, so yours takes the whole middle file away from Black’s General. Your Soldier covers the point in front of Black’s General. Black can only play K4-1, and after P6+1 Black has no legal move, so you win.',
+    vi: 'Vào tàn cuộc, Tướng của bạn cũng tham chiến. Hai Tướng không được đối mặt khi không có quân ở giữa, nên Tướng của bạn chặn cả trung lộ. Tốt giữ điểm ngay trước mặt Tướng Đen. Đen chỉ có thể đi Tg4/1 và sau B6.1 thì hết nước đi, nên bạn thắng.',
+  },
+  'i10l1-02.text': {
+    en: 'Your General can pin a piece, too. Only Black’s Advisor stands between the Generals, so it can’t leave the file. The only winning move is P2=3, bringing your Soldier next to the Advisor. For example, after K6=5 you take the Advisor with P3=4.',
+    vi: 'Tướng của bạn còn có thể ghim quân. Chỉ có Sĩ Đen đứng giữa hai Tướng nên Sĩ không thể rời đường dọc này. Nước duy nhất thắng là B2-3, đưa Tốt đến sát Sĩ. Chẳng hạn, nếu Đen đi Tg6-5 thì bạn ăn Sĩ bằng B3-4.',
+  },
+  'i10l1-10.text': {
+    en: 'When you’re weaker, it’s enough to keep Black from forcing a win. Think ahead: after K6-1 Black takes your Advisor with P3=4 and you have no legal move. A6-5 puts your Advisor beyond the Soldier’s reach, so Black can’t force a win.',
+    vi: 'Khi yếu thế, bạn chỉ cần ngăn đối phương ép thắng. Hãy tính trước nước đáp: sau Tg6/1, Đen đi B3-4 ăn Sĩ khiến bạn hết nước đi. S6/5 đưa Sĩ ra ngoài tầm ăn của Tốt nên Đen không thể ép thắng.',
+  },
+  'i10l1-03.p': {
+    en: 'Black to move. Tap every point your General can go to.',
+    vi: 'Đến lượt Đen. Chạm vào tất cả các điểm Tướng của bạn có thể đến.',
+  },
+  'i10l1-03.x': {
+    en: 'Red’s Soldier covers one side, and a step to the other side would leave the Generals facing each other. Only the points in front and behind are left.',
+    vi: 'Tốt Đỏ chặn một bên, còn nếu sang bên kia thì hai Tướng sẽ đối mặt. Tướng chỉ còn hai điểm có thể đến, một ở phía trước và một ở phía sau.',
+  },
+  'i10l1-04.p': {
+    en: 'Win in two moves. First use your General to take points away from Black’s General.',
+    vi: 'Thắng trong hai nước. Trước hết, dùng Tướng của bạn để chặn bớt các điểm Tướng Đen có thể đến.',
+  },
+  'i10l1-04.hint': {
+    en: 'Which file must you keep Black’s General off?',
+    vi: 'Bạn cần ngăn Tướng Đen sang lộ nào?',
+  },
+  'i10l1-04.x': {
+    en: 'After K4=5 Black’s General has just one point to go to and must play K4-1. P7+1 takes away the last point, so Black has no legal move and you win.',
+    vi: 'Sau Tg4-5, Tướng Đen chỉ còn một điểm có thể đến nên buộc phải đi Tg4/1. B7.1 chặn nốt điểm cuối cùng khiến Đen hết nước đi, nên bạn thắng.',
+  },
+  'i10l1-05.p': {
+    en: 'Your Chariot is under attack. Can you win at once?',
+    vi: 'Xe của bạn đang bị tấn công. Bạn có thể thắng ngay bằng nước nào?',
+  },
+  'i10.r.wins': {
+    en: 'You win, and no other move wins faster.',
+    vi: 'Bạn thắng và không có nước nào thắng nhanh hơn.',
+  },
+  'i10.r.hangs': {
+    en: 'Your opponent can take another of your pieces. Then the win can no longer be forced.',
+    vi: 'Đối phương có thể ăn một quân khác của bạn. Khi đó bạn không còn cách nào ép thắng.',
+  },
+  'i10.r.slow': {
+    en: 'You still win, but another move wins faster.',
+    vi: 'Bạn vẫn thắng, nhưng có nước thắng nhanh hơn.',
+  },
+  'i10.r.taken': {
+    en: 'Your opponent can take the piece you just moved. Then the win can no longer be forced.',
+    vi: 'Đối phương có thể ăn quân bạn vừa đi. Khi đó bạn không còn cách nào ép thắng.',
+  },
+  'i10l1-05.hint': {
+    en: 'Black’s General already has no point to go to. Which other pieces can Black still move?',
+    vi: 'Tướng Đen đã không còn điểm nào có thể đến. Đen còn đi được những quân nào?',
+  },
+  'i10l1-05.purpose': {
+    en: 'The Advisor in front of Black’s General now stands between the two Generals and can’t leave the file. No other piece can move.',
+    vi: 'Sĩ trước mặt Tướng Đen giờ đứng giữa hai Tướng nên không thể rời đường dọc này. Các quân khác cũng không đi được.',
+  },
+  'i10l1-05.key': {
+    en: 'None. Black has no legal move, so you win.',
+    vi: 'Không có nước đáp. Đen hết nước đi, nên bạn thắng.',
+  },
+  'i10.fb.win.error': {
+    en: 'Before you move, count the points the enemy General can go to afterwards. Could that General or one of its guards then take any of your pieces?',
+    vi: 'Trước khi đi, hãy đếm số điểm Tướng đối phương có thể đến sau nước đó. Khi ấy, Tướng đối phương hoặc quân bảo vệ Tướng có thể ăn được quân nào của bạn không?',
+  },
+  'i10l1-05.tempt': {
+    en: 'R6=7 saves your Chariot and still wins, but it takes much longer.',
+    vi: 'X6-7 cứu được Xe và vẫn thắng, nhưng mất thêm nhiều nước.',
+  },
+  'i10l1-06.p': {
+    en: 'Black to move. Win in two moves.',
+    vi: 'Đến lượt Đen. Thắng trong hai nước.',
+  },
+  'i10l1-06.hint': {
+    en: 'A check gives Red’s General a piece to take. Can you keep the same points covered without giving check?',
+    vi: 'Nếu bạn chiếu, Tướng Đỏ sẽ có quân để ăn. Có cách nào vẫn giữ được các điểm đang khống chế mà không cần chiếu?',
+  },
+  'i10l1-06.purpose': {
+    en: 'K4+1 keeps your General on the same file, still blocking it, and leaves Red to move.',
+    vi: 'Với Tg4.1, Tướng của bạn vẫn chặn đường dọc cũ và nhường lượt đi cho Đỏ.',
+  },
+  'i10l1-06.key': {
+    en: 'K5-1 is Red’s only move. Play P6+1 and Red has no legal move, so you win.',
+    vi: 'Tg5/1 là nước duy nhất của Đỏ. Bạn đi B6.1 khiến Đỏ hết nước đi, nên bạn thắng.',
+  },
+  'i10l1-06.tempt': {
+    en: 'After P6+1 Red’s General can take the Soldier with K5=4. The win can no longer be forced.',
+    vi: 'Sau B6.1, Tướng Đỏ có thể ăn Tốt bằng Tg5-4. Bạn không còn cách nào ép thắng.',
+  },
+  'i10l1-07.p': {
+    en: 'Only one move still wins. Find it.',
+    vi: 'Chỉ còn một nước thắng. Hãy tìm nước đó.',
+  },
+  'i10.r.gone': {
+    en: 'The win can no longer be forced.',
+    vi: 'Bạn không còn cách nào ép thắng.',
+  },
+  'i10.r.out': {
+    en: 'Your opponent can answer the check, and the win can no longer be forced.',
+    vi: 'Đối phương có thể đỡ chiếu và bạn không còn cách nào ép thắng.',
+  },
+  'i10l1-07.hint': {
+    en: 'What happens if your Soldier takes the Advisor now? How could your General help?',
+    vi: 'Nếu Tốt ăn Sĩ ngay thì sao? Tướng của bạn có thể hỗ trợ thế nào?',
+  },
+  'i10l1-07.purpose': {
+    en: 'Your General pins the Advisor on this file. If Black’s General took your Soldier there after it captured the Advisor, the Generals would face each other.',
+    vi: 'Tướng của bạn ghim Sĩ trên đường dọc này. Khi Tốt ăn Sĩ, Tướng Đen không thể ăn lại vì như thế hai Tướng sẽ đối mặt.',
+  },
+  'i10l1-07.key': {
+    en: 'K6=5, for example. Take the Advisor with P3=4.',
+    vi: 'Tg6-5 chẳng hạn. Bạn đi B3-4 ăn Sĩ.',
+  },
+  'i10l1-07.tempt': {
+    en: 'P3=4 takes the Advisor with check, but Black’s General can take the Soldier with K6+1. The win can no longer be forced.',
+    vi: 'B3-4 ăn Sĩ chiếu Tướng, nhưng Tướng Đen có thể ăn lại Tốt bằng Tg6.1. Bạn không còn cách nào ép thắng.',
+  },
+  'i10.n.win3.black': {
+    en: 'Black to move. Win in three moves.',
+    vi: 'Đến lượt Đen. Thắng trong ba nước.',
+  },
+  'i10l1-08.purpose': {
+    en: 'K6+1 is a waiting move. Red’s General still has no point to go to, so Red must move the Advisor.',
+    vi: 'Tg6.1 là nước chờ. Tướng Đỏ vẫn không còn điểm nào có thể đến nên Đỏ buộc phải đi Sĩ.',
+  },
+  'i10l1-08.key': {
+    en: 'A4+5 is Red’s only move. K6=5 pins the Advisor between the Generals, and after K5=4 you win with P4=5.',
+    vi: 'S4.5 là nước duy nhất của Đỏ. Tg6-5 ghim Sĩ giữa hai Tướng và sau Tg5-4 bạn đi B4-5 để thắng.',
+  },
+  'i10l1-08.tempt': {
+    en: 'After the check P4=5 Red’s General can escape with K5=6. The win can no longer be forced.',
+    vi: 'Sau nước chiếu B4-5, Tướng Đỏ có thể thoát bằng Tg5-6. Bạn không còn cách nào ép thắng.',
+  },
+  'i10.r.loses': {
+    en: 'Your opponent can now force a win.',
+    vi: 'Giờ đối phương có thể ép thắng.',
+  },
+  'i10.r.holds': {
+    en: 'Your opponent can’t force a win after this move.',
+    vi: 'Sau nước này, đối phương không thể ép thắng.',
+  },
+  'i10l1-09.purpose': {
+    en: 'K5+1 brings your General to the front of the palace, where Red can’t force a win.',
+    vi: 'Tg5.1 đưa Tướng lên phía trước cung, nơi Đỏ không thể ép thắng.',
+  },
+  'i10l1-09.key': {
+    en: 'K4+1, for example. Red still can’t force a win.',
+    vi: 'Tg4.1 chẳng hạn. Đỏ vẫn không thể ép thắng.',
+  },
+  'i10.fb.hold.error': {
+    en: 'Look ahead to your opponent’s reply. Will your General still have a point to go to?',
+    vi: 'Hãy tính trước nước đáp của đối phương. Khi đó Tướng của bạn còn điểm nào có thể đến không?',
+  },
+  'i10l1-09.tempt': {
+    en: 'K5-1 shuts your General in on the back rank. Red can force a win with P7=6.',
+    vi: 'Tg5/1 khiến Tướng của bạn bị nhốt ở hàng cuối bên mình. Đỏ có thể ép thắng bằng B7-6.',
+  },
+  'i10l2.title': {
+    en: 'Soldiers and the bare General',
+    vi: 'Tốt đấu Tướng đơn',
+  },
+  'i10l2-01.text': {
+    en: 'It’s Black’s turn. Black’s General isn’t in check, but Black has no legal move, so you win. Your Soldier covers two marked points. Your General takes away the third because the two Generals may never face each other on an open file.',
+    vi: 'Đến lượt Đen. Tướng Đen không bị chiếu nhưng Đen đã hết nước đi, nên bạn thắng. Tốt của bạn giữ hai điểm được đánh dấu. Tướng của bạn chặn điểm thứ ba vì hai Tướng không được đối mặt khi không có quân ở giữa.',
+  },
+  'i10l2-02.text': {
+    en: 'A Soldier can never go back. On the last rank it can only go sideways and no longer covers a point in front. After P7+1 the win can no longer be forced. P7=6 brings the Soldier sideways towards Black’s General and wins in two moves.',
+    vi: 'Tốt không thể lùi. Đến hàng cuối, Tốt chỉ đi ngang được và không còn giữ điểm nào phía trước. Sau B7.1, bạn không còn cách nào ép thắng. Đi ngang B7-6 đưa Tốt lại gần Tướng Đen và giúp bạn thắng trong hai nước.',
+  },
+  'i10l2-03.p': {
+    en: 'Bring your Soldier closer to Black’s General and win in two moves.',
+    vi: 'Đưa Tốt lại gần Tướng Đen để thắng trong hai nước.',
+  },
+  'i10l2-03.hint': {
+    en: 'Your Soldier is already on the right rank. Which way should it go now?',
+    vi: 'Tốt đã đứng đúng hàng. Giờ nên đi theo hướng nào?',
+  },
+  'i10l2-03.x': {
+    en: 'After P1=2, whichever way Black’s General steps, play P2=3. Black has no legal move, so you win.',
+    vi: 'Sau B1-2, dù Tướng Đen tiến hay lùi, bạn đều đi B2-3. Đen hết nước đi, nên bạn thắng.',
+  },
+  'i10l2-04.p': {
+    en: 'Black to move. Win in two moves with your Soldiers.',
+    vi: 'Đến lượt Đen. Dùng hai Tốt để thắng trong hai nước.',
+  },
+  'i10l2-04.hint': {
+    en: 'Which Soldier should stay put because it covers the point directly in front of Red’s General?',
+    vi: 'Tốt nào cần đứng yên vì đang giữ điểm ngay trước mặt Tướng Đỏ?',
+  },
+  'i10l2-04.x': {
+    en: 'After P5+1 Red can only play K6-1. Play P5+1 again and Red has no legal move, so you win.',
+    vi: 'Sau B5.1, Đỏ chỉ có thể đi Tg6/1. Bạn đi tiếp B5.1 khiến Đỏ hết nước đi, nên bạn thắng.',
+  },
+  'i10l2-05.p': {
+    en: 'Win in four moves. Black will reply after each of your first three moves.',
+    vi: 'Thắng trong bốn nước. Đen sẽ đáp lại từng nước trong ba nước đầu của bạn.',
+  },
+  'i10l2-05.hint': {
+    en: 'How can you bring the Soldier closer to Black’s General and save the forward step for later?',
+    vi: 'Làm sao đưa Tốt lại gần Tướng Đen mà vẫn để dành nước tiến cho lúc sau?',
+  },
+  'i10l2-05.done': {
+    en: 'Black has no legal move, so you win.',
+    vi: 'Đen hết nước đi, nên bạn thắng.',
+  },
+  'i10.r.last': {
+    en: 'On the last rank a Soldier can only go sideways. The win can no longer be forced.',
+    vi: 'Ở hàng cuối, Tốt chỉ có thể đi ngang. Bạn không còn cách nào ép thắng.',
+  },
+  'i10l2-05.purpose': {
+    en: 'Your Soldier moves sideways towards Black’s General first. You can still choose when to advance.',
+    vi: 'Tốt đi ngang để đến gần Tướng Đen trước. Bạn vẫn có thể chọn lúc tiến Tốt.',
+  },
+  'i10l2-05.key': {
+    en: 'K5=6 or K5+1. Either way, bring your Soldier one file closer with P7=6.',
+    vi: 'Tg5-6 hoặc Tg5.1. Dù Đen đi nước nào, bạn cũng đi B7-6 để đưa Tốt lại gần thêm một lộ.',
+  },
+  'i10l2-05.tempt': {
+    en: 'P8+1 still wins, but it takes six moves instead of four.',
+    vi: 'B8.1 vẫn thắng, nhưng cần tới sáu nước thay vì bốn.',
+  },
+  'i10l2-06.p': {
+    en: 'Black to move. Find the only winning move.',
+    vi: 'Đến lượt Đen. Tìm nước thắng duy nhất.',
+  },
+  'i10l2-06.hint': {
+    en: 'If your Soldier advances, where can Red’s General go?',
+    vi: 'Nếu Tốt tiến lên, Tướng Đỏ có thể đến điểm nào?',
+  },
+  'i10l2-06.purpose': {
+    en: 'P6=5 leaves Red’s General no point to go to. Only the Advisor can move.',
+    vi: 'Sau B6-5, Tướng Đỏ không còn điểm nào có thể đến. Chỉ Sĩ đi được.',
+  },
+  'i10l2-06.key': {
+    en: 'A6+5 is Red’s only move. Take the Advisor with check by playing P5+1.',
+    vi: 'S6.5 là nước duy nhất của Đỏ. Bạn đi B5.1 ăn Sĩ chiếu Tướng.',
+  },
+  'i10l2-06.tempt': {
+    en: 'After P6+1 Red’s General can come out with K6+1. The win can no longer be forced.',
+    vi: 'Sau B6.1, Tướng Đỏ có thể tiến ra bằng Tg6.1. Bạn không còn cách nào ép thắng.',
+  },
+  'i10.r.loses1': {
+    en: 'Your opponent can win at once.',
+    vi: 'Đối phương có thể thắng ngay.',
+  },
+  'i10l2-07.purpose': {
+    en: 'Your Advisor moves out of the Soldier’s reach, and your General still has two points to go to.',
+    vi: 'Sĩ tránh được Tốt và Tướng của bạn vẫn còn hai điểm có thể đến.',
+  },
+  'i10l2-07.key': {
+    en: 'K5=6, for example. Black still can’t force a win.',
+    vi: 'Tg5-6 chẳng hạn. Đen vẫn không thể ép thắng.',
+  },
+  'i10l2-07.tempt': {
+    en: 'After K6+1 Black takes your Advisor with check by playing P5+1. Whichever way your General goes, K5+1 leaves you no legal move, so Black wins.',
+    vi: 'Sau Tg6.1, Đen đi B5.1 ăn Sĩ chiếu Tướng. Dù Tướng của bạn tiến hay lùi, Đen đi Tg5.1 khiến bạn hết nước đi, nên Đen thắng.',
+  },
+  'i10l2-08.purpose': {
+    en: 'The rear Soldier moves closer to Red’s General. The front Soldier stays on the last rank, ready to give mate if Red moves the Advisor.',
+    vi: 'Tốt sau đến gần Tướng Đỏ hơn. Tốt trước vẫn ở hàng cuối, sẵn sàng chiếu bí nếu Đỏ đi Sĩ.',
+  },
+  'i10l2-08.key': {
+    en: 'K6=5, then play P3=4. If Red moves the Advisor instead, P2=3 is checkmate.',
+    vi: 'Tg6-5, bạn đáp B3-4. Nếu Đỏ đi Sĩ thì B2-3 chiếu bí.',
+  },
+  'i10l2-08.tempt': {
+    en: 'Checking with the front Soldier lets Red’s General reach the middle file with K6=5. The win can no longer be forced.',
+    vi: 'Dùng Tốt trước để chiếu sẽ cho Tướng Đỏ cơ hội ra trung lộ bằng Tg6-5. Bạn không còn cách nào ép thắng.',
+  },
+  'i10l3.title': {
+    en: 'The Chariot finishes',
+    vi: 'Xe kết thúc ván cờ',
+  },
+  'i10l3-01.text': {
+    en: 'Your Chariot checks along the file and covers the points in front of and behind Black’s General. Your General takes away the point on the middle file. The Elephant can’t get between the Chariot and the General. That’s checkmate.',
+    vi: 'Xe của bạn chiếu dọc, giữ cả điểm phía trước lẫn điểm phía sau Tướng Đen. Tướng của bạn chặn điểm ở trung lộ. Tượng không thể xen vào đỡ chiếu. Vậy là chiếu bí.',
+  },
+  'i10l3-02.text': {
+    en: 'R5=6 and R5+1 both give check right next to Black’s General, which can simply take the Chariot. Play K4=5 first. Your General now guards the middle file, where taking the Chariot would leave the Generals facing each other. Black’s General has just one point to go to, and you win in three moves.',
+    vi: 'Cả X5-6 và X5.1 đều chiếu sát Tướng Đen nên Tướng Đen có thể ăn ngay Xe. Hãy đi Tg4-5 trước. Tướng của bạn giữ trung lộ, khiến Tướng Đen không thể ăn Xe trên lộ này vì hai Tướng sẽ đối mặt. Tướng Đen chỉ còn một điểm có thể đến và bạn thắng trong ba nước.',
+  },
+  'i10l3-03.p': {
+    en: 'Use a pin to win in two moves.',
+    vi: 'Dùng đòn ghim để thắng trong hai nước.',
+  },
+  'i10l3-03.hint': {
+    en: 'Which file do Black’s General and Advisor share?',
+    vi: 'Tướng và Sĩ Đen cùng đứng trên lộ nào?',
+  },
+  'i10l3-03.x': {
+    en: 'After R8=4 the Advisor can’t leave the file, so Black must play K6-1. R4+2 takes the Advisor and gives checkmate.',
+    vi: 'Sau X8-4, Sĩ không thể rời đường dọc này nên Đen buộc phải đi Tg6/1. X4.2 ăn Sĩ và chiếu bí.',
+  },
+  'i10l3-04.p': {
+    en: 'Win in two moves as Black. Start with a Chariot move that gives no check.',
+    vi: 'Cầm Đen, thắng trong hai nước. Đầu tiên hãy đi Xe mà không chiếu.',
+  },
+  'i10l3-04.hint': {
+    en: 'How can your Chariot check Red’s General along the file from outside the palace, where the General can’t take it?',
+    vi: 'Làm sao để Xe chiếu dọc từ ngoài cung, nơi Tướng Đỏ không thể ăn Xe?',
+  },
+  'i10l3-04.x': {
+    en: 'R3-2 prepares a check from outside the palace, where Red’s General can’t take your Chariot. Whatever Red plays, R3=4 is checkmate.',
+    vi: 'X3/2 chuẩn bị chiếu từ ngoài cung, nơi Tướng Đỏ không thể ăn Xe. Dù Đỏ đi nước nào, X3-4 cũng chiếu bí.',
+  },
+  'i10l3-05.p': {
+    en: 'Red to move. Win in two moves.',
+    vi: 'Đến lượt Đỏ. Thắng trong hai nước.',
+  },
+  'i10l3-05.hint': {
+    en: 'The Advisor attacks your Chariot. Where can your Chariot stay safe and still threaten Black’s General?',
+    vi: 'Sĩ đang dọa ăn Xe. Đặt Xe ở đâu để vừa an toàn vừa uy hiếp Tướng Đen?',
+  },
+  'i10l3-05.purpose': {
+    en: 'On the middle file your Chariot is safe and pins the Advisor.',
+    vi: 'Ở trung lộ, Xe của bạn vừa an toàn vừa ghim được Sĩ.',
+  },
+  'i10l3-05.key': {
+    en: 'K5=4 is Black’s only move. R5+1 takes the Advisor and leaves Black no legal move, so you win.',
+    vi: 'Tg5-4 là nước duy nhất của Đen. X5.1 ăn Sĩ khiến Đen hết nước đi, nên bạn thắng.',
+  },
+  'i10l3-05.tempt': {
+    en: 'After the check R6+2 the Advisor can take your Chariot with A5-4. The win can no longer be forced.',
+    vi: 'Sau nước chiếu X6.2, Sĩ có thể ăn Xe bằng S5/4. Bạn không còn cách nào ép thắng.',
+  },
+  'i10l3-06.p': {
+    en: 'All four moves win for Black. Which one wins in two moves?',
+    vi: 'Cả bốn nước đều giúp Đen thắng. Nước nào giúp bạn thắng trong hai nước?',
+  },
+  'i10l3-06.a': {
+    en: 'K4=5 takes the middle file away from Red’s General. Whatever Red plays, R3=6 is checkmate.',
+    vi: 'Với Tg4-5, Tướng của bạn chặn trung lộ. Dù Đỏ đi nước nào, X3-6 cũng chiếu bí.',
+  },
+  'i10l3-06.b': {
+    en: 'R3=6 gives check, but Red’s General can reach the middle file with K4=5. You need four moves to win.',
+    vi: 'X3-6 chiếu Tướng, nhưng Tướng Đỏ có thể ra trung lộ bằng Tg4-5. Bạn cần bốn nước để thắng.',
+  },
+  'i10l3-06.c': {
+    en: 'R3-1 takes an Elephant but gives Red time for K4=5. You need four moves to win.',
+    vi: 'X3/1 ăn Tượng nhưng cho Đỏ thời gian đi Tg4-5. Bạn cần bốn nước để thắng.',
+  },
+  'i10l3-06.d': {
+    en: 'R3+3 takes the other Elephant. You need five moves to win.',
+    vi: 'X3.3 ăn con Tượng còn lại. Bạn cần năm nước để thắng.',
+  },
+  'i10.n.win2.black': {
+    en: 'Black to move. Win in two moves.',
+    vi: 'Đến lượt Đen. Thắng trong hai nước.',
+  },
+  'i10l3-07.purpose': {
+    en: 'K5=4 puts your General on the same file as Red’s General. One Advisor is pinned between the Generals, and your Chariot pins the other.',
+    vi: 'Tg5-4 đưa Tướng của bạn sang cùng lộ với Tướng Đỏ. Một Sĩ bị ghim giữa hai Tướng, còn Sĩ kia bị Xe của bạn ghim.',
+  },
+  'i10l3-07.key': {
+    en: 'K6-1 is Red’s only move. R7=5 takes an Advisor and leaves Red no legal move, so you win.',
+    vi: 'Tg6/1 là nước duy nhất của Đỏ. X7-5 ăn Sĩ khiến Đỏ hết nước đi, nên bạn thắng.',
+  },
+  'i10l3-07.tempt': {
+    en: 'R7=5 takes one Advisor at once, but the other can take your Chariot with A6-5. The win can no longer be forced.',
+    vi: 'X7-5 ăn ngay một Sĩ, nhưng Sĩ kia có thể ăn lại Xe bằng S6/5. Bạn không còn cách nào ép thắng.',
+  },
+  'i10.n.win3.red': {
+    en: 'Red to move. Win in three moves.',
+    vi: 'Đến lượt Đỏ. Thắng trong ba nước.',
+  },
+  'i10l3-08.purpose': {
+    en: 'K4=5 pins the Advisor in front of Black’s General. Black can only play K5=4.',
+    vi: 'Tg4-5 ghim Sĩ trước mặt Tướng Đen. Đen chỉ có thể đi Tg5-4.',
+  },
+  'i10l3-08.key': {
+    en: 'K5=4, then give check with R4=6. For example, if Black plays A5+4, R6+4 takes the Advisor and gives checkmate.',
+    vi: 'Tg5-4, bạn đi X4-6 chiếu Tướng. Chẳng hạn, nếu Đen đi S5.4 thì bạn đi X6.4 ăn Sĩ và chiếu bí.',
+  },
+  'i10l3-08.tempt': {
+    en: 'R4+6 takes an Advisor with check, but the other Advisor can take your Chariot with A5-6. The win can no longer be forced.',
+    vi: 'X4.6 ăn Sĩ chiếu Tướng, nhưng Sĩ kia có thể ăn lại Xe bằng S5/6. Bạn không còn cách nào ép thắng.',
+  },
+  'i10l4.title': {
+    en: 'Restrict the General first',
+    vi: 'Chặn đường Tướng trước',
+  },
+  'i10l4-01.text': {
+    en: 'Before you check, count the points Black’s General can go to afterwards. After P6+1 it can go to all three marked points, taking your Soldier on one of them. The win can no longer be forced. The quiet K4=5 leaves just one point and wins in two moves.',
+    vi: 'Trước khi chiếu, hãy đếm số điểm Tướng Đen có thể đến sau nước chiếu. Sau B6.1, Tướng Đen có thể đến cả ba điểm được đánh dấu, kể cả điểm Tốt vừa tiến lên để chiếu. Tướng Đen có thể ăn Tốt và bạn không còn cách nào ép thắng. Tg4-5 không chiếu nhưng chỉ để lại một điểm cho Tướng Đen và giúp bạn thắng trong hai nước.',
+  },
+  'i10l4-02.text': {
+    en: 'R6+1 gives no check, yet Black’s General has no point to go to. You win in three moves. The check R6=5 also wins, but takes five moves. If you check with R6+2, Black’s General can take the Chariot with K5=4.',
+    vi: 'X6.1 không chiếu nhưng khiến Tướng Đen không còn điểm nào có thể đến. Bạn thắng trong ba nước. Nước chiếu X6-5 cũng thắng nhưng cần tới năm nước. Nếu bạn chiếu bằng X6.2, Tướng Đen có thể ăn Xe bằng Tg5-4.',
+  },
+  'i10l4-03.p': {
+    en: 'Keep the win and leave Black’s General just one point to go to.',
+    vi: 'Đi một nước vừa giữ được thế thắng vừa khiến Tướng Đen chỉ còn một điểm có thể đến.',
+  },
+  'i10.r.tight': {
+    en: 'You still win and leave the enemy General no more points than allowed.',
+    vi: 'Bạn vẫn thắng và số điểm Tướng đối phương có thể đến không vượt quá mức yêu cầu.',
+  },
+  'i10.r.loose': {
+    en: 'You still win, but the enemy General has more points to go to than allowed.',
+    vi: 'Bạn vẫn thắng, nhưng số điểm Tướng đối phương có thể đến vượt quá mức yêu cầu.',
+  },
+  'i10l4-03.hint': {
+    en: 'Which points can Black’s General go to now? Which of your pieces can take one of them away?',
+    vi: 'Tướng Đen có thể đến những điểm nào lúc này? Quân nào của bạn có thể chặn một trong các điểm đó?',
+  },
+  'i10l4-03.purpose': {
+    en: 'Black’s General has just one point to go to, so you know Black’s next move.',
+    vi: 'Tướng Đen chỉ còn một điểm có thể đến nên bạn biết trước nước đi của Đen.',
+  },
+  'i10l4-03.key': {
+    en: 'Black has only one legal move. For example, after K4=5 Black must play K4-1, and P7+1 leaves Black no legal move, so you win.',
+    vi: 'Đen chỉ có một nước đi hợp lệ. Chẳng hạn, sau Tg4-5, Đen buộc phải đi Tg4/1 và bạn đi B7.1 khiến Đen hết nước đi, nên bạn thắng.',
+  },
+  'i10l4-03.tempt': {
+    en: 'After the check P7=6 Black’s General can take the Soldier with K4+1. The win can no longer be forced.',
+    vi: 'Sau nước chiếu B7-6, Tướng Đen có thể ăn Tốt bằng Tg4.1. Bạn không còn cách nào ép thắng.',
+  },
+  'i10l4-04.p': {
+    en: 'Black to move. Leave Red’s General no point to go to.',
+    vi: 'Đến lượt Đen. Hãy đi sao cho Tướng Đỏ không còn điểm nào có thể đến.',
+  },
+  'i10l4-04.hint': {
+    en: 'Which rank is still open to Red’s General?',
+    vi: 'Tướng Đỏ còn có thể đi sang hàng nào?',
+  },
+  'i10l4-04.purpose': {
+    en: 'R2+1 covers the rank behind Red’s General. Only the Elephant on the middle file can move.',
+    vi: 'X2.1 khống chế hàng ngay sau lưng Tướng Đỏ. Chỉ Tượng ở trung lộ còn đi được.',
+  },
+  'i10l4-04.key': {
+    en: 'E5-3, for example, then play R2-2. After K4-1, R2=6 is checkmate.',
+    vi: 'T5/3 chẳng hạn, bạn đáp X2/2. Sau Tg4/1, X2-6 chiếu bí.',
+  },
+  'i10l4-04.tempt': {
+    en: 'R2=5 takes an Elephant with check, but the other Elephant can take your Chariot with E7+5. The win can no longer be forced.',
+    vi: 'X2-5 ăn Tượng chiếu Tướng, nhưng Tượng kia có thể ăn lại Xe bằng T7.5. Bạn không còn cách nào ép thắng.',
+  },
+  'i10l4-05.a': {
+    en: 'K6=5 leaves Black’s General no point to go to. Only the Advisor can move.',
+    vi: 'Sau Tg6-5, Tướng Đen không còn điểm nào có thể đến. Chỉ Sĩ đi được.',
+  },
+  'i10l4-05.b': {
+    en: 'P7=6 gives check, but Black’s General can reach the middle file with K4=5. The win can no longer be forced.',
+    vi: 'B7-6 chiếu Tướng, nhưng Tướng Đen có thể ra trung lộ bằng Tg4-5. Bạn không còn cách nào ép thắng.',
+  },
+  'i10l4-05.c': {
+    en: 'After the check P7+1 Black’s General can step onto the middle file with K4=5. The win can no longer be forced.',
+    vi: 'Sau nước chiếu B7.1, Tướng Đen có thể ra trung lộ bằng Tg4-5. Bạn không còn cách nào ép thắng.',
+  },
+  'i10l4-05.d': {
+    en: 'P8+1 puts your Soldier on the last rank, where it covers nothing in front. Black’s General can escape with K4=5 and the win can no longer be forced.',
+    vi: 'B8.1 đưa Tốt đến hàng cuối, nơi Tốt không còn giữ điểm nào phía trước. Tướng Đen có thể thoát bằng Tg4-5 và bạn không còn cách nào ép thắng.',
+  },
+  'i10l4-06.p': {
+    en: 'Black to move. Win in two moves.',
+    vi: 'Đến lượt Đen. Thắng trong hai nước.',
+  },
+  'i10l4-06.hint': {
+    en: 'Where should your General stand so that your next check leaves Red’s General no point to go to?',
+    vi: 'Tướng của bạn cần đứng ở đâu để khi bạn chiếu ở nước sau, Tướng Đỏ không còn điểm nào có thể đến?',
+  },
+  'i10l4-06.purpose': {
+    en: 'With K6=5 your General takes over the middle file so your Chariot can leave it to give check.',
+    vi: 'Sau Tg6-5, Tướng của bạn thay Xe giữ trung lộ nên Xe có thể đi ngang chiếu Tướng.',
+  },
+  'i10l4-06.key': {
+    en: 'Whatever Red plays, R5=4 is checkmate.',
+    vi: 'Dù Đỏ đi nước nào, X5-4 cũng chiếu bí.',
+  },
+  'i10l4-06.tempt': {
+    en: 'After the check R5+9 Red’s General can take the Chariot with K6=5. The win can no longer be forced.',
+    vi: 'Sau nước chiếu X5.9, Tướng Đỏ có thể ăn Xe bằng Tg6-5. Bạn không còn cách nào ép thắng.',
+  },
+  'i10l4-07.p': {
+    en: 'Black to move. Keep the win and leave Red’s General no point to go to.',
+    vi: 'Đến lượt Đen. Đi một nước vừa giữ được thế thắng vừa khiến Tướng Đỏ không còn điểm nào có thể đến.',
+  },
+  'i10l4-07.purpose': {
+    en: 'After P3+1 or P3=4, only Red’s Advisor can move.',
+    vi: 'Sau B3.1 hoặc B3-4, Đỏ chỉ còn đi được Sĩ.',
+  },
+  'i10l4-07.key': {
+    en: 'A4+5 is Red’s only move. For example, if you started with P3=4, continue with P2=3.',
+    vi: 'S4.5 là nước duy nhất của Đỏ. Chẳng hạn, nếu đã đi B3-4 thì bạn đi tiếp B2-3.',
+  },
+  'i10l4-07.tempt': {
+    en: 'After the check P2=3 Red’s General can come out with K6+1. The win can no longer be forced.',
+    vi: 'Sau nước chiếu B2-3, Tướng Đỏ có thể tiến ra bằng Tg6.1. Bạn không còn cách nào ép thắng.',
+  },
+  'i10l4-08.purpose': {
+    en: 'This check leaves Black’s General just one point to go to.',
+    vi: 'Sau nước chiếu này, Tướng Đen chỉ còn một điểm có thể đến.',
+  },
+  'i10l4-08.key': {
+    en: 'K4-1 is Black’s only move. Play P5+1 to take the Advisor with check.',
+    vi: 'Tg4/1 là nước duy nhất của Đen. Bạn đi B5.1 ăn Sĩ chiếu Tướng.',
+  },
+  'i10l4-08.tempt': {
+    en: 'After K5+1 Black’s General can retreat with K4-1. The win can no longer be forced.',
+    vi: 'Sau Tg5.1, Tướng Đen có thể lùi bằng Tg4/1. Bạn không còn cách nào ép thắng.',
+  },
+  'i10-g1.p': {
+    en: 'You play Red, and Black’s Elephant attacks your Chariot. Win within 12 moves by giving checkmate or leaving Black no legal move.',
+    vi: 'Bạn cầm Đỏ và Tượng Đen đang dọa ăn Xe của bạn. Hãy thắng trong tối đa 12 nước bằng cách chiếu bí hoặc khiến Đen hết nước đi.',
+  },
+  'i10.fb.win.purpose': {
+    en: 'You can still force a win.',
+    vi: 'Bạn vẫn có thể ép thắng.',
+  },
+  'i10.fb.win.key': {
+    en: 'You can win against every reply.',
+    vi: 'Dù đối phương đáp thế nào, bạn vẫn có thể thắng.',
+  },
+  'i10.fb.hold.purpose': {
+    en: 'This move keeps your opponent from forcing a win.',
+    vi: 'Nước này khiến đối phương không thể ép thắng.',
+  },
+  'i10.fb.hold.key': {
+    en: 'Even the strongest reply can’t force a win.',
+    vi: 'Ngay cả nước đáp mạnh nhất cũng không thể ép thắng.',
+  },
+  'i10.n.win2.red': {
+    en: 'Red to move. Win in two moves.',
+    vi: 'Đến lượt Đỏ. Thắng trong hai nước.',
   },
 
   // ---------- New course: a03 "Improving poorly placed pieces" + interleaved i01 / b08 check items (S2.16) ----------

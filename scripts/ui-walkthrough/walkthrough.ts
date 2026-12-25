@@ -723,9 +723,9 @@ async function courseFlow(f: Flow) {
   await f.home();
   f.record('Home (course preview)', true, undefined, await f.audit('home'));
   const units = previewUnits.map((u) => u.id).join(', ');
-  f.record(`preview path units: ${units}`, units === 'b01, b02, b03, b04, b05, b06, b07, b08, b09, b10, i01, i02, i03, i04, i05, i06, i07, i08, i09, a03, a07');
+  f.record(`preview path units: ${units}`, units === 'b01, b02, b03, b04, b05, b06, b07, b08, b09, b10, i01, i02, i03, i04, i05, i06, i07, i08, i09, i10, a03, a07');
 
-  // The first lesson of each level is open in the preview: b01l1 (Basic, b09l3 is locked behind b01–b09), i01l1 (Intermediate, i02 / i03 / i04 / i05 / i06 / i07 / i08 / i09 are locked behind i01), a03l1.
+  // The first lesson of each level is open in the preview: b01l1 (Basic, b09l3 is locked behind b01–b09), i01l1 (Intermediate, i02 / i03 / i04 / i05 / i06 / i07 / i08 / i09 / i10 are locked behind i01), a03l1.
   await f.lesson('b01l1');
   await f.lesson('i01l1');
   await a03Lessons(f);

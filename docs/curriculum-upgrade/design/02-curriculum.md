@@ -816,6 +816,7 @@ General theory ("this material always wins/draws") only with a cited, reviewed s
   fallback, 03-assessment.md §5.2), rubric R4.
 - **Misconceptions → feedback:** `i10.m1` the General must hide in endgames → show the point it controls. `i10.m2`
   checking is the fastest way to mate → show a check that releases the General and the quiet move that does not.
+  **As built (S3.7.c):** the items are in `i10-plan.md`. `i10.m3` is added: the Soldier should always go forward (D23 no. 5). Every win and every hold is proven by complete endgame tables (D23 no. 1), and the decisions are graded by these exact results; `i10l4-03`, `i10l4-04` and the independent `i10l4-07` use the predicate as well (D23 no. 2). Most of the wins end without a legal move and without check (D23 no. 3).
 - **Assessment:** unit check; `i10-g1`. **Remediation:** default.
 
 #### i11 — From opening to middlegame

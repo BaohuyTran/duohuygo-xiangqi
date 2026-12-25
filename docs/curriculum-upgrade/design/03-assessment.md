@@ -483,7 +483,7 @@ Failed-run reports (local only, no network) help reviewers find false failures.
 | F5 opening (R6) | 8 (*L* = 6 counted moves) | reaches *L*; line-share gate | `b09-g1`, `i08-g1`: cap 8, pass §5.7 at 20 and 50 seeds |
 | F1 plan (R3) | 4–8, bounded by the tree | ≥ 3 selective learner nodes (ruling F) | `a03-g1`: cap 4, 3 selective nodes per path |
 | F1 hold (R5) | 4–8, bounded by the tree | ≥ 3 narrow positions | `a07-g1`: cap 4, 3 narrow positions |
-| F1c convert (R4) | set per task: the reference line's mate plus margin | mates within the cap for every seed | not piloted; first task `i10-g1` (S3.7) records it |
+| F1c convert (R4) | set per task: the reference line's mate plus margin | mates within the cap for every seed | `i10-g1` (S3.7.c): cap 12 for a win in 5 moves. 20 seeds: the reference passes 20/20 with 100 points, N1 and N2 fail 20/20 each, the second plan passes 20/20, no void run; item 3 n/a by ruling F |
 | F2 / F2b full games | 80 learner moves / 30 without a capture (UA7) | N2 failure rate (item 2) | not piloted; confirmed in S3.3 |
 
 The 02 §6 lengths (10–30 learner moves above Basic) assume `pressing` and apply only to a validated main regime. A

@@ -123,6 +123,35 @@ describe('content validator: combinations, defend and tracks', () => {
     expect(errorsFor(exercise).join('\n')).toMatch(pattern);
   });
 
+  describe('a line that ends in stalemate, which also wins (`ending`, i10)', () => {
+    // General and Soldier against the bare General: after Kf1-e1 Kd8-d9 Pc7-c8 Black is not in check and has no legal move.
+    const noMove = {
+      type: 'combination',
+      pieces: { c7: 'P', d8: 'k', f1: 'K' },
+      prompt: 'u8l2.p1',
+      goal: 'checkmate',
+      moves: 2,
+      solution: [
+        { from: 'f1', to: 'e1' },
+        { from: 'd8', to: 'd9' },
+        { from: 'c7', to: 'c8' },
+      ],
+    };
+
+    it('is accepted only when the item says so', () => {
+      expect(errorsFor({ ...noMove, ending: 'stalemate' })).toEqual([]);
+      expect(errorsFor(noMove).join('\n')).toMatch(/the stored line does not end in checkmate/);
+    });
+
+    it.each([
+      ['a line that ends in checkmate', { ...twoChariots, ending: 'stalemate' }, /the stored line does not end in stalemate/],
+      ['the ending "checkmate", which needs no field', { ...twoChariots, ending: 'checkmate' }, /"ending" can only be "stalemate"/],
+      ['a goal that does not win the game', { ...noMove, goal: 'win-material', ending: 'stalemate' }, /"ending" can only be "stalemate", with the goal "checkmate"/],
+    ])('is refused for %s', (_name, exercise, pattern) => {
+      expect(errorsFor(exercise).join('\n')).toMatch(pattern);
+    });
+  });
+
   const unit = (id: string, track?: string) => ({
     id,
     track,
@@ -497,6 +526,28 @@ describe('content validator: the opponent’s threat (`threat`, S3.6.c)', () => 
     ['that wins nothing', { ...card, pieces: { e0: 'K', a0: 'N', a5: 'r', d9: 'k' }, ...threat('a5-b5') }, /a5-b5 neither forces mate within 2 nor wins 2 points/],
     ['when the learner is in check', { ...card, pieces: { e0: 'K', e5: 'r', d9: 'k' }, ...threat('e5-e0') }, /needs Red to move and not in check/],
   ])('rejects a threat %s', (_name, item, pattern) => {
+    expect(errors(item)).toMatch(pattern);
+  });
+});
+
+describe('content validator: the marked points of the opponent’s General (`flightPoints`, S3.7.c)', () => {
+  const combo = {
+    version: 1, status: 'draft', source: { kind: 'authored' }, side: 'red', id: 'b09l3-01', type: 'combination', strand: 'DE', nature: 'tactic', critical: false, misconceptions: [],
+    assist: 'G2', pieces: { c7: 'P', d8: 'k', f1: 'K' }, prompt: 'u8l2.p1', goal: 'checkmate', moves: 2, ending: 'stalemate',
+    solution: [{ from: 'f1', to: 'e1' }, { from: 'd8', to: 'd9' }, { from: 'c7', to: 'c8' }],
+  };
+  const errors = (...items: unknown[]) => validateUnits(newCourseUnit(...items)).join('\n');
+  const parts = { feedback: { purpose: 'u1l1.e1', keyReply: 'u1l1.e1', commonError: 'u1l1.e1', temptingAlternative: { move: 'c7-d7', text: 'u1l1.e1' } } };
+
+  it('accepts them on guided combinations and decisions', () => {
+    expect(errors({ ...combo, flightPoints: true }, { ...decisionFixture(), assist: 'G2', flightPoints: true })).toBe('');
+  });
+
+  it.each([
+    ['any other value', { ...combo, flightPoints: ['d9', 'e8'] }, /"flightPoints" must be true/],
+    ['an item without guidance', { ...combo, ...parts, assist: 'G1', flightPoints: true }, /"flightPoints" gives help: only G2 items \(combination, decision\)/],
+    ['another item type', { ...choiceFixture(), assist: 'G2', flightPoints: true }, /"flightPoints" gives help: only G2 items/],
+  ])('rejects %s', (_name, item, pattern) => {
     expect(errors(item)).toMatch(pattern);
   });
 });
