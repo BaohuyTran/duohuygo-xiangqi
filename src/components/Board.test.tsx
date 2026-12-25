@@ -36,6 +36,23 @@ describe('Board move and capture animation', () => {
   });
 });
 
+describe('Board marks and the last move', () => {
+  const count = (container: HTMLElement, fill: string) => container.querySelectorAll(`rect[fill="${fill}"]`).length;
+  it.each([
+    ['flight', 1],
+    ['zone', 2],
+  ] as const)('a %s mark on the point the last move left: %s point(s) in the colour of the last move', (tone, blue) => {
+    const [from, to] = [parseSquare('d8'), parseSquare('d9')];
+    const { container } = render(
+      <I18nProvider initial="en">
+        <Board position={parseFen('3k5/9/9/9/9/9/9/9/4K4/9 w')} marks={new Map([[from, tone]])} lastMove={{ from, to }} />
+      </I18nProvider>,
+    );
+    expect(count(container, '#f59e0b')).toBe(1);
+    expect(count(container, '#2563eb')).toBe(blue);
+  });
+});
+
 describe('Board orientation (playing Black)', () => {
   const pos = parseFen(START_FEN);
   // Grid units: CELL 10, MARGIN 5.5 (+ the number band when file numbers are shown).

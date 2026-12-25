@@ -1,0 +1,3181 @@
+{
+  "id": "i10",
+  "track": "intermediate",
+  "title": "i10.title",
+  "description": "i10.desc",
+  "lessons": [
+    {
+      "id": "i10l1",
+      "title": "i10l1.title",
+      "exercises": [
+        {
+          "type": "learn",
+          "id": "i10l1-01",
+          "version": 1,
+          "status": "reviewed",
+          "source": {
+            "kind": "generated",
+            "generator": "i10-endgames",
+            "generatorVersion": "1",
+            "seed": "Ke1 Pd6 kd8 b"
+          },
+          "side": "red",
+          "misconceptions": [
+            "i10.m1"
+          ],
+          "fen": "9/3k5/9/3P5/9/9/9/9/4K4/9 b - - 0 1",
+          "text": "i10l1-01.text",
+          "highlight": [
+            "e7",
+            "e8",
+            "e9"
+          ]
+        },
+        {
+          "type": "learn",
+          "id": "i10l1-02",
+          "version": 1,
+          "status": "reviewed",
+          "source": {
+            "kind": "generated",
+            "generator": "i10-endgames",
+            "generatorVersion": "1",
+            "seed": "Kf0 Ph7 kf9 af7"
+          },
+          "side": "red",
+          "fen": "5k3/9/5a1P1/9/9/9/9/9/9/5K3 w - - 0 1",
+          "text": "i10l1-02.text",
+          "highlight": [
+            "f7"
+          ]
+        },
+        {
+          "type": "learn",
+          "id": "i10l1-10",
+          "version": 1,
+          "status": "reviewed",
+          "source": {
+            "kind": "generated",
+            "generator": "i10-endgames",
+            "generatorVersion": "1",
+            "seed": "Ke1 Pc7 ad7 kd8 b swap"
+          },
+          "side": "red",
+          "misconceptions": [
+            "i10.m1"
+          ],
+          "fen": "9/4k4/9/9/9/9/9/2pA5/3K5/9 w - - 0 1",
+          "text": "i10l1-10.text",
+          "highlight": [
+            "d2",
+            "e1"
+          ]
+        },
+        {
+          "type": "select-squares",
+          "id": "i10l1-03",
+          "version": 1,
+          "status": "reviewed",
+          "source": {
+            "kind": "generated",
+            "generator": "i10-endgames",
+            "generatorVersion": "1",
+            "seed": "Kd1 Pg8 ke8 b"
+          },
+          "side": "black",
+          "assist": "G2",
+          "strand": "PA",
+          "nature": "tactic",
+          "critical": false,
+          "misconceptions": [],
+          "fen": "9/4k1P2/9/9/9/9/9/9/3K5/9 b - - 0 1",
+          "prompt": "i10l1-03.p",
+          "square": "e8",
+          "explanation": "i10l1-03.x"
+        },
+        {
+          "type": "combination",
+          "id": "i10l1-04",
+          "version": 1,
+          "status": "reviewed",
+          "source": {
+            "kind": "generated",
+            "generator": "i10-endgames",
+            "generatorVersion": "1",
+            "seed": "Kf1 Pc7 kd8"
+          },
+          "side": "red",
+          "assist": "G2",
+          "strand": "DE",
+          "nature": "tactic",
+          "critical": false,
+          "misconceptions": [],
+          "fen": "9/3k5/2P6/9/9/9/9/9/5K3/9 w - - 0 1",
+          "prompt": "i10l1-04.p",
+          "goal": "checkmate",
+          "moves": 2,
+          "ending": "stalemate",
+          "solution": [
+            {
+              "from": "f1",
+              "to": "e1"
+            },
+            {
+              "from": "d8",
+              "to": "d9"
+            },
+            {
+              "from": "c7",
+              "to": "c8"
+            }
+          ],
+          "hints": [
+            "i10l1-04.hint"
+          ],
+          "flightPoints": true,
+          "explanation": "i10l1-04.x"
+        },
+        {
+          "type": "decision",
+          "id": "i10l1-05",
+          "version": 1,
+          "status": "reviewed",
+          "source": {
+            "kind": "generated",
+            "generator": "i10-endgames",
+            "generatorVersion": "1",
+            "seed": "Kf0 Rd7 ke9 ae8,f9"
+          },
+          "side": "red",
+          "assist": "G2",
+          "strand": "DE",
+          "nature": "quiet",
+          "critical": false,
+          "misconceptions": [
+            "i10.m1",
+            "i10.m2"
+          ],
+          "fen": "4ka3/4a4/3R5/9/9/9/9/9/9/5K3 w - - 0 1",
+          "prompt": "i10l1-05.p",
+          "table": [
+            {
+              "move": "f0-e0",
+              "class": "target",
+              "source": "authored",
+              "reason": "i10.r.wins"
+            },
+            {
+              "move": "f0-f1",
+              "class": "error",
+              "source": "authored",
+              "reason": "i10.r.hangs"
+            },
+            {
+              "move": "d7-e7",
+              "class": "dubious",
+              "source": "authored",
+              "reason": "i10.r.slow"
+            },
+            {
+              "move": "d7-f7",
+              "class": "error",
+              "source": "authored",
+              "reason": "i10.r.taken",
+              "misconception": "i10.m1"
+            },
+            {
+              "move": "d7-g7",
+              "class": "dubious",
+              "source": "authored",
+              "reason": "i10.r.slow"
+            },
+            {
+              "move": "d7-h7",
+              "class": "dubious",
+              "source": "authored",
+              "reason": "i10.r.slow"
+            },
+            {
+              "move": "d7-i7",
+              "class": "dubious",
+              "source": "authored",
+              "reason": "i10.r.slow"
+            },
+            {
+              "move": "d7-c7",
+              "class": "dubious",
+              "source": "authored",
+              "reason": "i10.r.slow"
+            },
+            {
+              "move": "d7-b7",
+              "class": "dubious",
+              "source": "authored",
+              "reason": "i10.r.slow"
+            },
+            {
+              "move": "d7-a7",
+              "class": "dubious",
+              "source": "authored",
+              "reason": "i10.r.slow"
+            },
+            {
+              "move": "d7-d8",
+              "class": "dubious",
+              "source": "authored",
+              "reason": "i10.r.slow"
+            },
+            {
+              "move": "d7-d9",
+              "class": "error",
+              "source": "authored",
+              "reason": "i10.r.taken",
+              "misconception": "i10.m2"
+            },
+            {
+              "move": "d7-d6",
+              "class": "dubious",
+              "source": "authored",
+              "reason": "i10.r.slow"
+            },
+            {
+              "move": "d7-d5",
+              "class": "dubious",
+              "source": "authored",
+              "reason": "i10.r.slow"
+            },
+            {
+              "move": "d7-d4",
+              "class": "dubious",
+              "source": "authored",
+              "reason": "i10.r.slow"
+            },
+            {
+              "move": "d7-d3",
+              "class": "dubious",
+              "source": "authored",
+              "reason": "i10.r.slow"
+            },
+            {
+              "move": "d7-d2",
+              "class": "dubious",
+              "source": "authored",
+              "reason": "i10.r.slow"
+            },
+            {
+              "move": "d7-d1",
+              "class": "dubious",
+              "source": "authored",
+              "reason": "i10.r.slow"
+            },
+            {
+              "move": "d7-d0",
+              "class": "dubious",
+              "source": "authored",
+              "reason": "i10.r.slow"
+            }
+          ],
+          "alternatives": false,
+          "hints": {
+            "idea": "i10l1-05.hint",
+            "move": "f0-e0"
+          },
+          "feedback": {
+            "purpose": "i10l1-05.purpose",
+            "keyReply": "i10l1-05.key",
+            "commonError": "i10.fb.win.error",
+            "temptingAlternative": {
+              "move": "d7-c7",
+              "text": "i10l1-05.tempt"
+            }
+          }
+        },
+        {
+          "type": "combination",
+          "id": "i10l1-06",
+          "version": 1,
+          "status": "reviewed",
+          "source": {
+            "kind": "generated",
+            "generator": "i10-endgames",
+            "generatorVersion": "1",
+            "seed": "Kd0 Pf7 ke8 swap"
+          },
+          "side": "black",
+          "assist": "G1",
+          "strand": "DE",
+          "nature": "tactic",
+          "critical": false,
+          "misconceptions": [
+            "i10.m2"
+          ],
+          "fen": "3k5/9/9/9/9/9/9/5p3/4K4/9 b - - 0 1",
+          "prompt": "i10l1-06.p",
+          "goal": "checkmate",
+          "moves": 2,
+          "ending": "stalemate",
+          "solution": [
+            {
+              "from": "d9",
+              "to": "d8"
+            },
+            {
+              "from": "e1",
+              "to": "e0"
+            },
+            {
+              "from": "f2",
+              "to": "f1"
+            }
+          ],
+          "hints": [
+            "i10l1-06.hint"
+          ],
+          "feedback": {
+            "purpose": "i10l1-06.purpose",
+            "keyReply": "i10l1-06.key",
+            "commonError": "i10.fb.win.error",
+            "temptingAlternative": {
+              "move": "f2-f1",
+              "text": "i10l1-06.tempt"
+            }
+          }
+        },
+        {
+          "type": "decision",
+          "id": "i10l1-07",
+          "version": 1,
+          "status": "reviewed",
+          "source": {
+            "kind": "generated",
+            "generator": "i10-endgames",
+            "generatorVersion": "1",
+            "seed": "Ke0 Pg7 kf8 af7"
+          },
+          "side": "red",
+          "assist": "G1",
+          "strand": "DE",
+          "nature": "quiet",
+          "critical": false,
+          "misconceptions": [
+            "i10.m1",
+            "i10.m2"
+          ],
+          "fen": "9/5k3/5aP2/9/9/9/9/9/9/4K4 w - - 0 1",
+          "prompt": "i10l1-07.p",
+          "table": [
+            {
+              "move": "e0-f0",
+              "class": "target",
+              "source": "authored",
+              "reason": "i10.r.wins"
+            },
+            {
+              "move": "e0-d0",
+              "class": "error",
+              "source": "authored",
+              "reason": "i10.r.gone"
+            },
+            {
+              "move": "e0-e1",
+              "class": "error",
+              "source": "authored",
+              "reason": "i10.r.gone"
+            },
+            {
+              "move": "g7-g8",
+              "class": "error",
+              "source": "authored",
+              "reason": "i10.r.out",
+              "misconception": "i10.m2"
+            },
+            {
+              "move": "g7-f7",
+              "class": "error",
+              "source": "authored",
+              "reason": "i10.r.taken",
+              "misconception": "i10.m2"
+            },
+            {
+              "move": "g7-h7",
+              "class": "error",
+              "source": "authored",
+              "reason": "i10.r.gone",
+              "misconception": "i10.m1"
+            }
+          ],
+          "alternatives": false,
+          "hints": {
+            "idea": "i10l1-07.hint",
+            "move": "e0-f0"
+          },
+          "feedback": {
+            "purpose": "i10l1-07.purpose",
+            "keyReply": "i10l1-07.key",
+            "commonError": "i10.fb.win.error",
+            "temptingAlternative": {
+              "move": "g7-f7",
+              "text": "i10l1-07.tempt"
+            }
+          }
+        },
+        {
+          "type": "combination",
+          "id": "i10l1-08",
+          "version": 1,
+          "status": "reviewed",
+          "source": {
+            "kind": "generated",
+            "generator": "i10-endgames",
+            "generatorVersion": "1",
+            "seed": "Kf0 Pd8 ke9 af9 swap"
+          },
+          "side": "black",
+          "assist": "G0",
+          "strand": "DE",
+          "nature": "tactic",
+          "critical": false,
+          "misconceptions": [
+            "i10.m2"
+          ],
+          "fen": "5k3/9/9/9/9/9/9/9/3p5/4KA3 b - - 0 1",
+          "prompt": "i10.n.win3.black",
+          "goal": "checkmate",
+          "moves": 3,
+          "ending": "stalemate",
+          "solution": [
+            {
+              "from": "f9",
+              "to": "f8"
+            },
+            {
+              "from": "f0",
+              "to": "e1"
+            },
+            {
+              "from": "f8",
+              "to": "e8"
+            },
+            {
+              "from": "e0",
+              "to": "f0"
+            },
+            {
+              "from": "d1",
+              "to": "e1"
+            }
+          ],
+          "feedback": {
+            "purpose": "i10l1-08.purpose",
+            "keyReply": "i10l1-08.key",
+            "commonError": "i10.fb.win.error",
+            "temptingAlternative": {
+              "move": "d1-e1",
+              "text": "i10l1-08.tempt"
+            }
+          }
+        },
+        {
+          "type": "decision",
+          "id": "i10l1-09",
+          "version": 1,
+          "status": "reviewed",
+          "source": {
+            "kind": "generated",
+            "generator": "i10-endgames",
+            "generatorVersion": "1",
+            "seed": "Kf1 Pc8 ke8 af7 b"
+          },
+          "side": "black",
+          "assist": "G0",
+          "strand": "DE",
+          "nature": "quiet",
+          "critical": false,
+          "misconceptions": [
+            "i10.m1"
+          ],
+          "fen": "9/2P1k4/5a3/9/9/9/9/9/5K3/9 b - - 0 1",
+          "prompt": "a03.n.black",
+          "table": [
+            {
+              "move": "e8-f8",
+              "class": "error",
+              "source": "authored",
+              "reason": "i10.r.loses"
+            },
+            {
+              "move": "e8-e9",
+              "class": "error",
+              "source": "authored",
+              "reason": "i10.r.loses",
+              "misconception": "i10.m1"
+            },
+            {
+              "move": "e8-e7",
+              "class": "target",
+              "source": "authored",
+              "reason": "i10.r.holds"
+            }
+          ],
+          "alternatives": false,
+          "feedback": {
+            "purpose": "i10l1-09.purpose",
+            "keyReply": "i10l1-09.key",
+            "commonError": "i10.fb.hold.error",
+            "temptingAlternative": {
+              "move": "e8-e9",
+              "text": "i10l1-09.tempt"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "i10l2",
+      "title": "i10l2.title",
+      "exercises": [
+        {
+          "type": "learn",
+          "id": "i10l2-01",
+          "version": 1,
+          "status": "reviewed",
+          "source": {
+            "kind": "generated",
+            "generator": "i10-endgames",
+            "generatorVersion": "1",
+            "seed": "Kf0 Pd8 ke9 b"
+          },
+          "side": "red",
+          "fen": "4k4/3P5/9/9/9/9/9/9/9/5K3 b - - 0 1",
+          "text": "i10l2-01.text",
+          "highlight": [
+            "d9",
+            "e8",
+            "f9"
+          ]
+        },
+        {
+          "type": "learn",
+          "id": "i10l2-02",
+          "version": 1,
+          "status": "reviewed",
+          "source": {
+            "kind": "generated",
+            "generator": "i10-endgames",
+            "generatorVersion": "1",
+            "seed": "Kd0 Pc8 ke9"
+          },
+          "side": "red",
+          "misconceptions": [
+            "i10.m3"
+          ],
+          "fen": "4k4/2P6/9/9/9/9/9/9/9/3K5 w - - 0 1",
+          "text": "i10l2-02.text",
+          "highlight": [
+            "c9",
+            "d8"
+          ]
+        },
+        {
+          "type": "combination",
+          "id": "i10l2-03",
+          "version": 1,
+          "status": "reviewed",
+          "source": {
+            "kind": "generated",
+            "generator": "i10-endgames",
+            "generatorVersion": "1",
+            "seed": "Ke1 Pi8 kf8"
+          },
+          "side": "red",
+          "assist": "G2",
+          "strand": "DE",
+          "nature": "tactic",
+          "critical": false,
+          "misconceptions": [],
+          "fen": "9/5k2P/9/9/9/9/9/9/4K4/9 w - - 0 1",
+          "prompt": "i10l2-03.p",
+          "goal": "checkmate",
+          "moves": 2,
+          "ending": "stalemate",
+          "solution": [
+            {
+              "from": "i8",
+              "to": "h8"
+            },
+            {
+              "from": "f8",
+              "to": "f9"
+            },
+            {
+              "from": "h8",
+              "to": "g8"
+            }
+          ],
+          "hints": [
+            "i10l2-03.hint"
+          ],
+          "flightPoints": true,
+          "explanation": "i10l2-03.x"
+        },
+        {
+          "type": "combination",
+          "id": "i10l2-04",
+          "version": 1,
+          "status": "reviewed",
+          "source": {
+            "kind": "generated",
+            "generator": "i10-endgames",
+            "generatorVersion": "1",
+            "seed": "Kf0 Pd6,e6 kd8 swap"
+          },
+          "side": "black",
+          "assist": "G2",
+          "strand": "DE",
+          "nature": "tactic",
+          "critical": false,
+          "misconceptions": [],
+          "fen": "5k3/9/9/9/9/9/3pp4/9/3K5/9 b - - 0 1",
+          "prompt": "i10l2-04.p",
+          "goal": "checkmate",
+          "moves": 2,
+          "ending": "stalemate",
+          "solution": [
+            {
+              "from": "e3",
+              "to": "e2"
+            },
+            {
+              "from": "d1",
+              "to": "d0"
+            },
+            {
+              "from": "e2",
+              "to": "e1"
+            }
+          ],
+          "hints": [
+            "i10l2-04.hint"
+          ],
+          "flightPoints": true,
+          "explanation": "i10l2-04.x"
+        },
+        {
+          "type": "line",
+          "id": "i10l2-05",
+          "version": 1,
+          "status": "reviewed",
+          "source": {
+            "kind": "generated",
+            "generator": "i10-endgames",
+            "generatorVersion": "1",
+            "seed": "Kd0 Pb7 ke9"
+          },
+          "side": "red",
+          "assist": "G1",
+          "strand": "DE",
+          "nature": "quiet",
+          "critical": false,
+          "misconceptions": [
+            "i10.m3"
+          ],
+          "fen": "4k4/9/1P7/9/9/9/9/9/9/3K5 w - - 0 1",
+          "prompt": "i10l2-05.p",
+          "root": {
+            "kind": "learner",
+            "table": [
+              {
+                "move": "d0-d1",
+                "class": "dubious",
+                "source": "authored",
+                "reason": "i10.r.slow"
+              },
+              {
+                "move": "b7-b8",
+                "class": "dubious",
+                "source": "authored",
+                "reason": "i10.r.slow"
+              },
+              {
+                "move": "b7-a7",
+                "class": "dubious",
+                "source": "authored",
+                "reason": "i10.r.slow"
+              },
+              {
+                "move": "b7-c7",
+                "class": "target",
+                "source": "authored",
+                "reason": "i10.r.wins"
+              }
+            ],
+            "alternatives": false,
+            "hints": {
+              "idea": "i10l2-05.hint",
+              "move": "b7-c7"
+            },
+            "next": {
+              "b7-c7": {
+                "kind": "opponent",
+                "replies": [
+                  {
+                    "move": "e9-f9",
+                    "next": {
+                      "kind": "learner",
+                      "table": [
+                        {
+                          "move": "d0-e0",
+                          "class": "dubious",
+                          "source": "authored",
+                          "reason": "i10.r.slow"
+                        },
+                        {
+                          "move": "d0-d1",
+                          "class": "dubious",
+                          "source": "authored",
+                          "reason": "i10.r.slow"
+                        },
+                        {
+                          "move": "c7-c8",
+                          "class": "dubious",
+                          "source": "authored",
+                          "reason": "i10.r.slow"
+                        },
+                        {
+                          "move": "c7-b7",
+                          "class": "dubious",
+                          "source": "authored",
+                          "reason": "i10.r.slow"
+                        },
+                        {
+                          "move": "c7-d7",
+                          "class": "target",
+                          "source": "authored",
+                          "reason": "i10.r.wins"
+                        }
+                      ],
+                      "alternatives": false,
+                      "claim": {
+                        "kind": "mate",
+                        "moves": 3
+                      },
+                      "next": {
+                        "c7-d7": {
+                          "kind": "opponent",
+                          "replies": [
+                            {
+                              "move": "f9-f8",
+                              "next": {
+                                "kind": "learner",
+                                "table": [
+                                  {
+                                    "move": "d0-e0",
+                                    "class": "dubious",
+                                    "source": "authored",
+                                    "reason": "i10.r.slow"
+                                  },
+                                  {
+                                    "move": "d0-d1",
+                                    "class": "dubious",
+                                    "source": "authored",
+                                    "reason": "i10.r.slow"
+                                  },
+                                  {
+                                    "move": "d7-d8",
+                                    "class": "dubious",
+                                    "source": "authored",
+                                    "reason": "i10.r.slow"
+                                  },
+                                  {
+                                    "move": "d7-c7",
+                                    "class": "dubious",
+                                    "source": "authored",
+                                    "reason": "i10.r.slow"
+                                  },
+                                  {
+                                    "move": "d7-e7",
+                                    "class": "target",
+                                    "source": "authored",
+                                    "reason": "i10.r.wins"
+                                  }
+                                ],
+                                "alternatives": false,
+                                "claim": {
+                                  "kind": "mate",
+                                  "moves": 2
+                                },
+                                "next": {
+                                  "d7-e7": {
+                                    "kind": "opponent",
+                                    "replies": [
+                                      {
+                                        "move": "f8-f9",
+                                        "next": {
+                                          "kind": "learner",
+                                          "table": [
+                                            {
+                                              "move": "d0-e0",
+                                              "class": "dubious",
+                                              "source": "authored",
+                                              "reason": "i10.r.slow"
+                                            },
+                                            {
+                                              "move": "d0-d1",
+                                              "class": "dubious",
+                                              "source": "authored",
+                                              "reason": "i10.r.slow"
+                                            },
+                                            {
+                                              "move": "e7-e8",
+                                              "class": "target",
+                                              "source": "authored",
+                                              "reason": "i10.r.wins"
+                                            },
+                                            {
+                                              "move": "e7-d7",
+                                              "class": "dubious",
+                                              "source": "authored",
+                                              "reason": "i10.r.slow"
+                                            },
+                                            {
+                                              "move": "e7-f7",
+                                              "class": "dubious",
+                                              "source": "authored",
+                                              "reason": "i10.r.slow"
+                                            }
+                                          ],
+                                          "alternatives": false,
+                                          "claim": {
+                                            "kind": "mate",
+                                            "moves": 1
+                                          },
+                                          "next": {
+                                            "e7-e8": {
+                                              "kind": "leaf",
+                                              "goal": {
+                                                "kind": "checkmate"
+                                              },
+                                              "text": "i10l2-05.done"
+                                            }
+                                          }
+                                        }
+                                      }
+                                    ]
+                                  }
+                                }
+                              }
+                            }
+                          ]
+                        }
+                      }
+                    }
+                  },
+                  {
+                    "move": "e9-e8",
+                    "next": {
+                      "kind": "learner",
+                      "table": [
+                        {
+                          "move": "d0-d1",
+                          "class": "dubious",
+                          "source": "authored",
+                          "reason": "i10.r.slow"
+                        },
+                        {
+                          "move": "c7-c8",
+                          "class": "dubious",
+                          "source": "authored",
+                          "reason": "i10.r.slow"
+                        },
+                        {
+                          "move": "c7-b7",
+                          "class": "dubious",
+                          "source": "authored",
+                          "reason": "i10.r.slow"
+                        },
+                        {
+                          "move": "c7-d7",
+                          "class": "target",
+                          "source": "authored",
+                          "reason": "i10.r.wins"
+                        }
+                      ],
+                      "alternatives": false,
+                      "claim": {
+                        "kind": "mate",
+                        "moves": 3
+                      },
+                      "next": {
+                        "c7-d7": {
+                          "kind": "opponent",
+                          "replies": [
+                            {
+                              "move": "e8-e9",
+                              "next": {
+                                "kind": "learner",
+                                "table": [
+                                  {
+                                    "move": "d0-d1",
+                                    "class": "dubious",
+                                    "source": "authored",
+                                    "reason": "i10.r.slow"
+                                  },
+                                  {
+                                    "move": "d7-d8",
+                                    "class": "target",
+                                    "source": "authored",
+                                    "reason": "i10.r.wins"
+                                  },
+                                  {
+                                    "move": "d7-c7",
+                                    "class": "dubious",
+                                    "source": "authored",
+                                    "reason": "i10.r.slow"
+                                  },
+                                  {
+                                    "move": "d7-e7",
+                                    "class": "target",
+                                    "source": "authored",
+                                    "reason": "i10.r.wins"
+                                  }
+                                ],
+                                "claim": {
+                                  "kind": "mate",
+                                  "moves": 2
+                                },
+                                "next": {
+                                  "d7-d8": {
+                                    "kind": "opponent",
+                                    "replies": [
+                                      {
+                                        "move": "e9-f9",
+                                        "next": {
+                                          "kind": "learner",
+                                          "table": [
+                                            {
+                                              "move": "d0-e0",
+                                              "class": "dubious",
+                                              "source": "authored",
+                                              "reason": "i10.r.slow"
+                                            },
+                                            {
+                                              "move": "d0-d1",
+                                              "class": "dubious",
+                                              "source": "authored",
+                                              "reason": "i10.r.slow"
+                                            },
+                                            {
+                                              "move": "d8-d9",
+                                              "class": "error",
+                                              "source": "authored",
+                                              "reason": "i10.r.last",
+                                              "misconception": "i10.m3"
+                                            },
+                                            {
+                                              "move": "d8-c8",
+                                              "class": "dubious",
+                                              "source": "authored",
+                                              "reason": "i10.r.slow"
+                                            },
+                                            {
+                                              "move": "d8-e8",
+                                              "class": "target",
+                                              "source": "authored",
+                                              "reason": "i10.r.wins"
+                                            }
+                                          ],
+                                          "alternatives": false,
+                                          "claim": {
+                                            "kind": "mate",
+                                            "moves": 1
+                                          },
+                                          "next": {
+                                            "d8-e8": {
+                                              "kind": "leaf",
+                                              "goal": {
+                                                "kind": "checkmate"
+                                              },
+                                              "text": "i10l2-05.done"
+                                            }
+                                          }
+                                        }
+                                      }
+                                    ]
+                                  },
+                                  "d7-e7": {
+                                    "kind": "opponent",
+                                    "replies": [
+                                      {
+                                        "move": "e9-f9",
+                                        "next": {
+                                          "kind": "learner",
+                                          "table": [
+                                            {
+                                              "move": "d0-e0",
+                                              "class": "dubious",
+                                              "source": "authored",
+                                              "reason": "i10.r.slow"
+                                            },
+                                            {
+                                              "move": "d0-d1",
+                                              "class": "dubious",
+                                              "source": "authored",
+                                              "reason": "i10.r.slow"
+                                            },
+                                            {
+                                              "move": "e7-e8",
+                                              "class": "target",
+                                              "source": "authored",
+                                              "reason": "i10.r.wins"
+                                            },
+                                            {
+                                              "move": "e7-d7",
+                                              "class": "dubious",
+                                              "source": "authored",
+                                              "reason": "i10.r.slow"
+                                            },
+                                            {
+                                              "move": "e7-f7",
+                                              "class": "dubious",
+                                              "source": "authored",
+                                              "reason": "i10.r.slow"
+                                            }
+                                          ],
+                                          "alternatives": false,
+                                          "claim": {
+                                            "kind": "mate",
+                                            "moves": 1
+                                          },
+                                          "next": {
+                                            "e7-e8": {
+                                              "kind": "leaf",
+                                              "goal": {
+                                                "kind": "checkmate"
+                                              },
+                                              "text": "i10l2-05.done"
+                                            }
+                                          }
+                                        }
+                                      }
+                                    ]
+                                  }
+                                }
+                              }
+                            }
+                          ]
+                        }
+                      }
+                    }
+                  }
+                ]
+              }
+            }
+          },
+          "feedback": {
+            "purpose": "i10l2-05.purpose",
+            "keyReply": "i10l2-05.key",
+            "commonError": "i10.fb.win.error",
+            "temptingAlternative": {
+              "move": "b7-b8",
+              "text": "i10l2-05.tempt"
+            }
+          }
+        },
+        {
+          "type": "decision",
+          "id": "i10l2-06",
+          "version": 1,
+          "status": "reviewed",
+          "source": {
+            "kind": "generated",
+            "generator": "i10-endgames",
+            "generatorVersion": "1",
+            "seed": "Ke0 Pf7 kd8 ad9 swap"
+          },
+          "side": "black",
+          "assist": "G1",
+          "strand": "DE",
+          "nature": "quiet",
+          "critical": false,
+          "misconceptions": [
+            "i10.m3"
+          ],
+          "fen": "4k4/9/9/9/9/9/9/5p3/3K5/3A5 b - - 0 1",
+          "prompt": "i10l2-06.p",
+          "table": [
+            {
+              "move": "e9-f9",
+              "class": "error",
+              "source": "authored",
+              "reason": "i10.r.gone"
+            },
+            {
+              "move": "e9-e8",
+              "class": "error",
+              "source": "authored",
+              "reason": "i10.r.gone"
+            },
+            {
+              "move": "f2-f1",
+              "class": "error",
+              "source": "authored",
+              "reason": "i10.r.gone",
+              "misconception": "i10.m3"
+            },
+            {
+              "move": "f2-e2",
+              "class": "target",
+              "source": "authored",
+              "reason": "i10.r.wins"
+            },
+            {
+              "move": "f2-g2",
+              "class": "error",
+              "source": "authored",
+              "reason": "i10.r.gone"
+            }
+          ],
+          "alternatives": false,
+          "hints": {
+            "idea": "i10l2-06.hint",
+            "move": "f2-e2"
+          },
+          "feedback": {
+            "purpose": "i10l2-06.purpose",
+            "keyReply": "i10l2-06.key",
+            "commonError": "i10.fb.win.error",
+            "temptingAlternative": {
+              "move": "f2-f1",
+              "text": "i10l2-06.tempt"
+            }
+          }
+        },
+        {
+          "type": "decision",
+          "id": "i10l2-07",
+          "version": 1,
+          "status": "reviewed",
+          "source": {
+            "kind": "generated",
+            "generator": "i10-endgames",
+            "generatorVersion": "1",
+            "seed": "Ke0 Pe7 kd9 ae8 b swap"
+          },
+          "side": "red",
+          "assist": "G0",
+          "strand": "DE",
+          "nature": "quiet",
+          "critical": false,
+          "misconceptions": [
+            "i10.m1"
+          ],
+          "fen": "4k4/9/9/9/9/9/9/4p4/4A4/3K5 w - - 0 1",
+          "prompt": "a03.n.red",
+          "table": [
+            {
+              "move": "e1-f0",
+              "class": "target",
+              "source": "authored",
+              "reason": "i10.r.holds"
+            },
+            {
+              "move": "e1-f2",
+              "class": "error",
+              "source": "authored",
+              "reason": "i10.r.loses"
+            },
+            {
+              "move": "e1-d2",
+              "class": "error",
+              "source": "authored",
+              "reason": "i10.r.loses1"
+            },
+            {
+              "move": "d0-e0",
+              "class": "error",
+              "source": "authored",
+              "reason": "i10.r.loses",
+              "misconception": "i10.m1"
+            },
+            {
+              "move": "d0-d1",
+              "class": "error",
+              "source": "authored",
+              "reason": "i10.r.loses"
+            }
+          ],
+          "alternatives": false,
+          "feedback": {
+            "purpose": "i10l2-07.purpose",
+            "keyReply": "i10l2-07.key",
+            "commonError": "i10.fb.hold.error",
+            "temptingAlternative": {
+              "move": "d0-d1",
+              "text": "i10l2-07.tempt"
+            }
+          }
+        },
+        {
+          "type": "combination",
+          "id": "i10l2-08",
+          "version": 1,
+          "status": "reviewed",
+          "source": {
+            "kind": "generated",
+            "generator": "i10-endgames",
+            "generatorVersion": "1",
+            "seed": "Ke1 Pb9,b8 kd9 ae8 swap"
+          },
+          "side": "black",
+          "assist": "G0",
+          "strand": "DE",
+          "nature": "tactic",
+          "critical": false,
+          "misconceptions": [
+            "i10.m2"
+          ],
+          "fen": "9/4k4/9/9/9/9/9/9/1p2A4/1p1K5 b - - 0 1",
+          "prompt": "i10.n.win3.black",
+          "goal": "checkmate",
+          "moves": 3,
+          "ending": "stalemate",
+          "solution": [
+            {
+              "from": "b1",
+              "to": "c1"
+            },
+            {
+              "from": "d0",
+              "to": "e0"
+            },
+            {
+              "from": "c1",
+              "to": "d1"
+            },
+            {
+              "from": "e0",
+              "to": "f0"
+            },
+            {
+              "from": "d1",
+              "to": "e1"
+            }
+          ],
+          "feedback": {
+            "purpose": "i10l2-08.purpose",
+            "keyReply": "i10l2-08.key",
+            "commonError": "i10.fb.win.error",
+            "temptingAlternative": {
+              "move": "b0-c0",
+              "text": "i10l2-08.tempt"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "i10l3",
+      "title": "i10l3.title",
+      "exercises": [
+        {
+          "type": "learn",
+          "id": "i10l3-01",
+          "version": 1,
+          "status": "reviewed",
+          "source": {
+            "kind": "generated",
+            "generator": "i10-endgames",
+            "generatorVersion": "1",
+            "seed": "Ke0 Rd4 kd8 ba7 b"
+          },
+          "side": "red",
+          "fen": "9/3k5/b8/9/9/3R5/9/9/9/4K4 b - - 0 1",
+          "text": "i10l3-01.text",
+          "highlight": [
+            "d9",
+            "e8",
+            "d7"
+          ]
+        },
+        {
+          "type": "learn",
+          "id": "i10l3-02",
+          "version": 1,
+          "status": "reviewed",
+          "source": {
+            "kind": "generated",
+            "generator": "i10-endgames",
+            "generatorVersion": "1",
+            "seed": "Kf1 Re7 kd8 af9"
+          },
+          "side": "red",
+          "fen": "5a3/3k5/4R4/9/9/9/9/9/5K3/9 w - - 0 1",
+          "text": "i10l3-02.text",
+          "highlight": [
+            "d7",
+            "e8"
+          ]
+        },
+        {
+          "type": "combination",
+          "id": "i10l3-03",
+          "version": 1,
+          "status": "reviewed",
+          "source": {
+            "kind": "generated",
+            "generator": "i10-endgames",
+            "generatorVersion": "1",
+            "seed": "Ke0 Rb5 kf8 af7"
+          },
+          "side": "red",
+          "assist": "G2",
+          "strand": "DE",
+          "nature": "tactic",
+          "critical": false,
+          "misconceptions": [],
+          "fen": "9/5k3/5a3/9/1R7/9/9/9/9/4K4 w - - 0 1",
+          "prompt": "i10l3-03.p",
+          "goal": "checkmate",
+          "moves": 2,
+          "solution": [
+            {
+              "from": "b5",
+              "to": "f5"
+            },
+            {
+              "from": "f8",
+              "to": "f9"
+            },
+            {
+              "from": "f5",
+              "to": "f7"
+            }
+          ],
+          "hints": [
+            "i10l3-03.hint"
+          ],
+          "flightPoints": true,
+          "explanation": "i10l3-03.x"
+        },
+        {
+          "type": "combination",
+          "id": "i10l3-04",
+          "version": 1,
+          "status": "reviewed",
+          "source": {
+            "kind": "generated",
+            "generator": "i10-endgames",
+            "generatorVersion": "1",
+            "seed": "Ke1 Rc8 kd7 ba7,c5 swap"
+          },
+          "side": "black",
+          "assist": "G2",
+          "strand": "DE",
+          "nature": "tactic",
+          "critical": false,
+          "misconceptions": [],
+          "fen": "9/4k4/9/9/9/2B6/9/B2K5/2r6/9 b - - 0 1",
+          "prompt": "i10l3-04.p",
+          "goal": "checkmate",
+          "moves": 2,
+          "solution": [
+            {
+              "from": "c1",
+              "to": "c3"
+            },
+            {
+              "from": "c4",
+              "to": "e2"
+            },
+            {
+              "from": "c3",
+              "to": "d3"
+            }
+          ],
+          "hints": [
+            "i10l3-04.hint"
+          ],
+          "flightPoints": true,
+          "explanation": "i10l3-04.x"
+        },
+        {
+          "type": "combination",
+          "id": "i10l3-05",
+          "version": 1,
+          "status": "reviewed",
+          "source": {
+            "kind": "generated",
+            "generator": "i10-endgames",
+            "generatorVersion": "1",
+            "seed": "Kf0 Rd7 ke9 ae8"
+          },
+          "side": "red",
+          "assist": "G1",
+          "strand": "DE",
+          "nature": "tactic",
+          "critical": false,
+          "misconceptions": [
+            "i10.m2"
+          ],
+          "fen": "4k4/4a4/3R5/9/9/9/9/9/9/5K3 w - - 0 1",
+          "prompt": "i10l3-05.p",
+          "goal": "checkmate",
+          "moves": 2,
+          "ending": "stalemate",
+          "solution": [
+            {
+              "from": "d7",
+              "to": "e7"
+            },
+            {
+              "from": "e9",
+              "to": "d9"
+            },
+            {
+              "from": "e7",
+              "to": "e8"
+            }
+          ],
+          "hints": [
+            "i10l3-05.hint"
+          ],
+          "feedback": {
+            "purpose": "i10l3-05.purpose",
+            "keyReply": "i10l3-05.key",
+            "commonError": "i10.fb.win.error",
+            "temptingAlternative": {
+              "move": "d7-d9",
+              "text": "i10l3-05.tempt"
+            }
+          }
+        },
+        {
+          "type": "choice",
+          "id": "i10l3-06",
+          "version": 1,
+          "status": "reviewed",
+          "source": {
+            "kind": "generated",
+            "generator": "i10-endgames",
+            "generatorVersion": "1",
+            "seed": "Kd1 Rc6 kf7 bc9,c5 swap"
+          },
+          "side": "black",
+          "assist": "G1",
+          "strand": "DE",
+          "nature": "quiet",
+          "critical": false,
+          "misconceptions": [
+            "b07.m1",
+            "i10.m2"
+          ],
+          "fen": "9/3k5/9/9/9/2B6/2r6/5K3/9/2B6 b - - 0 1",
+          "prompt": "i10l3-06.p",
+          "options": [
+            {
+              "id": "a",
+              "move": "d8-e8",
+              "correct": true,
+              "feedback": "i10l3-06.a"
+            },
+            {
+              "id": "b",
+              "move": "c3-f3",
+              "correct": false,
+              "feedback": "i10l3-06.b",
+              "misconception": "i10.m2"
+            },
+            {
+              "id": "c",
+              "move": "c3-c4",
+              "correct": false,
+              "feedback": "i10l3-06.c",
+              "misconception": "b07.m1"
+            },
+            {
+              "id": "d",
+              "move": "c3-c0",
+              "correct": false,
+              "feedback": "i10l3-06.d",
+              "misconception": "b07.m1"
+            }
+          ]
+        },
+        {
+          "type": "combination",
+          "id": "i10l3-07",
+          "version": 1,
+          "status": "reviewed",
+          "source": {
+            "kind": "generated",
+            "generator": "i10-endgames",
+            "generatorVersion": "1",
+            "seed": "Ke1 Rg8 kd8 ae8,d7 swap"
+          },
+          "side": "black",
+          "assist": "G0",
+          "strand": "DE",
+          "nature": "tactic",
+          "critical": false,
+          "misconceptions": [
+            "i10.m2"
+          ],
+          "fen": "9/4k4/9/9/9/9/9/3A5/3KA1r2/9 b - - 0 1",
+          "prompt": "i10.n.win2.black",
+          "goal": "checkmate",
+          "moves": 2,
+          "ending": "stalemate",
+          "solution": [
+            {
+              "from": "e8",
+              "to": "d8"
+            },
+            {
+              "from": "d1",
+              "to": "d0"
+            },
+            {
+              "from": "g1",
+              "to": "e1"
+            }
+          ],
+          "feedback": {
+            "purpose": "i10l3-07.purpose",
+            "keyReply": "i10l3-07.key",
+            "commonError": "i10.fb.win.error",
+            "temptingAlternative": {
+              "move": "g1-e1",
+              "text": "i10l3-07.tempt"
+            }
+          }
+        },
+        {
+          "type": "combination",
+          "id": "i10l3-08",
+          "version": 1,
+          "status": "reviewed",
+          "source": {
+            "kind": "generated",
+            "generator": "i10-endgames",
+            "generatorVersion": "1",
+            "seed": "Kf0 Rf3 ke9 af9,e8"
+          },
+          "side": "red",
+          "assist": "G0",
+          "strand": "DE",
+          "nature": "tactic",
+          "critical": false,
+          "misconceptions": [
+            "i10.m2"
+          ],
+          "fen": "4ka3/4a4/9/9/9/9/5R3/9/9/5K3 w - - 0 1",
+          "prompt": "i10.n.win3.red",
+          "goal": "checkmate",
+          "moves": 3,
+          "solution": [
+            {
+              "from": "f0",
+              "to": "e0"
+            },
+            {
+              "from": "e9",
+              "to": "d9"
+            },
+            {
+              "from": "f3",
+              "to": "d3"
+            },
+            {
+              "from": "e8",
+              "to": "d7"
+            },
+            {
+              "from": "d3",
+              "to": "d7"
+            }
+          ],
+          "feedback": {
+            "purpose": "i10l3-08.purpose",
+            "keyReply": "i10l3-08.key",
+            "commonError": "i10.fb.win.error",
+            "temptingAlternative": {
+              "move": "f3-f9",
+              "text": "i10l3-08.tempt"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "i10l4",
+      "title": "i10l4.title",
+      "exercises": [
+        {
+          "type": "learn",
+          "id": "i10l4-01",
+          "version": 1,
+          "status": "reviewed",
+          "source": {
+            "kind": "generated",
+            "generator": "i10-endgames",
+            "generatorVersion": "1",
+            "seed": "Kf0 Pd6 kd8"
+          },
+          "side": "red",
+          "misconceptions": [
+            "i10.m2"
+          ],
+          "fen": "9/3k5/9/3P5/9/9/9/9/9/5K3 w - - 0 1",
+          "text": "i10l4-01.text",
+          "highlight": [
+            "d9",
+            "e8",
+            "d7"
+          ]
+        },
+        {
+          "type": "learn",
+          "id": "i10l4-02",
+          "version": 1,
+          "status": "reviewed",
+          "source": {
+            "kind": "generated",
+            "generator": "i10-endgames",
+            "generatorVersion": "1",
+            "seed": "Kf0 Rd7 ke9 af9"
+          },
+          "side": "red",
+          "fen": "4ka3/9/3R5/9/9/9/9/9/9/5K3 w - - 0 1",
+          "text": "i10l4-02.text",
+          "highlight": [
+            "d9",
+            "e8",
+            "d8"
+          ]
+        },
+        {
+          "type": "decision",
+          "id": "i10l4-03",
+          "version": 1,
+          "status": "reviewed",
+          "source": {
+            "kind": "generated",
+            "generator": "i10-endgames",
+            "generatorVersion": "1",
+            "seed": "Kf0 Pb9,c7 kd8"
+          },
+          "side": "red",
+          "assist": "G2",
+          "strand": "PA",
+          "nature": "quiet",
+          "critical": false,
+          "misconceptions": [
+            "i10.m2"
+          ],
+          "fen": "1P7/3k5/2P6/9/9/9/9/9/9/5K3 w - - 0 1",
+          "prompt": "i10l4-03.p",
+          "table": [
+            {
+              "move": "f0-e0",
+              "class": "target",
+              "source": "authored",
+              "reason": "i10.r.tight"
+            },
+            {
+              "move": "f0-f1",
+              "class": "dubious",
+              "source": "authored",
+              "reason": "i10.r.loose"
+            },
+            {
+              "move": "c7-c8",
+              "class": "dubious",
+              "source": "authored",
+              "reason": "i10.r.loose"
+            },
+            {
+              "move": "c7-b7",
+              "class": "dubious",
+              "source": "authored",
+              "reason": "i10.r.loose"
+            },
+            {
+              "move": "c7-d7",
+              "class": "error",
+              "source": "authored",
+              "reason": "i10.r.taken",
+              "misconception": "i10.m2"
+            },
+            {
+              "move": "b9-a9",
+              "class": "dubious",
+              "source": "authored",
+              "reason": "i10.r.loose"
+            },
+            {
+              "move": "b9-c9",
+              "class": "target",
+              "source": "authored",
+              "reason": "i10.r.tight"
+            }
+          ],
+          "flightPoints": true,
+          "objective": {
+            "kind": "restricts",
+            "target": "d8",
+            "max": 1
+          },
+          "hints": {
+            "idea": "i10l4-03.hint",
+            "move": "f0-e0"
+          },
+          "feedback": {
+            "purpose": "i10l4-03.purpose",
+            "keyReply": "i10l4-03.key",
+            "commonError": "i10.fb.win.error",
+            "temptingAlternative": {
+              "move": "c7-d7",
+              "text": "i10l4-03.tempt"
+            }
+          }
+        },
+        {
+          "type": "decision",
+          "id": "i10l4-04",
+          "version": 1,
+          "status": "reviewed",
+          "source": {
+            "kind": "generated",
+            "generator": "i10-endgames",
+            "generatorVersion": "1",
+            "seed": "Ke1 Rb7 kf7 bc9,e7 swap"
+          },
+          "side": "black",
+          "assist": "G2",
+          "strand": "PA",
+          "nature": "quiet",
+          "critical": false,
+          "misconceptions": [
+            "i10.m2"
+          ],
+          "fen": "9/4k4/9/9/9/9/9/1r2BK3/9/2B6 b - - 0 1",
+          "prompt": "i10l4-04.p",
+          "table": [
+            {
+              "move": "e8-d8",
+              "class": "dubious",
+              "source": "authored",
+              "reason": "i10.r.loose"
+            },
+            {
+              "move": "e8-e7",
+              "class": "dubious",
+              "source": "authored",
+              "reason": "i10.r.loose"
+            },
+            {
+              "move": "e8-e9",
+              "class": "dubious",
+              "source": "authored",
+              "reason": "i10.r.loose"
+            },
+            {
+              "move": "b2-c2",
+              "class": "dubious",
+              "source": "authored",
+              "reason": "i10.r.loose"
+            },
+            {
+              "move": "b2-d2",
+              "class": "dubious",
+              "source": "authored",
+              "reason": "i10.r.loose"
+            },
+            {
+              "move": "b2-e2",
+              "class": "error",
+              "source": "authored",
+              "reason": "i10.r.taken",
+              "misconception": "i10.m2"
+            },
+            {
+              "move": "b2-a2",
+              "class": "error",
+              "source": "authored",
+              "reason": "i10.r.taken"
+            },
+            {
+              "move": "b2-b1",
+              "class": "target",
+              "source": "authored",
+              "reason": "i10.r.tight"
+            },
+            {
+              "move": "b2-b0",
+              "class": "dubious",
+              "source": "authored",
+              "reason": "i10.r.loose"
+            },
+            {
+              "move": "b2-b3",
+              "class": "dubious",
+              "source": "authored",
+              "reason": "i10.r.loose"
+            },
+            {
+              "move": "b2-b4",
+              "class": "dubious",
+              "source": "authored",
+              "reason": "i10.r.loose"
+            },
+            {
+              "move": "b2-b5",
+              "class": "dubious",
+              "source": "authored",
+              "reason": "i10.r.loose"
+            },
+            {
+              "move": "b2-b6",
+              "class": "dubious",
+              "source": "authored",
+              "reason": "i10.r.loose"
+            },
+            {
+              "move": "b2-b7",
+              "class": "dubious",
+              "source": "authored",
+              "reason": "i10.r.loose"
+            },
+            {
+              "move": "b2-b8",
+              "class": "dubious",
+              "source": "authored",
+              "reason": "i10.r.loose"
+            },
+            {
+              "move": "b2-b9",
+              "class": "dubious",
+              "source": "authored",
+              "reason": "i10.r.loose"
+            }
+          ],
+          "alternatives": false,
+          "flightPoints": true,
+          "objective": {
+            "kind": "restricts",
+            "target": "f2",
+            "max": 0
+          },
+          "hints": {
+            "idea": "i10l4-04.hint",
+            "move": "b2-b1"
+          },
+          "feedback": {
+            "purpose": "i10l4-04.purpose",
+            "keyReply": "i10l4-04.key",
+            "commonError": "i10.fb.win.error",
+            "temptingAlternative": {
+              "move": "b2-e2",
+              "text": "i10l4-04.tempt"
+            }
+          }
+        },
+        {
+          "type": "choice",
+          "id": "i10l4-05",
+          "version": 1,
+          "status": "reviewed",
+          "source": {
+            "kind": "generated",
+            "generator": "i10-endgames",
+            "generatorVersion": "1",
+            "seed": "Kd1 Pb8,c8 kd9 ad7"
+          },
+          "side": "red",
+          "assist": "G1",
+          "strand": "PA",
+          "nature": "quiet",
+          "critical": false,
+          "misconceptions": [
+            "i10.m2",
+            "i10.m3"
+          ],
+          "fen": "3k5/1PP6/3a5/9/9/9/9/9/3K5/9 w - - 0 1",
+          "prompt": "i01.n.c.red",
+          "options": [
+            {
+              "id": "a",
+              "move": "d1-e1",
+              "correct": true,
+              "feedback": "i10l4-05.a"
+            },
+            {
+              "id": "b",
+              "move": "c8-d8",
+              "correct": false,
+              "feedback": "i10l4-05.b",
+              "misconception": "i10.m2"
+            },
+            {
+              "id": "c",
+              "move": "c8-c9",
+              "correct": false,
+              "feedback": "i10l4-05.c",
+              "misconception": "i10.m2"
+            },
+            {
+              "id": "d",
+              "move": "b8-b9",
+              "correct": false,
+              "feedback": "i10l4-05.d",
+              "misconception": "i10.m3"
+            }
+          ]
+        },
+        {
+          "type": "combination",
+          "id": "i10l4-06",
+          "version": 1,
+          "status": "reviewed",
+          "source": {
+            "kind": "generated",
+            "generator": "i10-endgames",
+            "generatorVersion": "1",
+            "seed": "Kf1 Re0 kd9 ba7 swap"
+          },
+          "side": "black",
+          "assist": "G1",
+          "strand": "DE",
+          "nature": "tactic",
+          "critical": false,
+          "misconceptions": [
+            "i10.m2"
+          ],
+          "fen": "4r4/5k3/9/9/9/9/9/B8/9/3K5 b - - 0 1",
+          "prompt": "i10l4-06.p",
+          "goal": "checkmate",
+          "moves": 2,
+          "solution": [
+            {
+              "from": "f8",
+              "to": "e8"
+            },
+            {
+              "from": "a2",
+              "to": "c0"
+            },
+            {
+              "from": "e9",
+              "to": "d9"
+            }
+          ],
+          "hints": [
+            "i10l4-06.hint"
+          ],
+          "feedback": {
+            "purpose": "i10l4-06.purpose",
+            "keyReply": "i10l4-06.key",
+            "commonError": "i10.fb.win.error",
+            "temptingAlternative": {
+              "move": "e9-e0",
+              "text": "i10l4-06.tempt"
+            }
+          }
+        },
+        {
+          "type": "decision",
+          "id": "i10l4-07",
+          "version": 1,
+          "status": "reviewed",
+          "source": {
+            "kind": "generated",
+            "generator": "i10-endgames",
+            "generatorVersion": "1",
+            "seed": "Ke0 Pb9,c7 kd9 af9 swap"
+          },
+          "side": "black",
+          "assist": "G0",
+          "strand": "PA",
+          "nature": "quiet",
+          "critical": false,
+          "misconceptions": [
+            "i10.m2"
+          ],
+          "fen": "4k4/9/9/9/9/9/9/2p6/9/1p1K1A3 b - - 0 1",
+          "prompt": "i10l4-07.p",
+          "table": [
+            {
+              "move": "e9-f9",
+              "class": "error",
+              "source": "authored",
+              "reason": "i10.r.gone"
+            },
+            {
+              "move": "e9-e8",
+              "class": "error",
+              "source": "authored",
+              "reason": "i10.r.gone"
+            },
+            {
+              "move": "c2-c1",
+              "class": "target",
+              "source": "authored",
+              "reason": "i10.r.tight"
+            },
+            {
+              "move": "c2-b2",
+              "class": "error",
+              "source": "authored",
+              "reason": "i10.r.gone"
+            },
+            {
+              "move": "c2-d2",
+              "class": "target",
+              "source": "authored",
+              "reason": "i10.r.tight"
+            },
+            {
+              "move": "b0-a0",
+              "class": "error",
+              "source": "authored",
+              "reason": "i10.r.gone"
+            },
+            {
+              "move": "b0-c0",
+              "class": "error",
+              "source": "authored",
+              "reason": "i10.r.out",
+              "misconception": "i10.m2"
+            }
+          ],
+          "objective": {
+            "kind": "restricts",
+            "target": "d0",
+            "max": 0
+          },
+          "feedback": {
+            "purpose": "i10l4-07.purpose",
+            "keyReply": "i10l4-07.key",
+            "commonError": "i10.fb.win.error",
+            "temptingAlternative": {
+              "move": "b0-c0",
+              "text": "i10l4-07.tempt"
+            }
+          }
+        },
+        {
+          "type": "combination",
+          "id": "i10l4-08",
+          "version": 1,
+          "status": "reviewed",
+          "source": {
+            "kind": "generated",
+            "generator": "i10-endgames",
+            "generatorVersion": "1",
+            "seed": "Ke0 Pf7 kd7 ae8"
+          },
+          "side": "red",
+          "assist": "G0",
+          "strand": "DE",
+          "nature": "tactic",
+          "critical": false,
+          "misconceptions": [],
+          "fen": "9/4a4/3k1P3/9/9/9/9/9/9/4K4 w - - 0 1",
+          "prompt": "i10.n.win3.red",
+          "goal": "checkmate",
+          "moves": 3,
+          "ending": "stalemate",
+          "solution": [
+            {
+              "from": "f7",
+              "to": "e7"
+            },
+            {
+              "from": "d7",
+              "to": "d8"
+            },
+            {
+              "from": "e7",
+              "to": "e8"
+            },
+            {
+              "from": "d8",
+              "to": "d7"
+            },
+            {
+              "from": "e0",
+              "to": "e1"
+            }
+          ],
+          "feedback": {
+            "purpose": "i10l4-08.purpose",
+            "keyReply": "i10l4-08.key",
+            "commonError": "i10.fb.win.error",
+            "temptingAlternative": {
+              "move": "e0-e1",
+              "text": "i10l4-08.tempt"
+            }
+          }
+        },
+        {
+          "type": "play",
+          "id": "i10-g1",
+          "version": 1,
+          "status": "reviewed",
+          "source": {
+            "kind": "generated",
+            "generator": "i10-endgames",
+            "generatorVersion": "1",
+            "seed": "Kf0 Ra7 kd8 bi7,c5"
+          },
+          "side": "red",
+          "strand": "DE",
+          "nature": "tactic",
+          "critical": false,
+          "misconceptions": [
+            "i10.m1",
+            "i10.m2"
+          ],
+          "fen": "9/3k5/R7b/9/2b6/9/9/9/9/5K3 w - - 0 1",
+          "prompt": "i10-g1.p",
+          "task": "convert",
+          "cap": 12,
+          "tree": {
+            "kind": "learner",
+            "table": [
+              {
+                "move": "f0-e0",
+                "class": "error",
+                "source": "authored",
+                "reason": "i10.r.hangs"
+              },
+              {
+                "move": "f0-f1",
+                "class": "error",
+                "source": "authored",
+                "reason": "i10.r.hangs"
+              },
+              {
+                "move": "a7-b7",
+                "class": "dubious",
+                "source": "authored",
+                "reason": "i10.r.slow"
+              },
+              {
+                "move": "a7-c7",
+                "class": "dubious",
+                "source": "authored",
+                "reason": "i10.r.slow"
+              },
+              {
+                "move": "a7-d7",
+                "class": "error",
+                "source": "authored",
+                "reason": "i10.r.taken",
+                "misconception": "i10.m2"
+              },
+              {
+                "move": "a7-e7",
+                "class": "error",
+                "source": "authored",
+                "reason": "i10.r.taken"
+              },
+              {
+                "move": "a7-f7",
+                "class": "dubious",
+                "source": "authored",
+                "reason": "i10.r.slow"
+              },
+              {
+                "move": "a7-g7",
+                "class": "dubious",
+                "source": "authored",
+                "reason": "i10.r.slow"
+              },
+              {
+                "move": "a7-h7",
+                "class": "dubious",
+                "source": "authored",
+                "reason": "i10.r.slow"
+              },
+              {
+                "move": "a7-i7",
+                "class": "target",
+                "source": "authored",
+                "reason": "i10.r.wins"
+              },
+              {
+                "move": "a7-a8",
+                "class": "dubious",
+                "source": "authored",
+                "reason": "i10.r.slow"
+              },
+              {
+                "move": "a7-a9",
+                "class": "dubious",
+                "source": "authored",
+                "reason": "i10.r.slow"
+              },
+              {
+                "move": "a7-a6",
+                "class": "dubious",
+                "source": "authored",
+                "reason": "i10.r.slow"
+              },
+              {
+                "move": "a7-a5",
+                "class": "dubious",
+                "source": "authored",
+                "reason": "i10.r.slow"
+              },
+              {
+                "move": "a7-a4",
+                "class": "dubious",
+                "source": "authored",
+                "reason": "i10.r.slow"
+              },
+              {
+                "move": "a7-a3",
+                "class": "dubious",
+                "source": "authored",
+                "reason": "i10.r.slow"
+              },
+              {
+                "move": "a7-a2",
+                "class": "dubious",
+                "source": "authored",
+                "reason": "i10.r.slow"
+              },
+              {
+                "move": "a7-a1",
+                "class": "dubious",
+                "source": "authored",
+                "reason": "i10.r.slow"
+              },
+              {
+                "move": "a7-a0",
+                "class": "dubious",
+                "source": "authored",
+                "reason": "i10.r.slow"
+              }
+            ],
+            "alternatives": false,
+            "next": {
+              "a7-i7": {
+                "kind": "opponent",
+                "replies": [
+                  {
+                    "move": "d8-e8",
+                    "next": {
+                      "kind": "learner",
+                      "table": [
+                        {
+                          "move": "f0-f1",
+                          "class": "dubious",
+                          "source": "authored",
+                          "reason": "i10.r.slow"
+                        },
+                        {
+                          "move": "i7-h7",
+                          "class": "dubious",
+                          "source": "authored",
+                          "reason": "i10.r.slow"
+                        },
+                        {
+                          "move": "i7-g7",
+                          "class": "dubious",
+                          "source": "authored",
+                          "reason": "i10.r.slow"
+                        },
+                        {
+                          "move": "i7-f7",
+                          "class": "dubious",
+                          "source": "authored",
+                          "reason": "i10.r.slow"
+                        },
+                        {
+                          "move": "i7-e7",
+                          "class": "error",
+                          "source": "authored",
+                          "reason": "i10.r.taken",
+                          "misconception": "i10.m2"
+                        },
+                        {
+                          "move": "i7-d7",
+                          "class": "dubious",
+                          "source": "authored",
+                          "reason": "i10.r.slow"
+                        },
+                        {
+                          "move": "i7-c7",
+                          "class": "target",
+                          "source": "authored",
+                          "reason": "i10.r.wins"
+                        },
+                        {
+                          "move": "i7-b7",
+                          "class": "dubious",
+                          "source": "authored",
+                          "reason": "i10.r.slow"
+                        },
+                        {
+                          "move": "i7-a7",
+                          "class": "error",
+                          "source": "authored",
+                          "reason": "i10.r.taken"
+                        },
+                        {
+                          "move": "i7-i8",
+                          "class": "dubious",
+                          "source": "authored",
+                          "reason": "i10.r.slow"
+                        },
+                        {
+                          "move": "i7-i9",
+                          "class": "dubious",
+                          "source": "authored",
+                          "reason": "i10.r.slow"
+                        },
+                        {
+                          "move": "i7-i6",
+                          "class": "dubious",
+                          "source": "authored",
+                          "reason": "i10.r.slow"
+                        },
+                        {
+                          "move": "i7-i5",
+                          "class": "target",
+                          "source": "authored",
+                          "reason": "i10.r.wins"
+                        },
+                        {
+                          "move": "i7-i4",
+                          "class": "dubious",
+                          "source": "authored",
+                          "reason": "i10.r.slow"
+                        },
+                        {
+                          "move": "i7-i3",
+                          "class": "dubious",
+                          "source": "authored",
+                          "reason": "i10.r.slow"
+                        },
+                        {
+                          "move": "i7-i2",
+                          "class": "dubious",
+                          "source": "authored",
+                          "reason": "i10.r.slow"
+                        },
+                        {
+                          "move": "i7-i1",
+                          "class": "dubious",
+                          "source": "authored",
+                          "reason": "i10.r.slow"
+                        },
+                        {
+                          "move": "i7-i0",
+                          "class": "dubious",
+                          "source": "authored",
+                          "reason": "i10.r.slow"
+                        }
+                      ],
+                      "next": {
+                        "i7-c7": {
+                          "kind": "opponent",
+                          "replies": [
+                            {
+                              "move": "c5-e7",
+                              "next": {
+                                "kind": "learner",
+                                "table": [
+                                  {
+                                    "move": "f0-e0",
+                                    "class": "target",
+                                    "source": "authored",
+                                    "reason": "i10.r.wins"
+                                  },
+                                  {
+                                    "move": "f0-f1",
+                                    "class": "dubious",
+                                    "source": "authored",
+                                    "reason": "i10.r.slow"
+                                  },
+                                  {
+                                    "move": "c7-d7",
+                                    "class": "dubious",
+                                    "source": "authored",
+                                    "reason": "i10.r.slow"
+                                  },
+                                  {
+                                    "move": "c7-e7",
+                                    "class": "error",
+                                    "source": "authored",
+                                    "reason": "i10.r.taken",
+                                    "misconception": "i10.m2"
+                                  },
+                                  {
+                                    "move": "c7-b7",
+                                    "class": "dubious",
+                                    "source": "authored",
+                                    "reason": "i10.r.slow"
+                                  },
+                                  {
+                                    "move": "c7-a7",
+                                    "class": "dubious",
+                                    "source": "authored",
+                                    "reason": "i10.r.slow"
+                                  },
+                                  {
+                                    "move": "c7-c8",
+                                    "class": "dubious",
+                                    "source": "authored",
+                                    "reason": "i10.r.slow"
+                                  },
+                                  {
+                                    "move": "c7-c9",
+                                    "class": "error",
+                                    "source": "authored",
+                                    "reason": "i10.r.taken",
+                                    "misconception": "i10.m1"
+                                  },
+                                  {
+                                    "move": "c7-c6",
+                                    "class": "dubious",
+                                    "source": "authored",
+                                    "reason": "i10.r.slow"
+                                  },
+                                  {
+                                    "move": "c7-c5",
+                                    "class": "error",
+                                    "source": "authored",
+                                    "reason": "i10.r.taken",
+                                    "misconception": "i10.m1"
+                                  },
+                                  {
+                                    "move": "c7-c4",
+                                    "class": "dubious",
+                                    "source": "authored",
+                                    "reason": "i10.r.slow"
+                                  },
+                                  {
+                                    "move": "c7-c3",
+                                    "class": "dubious",
+                                    "source": "authored",
+                                    "reason": "i10.r.slow"
+                                  },
+                                  {
+                                    "move": "c7-c2",
+                                    "class": "dubious",
+                                    "source": "authored",
+                                    "reason": "i10.r.slow"
+                                  },
+                                  {
+                                    "move": "c7-c1",
+                                    "class": "dubious",
+                                    "source": "authored",
+                                    "reason": "i10.r.slow"
+                                  },
+                                  {
+                                    "move": "c7-c0",
+                                    "class": "dubious",
+                                    "source": "authored",
+                                    "reason": "i10.r.slow"
+                                  }
+                                ],
+                                "alternatives": false,
+                                "claim": {
+                                  "kind": "mate",
+                                  "moves": 3
+                                },
+                                "next": {
+                                  "f0-e0": {
+                                    "kind": "opponent",
+                                    "replies": [
+                                      {
+                                        "move": "e8-f8",
+                                        "next": {
+                                          "kind": "learner",
+                                          "table": [
+                                            {
+                                              "move": "e0-d0",
+                                              "class": "dubious",
+                                              "source": "authored",
+                                              "reason": "i10.r.slow"
+                                            },
+                                            {
+                                              "move": "e0-e1",
+                                              "class": "dubious",
+                                              "source": "authored",
+                                              "reason": "i10.r.slow"
+                                            },
+                                            {
+                                              "move": "c7-d7",
+                                              "class": "dubious",
+                                              "source": "authored",
+                                              "reason": "i10.r.slow"
+                                            },
+                                            {
+                                              "move": "c7-e7",
+                                              "class": "target",
+                                              "source": "authored",
+                                              "reason": "i10.r.wins"
+                                            },
+                                            {
+                                              "move": "c7-b7",
+                                              "class": "dubious",
+                                              "source": "authored",
+                                              "reason": "i10.r.slow"
+                                            },
+                                            {
+                                              "move": "c7-a7",
+                                              "class": "dubious",
+                                              "source": "authored",
+                                              "reason": "i10.r.slow"
+                                            },
+                                            {
+                                              "move": "c7-c8",
+                                              "class": "dubious",
+                                              "source": "authored",
+                                              "reason": "i10.r.slow"
+                                            },
+                                            {
+                                              "move": "c7-c9",
+                                              "class": "error",
+                                              "source": "authored",
+                                              "reason": "i10.r.taken"
+                                            },
+                                            {
+                                              "move": "c7-c6",
+                                              "class": "dubious",
+                                              "source": "authored",
+                                              "reason": "i10.r.slow"
+                                            },
+                                            {
+                                              "move": "c7-c5",
+                                              "class": "error",
+                                              "source": "authored",
+                                              "reason": "i10.r.taken"
+                                            },
+                                            {
+                                              "move": "c7-c4",
+                                              "class": "dubious",
+                                              "source": "authored",
+                                              "reason": "i10.r.slow"
+                                            },
+                                            {
+                                              "move": "c7-c3",
+                                              "class": "dubious",
+                                              "source": "authored",
+                                              "reason": "i10.r.slow"
+                                            },
+                                            {
+                                              "move": "c7-c2",
+                                              "class": "dubious",
+                                              "source": "authored",
+                                              "reason": "i10.r.slow"
+                                            },
+                                            {
+                                              "move": "c7-c1",
+                                              "class": "dubious",
+                                              "source": "authored",
+                                              "reason": "i10.r.slow"
+                                            },
+                                            {
+                                              "move": "c7-c0",
+                                              "class": "dubious",
+                                              "source": "authored",
+                                              "reason": "i10.r.slow"
+                                            }
+                                          ],
+                                          "alternatives": false,
+                                          "claim": {
+                                            "kind": "mate",
+                                            "moves": 2
+                                          },
+                                          "next": {
+                                            "c7-e7": {
+                                              "kind": "opponent",
+                                              "replies": [
+                                                {
+                                                  "move": "f8-f9",
+                                                  "next": {
+                                                    "kind": "learner",
+                                                    "table": [
+                                                      {
+                                                        "move": "e0-d0",
+                                                        "class": "dubious",
+                                                        "source": "authored",
+                                                        "reason": "i10.r.slow"
+                                                      },
+                                                      {
+                                                        "move": "e0-e1",
+                                                        "class": "dubious",
+                                                        "source": "authored",
+                                                        "reason": "i10.r.slow"
+                                                      },
+                                                      {
+                                                        "move": "e7-f7",
+                                                        "class": "target",
+                                                        "source": "authored",
+                                                        "reason": "i10.r.wins"
+                                                      },
+                                                      {
+                                                        "move": "e7-g7",
+                                                        "class": "dubious",
+                                                        "source": "authored",
+                                                        "reason": "i10.r.slow"
+                                                      },
+                                                      {
+                                                        "move": "e7-h7",
+                                                        "class": "dubious",
+                                                        "source": "authored",
+                                                        "reason": "i10.r.slow"
+                                                      },
+                                                      {
+                                                        "move": "e7-i7",
+                                                        "class": "dubious",
+                                                        "source": "authored",
+                                                        "reason": "i10.r.slow"
+                                                      },
+                                                      {
+                                                        "move": "e7-d7",
+                                                        "class": "dubious",
+                                                        "source": "authored",
+                                                        "reason": "i10.r.slow"
+                                                      },
+                                                      {
+                                                        "move": "e7-c7",
+                                                        "class": "dubious",
+                                                        "source": "authored",
+                                                        "reason": "i10.r.slow"
+                                                      },
+                                                      {
+                                                        "move": "e7-b7",
+                                                        "class": "dubious",
+                                                        "source": "authored",
+                                                        "reason": "i10.r.slow"
+                                                      },
+                                                      {
+                                                        "move": "e7-a7",
+                                                        "class": "dubious",
+                                                        "source": "authored",
+                                                        "reason": "i10.r.slow"
+                                                      },
+                                                      {
+                                                        "move": "e7-e8",
+                                                        "class": "target",
+                                                        "source": "authored",
+                                                        "reason": "i10.r.wins"
+                                                      },
+                                                      {
+                                                        "move": "e7-e9",
+                                                        "class": "dubious",
+                                                        "source": "authored",
+                                                        "reason": "i10.r.slow"
+                                                      },
+                                                      {
+                                                        "move": "e7-e6",
+                                                        "class": "dubious",
+                                                        "source": "authored",
+                                                        "reason": "i10.r.slow"
+                                                      },
+                                                      {
+                                                        "move": "e7-e5",
+                                                        "class": "dubious",
+                                                        "source": "authored",
+                                                        "reason": "i10.r.slow"
+                                                      },
+                                                      {
+                                                        "move": "e7-e4",
+                                                        "class": "dubious",
+                                                        "source": "authored",
+                                                        "reason": "i10.r.slow"
+                                                      },
+                                                      {
+                                                        "move": "e7-e3",
+                                                        "class": "dubious",
+                                                        "source": "authored",
+                                                        "reason": "i10.r.slow"
+                                                      },
+                                                      {
+                                                        "move": "e7-e2",
+                                                        "class": "dubious",
+                                                        "source": "authored",
+                                                        "reason": "i10.r.slow"
+                                                      },
+                                                      {
+                                                        "move": "e7-e1",
+                                                        "class": "dubious",
+                                                        "source": "authored",
+                                                        "reason": "i10.r.slow"
+                                                      }
+                                                    ],
+                                                    "claim": {
+                                                      "kind": "mate",
+                                                      "moves": 1
+                                                    },
+                                                    "next": {
+                                                      "e7-f7": {
+                                                        "kind": "leaf",
+                                                        "goal": {
+                                                          "kind": "checkmate"
+                                                        }
+                                                      },
+                                                      "e7-e8": {
+                                                        "kind": "leaf",
+                                                        "goal": {
+                                                          "kind": "checkmate"
+                                                        }
+                                                      }
+                                                    }
+                                                  }
+                                                }
+                                              ]
+                                            }
+                                          }
+                                        }
+                                      }
+                                    ]
+                                  }
+                                }
+                              }
+                            }
+                          ]
+                        },
+                        "i7-i5": {
+                          "kind": "opponent",
+                          "replies": [
+                            {
+                              "move": "c5-a7",
+                              "next": {
+                                "kind": "learner",
+                                "table": [
+                                  {
+                                    "move": "f0-f1",
+                                    "class": "dubious",
+                                    "source": "authored",
+                                    "reason": "i10.r.slow"
+                                  },
+                                  {
+                                    "move": "i5-h5",
+                                    "class": "dubious",
+                                    "source": "authored",
+                                    "reason": "i10.r.slow"
+                                  },
+                                  {
+                                    "move": "i5-g5",
+                                    "class": "dubious",
+                                    "source": "authored",
+                                    "reason": "i10.r.slow"
+                                  },
+                                  {
+                                    "move": "i5-f5",
+                                    "class": "dubious",
+                                    "source": "authored",
+                                    "reason": "i10.r.slow"
+                                  },
+                                  {
+                                    "move": "i5-e5",
+                                    "class": "target",
+                                    "source": "authored",
+                                    "reason": "i10.r.wins"
+                                  },
+                                  {
+                                    "move": "i5-d5",
+                                    "class": "dubious",
+                                    "source": "authored",
+                                    "reason": "i10.r.slow"
+                                  },
+                                  {
+                                    "move": "i5-c5",
+                                    "class": "error",
+                                    "source": "authored",
+                                    "reason": "i10.r.taken"
+                                  },
+                                  {
+                                    "move": "i5-b5",
+                                    "class": "dubious",
+                                    "source": "authored",
+                                    "reason": "i10.r.slow"
+                                  },
+                                  {
+                                    "move": "i5-a5",
+                                    "class": "dubious",
+                                    "source": "authored",
+                                    "reason": "i10.r.slow"
+                                  },
+                                  {
+                                    "move": "i5-i6",
+                                    "class": "dubious",
+                                    "source": "authored",
+                                    "reason": "i10.r.slow"
+                                  },
+                                  {
+                                    "move": "i5-i7",
+                                    "class": "dubious",
+                                    "source": "authored",
+                                    "reason": "i10.r.slow"
+                                  },
+                                  {
+                                    "move": "i5-i8",
+                                    "class": "dubious",
+                                    "source": "authored",
+                                    "reason": "i10.r.slow"
+                                  },
+                                  {
+                                    "move": "i5-i9",
+                                    "class": "dubious",
+                                    "source": "authored",
+                                    "reason": "i10.r.slow"
+                                  },
+                                  {
+                                    "move": "i5-i4",
+                                    "class": "dubious",
+                                    "source": "authored",
+                                    "reason": "i10.r.slow"
+                                  },
+                                  {
+                                    "move": "i5-i3",
+                                    "class": "dubious",
+                                    "source": "authored",
+                                    "reason": "i10.r.slow"
+                                  },
+                                  {
+                                    "move": "i5-i2",
+                                    "class": "dubious",
+                                    "source": "authored",
+                                    "reason": "i10.r.slow"
+                                  },
+                                  {
+                                    "move": "i5-i1",
+                                    "class": "dubious",
+                                    "source": "authored",
+                                    "reason": "i10.r.slow"
+                                  },
+                                  {
+                                    "move": "i5-i0",
+                                    "class": "dubious",
+                                    "source": "authored",
+                                    "reason": "i10.r.slow"
+                                  }
+                                ],
+                                "alternatives": false,
+                                "claim": {
+                                  "kind": "mate",
+                                  "moves": 3
+                                },
+                                "next": {
+                                  "i5-e5": {
+                                    "kind": "opponent",
+                                    "replies": [
+                                      {
+                                        "move": "e8-d8",
+                                        "next": {
+                                          "kind": "learner",
+                                          "table": [
+                                            {
+                                              "move": "f0-e0",
+                                              "class": "target",
+                                              "source": "authored",
+                                              "reason": "i10.r.wins"
+                                            },
+                                            {
+                                              "move": "f0-f1",
+                                              "class": "dubious",
+                                              "source": "authored",
+                                              "reason": "i10.r.slow"
+                                            },
+                                            {
+                                              "move": "e5-f5",
+                                              "class": "dubious",
+                                              "source": "authored",
+                                              "reason": "i10.r.slow"
+                                            },
+                                            {
+                                              "move": "e5-g5",
+                                              "class": "dubious",
+                                              "source": "authored",
+                                              "reason": "i10.r.slow"
+                                            },
+                                            {
+                                              "move": "e5-h5",
+                                              "class": "dubious",
+                                              "source": "authored",
+                                              "reason": "i10.r.slow"
+                                            },
+                                            {
+                                              "move": "e5-i5",
+                                              "class": "dubious",
+                                              "source": "authored",
+                                              "reason": "i10.r.slow"
+                                            },
+                                            {
+                                              "move": "e5-d5",
+                                              "class": "dubious",
+                                              "source": "authored",
+                                              "reason": "i10.r.slow"
+                                            },
+                                            {
+                                              "move": "e5-c5",
+                                              "class": "error",
+                                              "source": "authored",
+                                              "reason": "i10.r.taken",
+                                              "misconception": "i10.m1"
+                                            },
+                                            {
+                                              "move": "e5-b5",
+                                              "class": "dubious",
+                                              "source": "authored",
+                                              "reason": "i10.r.slow"
+                                            },
+                                            {
+                                              "move": "e5-a5",
+                                              "class": "dubious",
+                                              "source": "authored",
+                                              "reason": "i10.r.slow"
+                                            },
+                                            {
+                                              "move": "e5-e6",
+                                              "class": "dubious",
+                                              "source": "authored",
+                                              "reason": "i10.r.slow"
+                                            },
+                                            {
+                                              "move": "e5-e7",
+                                              "class": "dubious",
+                                              "source": "authored",
+                                              "reason": "i10.r.slow"
+                                            },
+                                            {
+                                              "move": "e5-e8",
+                                              "class": "error",
+                                              "source": "authored",
+                                              "reason": "i10.r.taken",
+                                              "misconception": "i10.m2"
+                                            },
+                                            {
+                                              "move": "e5-e9",
+                                              "class": "dubious",
+                                              "source": "authored",
+                                              "reason": "i10.r.slow"
+                                            },
+                                            {
+                                              "move": "e5-e4",
+                                              "class": "dubious",
+                                              "source": "authored",
+                                              "reason": "i10.r.slow"
+                                            },
+                                            {
+                                              "move": "e5-e3",
+                                              "class": "dubious",
+                                              "source": "authored",
+                                              "reason": "i10.r.slow"
+                                            },
+                                            {
+                                              "move": "e5-e2",
+                                              "class": "dubious",
+                                              "source": "authored",
+                                              "reason": "i10.r.slow"
+                                            },
+                                            {
+                                              "move": "e5-e1",
+                                              "class": "dubious",
+                                              "source": "authored",
+                                              "reason": "i10.r.slow"
+                                            },
+                                            {
+                                              "move": "e5-e0",
+                                              "class": "dubious",
+                                              "source": "authored",
+                                              "reason": "i10.r.slow"
+                                            }
+                                          ],
+                                          "alternatives": false,
+                                          "claim": {
+                                            "kind": "mate",
+                                            "moves": 2
+                                          },
+                                          "next": {
+                                            "f0-e0": {
+                                              "kind": "opponent",
+                                              "replies": [
+                                                {
+                                                  "move": "a7-c9",
+                                                  "next": {
+                                                    "kind": "learner",
+                                                    "table": [
+                                                      {
+                                                        "move": "e0-f0",
+                                                        "class": "dubious",
+                                                        "source": "authored",
+                                                        "reason": "i10.r.slow"
+                                                      },
+                                                      {
+                                                        "move": "e0-e1",
+                                                        "class": "dubious",
+                                                        "source": "authored",
+                                                        "reason": "i10.r.slow"
+                                                      },
+                                                      {
+                                                        "move": "e5-f5",
+                                                        "class": "dubious",
+                                                        "source": "authored",
+                                                        "reason": "i10.r.slow"
+                                                      },
+                                                      {
+                                                        "move": "e5-g5",
+                                                        "class": "dubious",
+                                                        "source": "authored",
+                                                        "reason": "i10.r.slow"
+                                                      },
+                                                      {
+                                                        "move": "e5-h5",
+                                                        "class": "dubious",
+                                                        "source": "authored",
+                                                        "reason": "i10.r.slow"
+                                                      },
+                                                      {
+                                                        "move": "e5-i5",
+                                                        "class": "dubious",
+                                                        "source": "authored",
+                                                        "reason": "i10.r.slow"
+                                                      },
+                                                      {
+                                                        "move": "e5-d5",
+                                                        "class": "target",
+                                                        "source": "authored",
+                                                        "reason": "i10.r.wins"
+                                                      },
+                                                      {
+                                                        "move": "e5-c5",
+                                                        "class": "dubious",
+                                                        "source": "authored",
+                                                        "reason": "i10.r.slow"
+                                                      },
+                                                      {
+                                                        "move": "e5-b5",
+                                                        "class": "dubious",
+                                                        "source": "authored",
+                                                        "reason": "i10.r.slow"
+                                                      },
+                                                      {
+                                                        "move": "e5-a5",
+                                                        "class": "dubious",
+                                                        "source": "authored",
+                                                        "reason": "i10.r.slow"
+                                                      },
+                                                      {
+                                                        "move": "e5-e6",
+                                                        "class": "dubious",
+                                                        "source": "authored",
+                                                        "reason": "i10.r.slow"
+                                                      },
+                                                      {
+                                                        "move": "e5-e7",
+                                                        "class": "dubious",
+                                                        "source": "authored",
+                                                        "reason": "i10.r.slow"
+                                                      },
+                                                      {
+                                                        "move": "e5-e8",
+                                                        "class": "dubious",
+                                                        "source": "authored",
+                                                        "reason": "i10.r.slow"
+                                                      },
+                                                      {
+                                                        "move": "e5-e9",
+                                                        "class": "dubious",
+                                                        "source": "authored",
+                                                        "reason": "i10.r.slow"
+                                                      },
+                                                      {
+                                                        "move": "e5-e4",
+                                                        "class": "dubious",
+                                                        "source": "authored",
+                                                        "reason": "i10.r.slow"
+                                                      },
+                                                      {
+                                                        "move": "e5-e3",
+                                                        "class": "dubious",
+                                                        "source": "authored",
+                                                        "reason": "i10.r.slow"
+                                                      },
+                                                      {
+                                                        "move": "e5-e2",
+                                                        "class": "dubious",
+                                                        "source": "authored",
+                                                        "reason": "i10.r.slow"
+                                                      },
+                                                      {
+                                                        "move": "e5-e1",
+                                                        "class": "dubious",
+                                                        "source": "authored",
+                                                        "reason": "i10.r.slow"
+                                                      }
+                                                    ],
+                                                    "alternatives": false,
+                                                    "claim": {
+                                                      "kind": "mate",
+                                                      "moves": 1
+                                                    },
+                                                    "next": {
+                                                      "e5-d5": {
+                                                        "kind": "leaf",
+                                                        "goal": {
+                                                          "kind": "checkmate"
+                                                        }
+                                                      }
+                                                    }
+                                                  }
+                                                }
+                                              ]
+                                            }
+                                          }
+                                        }
+                                      }
+                                    ]
+                                  }
+                                }
+                              }
+                            }
+                          ]
+                        }
+                      }
+                    }
+                  }
+                ]
+              }
+            }
+          },
+          "rubrics": [
+            {
+              "rubric": "R4",
+              "weight": 90
+            },
+            {
+              "rubric": "R1",
+              "weight": 10
+            }
+          ],
+          "measured": true,
+          "reference": [
+            [
+              "a7-i7",
+              "i7-c7",
+              "f0-e0",
+              "c7-e7",
+              "e7-f7"
+            ],
+            [
+              "a7-i7",
+              "i7-i5",
+              "i5-e5",
+              "f0-e0",
+              "e5-d5"
+            ]
+          ]
+        }
+      ]
+    }
+  ]
+}

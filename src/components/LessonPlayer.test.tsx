@@ -4,6 +4,7 @@ import { useState } from 'react';
 import { afterEach, describe, expect, it, vi } from 'vitest';
 import { allLessons, findLesson as findCurrentLesson } from '../content';
 import { findRetiredLesson } from '../content/retired-legacy';
+import type { CombinationExercise, DecisionExercise, Exercise } from '../content/types';
 import { I18nProvider } from '../i18n/I18nProvider';
 import { translate } from '../i18n/messages';
 import { COMBINATION_REPLY_MS, LessonPlayer } from './LessonPlayer';
@@ -239,6 +240,52 @@ describe('LessonPlayer', () => {
     }
   });
 
+  it('a combination that ends in stalemate speaks of a win, not of checkmate (`ending`)', () => {
+    vi.useFakeTimers();
+    try {
+      // General and Soldier against the bare General: Kf1-e1 Kd8-d9 Pc7-c8 leaves Black without a legal move, not in check.
+      const noMove: CombinationExercise = {
+        type: 'combination',
+        pieces: { c7: 'P', d8: 'k', f1: 'K' },
+        prompt: 'u8l2.p1',
+        goal: 'checkmate',
+        moves: 2,
+        solution: [
+          { from: 'f1', to: 'e1' },
+          { from: 'd8', to: 'd9' },
+          { from: 'c7', to: 'c8' },
+        ],
+      };
+      const play = (ending: CombinationExercise['ending']) =>
+        render(
+          <I18nProvider initial="en">
+            <LessonPlayer lesson={{ id: 'x', title: 'u8l2.title', exercises: [{ ...noMove, ending }] }} onComplete={vi.fn()} onExit={vi.fn()} />
+          </I18nProvider>,
+        );
+      play('stalemate');
+      tap('c7');
+      tap('d7');
+      expect(screen.getByRole('alert').textContent).toContain(translate('en', 'combination.wrong.win'));
+      expect(screen.getByRole('alert').textContent).not.toMatch(/checkmate/i);
+      press('Try again');
+      tap('f1');
+      tap('e1');
+      act(() => vi.advanceTimersByTime(COMBINATION_REPLY_MS));
+      tap('c7');
+      tap('c8');
+      expect(screen.getByRole('alert').textContent).toMatch(/Correct!/);
+      cleanup();
+
+      // Without the field nothing changes.
+      play(undefined);
+      tap('c7');
+      tap('d7');
+      expect(screen.getByRole('alert').textContent).toContain(translate('en', 'combination.wrong.mate'));
+    } finally {
+      vi.useRealTimers();
+    }
+  });
+
   describe('jump-ahead test mode', () => {
     // One exercise: the General on d2 captures the Soldier on e2 (from "The General").
     const capture = findLesson('u1l2')!.exercises[3];
@@ -347,6 +394,98 @@ describe('LessonPlayer', () => {
       } finally {
         vi.useRealTimers();
       }
+    });
+  });
+
+  describe('the marked points of the opponent’s General (`flightPoints`, S3.7.c)', () => {
+    const line = () => screen.queryByTestId('flight-line')?.textContent;
+    const marked = (points: string[]) => (points.length ? `${translate('en', 'lesson.flightPoints', { n: points.length })} (${points.join(', ')})` : translate('en', 'lesson.flightPoints.none'));
+    /** The points with an amber square exactly on their cell, by the names of the cells. */
+    const amber = () => {
+      const centre = (r: Element) => [['x', 'width'], ['y', 'height']].map(([from, size]) => (Number(r.getAttribute(from)) + Number(r.getAttribute(size)) / 2).toFixed(2)).join();
+      const cells = new Map(screen.getAllByRole('gridcell').map((g) => [centre(g.querySelector('rect')!), g.getAttribute('aria-label')!.slice(0, 2)]));
+      return [...document.querySelectorAll('rect[fill="#f59e0b"]')].map((r) => cells.get(centre(r)));
+    };
+    /** The items below are written for a Red learner. For Black the colours are swapped and the ranks turned: the marks must then belong to the Red General. */
+    const learner = (side: 'red' | 'black') => {
+      const at = (s: string) => (side === 'red' ? s : s.replace(/\d/g, (r) => String(9 - Number(r))));
+      const other = (p: string) => (p === p.toUpperCase() ? p.toLowerCase() : p.toUpperCase());
+      const pieces = Object.fromEntries(Object.entries({ c7: 'P', d8: 'k', f1: 'K' }).map(([s, p]) => [at(s), side === 'red' ? p : other(p)]));
+      /** The line under the prompt and the board show exactly these points; the learner's side is at the bottom. */
+      const shows = (...points: string[]) => {
+        const list = points.map(at).sort((a, b) => (a[1] + a[0] < b[1] + b[0] ? -1 : 1));
+        expect([line(), amber(), screen.getByRole('grid').dataset.orientation]).toEqual([marked(list), list, side]);
+      };
+      return { at, pieces, shows };
+    };
+    const common = { id: 'i10l1-04', version: 1, assist: 'G2', strand: 'DE', nature: 'tactic', critical: false, misconceptions: [] as string[], prompt: 'u8l2.p1', flightPoints: true } as const;
+    const show = (exercise: Exercise) =>
+      render(
+        <I18nProvider initial="en">
+          <LessonPlayer lesson={{ id: 'i10l1', title: 'u1l1.title', exercises: [exercise] }} onComplete={vi.fn()} onExit={vi.fn()} />
+        </I18nProvider>,
+      );
+
+    it.each(['red', 'black'] as const)('a guided combination counts them again after every move (%s to move)', (side) => {
+      const { at, pieces, shows } = learner(side);
+      vi.useFakeTimers();
+      try {
+        show({
+          ...common,
+          side,
+          turn: side,
+          type: 'combination',
+          pieces,
+          goal: 'checkmate',
+          moves: 2,
+          ending: 'stalemate',
+          solution: [
+            { from: at('f1'), to: at('e1') },
+            { from: at('d8'), to: at('d9') },
+            { from: at('c7'), to: at('c8') },
+          ],
+        });
+        shows('e8', 'd9');
+        // The check frees the General: it can take the Soldier.
+        tap(at('c7'));
+        tap(at('d7'));
+        shows('d7', 'e8', 'd9');
+        press('Try again');
+        tap(at('f1'));
+        tap(at('e1'));
+        shows('d9');
+        act(() => vi.advanceTimersByTime(COMBINATION_REPLY_MS));
+        // The General can only go back to the point it has just left: marked, not in the colour of the last move.
+        shows('d8');
+        expect(document.querySelectorAll('rect[fill="#2563eb"]').length).toBe(1);
+        tap(at('c7'));
+        tap(at('c8'));
+        shows();
+      } finally {
+        vi.useRealTimers();
+      }
+    });
+
+    it.each(['red', 'black'] as const)('a guided decision shows them before and after the move; an item without the flag does not (%s to move)', (side) => {
+      const { at, pieces, shows } = learner(side);
+      const moves = ['f1-e1', 'f1-f2', 'f1-f0', 'c7-c8', 'c7-b7', 'c7-d7'];
+      const decision: DecisionExercise = {
+        ...common,
+        side,
+        turn: side,
+        type: 'decision',
+        pieces,
+        alternatives: false,
+        table: moves.map((move) => ({ move: at(move), class: move === 'f1-e1' ? 'target' : 'dubious', source: 'authored', reason: 'u8l2.e1' })),
+      };
+      show(decision);
+      shows('e8', 'd9');
+      tap(at('f1'));
+      tap(at('e1'));
+      shows('d9');
+      cleanup();
+      show({ ...decision, flightPoints: undefined });
+      expect([line(), amber()]).toEqual([undefined, []]);
     });
   });
 

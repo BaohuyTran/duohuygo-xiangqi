@@ -96,10 +96,18 @@ export interface ExerciseMeta {
    * only `learn` cards and G2 items of the types in THREAT_TYPES may have it.
    */
   threat?: { from: string; to: string };
+  /**
+   * Marks the points the opponent's General could step to if it were to move (02 i10), on every position the item shows, and counts them under the
+   * prompt: the learner sees which moves take points away. The engine computes them. It is help, so only G2 items of the types in FLIGHT_TYPES may have it.
+   */
+  flightPoints?: true;
 }
 
 /** Item types that can show the opponent's threat (`threat`). */
 export const THREAT_TYPES = ['learn', 'move', 'combination', 'decision'] as const;
+
+/** Item types that can mark the points of the opponent's General (`flightPoints`). */
+export const FLIGHT_TYPES = ['combination', 'decision'] as const;
 
 export const ASSIST_LEVELS = ['G3', 'G2', 'G1', 'G0', 'TR'] as const;
 export type AssistLevel = (typeof ASSIST_LEVELS)[number];
@@ -252,6 +260,12 @@ export type CombinationExercise = PositionSpec & ExerciseMeta & {
    * the seed, instead of the stored main line. Jump tests keep the stored line. Default false: unchanged.
    */
   variedDefence?: boolean;
+  /**
+   * How the stored line ends (goal `checkmate` only). Without it the line must end in checkmate. `stalemate` (elementary endgames, i10):
+   * the line must end with an opponent who is not in check and has no legal move, which also wins; the player then speaks of a win, not of
+   * checkmate.
+   */
+  ending?: 'stalemate';
   explanation?: string;
 };
 

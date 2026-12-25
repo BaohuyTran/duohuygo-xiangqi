@@ -55,6 +55,7 @@ import {
   SOURCE_KINDS,
   TASK_KINDS,
   STRANDS,
+  FLIGHT_TYPES,
   THREAT_TYPES,
   TRANSFORMS,
   type CombinationExercise,
@@ -573,8 +574,16 @@ function validateExercise(ex: unknown, ctx: ExerciseContext): string[] {
       problems.push(...validateReview(ex, pos, checkKey));
       break;
   }
-  if (problems.length === 0) problems.push(...feedbackProblems(ex, pos, checkKey), ...threatProblems(ex, pos, side as Color));
+  if (problems.length === 0) problems.push(...feedbackProblems(ex, pos, checkKey), ...threatProblems(ex, pos, side as Color), ...flightProblems(ex));
   return problems;
+}
+
+/** `flightPoints`, the marked points of the opponent's General: help, so for guided items only. Which points they are is computed, never stored. */
+function flightProblems(ex: Obj): string[] {
+  if (ex.flightPoints === undefined) return [];
+  if (ex.flightPoints !== true) return ['"flightPoints" must be true'];
+  if (!(FLIGHT_TYPES as readonly unknown[]).includes(ex.type) || ex.assist !== 'G2') return [`"flightPoints" gives help: only G2 items (${FLIGHT_TYPES.join(', ')}) may mark them`];
+  return [];
 }
 
 /** `threat`, the arrow of a guided item: a move that wins for the opponent when the learner passes. */
@@ -1300,6 +1309,7 @@ function validateCombination(
   }
   const problems: string[] = [];
   if (ex.variedDefence !== undefined && typeof ex.variedDefence !== 'boolean') return ['"variedDefence" must be true or false'];
+  if (ex.ending !== undefined && (ex.ending !== 'stalemate' || combo.goal !== 'checkmate')) return ['"ending" can only be "stalemate", with the goal "checkmate"'];
   // The longest-resistance set needs mate searches up to depth moves − 2 on the main thread at runtime; mates in 4 (depth 3)
   // are not measured within the budget (S2.6), so varied defence is limited to 2–3 learner moves for now.
   if (ex.variedDefence === true && combo.moves >= 4) return ['"variedDefence" is limited to combinations of 2 or 3 learner moves (runtime budget)'];
@@ -1354,7 +1364,9 @@ function validateCombination(
     }
     cur = after;
   }
-  if (combo.goal === 'checkmate' && gameStatus(cur).kind !== 'checkmate') problems.push('the stored line does not end in checkmate');
+  // Both endings win, but the texts must name the right one: a line that ends in stalemate has to say so (`ending`).
+  const ending = combo.ending ?? 'checkmate';
+  if (combo.goal === 'checkmate' && gameStatus(cur).kind !== ending) problems.push(`the stored line does not end in ${ending}`);
   if (ex.variedDefence === true && !branches) problems.push('"variedDefence": the defender has only one best reply at every step of the stored line, so nothing varies');
   return problems;
 }

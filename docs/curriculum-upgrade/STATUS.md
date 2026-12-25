@@ -7,7 +7,7 @@ Procedure: [DRIVER.md](./DRIVER.md) · Work items: [BACKLOG.md](./BACKLOG.md) ·
 - **Step:** 3 — Curriculum production (step 2 gate passed 2026-11-12; merged into `main`)
 - **Active items:** S3.7 Intermediate C (i08–i11), one unit per PR. REL-1 is live. S3.5 is complete: `i01` (#19), `i02` (#20), `i03` (#21) and
   `i04` (#22, `7f3b93c`, deployed 2026-12-22). S3.6 is complete: `i05` (#23, `fe1cd46`), `i06` (#25, `36c5eca`) and `i07` (#26, `1001a75`, deployed 2026-12-24).
-  S3.7.a `i08` is delivered (#27, `2b09044`, deployed 2026-12-24). S3.7.b `i09` is `reviewed` and delivered by its own PR. The next item is `i10` (S3.7.c), then `i11`.
+  S3.7.a `i08` is delivered (#27, `2b09044`, deployed 2026-12-24). S3.7.b `i09` is delivered (#28, `f0e09aa`, deployed 2026-12-25). S3.7.c `i10` is delivered by its own PR. The next item is `i11`.
 - **Open follow-ups:** (1) i03, non-blocking (any change alters approved hashes and needs an i03 re-review): the card / hint wording "take the
   front piece, attack the front piece" is repetitive; the accepted moves of `i03-c12` are deep wins from 5 plies; the contrast items `i03l1-09`,
   `i03-c04` and `i03-c05` share one idea. (2) The local UI checks (`ui:check`, the preview walkthrough, `offline:check`) do not run on the owner's
@@ -19,7 +19,9 @@ Procedure: [DRIVER.md](./DRIVER.md) · Work items: [BACKLOG.md](./BACKLOG.md) ·
   unit was checked for a rejected first move that is only a slower mate (DECISIONS D19 no. 9). (4) Found while building `i07`: the boards of `combination` items show no file numbers, although
   their texts use the traditional notation (decision, choice and the boards of new-course `move` items have them). (5) The a07 pool cannot take `u11l3#3` and `#4` as 05 §4 plans, because both run into a
   mate in three (D20 no. 1). (6) On narrow screens the browser may break a move at its hyphen ("H3-" / "5"), in the texts of every unit. (7) Five accepted moves of the approved
-  task `i08-g1` lose a Soldier within 6 plies (listed in DECISIONS D21 no. 6). A fix needs a new version, the §5.7 checks and a new review; do it before S3.8 together with (3).
+  task `i08-g1` lose a Soldier within 6 plies (listed in DECISIONS D21 no. 6). A fix needs a new version, the §5.7 checks and a new review; do it before S3.8 together with (3). (8) Minor remarks on `i09`: see its entry below.
+  (9) The player shows "moves left: n" above every `combination`, in checks too. Pool items with a neutral prompt (i06, i07, i10; 03 §4.2 rule 1) therefore still tell the learner that a win in n moves exists (DECISIONS D23 no. 6).
+  Decide whether checks hide this line; it is a change of the player for all units.
 
 ## Agent ownership
 
@@ -33,6 +35,12 @@ Procedure: [DRIVER.md](./DRIVER.md) · Work items: [BACKLOG.md](./BACKLOG.md) ·
 
 ## Completed work and evidence
 
+- 2026-12-25 — **S3.7.c** `i10` (elementary endgames): `reviewed`, records `reviews/i10.json` (51). Four lessons (9 cards, 26 practice items with the task `i10-g1`) and the check pool `i10-check` (16 items, 3 critical).
+  Both colours, winning and holding (02 i10). New: complete endgame tables give the exact result of every move of every item (`src/content/endgame-table.ts`, test-only; `generate-i10.ts prove` checks all 1,208,558 positions), a combination may end
+  without a legal move and without check (`ending: "stalemate"`), and guided items mark the points where the enemy General can go (`flightPoints`). Plan with every table: `i10-plan.md`. Decisions: D23. Proofs: `endgame-table.test.ts`,
+  `pilot-i10-unit.test.ts`, `pilot-i10-lessons.test.ts`, `pilot-i10-pool.test.ts`, `pilot-i10-texts.test.ts`. Texts by Codex. Reviews (author not the reviewer): wording by an independent Codex reviewer, approved at attempt 2; one card
+  text was shortened for phones afterwards and confirmed. Content approved at attempt 2 (attempt 1: no real second plan in the task, holding graded but never taught, two replies shown as forced, a check choice that piece safety alone
+  solved, restriction practised only with help). Code approved at attempt 2 (attempt 1: marked points were not tested for a Black learner). `i10-g1` is the first F1c task and passes §5.7 at 20 seeds (item 3 n/a by ruling F).
 - 2026-12-24 — **S3.7.b** `i09` (Screen Horses plans as Black): `reviewed`, records `reviews/i09.json`. Four lessons (8 cards, 21 practice items with the task `i09-g1`) and the check pool `i09-check` (16 items, 3 critical). Black only (02 i09).
   Plan with every table: `i09-plan.md`. Decisions: D22. Proofs: `pilot-i09-unit.test.ts`, `pilot-i09-lessons.test.ts`, `pilot-i09-pool.test.ts`, `pilot-i09-task.test.ts`, `pilot-i09-texts.test.ts`; `scripts/generate-i09.ts deep` searches 289 accepted moves
   8 plies deep and none loses a Soldier (three standard Horse moves of the task are a declared exception). Texts by Codex. Reviews (author not the reviewer): wording by an independent Codex reviewer, approved after two rounds of changes; content approved at attempt 2 (attempt 1: a false

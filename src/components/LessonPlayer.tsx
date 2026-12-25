@@ -57,6 +57,7 @@ import { ReviewView, type ReviewReport } from './ReviewView';
 import { OnwardKeyProvider, PrimaryButton, useOnwardKey, type HeartNote } from './FeedbackPanel';
 import { SoundToggle } from './SoundToggle';
 import { HeartIcon } from './StatsBar';
+import { FlightLine, flightMarks } from './FlightLine';
 import { ThreatLine, threatMove } from './ThreatLine';
 import { useElementHeight } from './useElementHeight';
 
@@ -907,7 +908,8 @@ function CombinationView({
   const shown = wrongMove ? makeMove(pos, wrongMove) : pos;
   const hintKey = ex.hints?.[step / 2];
   const hintMove = showHint && onMainLine && ex.solution[step] ? toMove(ex.solution[step]) : null;
-  const marks = new Map<Square, MarkTone>();
+  const flight = flightMarks(ex, shown);
+  const marks = new Map<Square, MarkTone>(flight?.map((sq) => [sq, 'flight']));
   if (hintMove) marks.set(hintMove.from, 'hint');
   const dots = selected !== null && phase === 'playing' ? legalMoves(pos).filter((m) => m.from === selected).map((m) => m.to) : [];
   const checked = isInCheck(shown) ? findGeneral(shown.board, shown.turn) : null;
@@ -920,7 +922,7 @@ function CombinationView({
   const wrongText =
     verdict === 'illegal' || verdict === 'unsafe'
       ? t(`verdict.${verdict}`)
-      : t(ex.goal === 'checkmate' ? `combination.wrong.mate${neutral}` : 'combination.wrong.material');
+      : t(ex.goal === 'win-material' ? 'combination.wrong.material' : ex.ending === 'stalemate' ? 'combination.wrong.win' : `combination.wrong.mate${neutral}`);
 
   return (
     <>
@@ -939,6 +941,7 @@ function CombinationView({
                 : t('combination.movesLeft', { n: left })}
         </p>
         <ThreatLine threat={threat} start={start} played={shownMove !== null} />
+        <FlightLine points={flight} />
         <div className={`board-fit overflow-hidden rounded-xl shadow-md ${phase === 'wrong' ? 'feedback-shake' : ''}`}>
           <Board
             position={shown}

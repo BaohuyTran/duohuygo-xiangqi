@@ -98,6 +98,9 @@ vite-plugin-pwa (manifest + Workbox service worker, `registerType: 'autoUpdate'`
 │   ├── i09-items.ts        # The i09 items as move sequences, trees and task lines, the rule of their tables (`rowOf`) and their drafts (used by generate-i09.ts and build-i09.ts)
 │   ├── i09-queue.ts        # Runs the i09 searches in child processes and remembers the answers in ui-check-output/i09/cache (keyed by item + rule source, not by the engine)
 │   ├── build-i09.ts        # Dev-time writer of the i09 lessons and check pool (status `verified`; stops on any problem)
+│   ├── generate-i10.ts     # Dev-time i10 (S3.7.c): `plan [ids]` proves every item from complete endgame tables (~15 s), `prove [k/N]` checks every table position (~2 min; 4 parts together 35 s), `show "<pieces>"` = the exact result of every move, `list "<pieces>" [n]` = positions with one fastest win
+│   ├── i10-items.ts        # The i10 items as data, the rule of their tables and their drafts (used by generate-i10.ts and build-i10.ts)
+│   ├── build-i10.ts        # Dev-time writer of the i10 lessons and check pool (status `verified`; stops on any problem)
 │   ├── review-hash.ts      # Prints id / version / contentHash of a unit's items for review records
 │   ├── ui-check.mjs        # Phone-size Playwright smoke check of the built app (used by the tester)
 │   ├── ui-fixtures/        # Test-only Black-orientation page for ui:check + the S2.19 preview fixture page (own vite configs; never in the app build)
@@ -124,6 +127,7 @@ vite-plugin-pwa (manifest + Workbox service worker, `registerType: 'autoUpdate'`
     │   ├── PlayView.tsx    # `play` tasks: game vs a training partner, disclosures, refusal/warning, saved mid-game, rubric result
     │   ├── ReviewView.tsx  # `review` tasks: mark the turning point, play a better move, choose the reason (R7)
     │   ├── ThreatLine.tsx  # Names the opponent's threat (`threat`), which the board draws as an arrow; both show until the learner moves
+    │   ├── FlightLine.tsx  # Says how many points the enemy General can go to (`flightPoints`), which the board marks
     │   ├── FeedbackPanel.tsx# Shared fixed feedback footer + PrimaryButton (decision / choice / line)
     │   ├── PuzzleList.tsx  # Puzzles grouped by difficulty or theme, solved state
     │   ├── PuzzlePlayer.tsx# Puzzle play: hints, auto reply, show solution, next puzzle
@@ -194,10 +198,18 @@ vite-plugin-pwa (manifest + Workbox service worker, `registerType: 'autoUpdate'`
     │   ├── pilot-i09-pool.test.ts # The table rule in every position of the i09 check pool
     │   ├── pilot-i09-task.test.ts # The table rule in every node of the tree of i09-g1
     │   ├── pilot-i09-texts.test.ts # The i09 texts: every named move is a line on the board (`LINES`), the lines hold, no leaked answer, no unused key
+    │   ├── endgame-table.ts # TEST-ONLY complete tables of small endgames (≤ 7 pieces): `solveEndgame(roots)` lists every reachable position with its exact result, `contradictions` proves a table; test in endgame-table.test.ts
+    │   ├── i10-endgames.ts # TEST-ONLY i10 positions as short strings (`Kf1 Pc7 kd8`) and `resultsFrom`: the exact result of every move
+    │   ├── i10-test-lib.ts # TEST-ONLY helpers shared by the four i10 unit tests: `checkSpot` (the table rule and the truth of every reason)
+    │   ├── pilot-i10-unit.test.ts # Proofs for lessons/i10-elementary-endgames.json and assessment/i10-check.json (structure, forms, positions, combinations, choices, the task, cards)
+    │   ├── pilot-i10-lessons.test.ts # The table rule in every position of the i10 lessons and the task, one test each
+    │   ├── pilot-i10-pool.test.ts # The table rule in every position of the i10 check pool
+    │   ├── pilot-i10-texts.test.ts # The i10 texts: every named move is a line on the board with its claims (`LINES`), claims without a move (`SAYS`), no leaked answer, no unused key
     │   ├── retired-legacy/ # TEST-ONLY frozen copies of the retired legacy units u1–u4 (u1.json …); `retired-legacy.ts` loads them (+ `preRel1Units`, the pre-REL-1 course injected by App tests). Never imported by app code
     │   └── index.ts        # EAGER loader (tests/scripts only): `allUnits`, `units` (path Home shows), `COURSE_PREVIEW`, `allLessons`, `findLesson`
     ├── lessons/
     │   ├── answers.ts      # Answer checking for every exercise type, via the engine; select-squares queries; attempt records
+    │   ├── flight.ts       # flightPoints(position, color): the points a General could legally go to (`flightPoints` items)
     │   ├── decision.ts     # `decision` runtime: table lookup, credit, `MoveJudge` over the (lazily loaded) analysis client
     │   ├── decision-table.ts # Move tables at authoring time (computed-row rule, proposer, sync judge). Validator/scripts/tests ONLY
     │   ├── guard.ts        # guardFor(itemId, override): the item's safety guard (loaded lazily by screens)
@@ -330,6 +342,8 @@ Tests live next to the code as `*.test.ts(x)`. Component tests start with
   record gets `path`. Without the flag, and in jump tests, the stored line is played as before.
 - `threat` (`{ from, to }`, optional; S3.6.c, D20): the move the opponent would play if the learner passed. The board draws it as an arrow and `ThreatLine` names it under the
   prompt, both until the learner moves. It is help, so only `learn` cards and G2 `move` / `decision` / `combination` items may have it; the validator proves that it forces mate within 2 or wins ≥ 2 points.
+- `flightPoints` (`true`, optional; S3.7.c, D23): the board marks the points where the enemy General could go, on every position the item shows (tone `flight`, never covered by the last move), and `FlightLine` gives
+  their number under the prompt. It is help, so only G2 `combination` / `decision` items may have it.
 - `assist` (G3 G2 G1 G0 TR) is required on decision/choice/line. Move items (move, capture, combination, decision, line) at
   G1/G0/TR need `feedback { purpose, keyReply, commonError, temptingAlternative: { move, text } }`; the tempting move
   must be a legal move the item rejects. Hint ladder (decision `hints { idea, move }`, a target): 1 idea text, 2 the
@@ -355,6 +369,7 @@ Tests live next to the code as `*.test.ts(x)`. Component tests start with
   first move in `firstMoves` (computed at authoring time: a full list takes the engine seconds to minutes);
   the quick validator plays the main line, `npm run content:deep` proves the list wins and is complete.
   Run it after changing any mate-in-4 exercise. Moves in a mate in 4 are judged after a short pause.
+  `ending: "stalemate"` (S3.7.c, D23) with goal `checkmate`: the stored line ends without a legal move and without check, which also wins; the validator requires exactly that end. Without the field the line must end in checkmate.
 - Positions use `pieces` maps (`{ "e0": "K", "d9": "k" }`) or `fen`. Exercises are played by their `side`
   (default `red`): the side to move must equal `side`, and `square`/`from` must hold a piece of that side.
   The judges (`src/lessons/answers.ts`, `combination.ts`) take the mover from the position (`start.turn`), so a
@@ -657,6 +672,13 @@ Tests live next to the code as `*.test.ts(x)`. Component tests start with
   Items with their tables: `docs/curriculum-upgrade/i09-plan.md`; `npx tsx scripts/generate-i09.ts plan --fresh` proves them again; `npx tsx scripts/build-i09.ts` writes both JSON files with status `verified` (it resets approved statuses). Table rule
   (`checkSpot` in `i09-test-lib.ts`): the rule of i08 with one job per prompt (`GOAL`), and every accepted move holds at 8 plies; known plans (`sound`) only in the task. The task accepts the standard second Horse although Red can win a Soldier with C8=7 (`STANDARD`). After a change of a position, find `BACK` and `LATE`
   in `i09-proofs.ts` again. `i09.m3` (a move that is normal in one line is good against every set-up of Red) is an addition to 02 i09. A new or changed text that names a move needs its line in `LINES`. Decisions: DECISIONS D22. Counts: `docs/curriculum-upgrade/coverage.md` ("Intermediate").
+- Unit `i10` (S3.7.c; `reviewed`, record `reviews/i10.json`, in the preview until the level release S3.8) is
+  `src/content/lessons/i10-elementary-endgames.json` + `assessment/i10-check.json` (16 items, 4 per lesson, three critical; two forms of 6 own + 2 earlier items). Both colours, winning and holding. Four lessons of 2 or 3 cards and 6 or 7 practice items: the General
+  as a fighter, Soldiers and the bare General, the Chariot finishes, restrict first (with the task `i10-g1`: Red, convert, F1c, cap 12, R4 90 + R1 10, `measured`; §5.7 passes at 20 seeds, item 3 n/a by ruling F). No unit pool, no reuse. Items with their tables: `docs/curriculum-upgrade/i10-plan.md`;
+  `npx tsx scripts/generate-i10.ts plan` proves them again; `npx tsx scripts/build-i10.ts` writes both JSON files with status `verified` (it resets approved statuses). Positions have at most five pieces, so every result is exact: complete endgame tables (`endgame-table.ts`), no search depth. Table rule
+  (`checkSpot` in `i10-test-lib.ts`): `target` = the fastest win, or every winning move that leaves at most `max` points (`objective` `restricts`), or for the holder every move after which nobody can force a win; `dubious` = a slower win (never in the pool); `error` = the win is gone or the holder loses. Most games end without a
+  legal move and without check: texts then say "no legal move, so you win", never "checkmate", and "the win can no longer be forced", never "draw". `i10.m3` (the Soldier should always go forward) is an addition to 02 i10. A new or changed text that names a move or makes a claim needs its line in `LINES` or `SAYS`
+  (`pilot-i10-texts.test.ts`, marks explained there). Decisions: DECISIONS D23. Counts: `docs/curriculum-upgrade/coverage.md` ("Intermediate").
 - Pilot `a03` (S2.16: `a03l1`–`a03l3` + `a03-g1`, both colours) is `src/content/lessons/a03-improving-pieces.json`, with the
   first assessment pools `assessment/a03-check.json`, `pa.json` (slice), `i01-check.json`, `b08-check.json` (all `verified`);
   `src/content/pilot-a03.test.ts`. A pool `decision` / `line` carries no predicate (its `objective` is the lesson id; every
