@@ -12,7 +12,7 @@
           "type": "learn",
           "id": "i09l1-01",
           "version": 1,
-          "status": "verified",
+          "status": "reviewed",
           "source": {
             "kind": "authored"
           },
@@ -30,7 +30,7 @@
           "type": "learn",
           "id": "i09l1-02",
           "version": 1,
-          "status": "verified",
+          "status": "reviewed",
           "source": {
             "kind": "authored"
           },
@@ -48,7 +48,7 @@
           "type": "select-squares",
           "id": "i09l1-03",
           "version": 1,
-          "status": "verified",
+          "status": "reviewed",
           "source": {
             "kind": "authored"
           },
@@ -70,7 +70,7 @@
           "type": "choice",
           "id": "i09l1-04",
           "version": 1,
-          "status": "verified",
+          "status": "reviewed",
           "source": {
             "kind": "authored"
           },
@@ -112,7 +112,7 @@
           "type": "decision",
           "id": "i09l1-05",
           "version": 1,
-          "status": "verified",
+          "status": "reviewed",
           "source": {
             "kind": "authored"
           },
@@ -364,7 +364,7 @@
           "type": "decision",
           "id": "i09l1-06",
           "version": 1,
-          "status": "verified",
+          "status": "reviewed",
           "source": {
             "kind": "authored"
           },
@@ -642,7 +642,7 @@
           "type": "choice",
           "id": "i09l1-07",
           "version": 1,
-          "status": "verified",
+          "status": "reviewed",
           "source": {
             "kind": "authored"
           },
@@ -690,7 +690,7 @@
           "type": "learn",
           "id": "i09l2-01",
           "version": 1,
-          "status": "verified",
+          "status": "reviewed",
           "source": {
             "kind": "authored"
           },
@@ -707,7 +707,7 @@
           "type": "learn",
           "id": "i09l2-02",
           "version": 1,
-          "status": "verified",
+          "status": "reviewed",
           "source": {
             "kind": "authored"
           },
@@ -724,7 +724,7 @@
           "type": "line",
           "id": "i09l2-03",
           "version": 1,
-          "status": "verified",
+          "status": "reviewed",
           "source": {
             "kind": "authored"
           },
@@ -1488,7 +1488,7 @@
           "type": "line",
           "id": "i09l2-04",
           "version": 1,
-          "status": "verified",
+          "status": "reviewed",
           "source": {
             "kind": "authored"
           },
@@ -2209,7 +2209,7 @@
           "type": "decision",
           "id": "i09l2-05",
           "version": 1,
-          "status": "verified",
+          "status": "reviewed",
           "source": {
             "kind": "authored"
           },
@@ -2458,7 +2458,7 @@
           "type": "decision",
           "id": "i09l2-06",
           "version": 1,
-          "status": "verified",
+          "status": "reviewed",
           "source": {
             "kind": "authored"
           },
@@ -2711,7 +2711,7 @@
           "type": "decision",
           "id": "i09l2-07",
           "version": 1,
-          "status": "verified",
+          "status": "reviewed",
           "source": {
             "kind": "authored"
           },
@@ -2950,7 +2950,7 @@
           "type": "learn",
           "id": "i09l3-01",
           "version": 1,
-          "status": "verified",
+          "status": "reviewed",
           "source": {
             "kind": "authored"
           },
@@ -2970,7 +2970,7 @@
           "type": "learn",
           "id": "i09l3-02",
           "version": 1,
-          "status": "verified",
+          "status": "reviewed",
           "source": {
             "kind": "authored"
           },
@@ -2991,7 +2991,7 @@
           "type": "choice",
           "id": "i09l3-03",
           "version": 1,
-          "status": "verified",
+          "status": "reviewed",
           "source": {
             "kind": "authored"
           },
@@ -3032,7 +3032,7 @@
           "type": "line",
           "id": "i09l3-04",
           "version": 1,
-          "status": "verified",
+          "status": "reviewed",
           "source": {
             "kind": "authored"
           },
@@ -3802,7 +3802,7 @@
           "type": "decision",
           "id": "i09l3-05",
           "version": 1,
-          "status": "verified",
+          "status": "reviewed",
           "source": {
             "kind": "authored"
           },
@@ -4024,7 +4024,7 @@
           "type": "decision",
           "id": "i09l3-06",
           "version": 1,
-          "status": "verified",
+          "status": "reviewed",
           "source": {
             "kind": "authored"
           },
@@ -4307,7 +4307,7 @@
           "type": "decision",
           "id": "i09l3-07",
           "version": 1,
-          "status": "verified",
+          "status": "reviewed",
           "source": {
             "kind": "authored"
           },
@@ -4564,7 +4564,7 @@
           "type": "learn",
           "id": "i09l4-01",
           "version": 1,
-          "status": "verified",
+          "status": "reviewed",
           "source": {
             "kind": "authored"
           },
@@ -4585,7 +4585,7 @@
           "type": "learn",
           "id": "i09l4-02",
           "version": 1,
-          "status": "verified",
+          "status": "reviewed",
           "source": {
             "kind": "authored"
           },
@@ -4603,7 +4603,7 @@
           "type": "line",
           "id": "i09l4-03",
           "version": 1,
-          "status": "verified",
+          "status": "reviewed",
           "source": {
             "kind": "authored"
           },
@@ -5373,7 +5373,7 @@
           "type": "decision",
           "id": "i09l4-04",
           "version": 1,
-          "status": "verified",
+          "status": "reviewed",
           "source": {
             "kind": "authored"
           },
@@ -5621,7 +5621,7 @@
           "type": "decision",
           "id": "i09l4-05",
           "version": 1,
-          "status": "verified",
+          "status": "reviewed",
           "source": {
             "kind": "authored"
           },
@@ -5879,7 +5879,7 @@
           "type": "line",
           "id": "i09l4-06",
           "version": 1,
-          "status": "verified",
+          "status": "reviewed",
           "source": {
             "kind": "authored"
           },
@@ -6591,7 +6591,7 @@
           "type": "decision",
           "id": "i09l4-07",
           "version": 1,
-          "status": "verified",
+          "status": "reviewed",
           "source": {
             "kind": "authored"
           },
@@ -6823,7 +6823,7 @@
           "type": "play",
           "id": "i09-g1",
           "version": 1,
-          "status": "verified",
+          "status": "reviewed",
           "source": {
             "kind": "authored"
           },
