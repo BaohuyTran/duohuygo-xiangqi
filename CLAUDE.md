@@ -94,6 +94,10 @@ vite-plugin-pwa (manifest + Workbox service worker, `registerType: 'autoUpdate'`
 │   ├── i08-items.ts        # The new i08 items as move sequences and trees, the rule of their tables (`rowOf`) and their drafts (used by generate-i08.ts and build-i08.ts)
 │   ├── i08-queue.ts        # Runs the i08 searches in child processes and remembers the answers in ui-check-output/i08/cache (keyed by item + rule source, not by the engine)
 │   ├── build-i08.ts        # Dev-time writer of i08l1, i08l2, i08l4 and the check pool (status `verified`; keeps the pilot i08l3 + i08-g1; stops on any problem)
+│   ├── generate-i09.ts     # Dev-time i09 (S3.7.b): `plan [ids] [--fresh]` shows and proves every table (a few minutes with `--fresh`), `deep [ids]` searches every accepted move 8 plies deep
+│   ├── i09-items.ts        # The i09 items as move sequences, trees and task lines, the rule of their tables (`rowOf`) and their drafts (used by generate-i09.ts and build-i09.ts)
+│   ├── i09-queue.ts        # Runs the i09 searches in child processes and remembers the answers in ui-check-output/i09/cache (keyed by item + rule source, not by the engine)
+│   ├── build-i09.ts        # Dev-time writer of the i09 lessons and check pool (status `verified`; stops on any problem)
 │   ├── review-hash.ts      # Prints id / version / contentHash of a unit's items for review records
 │   ├── ui-check.mjs        # Phone-size Playwright smoke check of the built app (used by the tester)
 │   ├── ui-fixtures/        # Test-only Black-orientation page for ui:check + the S2.19 preview fixture page (own vite configs; never in the app build)
@@ -183,6 +187,13 @@ vite-plugin-pwa (manifest + Workbox service worker, `registerType: 'autoUpdate'`
     │   ├── pilot-i08-lessons.test.ts # The table rule in every position of i08l1, i08l2, i08l4, one test each
     │   ├── pilot-i08-pool.test.ts # The table rule in every position of the i08 check pool
     │   ├── pilot-i08-texts.test.ts # The i08 texts: every named move is a line on the board (`LINES`), the lines hold, no leaked answer, no unused key
+    │   ├── i09-test-lib.ts # TEST-ONLY helpers shared by the five i09 unit tests: `checkSpot` (the table rule and the truth of every reason), `missing` (board helpers come from i08-test-lib.ts)
+    │   ├── i09-proofs.ts   # TEST-ONLY lines found by search: `BACK` (accepted, a Soldier down until the eighth ply), `STANDARD` (the second Horse of the task), `LATE` (Red's reply that refutes a refused move)
+    │   ├── pilot-i09-unit.test.ts # Proofs for lessons/i09-screen-horses.json and assessment/i09-check.json (structure, forms, positions, lines, cards, choices, the task)
+    │   ├── pilot-i09-lessons.test.ts # The table rule in every position of the i09 lessons, one test each
+    │   ├── pilot-i09-pool.test.ts # The table rule in every position of the i09 check pool
+    │   ├── pilot-i09-task.test.ts # The table rule in every node of the tree of i09-g1
+    │   ├── pilot-i09-texts.test.ts # The i09 texts: every named move is a line on the board (`LINES`), the lines hold, no leaked answer, no unused key
     │   ├── retired-legacy/ # TEST-ONLY frozen copies of the retired legacy units u1–u4 (u1.json …); `retired-legacy.ts` loads them (+ `preRel1Units`, the pre-REL-1 course injected by App tests). Never imported by app code
     │   └── index.ts        # EAGER loader (tests/scripts only): `allUnits`, `units` (path Home shows), `COURSE_PREVIEW`, `allLessons`, `findLesson`
     ├── lessons/
@@ -640,6 +651,12 @@ Tests live next to the code as `*.test.ts(x)`. Component tests start with
   statuses). Every position is a move sequence from the start and must not repeat a position of another pool (Basic's `b01-check` holds common ones). Table rule (`checkSpot` in `i08-test-lib.ts`): `target` = the graded predicate, `sound` =
   a known plan (C8=7, R2+6, R2+4, P7+1, P3+1) or a won Soldier, both less than a Soldier down at 4 and 6 plies, or again at 8 (the test lists those in `BACK`); at most 1/3 of the moves that are no errors are accepted (`i08l4-08`, any safe move: 1/3 of the legal moves), and every safe move that does what the prompt asks or follows a known plan is accepted (`missing`). `generate-i08.ts deep` searches the accepted moves 8 plies deep; a refused move with reason `later` is proven by Black's reply in `LATE` (test library). C5+4 is right only where no Horse can take back (`i08l1-06`, `i08l1-08`, `i08-c03`, `i08-c04`), else `i08.m2`. A new or changed text that names a
   move needs its line in `LINES`. Decisions: DECISIONS D21 (also the five weak rows of `i08-g1`, a follow-up before S3.8). Counts: `docs/curriculum-upgrade/coverage.md` ("Intermediate").
+- Unit `i09` (S3.7.b; `reviewed`, record `reviews/i09.json`, in the preview until the level release S3.8) is
+  `src/content/lessons/i09-screen-horses.json` + `assessment/i09-check.json` (16 items, 4 per lesson, three critical; two forms of 6 own + 2 earlier items). Black only (02 i09), the counterpart of i08. Four lessons of 2 cards and
+  5 or 6 practice items: why the Screen Horses, developing the rest, counterplay, when Red deviates (with the task `i09-g1`: Black, F5, R6 50 + R1 50, cap 10, L 6, seven scripted lines, three set-ups of Red; §5.7 passes at 20 seeds, item 3 n/a by ruling D). No unit pool.
+  Items with their tables: `docs/curriculum-upgrade/i09-plan.md`; `npx tsx scripts/generate-i09.ts plan --fresh` proves them again; `npx tsx scripts/build-i09.ts` writes both JSON files with status `verified` (it resets approved statuses). Table rule
+  (`checkSpot` in `i09-test-lib.ts`): the rule of i08 with one job per prompt (`GOAL`), and every accepted move holds at 8 plies; known plans (`sound`) only in the task. The task accepts the standard second Horse although Red can win a Soldier with C8=7 (`STANDARD`). After a change of a position, find `BACK` and `LATE`
+  in `i09-proofs.ts` again. `i09.m3` (a move that is normal in one line is good against every set-up of Red) is an addition to 02 i09. A new or changed text that names a move needs its line in `LINES`. Decisions: DECISIONS D22. Counts: `docs/curriculum-upgrade/coverage.md` ("Intermediate").
 - Pilot `a03` (S2.16: `a03l1`–`a03l3` + `a03-g1`, both colours) is `src/content/lessons/a03-improving-pieces.json`, with the
   first assessment pools `assessment/a03-check.json`, `pa.json` (slice), `i01-check.json`, `b08-check.json` (all `verified`);
   `src/content/pilot-a03.test.ts`. A pool `decision` / `line` carries no predicate (its `objective` is the lesson id; every

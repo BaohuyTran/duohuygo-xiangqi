@@ -7,7 +7,7 @@ Procedure: [DRIVER.md](./DRIVER.md) · Work items: [BACKLOG.md](./BACKLOG.md) ·
 - **Step:** 3 — Curriculum production (step 2 gate passed 2026-11-12; merged into `main`)
 - **Active items:** S3.7 Intermediate C (i08–i11), one unit per PR. REL-1 is live. S3.5 is complete: `i01` (#19), `i02` (#20), `i03` (#21) and
   `i04` (#22, `7f3b93c`, deployed 2026-12-22). S3.6 is complete: `i05` (#23, `fe1cd46`), `i06` (#25, `36c5eca`) and `i07` (#26, `1001a75`, deployed 2026-12-24).
-  S3.7.a `i08` is `reviewed` and delivered by its own PR. The next item is `i09` (S3.7.b), then `i10` and `i11`.
+  S3.7.a `i08` is delivered (#27, `2b09044`, deployed 2026-12-24). S3.7.b `i09` is `reviewed` and delivered by its own PR. The next item is `i10` (S3.7.c), then `i11`.
 - **Open follow-ups:** (1) i03, non-blocking (any change alters approved hashes and needs an i03 re-review): the card / hint wording "take the
   front piece, attack the front piece" is repetitive; the accepted moves of `i03-c12` are deep wins from 5 plies; the contrast items `i03l1-09`,
   `i03-c04` and `i03-c05` share one idea. (2) The local UI checks (`ui:check`, the preview walkthrough, `offline:check`) do not run on the owner's
@@ -33,6 +33,12 @@ Procedure: [DRIVER.md](./DRIVER.md) · Work items: [BACKLOG.md](./BACKLOG.md) ·
 
 ## Completed work and evidence
 
+- 2026-12-24 — **S3.7.b** `i09` (Screen Horses plans as Black): `reviewed`, records `reviews/i09.json`. Four lessons (8 cards, 21 practice items with the task `i09-g1`) and the check pool `i09-check` (16 items, 3 critical). Black only (02 i09).
+  Plan with every table: `i09-plan.md`. Decisions: D22. Proofs: `pilot-i09-unit.test.ts`, `pilot-i09-lessons.test.ts`, `pilot-i09-pool.test.ts`, `pilot-i09-task.test.ts`, `pilot-i09-texts.test.ts`; `scripts/generate-i09.ts deep` searches 289 accepted moves
+  8 plies deep and none loses a Soldier (three standard Horse moves of the task are a declared exception). Texts by Codex. Reviews (author not the reviewer): wording by an independent Codex reviewer, approved after two rounds of changes; content approved at attempt 2 (attempt 1: a false
+  prompt, a wrong reason, texts about a Horse that is not there, a check item too close to a lesson). The full test run then asked for one more item in `i09l4` and another position of `i09l1-05`; at attempt 3 the reviewer refused only the new item `i09l4-07`
+  (both possible moves were right). The owner approved one limited fourth round for it, which ended with approve; code approved at attempt 2. `i09-g1` passes §5.7 at 20 seeds (item 3 n/a by ruling D).
+  Follow-up (8), minor, for a later version: the boards of `i09-c02` / `i09-c09` and of `i09-c15` / `i09-c16` show each other's move; the continuation in `i09-c10.key` depends on Red; in `i09l4-07` the key reply R1-1 teaches little and `.purpose` is loosely worded (Red's Soldier still stands on that file).
 - 2026-12-24 — **S3.7.a** `i08` (Central Cannon plans as Red): `reviewed`, records `reviews/i08.json`. The pilot lesson `i08l3` with `i08-g1` is joined by `i08l1`, `i08l2` and
   `i08l4` (7 cards, 16 practice items) and the check pool `i08-check` (16 items, 3 critical). Red only (02 i08). Plan with every table: `i08-plan.md`. Decisions: D21. Proofs: `pilot-i08-unit.test.ts`,
   `pilot-i08-lessons.test.ts`, `pilot-i08-pool.test.ts`, `pilot-i08-texts.test.ts`; `scripts/generate-i08.ts deep` searches the 169 accepted moves 8 plies deep. Texts by Codex.

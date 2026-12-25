@@ -1,0 +1,1805 @@
+{
+  "unit": "i09",
+  "records": [
+    {
+      "id": "i09l1-01",
+      "version": 1,
+      "contentHash": "fc0b778dd1219f04465b27437b21c5cd8fba1ed376a3c87106b4921e3995e350",
+      "author": "implementer-S3.7.b",
+      "checks": [
+        {
+          "name": "content validator + pool validator + release test + pilot-i09-unit + pilot-i09-lessons + pilot-i09-pool + pilot-i09-task + pilot-i09-texts",
+          "tool": "npx vitest run src/content",
+          "result": "pass",
+          "at": "2026-12-24"
+        }
+      ],
+      "reviews": [
+        {
+          "role": "wording-reviewer",
+          "by": "codex-wording-reviewer-S3.7.b",
+          "at": "2026-12-24",
+          "verdict": "approve",
+          "scope": [
+            "en",
+            "vi"
+          ],
+          "notes": "Codex wording review, independent of the Codex copywriter. Round 1: changes requested (13 texts), applied and confirmed. After the chess review replaced positions, round 2: changes requested (6 of 40 changed texts), applied. Round 3 (seven texts with the minor remarks of the chess review): approve. The texts of the late changes (i09l1-05, i09l4-04, i09l4-07) were written by a Codex copywriter and approved by another Codex reviewer."
+        },
+        {
+          "role": "content-reviewer",
+          "by": "content-reviewer-S3.7.b",
+          "at": "2026-12-24",
+          "verdict": "approve",
+          "scope": [
+            "chess",
+            "en",
+            "vi",
+            "assessment"
+          ],
+          "notes": "Attempt 1 changes requested (a false prompt, a wrong reason, texts about a Horse that is not there, a pool item too close to a lesson, misconception tags). Attempt 2: approve; the text remarks were applied and checked again by the wording reviewer. Checked: guard points of both Horses, tables, lines and named continuations on the boards, the Five-Seven card, the edge Horse exception, the task table with the declared standard H2+3 exception (D22), all 16 check items. Attempt 3 (after the full test run asked for a new item i09l4-07, a new position of i09l1-05 and a G2 prompt of i09l4-04): changes requested for i09l4-07 only, because both possible moves were right. Limited round 4, approved by the owner for this item: approve, new position with one right move. Open for a later version: the boards of i09-c02 / i09-c09 and i09-c15 / i09-c16 show each other's move; the continuation in i09-c10.key (not shown in assessments) depends on Red."
+        }
+      ]
+    },
+    {
+      "id": "i09l1-02",
+      "version": 1,
+      "contentHash": "67797a2fec715d0cb2c5a3ec6688ecd6c29ebb14b1b8c930071fcf7fbadfab2f",
+      "author": "implementer-S3.7.b",
+      "checks": [
+        {
+          "name": "content validator + pool validator + release test + pilot-i09-unit + pilot-i09-lessons + pilot-i09-pool + pilot-i09-task + pilot-i09-texts",
+          "tool": "npx vitest run src/content",
+          "result": "pass",
+          "at": "2026-12-24"
+        }
+      ],
+      "reviews": [
+        {
+          "role": "wording-reviewer",
+          "by": "codex-wording-reviewer-S3.7.b",
+          "at": "2026-12-24",
+          "verdict": "approve",
+          "scope": [
+            "en",
+            "vi"
+          ],
+          "notes": "Codex wording review, independent of the Codex copywriter. Round 1: changes requested (13 texts), applied and confirmed. After the chess review replaced positions, round 2: changes requested (6 of 40 changed texts), applied. Round 3 (seven texts with the minor remarks of the chess review): approve. The texts of the late changes (i09l1-05, i09l4-04, i09l4-07) were written by a Codex copywriter and approved by another Codex reviewer."
+        },
+        {
+          "role": "content-reviewer",
+          "by": "content-reviewer-S3.7.b",
+          "at": "2026-12-24",
+          "verdict": "approve",
+          "scope": [
+            "chess",
+            "en",
+            "vi",
+            "assessment"
+          ],
+          "notes": "Attempt 1 changes requested (a false prompt, a wrong reason, texts about a Horse that is not there, a pool item too close to a lesson, misconception tags). Attempt 2: approve; the text remarks were applied and checked again by the wording reviewer. Checked: guard points of both Horses, tables, lines and named continuations on the boards, the Five-Seven card, the edge Horse exception, the task table with the declared standard H2+3 exception (D22), all 16 check items. Attempt 3 (after the full test run asked for a new item i09l4-07, a new position of i09l1-05 and a G2 prompt of i09l4-04): changes requested for i09l4-07 only, because both possible moves were right. Limited round 4, approved by the owner for this item: approve, new position with one right move. Open for a later version: the boards of i09-c02 / i09-c09 and i09-c15 / i09-c16 show each other's move; the continuation in i09-c10.key (not shown in assessments) depends on Red."
+        }
+      ]
+    },
+    {
+      "id": "i09l1-03",
+      "version": 1,
+      "contentHash": "65cb47a4d0a5c2de487324a30f94bcfa7bee247631bd02481e60112dde22ec80",
+      "author": "implementer-S3.7.b",
+      "checks": [
+        {
+          "name": "content validator + pool validator + release test + pilot-i09-unit + pilot-i09-lessons + pilot-i09-pool + pilot-i09-task + pilot-i09-texts",
+          "tool": "npx vitest run src/content",
+          "result": "pass",
+          "at": "2026-12-24"
+        }
+      ],
+      "reviews": [
+        {
+          "role": "wording-reviewer",
+          "by": "codex-wording-reviewer-S3.7.b",
+          "at": "2026-12-24",
+          "verdict": "approve",
+          "scope": [
+            "en",
+            "vi"
+          ],
+          "notes": "Codex wording review, independent of the Codex copywriter. Round 1: changes requested (13 texts), applied and confirmed. After the chess review replaced positions, round 2: changes requested (6 of 40 changed texts), applied. Round 3 (seven texts with the minor remarks of the chess review): approve. The texts of the late changes (i09l1-05, i09l4-04, i09l4-07) were written by a Codex copywriter and approved by another Codex reviewer."
+        },
+        {
+          "role": "content-reviewer",
+          "by": "content-reviewer-S3.7.b",
+          "at": "2026-12-24",
+          "verdict": "approve",
+          "scope": [
+            "chess",
+            "en",
+            "vi",
+            "assessment"
+          ],
+          "notes": "Attempt 1 changes requested (a false prompt, a wrong reason, texts about a Horse that is not there, a pool item too close to a lesson, misconception tags). Attempt 2: approve; the text remarks were applied and checked again by the wording reviewer. Checked: guard points of both Horses, tables, lines and named continuations on the boards, the Five-Seven card, the edge Horse exception, the task table with the declared standard H2+3 exception (D22), all 16 check items. Attempt 3 (after the full test run asked for a new item i09l4-07, a new position of i09l1-05 and a G2 prompt of i09l4-04): changes requested for i09l4-07 only, because both possible moves were right. Limited round 4, approved by the owner for this item: approve, new position with one right move. Open for a later version: the boards of i09-c02 / i09-c09 and i09-c15 / i09-c16 show each other's move; the continuation in i09-c10.key (not shown in assessments) depends on Red."
+        }
+      ]
+    },
+    {
+      "id": "i09l1-04",
+      "version": 1,
+      "contentHash": "70adbec70794a266f314172aa86e56e73c63bcc9756ee2935bf971b8de138dec",
+      "author": "implementer-S3.7.b",
+      "checks": [
+        {
+          "name": "content validator + pool validator + release test + pilot-i09-unit + pilot-i09-lessons + pilot-i09-pool + pilot-i09-task + pilot-i09-texts",
+          "tool": "npx vitest run src/content",
+          "result": "pass",
+          "at": "2026-12-24"
+        }
+      ],
+      "reviews": [
+        {
+          "role": "wording-reviewer",
+          "by": "codex-wording-reviewer-S3.7.b",
+          "at": "2026-12-24",
+          "verdict": "approve",
+          "scope": [
+            "en",
+            "vi"
+          ],
+          "notes": "Codex wording review, independent of the Codex copywriter. Round 1: changes requested (13 texts), applied and confirmed. After the chess review replaced positions, round 2: changes requested (6 of 40 changed texts), applied. Round 3 (seven texts with the minor remarks of the chess review): approve. The texts of the late changes (i09l1-05, i09l4-04, i09l4-07) were written by a Codex copywriter and approved by another Codex reviewer."
+        },
+        {
+          "role": "content-reviewer",
+          "by": "content-reviewer-S3.7.b",
+          "at": "2026-12-24",
+          "verdict": "approve",
+          "scope": [
+            "chess",
+            "en",
+            "vi",
+            "assessment"
+          ],
+          "notes": "Attempt 1 changes requested (a false prompt, a wrong reason, texts about a Horse that is not there, a pool item too close to a lesson, misconception tags). Attempt 2: approve; the text remarks were applied and checked again by the wording reviewer. Checked: guard points of both Horses, tables, lines and named continuations on the boards, the Five-Seven card, the edge Horse exception, the task table with the declared standard H2+3 exception (D22), all 16 check items. Attempt 3 (after the full test run asked for a new item i09l4-07, a new position of i09l1-05 and a G2 prompt of i09l4-04): changes requested for i09l4-07 only, because both possible moves were right. Limited round 4, approved by the owner for this item: approve, new position with one right move. Open for a later version: the boards of i09-c02 / i09-c09 and i09-c15 / i09-c16 show each other's move; the continuation in i09-c10.key (not shown in assessments) depends on Red."
+        }
+      ]
+    },
+    {
+      "id": "i09l1-05",
+      "version": 1,
+      "contentHash": "503560304f50ae68be8c1d53539f252d4742b6db1a5998500c2656ef81cc9af1",
+      "author": "implementer-S3.7.b",
+      "checks": [
+        {
+          "name": "content validator + pool validator + release test + pilot-i09-unit + pilot-i09-lessons + pilot-i09-pool + pilot-i09-task + pilot-i09-texts",
+          "tool": "npx vitest run src/content",
+          "result": "pass",
+          "at": "2026-12-24"
+        }
+      ],
+      "reviews": [
+        {
+          "role": "wording-reviewer",
+          "by": "codex-wording-reviewer-S3.7.b",
+          "at": "2026-12-24",
+          "verdict": "approve",
+          "scope": [
+            "en",
+            "vi"
+          ],
+          "notes": "Codex wording review, independent of the Codex copywriter. Round 1: changes requested (13 texts), applied and confirmed. After the chess review replaced positions, round 2: changes requested (6 of 40 changed texts), applied. Round 3 (seven texts with the minor remarks of the chess review): approve. The texts of the late changes (i09l1-05, i09l4-04, i09l4-07) were written by a Codex copywriter and approved by another Codex reviewer."
+        },
+        {
+          "role": "content-reviewer",
+          "by": "content-reviewer-S3.7.b",
+          "at": "2026-12-24",
+          "verdict": "approve",
+          "scope": [
+            "chess",
+            "en",
+            "vi",
+            "assessment"
+          ],
+          "notes": "Attempt 1 changes requested (a false prompt, a wrong reason, texts about a Horse that is not there, a pool item too close to a lesson, misconception tags). Attempt 2: approve; the text remarks were applied and checked again by the wording reviewer. Checked: guard points of both Horses, tables, lines and named continuations on the boards, the Five-Seven card, the edge Horse exception, the task table with the declared standard H2+3 exception (D22), all 16 check items. Attempt 3 (after the full test run asked for a new item i09l4-07, a new position of i09l1-05 and a G2 prompt of i09l4-04): changes requested for i09l4-07 only, because both possible moves were right. Limited round 4, approved by the owner for this item: approve, new position with one right move. Open for a later version: the boards of i09-c02 / i09-c09 and i09-c15 / i09-c16 show each other's move; the continuation in i09-c10.key (not shown in assessments) depends on Red."
+        }
+      ]
+    },
+    {
+      "id": "i09l1-06",
+      "version": 1,
+      "contentHash": "cf09e5e4363f79c18686c39d3d7f43495395893709f7be0f79325f9cbbe0ae26",
+      "author": "implementer-S3.7.b",
+      "checks": [
+        {
+          "name": "content validator + pool validator + release test + pilot-i09-unit + pilot-i09-lessons + pilot-i09-pool + pilot-i09-task + pilot-i09-texts",
+          "tool": "npx vitest run src/content",
+          "result": "pass",
+          "at": "2026-12-24"
+        }
+      ],
+      "reviews": [
+        {
+          "role": "wording-reviewer",
+          "by": "codex-wording-reviewer-S3.7.b",
+          "at": "2026-12-24",
+          "verdict": "approve",
+          "scope": [
+            "en",
+            "vi"
+          ],
+          "notes": "Codex wording review, independent of the Codex copywriter. Round 1: changes requested (13 texts), applied and confirmed. After the chess review replaced positions, round 2: changes requested (6 of 40 changed texts), applied. Round 3 (seven texts with the minor remarks of the chess review): approve. The texts of the late changes (i09l1-05, i09l4-04, i09l4-07) were written by a Codex copywriter and approved by another Codex reviewer."
+        },
+        {
+          "role": "content-reviewer",
+          "by": "content-reviewer-S3.7.b",
+          "at": "2026-12-24",
+          "verdict": "approve",
+          "scope": [
+            "chess",
+            "en",
+            "vi",
+            "assessment"
+          ],
+          "notes": "Attempt 1 changes requested (a false prompt, a wrong reason, texts about a Horse that is not there, a pool item too close to a lesson, misconception tags). Attempt 2: approve; the text remarks were applied and checked again by the wording reviewer. Checked: guard points of both Horses, tables, lines and named continuations on the boards, the Five-Seven card, the edge Horse exception, the task table with the declared standard H2+3 exception (D22), all 16 check items. Attempt 3 (after the full test run asked for a new item i09l4-07, a new position of i09l1-05 and a G2 prompt of i09l4-04): changes requested for i09l4-07 only, because both possible moves were right. Limited round 4, approved by the owner for this item: approve, new position with one right move. Open for a later version: the boards of i09-c02 / i09-c09 and i09-c15 / i09-c16 show each other's move; the continuation in i09-c10.key (not shown in assessments) depends on Red."
+        }
+      ]
+    },
+    {
+      "id": "i09l1-07",
+      "version": 1,
+      "contentHash": "0cc3f6cc9f9dc096607fe9a26182fa190b13cd2889b23272cd48e25f5ecb4bc7",
+      "author": "implementer-S3.7.b",
+      "checks": [
+        {
+          "name": "content validator + pool validator + release test + pilot-i09-unit + pilot-i09-lessons + pilot-i09-pool + pilot-i09-task + pilot-i09-texts",
+          "tool": "npx vitest run src/content",
+          "result": "pass",
+          "at": "2026-12-24"
+        }
+      ],
+      "reviews": [
+        {
+          "role": "wording-reviewer",
+          "by": "codex-wording-reviewer-S3.7.b",
+          "at": "2026-12-24",
+          "verdict": "approve",
+          "scope": [
+            "en",
+            "vi"
+          ],
+          "notes": "Codex wording review, independent of the Codex copywriter. Round 1: changes requested (13 texts), applied and confirmed. After the chess review replaced positions, round 2: changes requested (6 of 40 changed texts), applied. Round 3 (seven texts with the minor remarks of the chess review): approve. The texts of the late changes (i09l1-05, i09l4-04, i09l4-07) were written by a Codex copywriter and approved by another Codex reviewer."
+        },
+        {
+          "role": "content-reviewer",
+          "by": "content-reviewer-S3.7.b",
+          "at": "2026-12-24",
+          "verdict": "approve",
+          "scope": [
+            "chess",
+            "en",
+            "vi",
+            "assessment"
+          ],
+          "notes": "Attempt 1 changes requested (a false prompt, a wrong reason, texts about a Horse that is not there, a pool item too close to a lesson, misconception tags). Attempt 2: approve; the text remarks were applied and checked again by the wording reviewer. Checked: guard points of both Horses, tables, lines and named continuations on the boards, the Five-Seven card, the edge Horse exception, the task table with the declared standard H2+3 exception (D22), all 16 check items. Attempt 3 (after the full test run asked for a new item i09l4-07, a new position of i09l1-05 and a G2 prompt of i09l4-04): changes requested for i09l4-07 only, because both possible moves were right. Limited round 4, approved by the owner for this item: approve, new position with one right move. Open for a later version: the boards of i09-c02 / i09-c09 and i09-c15 / i09-c16 show each other's move; the continuation in i09-c10.key (not shown in assessments) depends on Red."
+        }
+      ]
+    },
+    {
+      "id": "i09l2-01",
+      "version": 1,
+      "contentHash": "2946502e43d4794b5f31d2085a8c03ee1aa631301fa8e24dbc8c4df5a62e72a3",
+      "author": "implementer-S3.7.b",
+      "checks": [
+        {
+          "name": "content validator + pool validator + release test + pilot-i09-unit + pilot-i09-lessons + pilot-i09-pool + pilot-i09-task + pilot-i09-texts",
+          "tool": "npx vitest run src/content",
+          "result": "pass",
+          "at": "2026-12-24"
+        }
+      ],
+      "reviews": [
+        {
+          "role": "wording-reviewer",
+          "by": "codex-wording-reviewer-S3.7.b",
+          "at": "2026-12-24",
+          "verdict": "approve",
+          "scope": [
+            "en",
+            "vi"
+          ],
+          "notes": "Codex wording review, independent of the Codex copywriter. Round 1: changes requested (13 texts), applied and confirmed. After the chess review replaced positions, round 2: changes requested (6 of 40 changed texts), applied. Round 3 (seven texts with the minor remarks of the chess review): approve. The texts of the late changes (i09l1-05, i09l4-04, i09l4-07) were written by a Codex copywriter and approved by another Codex reviewer."
+        },
+        {
+          "role": "content-reviewer",
+          "by": "content-reviewer-S3.7.b",
+          "at": "2026-12-24",
+          "verdict": "approve",
+          "scope": [
+            "chess",
+            "en",
+            "vi",
+            "assessment"
+          ],
+          "notes": "Attempt 1 changes requested (a false prompt, a wrong reason, texts about a Horse that is not there, a pool item too close to a lesson, misconception tags). Attempt 2: approve; the text remarks were applied and checked again by the wording reviewer. Checked: guard points of both Horses, tables, lines and named continuations on the boards, the Five-Seven card, the edge Horse exception, the task table with the declared standard H2+3 exception (D22), all 16 check items. Attempt 3 (after the full test run asked for a new item i09l4-07, a new position of i09l1-05 and a G2 prompt of i09l4-04): changes requested for i09l4-07 only, because both possible moves were right. Limited round 4, approved by the owner for this item: approve, new position with one right move. Open for a later version: the boards of i09-c02 / i09-c09 and i09-c15 / i09-c16 show each other's move; the continuation in i09-c10.key (not shown in assessments) depends on Red."
+        }
+      ]
+    },
+    {
+      "id": "i09l2-02",
+      "version": 1,
+      "contentHash": "8a4144a4d89e38934709904e5e24199f4333851c051298c287c467a6854b4862",
+      "author": "implementer-S3.7.b",
+      "checks": [
+        {
+          "name": "content validator + pool validator + release test + pilot-i09-unit + pilot-i09-lessons + pilot-i09-pool + pilot-i09-task + pilot-i09-texts",
+          "tool": "npx vitest run src/content",
+          "result": "pass",
+          "at": "2026-12-24"
+        }
+      ],
+      "reviews": [
+        {
+          "role": "wording-reviewer",
+          "by": "codex-wording-reviewer-S3.7.b",
+          "at": "2026-12-24",
+          "verdict": "approve",
+          "scope": [
+            "en",
+            "vi"
+          ],
+          "notes": "Codex wording review, independent of the Codex copywriter. Round 1: changes requested (13 texts), applied and confirmed. After the chess review replaced positions, round 2: changes requested (6 of 40 changed texts), applied. Round 3 (seven texts with the minor remarks of the chess review): approve. The texts of the late changes (i09l1-05, i09l4-04, i09l4-07) were written by a Codex copywriter and approved by another Codex reviewer."
+        },
+        {
+          "role": "content-reviewer",
+          "by": "content-reviewer-S3.7.b",
+          "at": "2026-12-24",
+          "verdict": "approve",
+          "scope": [
+            "chess",
+            "en",
+            "vi",
+            "assessment"
+          ],
+          "notes": "Attempt 1 changes requested (a false prompt, a wrong reason, texts about a Horse that is not there, a pool item too close to a lesson, misconception tags). Attempt 2: approve; the text remarks were applied and checked again by the wording reviewer. Checked: guard points of both Horses, tables, lines and named continuations on the boards, the Five-Seven card, the edge Horse exception, the task table with the declared standard H2+3 exception (D22), all 16 check items. Attempt 3 (after the full test run asked for a new item i09l4-07, a new position of i09l1-05 and a G2 prompt of i09l4-04): changes requested for i09l4-07 only, because both possible moves were right. Limited round 4, approved by the owner for this item: approve, new position with one right move. Open for a later version: the boards of i09-c02 / i09-c09 and i09-c15 / i09-c16 show each other's move; the continuation in i09-c10.key (not shown in assessments) depends on Red."
+        }
+      ]
+    },
+    {
+      "id": "i09l2-03",
+      "version": 1,
+      "contentHash": "2c2bb0de244212f33724701bec402526dcbd4f78756bd4adba0885dc16ff68d7",
+      "author": "implementer-S3.7.b",
+      "checks": [
+        {
+          "name": "content validator + pool validator + release test + pilot-i09-unit + pilot-i09-lessons + pilot-i09-pool + pilot-i09-task + pilot-i09-texts",
+          "tool": "npx vitest run src/content",
+          "result": "pass",
+          "at": "2026-12-24"
+        }
+      ],
+      "reviews": [
+        {
+          "role": "wording-reviewer",
+          "by": "codex-wording-reviewer-S3.7.b",
+          "at": "2026-12-24",
+          "verdict": "approve",
+          "scope": [
+            "en",
+            "vi"
+          ],
+          "notes": "Codex wording review, independent of the Codex copywriter. Round 1: changes requested (13 texts), applied and confirmed. After the chess review replaced positions, round 2: changes requested (6 of 40 changed texts), applied. Round 3 (seven texts with the minor remarks of the chess review): approve. The texts of the late changes (i09l1-05, i09l4-04, i09l4-07) were written by a Codex copywriter and approved by another Codex reviewer."
+        },
+        {
+          "role": "content-reviewer",
+          "by": "content-reviewer-S3.7.b",
+          "at": "2026-12-24",
+          "verdict": "approve",
+          "scope": [
+            "chess",
+            "en",
+            "vi",
+            "assessment"
+          ],
+          "notes": "Attempt 1 changes requested (a false prompt, a wrong reason, texts about a Horse that is not there, a pool item too close to a lesson, misconception tags). Attempt 2: approve; the text remarks were applied and checked again by the wording reviewer. Checked: guard points of both Horses, tables, lines and named continuations on the boards, the Five-Seven card, the edge Horse exception, the task table with the declared standard H2+3 exception (D22), all 16 check items. Attempt 3 (after the full test run asked for a new item i09l4-07, a new position of i09l1-05 and a G2 prompt of i09l4-04): changes requested for i09l4-07 only, because both possible moves were right. Limited round 4, approved by the owner for this item: approve, new position with one right move. Open for a later version: the boards of i09-c02 / i09-c09 and i09-c15 / i09-c16 show each other's move; the continuation in i09-c10.key (not shown in assessments) depends on Red."
+        }
+      ]
+    },
+    {
+      "id": "i09l2-04",
+      "version": 1,
+      "contentHash": "5c50342dec5f929367721378e2569977aea59ded11600244b87c950b3aa3d8b7",
+      "author": "implementer-S3.7.b",
+      "checks": [
+        {
+          "name": "content validator + pool validator + release test + pilot-i09-unit + pilot-i09-lessons + pilot-i09-pool + pilot-i09-task + pilot-i09-texts",
+          "tool": "npx vitest run src/content",
+          "result": "pass",
+          "at": "2026-12-24"
+        }
+      ],
+      "reviews": [
+        {
+          "role": "wording-reviewer",
+          "by": "codex-wording-reviewer-S3.7.b",
+          "at": "2026-12-24",
+          "verdict": "approve",
+          "scope": [
+            "en",
+            "vi"
+          ],
+          "notes": "Codex wording review, independent of the Codex copywriter. Round 1: changes requested (13 texts), applied and confirmed. After the chess review replaced positions, round 2: changes requested (6 of 40 changed texts), applied. Round 3 (seven texts with the minor remarks of the chess review): approve. The texts of the late changes (i09l1-05, i09l4-04, i09l4-07) were written by a Codex copywriter and approved by another Codex reviewer."
+        },
+        {
+          "role": "content-reviewer",
+          "by": "content-reviewer-S3.7.b",
+          "at": "2026-12-24",
+          "verdict": "approve",
+          "scope": [
+            "chess",
+            "en",
+            "vi",
+            "assessment"
+          ],
+          "notes": "Attempt 1 changes requested (a false prompt, a wrong reason, texts about a Horse that is not there, a pool item too close to a lesson, misconception tags). Attempt 2: approve; the text remarks were applied and checked again by the wording reviewer. Checked: guard points of both Horses, tables, lines and named continuations on the boards, the Five-Seven card, the edge Horse exception, the task table with the declared standard H2+3 exception (D22), all 16 check items. Attempt 3 (after the full test run asked for a new item i09l4-07, a new position of i09l1-05 and a G2 prompt of i09l4-04): changes requested for i09l4-07 only, because both possible moves were right. Limited round 4, approved by the owner for this item: approve, new position with one right move. Open for a later version: the boards of i09-c02 / i09-c09 and i09-c15 / i09-c16 show each other's move; the continuation in i09-c10.key (not shown in assessments) depends on Red."
+        }
+      ]
+    },
+    {
+      "id": "i09l2-05",
+      "version": 1,
+      "contentHash": "647f253274bf74ceba1e7f0b02dcf9d58b0cc8e9b000bd0926014aad9edecf99",
+      "author": "implementer-S3.7.b",
+      "checks": [
+        {
+          "name": "content validator + pool validator + release test + pilot-i09-unit + pilot-i09-lessons + pilot-i09-pool + pilot-i09-task + pilot-i09-texts",
+          "tool": "npx vitest run src/content",
+          "result": "pass",
+          "at": "2026-12-24"
+        }
+      ],
+      "reviews": [
+        {
+          "role": "wording-reviewer",
+          "by": "codex-wording-reviewer-S3.7.b",
+          "at": "2026-12-24",
+          "verdict": "approve",
+          "scope": [
+            "en",
+            "vi"
+          ],
+          "notes": "Codex wording review, independent of the Codex copywriter. Round 1: changes requested (13 texts), applied and confirmed. After the chess review replaced positions, round 2: changes requested (6 of 40 changed texts), applied. Round 3 (seven texts with the minor remarks of the chess review): approve. The texts of the late changes (i09l1-05, i09l4-04, i09l4-07) were written by a Codex copywriter and approved by another Codex reviewer."
+        },
+        {
+          "role": "content-reviewer",
+          "by": "content-reviewer-S3.7.b",
+          "at": "2026-12-24",
+          "verdict": "approve",
+          "scope": [
+            "chess",
+            "en",
+            "vi",
+            "assessment"
+          ],
+          "notes": "Attempt 1 changes requested (a false prompt, a wrong reason, texts about a Horse that is not there, a pool item too close to a lesson, misconception tags). Attempt 2: approve; the text remarks were applied and checked again by the wording reviewer. Checked: guard points of both Horses, tables, lines and named continuations on the boards, the Five-Seven card, the edge Horse exception, the task table with the declared standard H2+3 exception (D22), all 16 check items. Attempt 3 (after the full test run asked for a new item i09l4-07, a new position of i09l1-05 and a G2 prompt of i09l4-04): changes requested for i09l4-07 only, because both possible moves were right. Limited round 4, approved by the owner for this item: approve, new position with one right move. Open for a later version: the boards of i09-c02 / i09-c09 and i09-c15 / i09-c16 show each other's move; the continuation in i09-c10.key (not shown in assessments) depends on Red."
+        }
+      ]
+    },
+    {
+      "id": "i09l2-06",
+      "version": 1,
+      "contentHash": "803f0718cd6381334e786da7426f8e693534d83a8615e2c87d567c48df07ea60",
+      "author": "implementer-S3.7.b",
+      "checks": [
+        {
+          "name": "content validator + pool validator + release test + pilot-i09-unit + pilot-i09-lessons + pilot-i09-pool + pilot-i09-task + pilot-i09-texts",
+          "tool": "npx vitest run src/content",
+          "result": "pass",
+          "at": "2026-12-24"
+        }
+      ],
+      "reviews": [
+        {
+          "role": "wording-reviewer",
+          "by": "codex-wording-reviewer-S3.7.b",
+          "at": "2026-12-24",
+          "verdict": "approve",
+          "scope": [
+            "en",
+            "vi"
+          ],
+          "notes": "Codex wording review, independent of the Codex copywriter. Round 1: changes requested (13 texts), applied and confirmed. After the chess review replaced positions, round 2: changes requested (6 of 40 changed texts), applied. Round 3 (seven texts with the minor remarks of the chess review): approve. The texts of the late changes (i09l1-05, i09l4-04, i09l4-07) were written by a Codex copywriter and approved by another Codex reviewer."
+        },
+        {
+          "role": "content-reviewer",
+          "by": "content-reviewer-S3.7.b",
+          "at": "2026-12-24",
+          "verdict": "approve",
+          "scope": [
+            "chess",
+            "en",
+            "vi",
+            "assessment"
+          ],
+          "notes": "Attempt 1 changes requested (a false prompt, a wrong reason, texts about a Horse that is not there, a pool item too close to a lesson, misconception tags). Attempt 2: approve; the text remarks were applied and checked again by the wording reviewer. Checked: guard points of both Horses, tables, lines and named continuations on the boards, the Five-Seven card, the edge Horse exception, the task table with the declared standard H2+3 exception (D22), all 16 check items. Attempt 3 (after the full test run asked for a new item i09l4-07, a new position of i09l1-05 and a G2 prompt of i09l4-04): changes requested for i09l4-07 only, because both possible moves were right. Limited round 4, approved by the owner for this item: approve, new position with one right move. Open for a later version: the boards of i09-c02 / i09-c09 and i09-c15 / i09-c16 show each other's move; the continuation in i09-c10.key (not shown in assessments) depends on Red."
+        }
+      ]
+    },
+    {
+      "id": "i09l2-07",
+      "version": 1,
+      "contentHash": "b308f7cfe7a7f925c969718699f91d4223614006cd038f75fa8ccf3a4abc74a4",
+      "author": "implementer-S3.7.b",
+      "checks": [
+        {
+          "name": "content validator + pool validator + release test + pilot-i09-unit + pilot-i09-lessons + pilot-i09-pool + pilot-i09-task + pilot-i09-texts",
+          "tool": "npx vitest run src/content",
+          "result": "pass",
+          "at": "2026-12-24"
+        }
+      ],
+      "reviews": [
+        {
+          "role": "wording-reviewer",
+          "by": "codex-wording-reviewer-S3.7.b",
+          "at": "2026-12-24",
+          "verdict": "approve",
+          "scope": [
+            "en",
+            "vi"
+          ],
+          "notes": "Codex wording review, independent of the Codex copywriter. Round 1: changes requested (13 texts), applied and confirmed. After the chess review replaced positions, round 2: changes requested (6 of 40 changed texts), applied. Round 3 (seven texts with the minor remarks of the chess review): approve. The texts of the late changes (i09l1-05, i09l4-04, i09l4-07) were written by a Codex copywriter and approved by another Codex reviewer."
+        },
+        {
+          "role": "content-reviewer",
+          "by": "content-reviewer-S3.7.b",
+          "at": "2026-12-24",
+          "verdict": "approve",
+          "scope": [
+            "chess",
+            "en",
+            "vi",
+            "assessment"
+          ],
+          "notes": "Attempt 1 changes requested (a false prompt, a wrong reason, texts about a Horse that is not there, a pool item too close to a lesson, misconception tags). Attempt 2: approve; the text remarks were applied and checked again by the wording reviewer. Checked: guard points of both Horses, tables, lines and named continuations on the boards, the Five-Seven card, the edge Horse exception, the task table with the declared standard H2+3 exception (D22), all 16 check items. Attempt 3 (after the full test run asked for a new item i09l4-07, a new position of i09l1-05 and a G2 prompt of i09l4-04): changes requested for i09l4-07 only, because both possible moves were right. Limited round 4, approved by the owner for this item: approve, new position with one right move. Open for a later version: the boards of i09-c02 / i09-c09 and i09-c15 / i09-c16 show each other's move; the continuation in i09-c10.key (not shown in assessments) depends on Red."
+        }
+      ]
+    },
+    {
+      "id": "i09l3-01",
+      "version": 1,
+      "contentHash": "5d299e45ea5b1d8039af4d8a49282082b85a917b5f6de1e55fd90a407c185a69",
+      "author": "implementer-S3.7.b",
+      "checks": [
+        {
+          "name": "content validator + pool validator + release test + pilot-i09-unit + pilot-i09-lessons + pilot-i09-pool + pilot-i09-task + pilot-i09-texts",
+          "tool": "npx vitest run src/content",
+          "result": "pass",
+          "at": "2026-12-24"
+        }
+      ],
+      "reviews": [
+        {
+          "role": "wording-reviewer",
+          "by": "codex-wording-reviewer-S3.7.b",
+          "at": "2026-12-24",
+          "verdict": "approve",
+          "scope": [
+            "en",
+            "vi"
+          ],
+          "notes": "Codex wording review, independent of the Codex copywriter. Round 1: changes requested (13 texts), applied and confirmed. After the chess review replaced positions, round 2: changes requested (6 of 40 changed texts), applied. Round 3 (seven texts with the minor remarks of the chess review): approve. The texts of the late changes (i09l1-05, i09l4-04, i09l4-07) were written by a Codex copywriter and approved by another Codex reviewer."
+        },
+        {
+          "role": "content-reviewer",
+          "by": "content-reviewer-S3.7.b",
+          "at": "2026-12-24",
+          "verdict": "approve",
+          "scope": [
+            "chess",
+            "en",
+            "vi",
+            "assessment"
+          ],
+          "notes": "Attempt 1 changes requested (a false prompt, a wrong reason, texts about a Horse that is not there, a pool item too close to a lesson, misconception tags). Attempt 2: approve; the text remarks were applied and checked again by the wording reviewer. Checked: guard points of both Horses, tables, lines and named continuations on the boards, the Five-Seven card, the edge Horse exception, the task table with the declared standard H2+3 exception (D22), all 16 check items. Attempt 3 (after the full test run asked for a new item i09l4-07, a new position of i09l1-05 and a G2 prompt of i09l4-04): changes requested for i09l4-07 only, because both possible moves were right. Limited round 4, approved by the owner for this item: approve, new position with one right move. Open for a later version: the boards of i09-c02 / i09-c09 and i09-c15 / i09-c16 show each other's move; the continuation in i09-c10.key (not shown in assessments) depends on Red."
+        }
+      ]
+    },
+    {
+      "id": "i09l3-02",
+      "version": 1,
+      "contentHash": "84cf1b7c476e6f0def41b32c692ab3383d583ed5ebe9d732f77377a1fda96925",
+      "author": "implementer-S3.7.b",
+      "checks": [
+        {
+          "name": "content validator + pool validator + release test + pilot-i09-unit + pilot-i09-lessons + pilot-i09-pool + pilot-i09-task + pilot-i09-texts",
+          "tool": "npx vitest run src/content",
+          "result": "pass",
+          "at": "2026-12-24"
+        }
+      ],
+      "reviews": [
+        {
+          "role": "wording-reviewer",
+          "by": "codex-wording-reviewer-S3.7.b",
+          "at": "2026-12-24",
+          "verdict": "approve",
+          "scope": [
+            "en",
+            "vi"
+          ],
+          "notes": "Codex wording review, independent of the Codex copywriter. Round 1: changes requested (13 texts), applied and confirmed. After the chess review replaced positions, round 2: changes requested (6 of 40 changed texts), applied. Round 3 (seven texts with the minor remarks of the chess review): approve. The texts of the late changes (i09l1-05, i09l4-04, i09l4-07) were written by a Codex copywriter and approved by another Codex reviewer."
+        },
+        {
+          "role": "content-reviewer",
+          "by": "content-reviewer-S3.7.b",
+          "at": "2026-12-24",
+          "verdict": "approve",
+          "scope": [
+            "chess",
+            "en",
+            "vi",
+            "assessment"
+          ],
+          "notes": "Attempt 1 changes requested (a false prompt, a wrong reason, texts about a Horse that is not there, a pool item too close to a lesson, misconception tags). Attempt 2: approve; the text remarks were applied and checked again by the wording reviewer. Checked: guard points of both Horses, tables, lines and named continuations on the boards, the Five-Seven card, the edge Horse exception, the task table with the declared standard H2+3 exception (D22), all 16 check items. Attempt 3 (after the full test run asked for a new item i09l4-07, a new position of i09l1-05 and a G2 prompt of i09l4-04): changes requested for i09l4-07 only, because both possible moves were right. Limited round 4, approved by the owner for this item: approve, new position with one right move. Open for a later version: the boards of i09-c02 / i09-c09 and i09-c15 / i09-c16 show each other's move; the continuation in i09-c10.key (not shown in assessments) depends on Red."
+        }
+      ]
+    },
+    {
+      "id": "i09l3-03",
+      "version": 1,
+      "contentHash": "85c5733a122a9a0966d2ba22ee2ceca18e687ce18ebd574b14f15e63709eb07e",
+      "author": "implementer-S3.7.b",
+      "checks": [
+        {
+          "name": "content validator + pool validator + release test + pilot-i09-unit + pilot-i09-lessons + pilot-i09-pool + pilot-i09-task + pilot-i09-texts",
+          "tool": "npx vitest run src/content",
+          "result": "pass",
+          "at": "2026-12-24"
+        }
+      ],
+      "reviews": [
+        {
+          "role": "wording-reviewer",
+          "by": "codex-wording-reviewer-S3.7.b",
+          "at": "2026-12-24",
+          "verdict": "approve",
+          "scope": [
+            "en",
+            "vi"
+          ],
+          "notes": "Codex wording review, independent of the Codex copywriter. Round 1: changes requested (13 texts), applied and confirmed. After the chess review replaced positions, round 2: changes requested (6 of 40 changed texts), applied. Round 3 (seven texts with the minor remarks of the chess review): approve. The texts of the late changes (i09l1-05, i09l4-04, i09l4-07) were written by a Codex copywriter and approved by another Codex reviewer."
+        },
+        {
+          "role": "content-reviewer",
+          "by": "content-reviewer-S3.7.b",
+          "at": "2026-12-24",
+          "verdict": "approve",
+          "scope": [
+            "chess",
+            "en",
+            "vi",
+            "assessment"
+          ],
+          "notes": "Attempt 1 changes requested (a false prompt, a wrong reason, texts about a Horse that is not there, a pool item too close to a lesson, misconception tags). Attempt 2: approve; the text remarks were applied and checked again by the wording reviewer. Checked: guard points of both Horses, tables, lines and named continuations on the boards, the Five-Seven card, the edge Horse exception, the task table with the declared standard H2+3 exception (D22), all 16 check items. Attempt 3 (after the full test run asked for a new item i09l4-07, a new position of i09l1-05 and a G2 prompt of i09l4-04): changes requested for i09l4-07 only, because both possible moves were right. Limited round 4, approved by the owner for this item: approve, new position with one right move. Open for a later version: the boards of i09-c02 / i09-c09 and i09-c15 / i09-c16 show each other's move; the continuation in i09-c10.key (not shown in assessments) depends on Red."
+        }
+      ]
+    },
+    {
+      "id": "i09l3-04",
+      "version": 1,
+      "contentHash": "412d5a09aecc62d81910ec6c0c26d1af99373402ce02811295f3d6ce7a590c5f",
+      "author": "implementer-S3.7.b",
+      "checks": [
+        {
+          "name": "content validator + pool validator + release test + pilot-i09-unit + pilot-i09-lessons + pilot-i09-pool + pilot-i09-task + pilot-i09-texts",
+          "tool": "npx vitest run src/content",
+          "result": "pass",
+          "at": "2026-12-24"
+        }
+      ],
+      "reviews": [
+        {
+          "role": "wording-reviewer",
+          "by": "codex-wording-reviewer-S3.7.b",
+          "at": "2026-12-24",
+          "verdict": "approve",
+          "scope": [
+            "en",
+            "vi"
+          ],
+          "notes": "Codex wording review, independent of the Codex copywriter. Round 1: changes requested (13 texts), applied and confirmed. After the chess review replaced positions, round 2: changes requested (6 of 40 changed texts), applied. Round 3 (seven texts with the minor remarks of the chess review): approve. The texts of the late changes (i09l1-05, i09l4-04, i09l4-07) were written by a Codex copywriter and approved by another Codex reviewer."
+        },
+        {
+          "role": "content-reviewer",
+          "by": "content-reviewer-S3.7.b",
+          "at": "2026-12-24",
+          "verdict": "approve",
+          "scope": [
+            "chess",
+            "en",
+            "vi",
+            "assessment"
+          ],
+          "notes": "Attempt 1 changes requested (a false prompt, a wrong reason, texts about a Horse that is not there, a pool item too close to a lesson, misconception tags). Attempt 2: approve; the text remarks were applied and checked again by the wording reviewer. Checked: guard points of both Horses, tables, lines and named continuations on the boards, the Five-Seven card, the edge Horse exception, the task table with the declared standard H2+3 exception (D22), all 16 check items. Attempt 3 (after the full test run asked for a new item i09l4-07, a new position of i09l1-05 and a G2 prompt of i09l4-04): changes requested for i09l4-07 only, because both possible moves were right. Limited round 4, approved by the owner for this item: approve, new position with one right move. Open for a later version: the boards of i09-c02 / i09-c09 and i09-c15 / i09-c16 show each other's move; the continuation in i09-c10.key (not shown in assessments) depends on Red."
+        }
+      ]
+    },
+    {
+      "id": "i09l3-05",
+      "version": 1,
+      "contentHash": "a43ecfe6a9d9128c87128b4a9b29b29079961f1e9cc14d820f491e1664280662",
+      "author": "implementer-S3.7.b",
+      "checks": [
+        {
+          "name": "content validator + pool validator + release test + pilot-i09-unit + pilot-i09-lessons + pilot-i09-pool + pilot-i09-task + pilot-i09-texts",
+          "tool": "npx vitest run src/content",
+          "result": "pass",
+          "at": "2026-12-24"
+        }
+      ],
+      "reviews": [
+        {
+          "role": "wording-reviewer",
+          "by": "codex-wording-reviewer-S3.7.b",
+          "at": "2026-12-24",
+          "verdict": "approve",
+          "scope": [
+            "en",
+            "vi"
+          ],
+          "notes": "Codex wording review, independent of the Codex copywriter. Round 1: changes requested (13 texts), applied and confirmed. After the chess review replaced positions, round 2: changes requested (6 of 40 changed texts), applied. Round 3 (seven texts with the minor remarks of the chess review): approve. The texts of the late changes (i09l1-05, i09l4-04, i09l4-07) were written by a Codex copywriter and approved by another Codex reviewer."
+        },
+        {
+          "role": "content-reviewer",
+          "by": "content-reviewer-S3.7.b",
+          "at": "2026-12-24",
+          "verdict": "approve",
+          "scope": [
+            "chess",
+            "en",
+            "vi",
+            "assessment"
+          ],
+          "notes": "Attempt 1 changes requested (a false prompt, a wrong reason, texts about a Horse that is not there, a pool item too close to a lesson, misconception tags). Attempt 2: approve; the text remarks were applied and checked again by the wording reviewer. Checked: guard points of both Horses, tables, lines and named continuations on the boards, the Five-Seven card, the edge Horse exception, the task table with the declared standard H2+3 exception (D22), all 16 check items. Attempt 3 (after the full test run asked for a new item i09l4-07, a new position of i09l1-05 and a G2 prompt of i09l4-04): changes requested for i09l4-07 only, because both possible moves were right. Limited round 4, approved by the owner for this item: approve, new position with one right move. Open for a later version: the boards of i09-c02 / i09-c09 and i09-c15 / i09-c16 show each other's move; the continuation in i09-c10.key (not shown in assessments) depends on Red."
+        }
+      ]
+    },
+    {
+      "id": "i09l3-06",
+      "version": 1,
+      "contentHash": "d8258ee4b336de25a18e2759b9e4f62b9a4d70219d1e3459f32d5911712c409d",
+      "author": "implementer-S3.7.b",
+      "checks": [
+        {
+          "name": "content validator + pool validator + release test + pilot-i09-unit + pilot-i09-lessons + pilot-i09-pool + pilot-i09-task + pilot-i09-texts",
+          "tool": "npx vitest run src/content",
+          "result": "pass",
+          "at": "2026-12-24"
+        }
+      ],
+      "reviews": [
+        {
+          "role": "wording-reviewer",
+          "by": "codex-wording-reviewer-S3.7.b",
+          "at": "2026-12-24",
+          "verdict": "approve",
+          "scope": [
+            "en",
+            "vi"
+          ],
+          "notes": "Codex wording review, independent of the Codex copywriter. Round 1: changes requested (13 texts), applied and confirmed. After the chess review replaced positions, round 2: changes requested (6 of 40 changed texts), applied. Round 3 (seven texts with the minor remarks of the chess review): approve. The texts of the late changes (i09l1-05, i09l4-04, i09l4-07) were written by a Codex copywriter and approved by another Codex reviewer."
+        },
+        {
+          "role": "content-reviewer",
+          "by": "content-reviewer-S3.7.b",
+          "at": "2026-12-24",
+          "verdict": "approve",
+          "scope": [
+            "chess",
+            "en",
+            "vi",
+            "assessment"
+          ],
+          "notes": "Attempt 1 changes requested (a false prompt, a wrong reason, texts about a Horse that is not there, a pool item too close to a lesson, misconception tags). Attempt 2: approve; the text remarks were applied and checked again by the wording reviewer. Checked: guard points of both Horses, tables, lines and named continuations on the boards, the Five-Seven card, the edge Horse exception, the task table with the declared standard H2+3 exception (D22), all 16 check items. Attempt 3 (after the full test run asked for a new item i09l4-07, a new position of i09l1-05 and a G2 prompt of i09l4-04): changes requested for i09l4-07 only, because both possible moves were right. Limited round 4, approved by the owner for this item: approve, new position with one right move. Open for a later version: the boards of i09-c02 / i09-c09 and i09-c15 / i09-c16 show each other's move; the continuation in i09-c10.key (not shown in assessments) depends on Red."
+        }
+      ]
+    },
+    {
+      "id": "i09l3-07",
+      "version": 1,
+      "contentHash": "9aab41c6d2d8694fd6472a7951af569a57613fb731f35c3b932011ab656278b2",
+      "author": "implementer-S3.7.b",
+      "checks": [
+        {
+          "name": "content validator + pool validator + release test + pilot-i09-unit + pilot-i09-lessons + pilot-i09-pool + pilot-i09-task + pilot-i09-texts",
+          "tool": "npx vitest run src/content",
+          "result": "pass",
+          "at": "2026-12-24"
+        }
+      ],
+      "reviews": [
+        {
+          "role": "wording-reviewer",
+          "by": "codex-wording-reviewer-S3.7.b",
+          "at": "2026-12-24",
+          "verdict": "approve",
+          "scope": [
+            "en",
+            "vi"
+          ],
+          "notes": "Codex wording review, independent of the Codex copywriter. Round 1: changes requested (13 texts), applied and confirmed. After the chess review replaced positions, round 2: changes requested (6 of 40 changed texts), applied. Round 3 (seven texts with the minor remarks of the chess review): approve. The texts of the late changes (i09l1-05, i09l4-04, i09l4-07) were written by a Codex copywriter and approved by another Codex reviewer."
+        },
+        {
+          "role": "content-reviewer",
+          "by": "content-reviewer-S3.7.b",
+          "at": "2026-12-24",
+          "verdict": "approve",
+          "scope": [
+            "chess",
+            "en",
+            "vi",
+            "assessment"
+          ],
+          "notes": "Attempt 1 changes requested (a false prompt, a wrong reason, texts about a Horse that is not there, a pool item too close to a lesson, misconception tags). Attempt 2: approve; the text remarks were applied and checked again by the wording reviewer. Checked: guard points of both Horses, tables, lines and named continuations on the boards, the Five-Seven card, the edge Horse exception, the task table with the declared standard H2+3 exception (D22), all 16 check items. Attempt 3 (after the full test run asked for a new item i09l4-07, a new position of i09l1-05 and a G2 prompt of i09l4-04): changes requested for i09l4-07 only, because both possible moves were right. Limited round 4, approved by the owner for this item: approve, new position with one right move. Open for a later version: the boards of i09-c02 / i09-c09 and i09-c15 / i09-c16 show each other's move; the continuation in i09-c10.key (not shown in assessments) depends on Red."
+        }
+      ]
+    },
+    {
+      "id": "i09l4-01",
+      "version": 1,
+      "contentHash": "828a6f3febc8dd339957e95c2a7bb00f3ac71e425c0cc52295d532f3d26c8193",
+      "author": "implementer-S3.7.b",
+      "checks": [
+        {
+          "name": "content validator + pool validator + release test + pilot-i09-unit + pilot-i09-lessons + pilot-i09-pool + pilot-i09-task + pilot-i09-texts",
+          "tool": "npx vitest run src/content",
+          "result": "pass",
+          "at": "2026-12-24"
+        }
+      ],
+      "reviews": [
+        {
+          "role": "wording-reviewer",
+          "by": "codex-wording-reviewer-S3.7.b",
+          "at": "2026-12-24",
+          "verdict": "approve",
+          "scope": [
+            "en",
+            "vi"
+          ],
+          "notes": "Codex wording review, independent of the Codex copywriter. Round 1: changes requested (13 texts), applied and confirmed. After the chess review replaced positions, round 2: changes requested (6 of 40 changed texts), applied. Round 3 (seven texts with the minor remarks of the chess review): approve. The texts of the late changes (i09l1-05, i09l4-04, i09l4-07) were written by a Codex copywriter and approved by another Codex reviewer."
+        },
+        {
+          "role": "content-reviewer",
+          "by": "content-reviewer-S3.7.b",
+          "at": "2026-12-24",
+          "verdict": "approve",
+          "scope": [
+            "chess",
+            "en",
+            "vi",
+            "assessment"
+          ],
+          "notes": "Attempt 1 changes requested (a false prompt, a wrong reason, texts about a Horse that is not there, a pool item too close to a lesson, misconception tags). Attempt 2: approve; the text remarks were applied and checked again by the wording reviewer. Checked: guard points of both Horses, tables, lines and named continuations on the boards, the Five-Seven card, the edge Horse exception, the task table with the declared standard H2+3 exception (D22), all 16 check items. Attempt 3 (after the full test run asked for a new item i09l4-07, a new position of i09l1-05 and a G2 prompt of i09l4-04): changes requested for i09l4-07 only, because both possible moves were right. Limited round 4, approved by the owner for this item: approve, new position with one right move. Open for a later version: the boards of i09-c02 / i09-c09 and i09-c15 / i09-c16 show each other's move; the continuation in i09-c10.key (not shown in assessments) depends on Red."
+        }
+      ]
+    },
+    {
+      "id": "i09l4-02",
+      "version": 1,
+      "contentHash": "885debdec5035786403f2dad18a342b083c20487cf5614e15aeab9da2100d3f5",
+      "author": "implementer-S3.7.b",
+      "checks": [
+        {
+          "name": "content validator + pool validator + release test + pilot-i09-unit + pilot-i09-lessons + pilot-i09-pool + pilot-i09-task + pilot-i09-texts",
+          "tool": "npx vitest run src/content",
+          "result": "pass",
+          "at": "2026-12-24"
+        }
+      ],
+      "reviews": [
+        {
+          "role": "wording-reviewer",
+          "by": "codex-wording-reviewer-S3.7.b",
+          "at": "2026-12-24",
+          "verdict": "approve",
+          "scope": [
+            "en",
+            "vi"
+          ],
+          "notes": "Codex wording review, independent of the Codex copywriter. Round 1: changes requested (13 texts), applied and confirmed. After the chess review replaced positions, round 2: changes requested (6 of 40 changed texts), applied. Round 3 (seven texts with the minor remarks of the chess review): approve. The texts of the late changes (i09l1-05, i09l4-04, i09l4-07) were written by a Codex copywriter and approved by another Codex reviewer."
+        },
+        {
+          "role": "content-reviewer",
+          "by": "content-reviewer-S3.7.b",
+          "at": "2026-12-24",
+          "verdict": "approve",
+          "scope": [
+            "chess",
+            "en",
+            "vi",
+            "assessment"
+          ],
+          "notes": "Attempt 1 changes requested (a false prompt, a wrong reason, texts about a Horse that is not there, a pool item too close to a lesson, misconception tags). Attempt 2: approve; the text remarks were applied and checked again by the wording reviewer. Checked: guard points of both Horses, tables, lines and named continuations on the boards, the Five-Seven card, the edge Horse exception, the task table with the declared standard H2+3 exception (D22), all 16 check items. Attempt 3 (after the full test run asked for a new item i09l4-07, a new position of i09l1-05 and a G2 prompt of i09l4-04): changes requested for i09l4-07 only, because both possible moves were right. Limited round 4, approved by the owner for this item: approve, new position with one right move. Open for a later version: the boards of i09-c02 / i09-c09 and i09-c15 / i09-c16 show each other's move; the continuation in i09-c10.key (not shown in assessments) depends on Red."
+        }
+      ]
+    },
+    {
+      "id": "i09l4-03",
+      "version": 1,
+      "contentHash": "7ea492079c5ac1d960d9e8f3d5dfac443beb29f6788d3b8cb29a721ac98208f2",
+      "author": "implementer-S3.7.b",
+      "checks": [
+        {
+          "name": "content validator + pool validator + release test + pilot-i09-unit + pilot-i09-lessons + pilot-i09-pool + pilot-i09-task + pilot-i09-texts",
+          "tool": "npx vitest run src/content",
+          "result": "pass",
+          "at": "2026-12-24"
+        }
+      ],
+      "reviews": [
+        {
+          "role": "wording-reviewer",
+          "by": "codex-wording-reviewer-S3.7.b",
+          "at": "2026-12-24",
+          "verdict": "approve",
+          "scope": [
+            "en",
+            "vi"
+          ],
+          "notes": "Codex wording review, independent of the Codex copywriter. Round 1: changes requested (13 texts), applied and confirmed. After the chess review replaced positions, round 2: changes requested (6 of 40 changed texts), applied. Round 3 (seven texts with the minor remarks of the chess review): approve. The texts of the late changes (i09l1-05, i09l4-04, i09l4-07) were written by a Codex copywriter and approved by another Codex reviewer."
+        },
+        {
+          "role": "content-reviewer",
+          "by": "content-reviewer-S3.7.b",
+          "at": "2026-12-24",
+          "verdict": "approve",
+          "scope": [
+            "chess",
+            "en",
+            "vi",
+            "assessment"
+          ],
+          "notes": "Attempt 1 changes requested (a false prompt, a wrong reason, texts about a Horse that is not there, a pool item too close to a lesson, misconception tags). Attempt 2: approve; the text remarks were applied and checked again by the wording reviewer. Checked: guard points of both Horses, tables, lines and named continuations on the boards, the Five-Seven card, the edge Horse exception, the task table with the declared standard H2+3 exception (D22), all 16 check items. Attempt 3 (after the full test run asked for a new item i09l4-07, a new position of i09l1-05 and a G2 prompt of i09l4-04): changes requested for i09l4-07 only, because both possible moves were right. Limited round 4, approved by the owner for this item: approve, new position with one right move. Open for a later version: the boards of i09-c02 / i09-c09 and i09-c15 / i09-c16 show each other's move; the continuation in i09-c10.key (not shown in assessments) depends on Red."
+        }
+      ]
+    },
+    {
+      "id": "i09l4-04",
+      "version": 1,
+      "contentHash": "0c48e2bbc00df987bb68303aecf34478af2adbc8e1c3ceb9a346508894874fb0",
+      "author": "implementer-S3.7.b",
+      "checks": [
+        {
+          "name": "content validator + pool validator + release test + pilot-i09-unit + pilot-i09-lessons + pilot-i09-pool + pilot-i09-task + pilot-i09-texts",
+          "tool": "npx vitest run src/content",
+          "result": "pass",
+          "at": "2026-12-24"
+        }
+      ],
+      "reviews": [
+        {
+          "role": "wording-reviewer",
+          "by": "codex-wording-reviewer-S3.7.b",
+          "at": "2026-12-24",
+          "verdict": "approve",
+          "scope": [
+            "en",
+            "vi"
+          ],
+          "notes": "Codex wording review, independent of the Codex copywriter. Round 1: changes requested (13 texts), applied and confirmed. After the chess review replaced positions, round 2: changes requested (6 of 40 changed texts), applied. Round 3 (seven texts with the minor remarks of the chess review): approve. The texts of the late changes (i09l1-05, i09l4-04, i09l4-07) were written by a Codex copywriter and approved by another Codex reviewer."
+        },
+        {
+          "role": "content-reviewer",
+          "by": "content-reviewer-S3.7.b",
+          "at": "2026-12-24",
+          "verdict": "approve",
+          "scope": [
+            "chess",
+            "en",
+            "vi",
+            "assessment"
+          ],
+          "notes": "Attempt 1 changes requested (a false prompt, a wrong reason, texts about a Horse that is not there, a pool item too close to a lesson, misconception tags). Attempt 2: approve; the text remarks were applied and checked again by the wording reviewer. Checked: guard points of both Horses, tables, lines and named continuations on the boards, the Five-Seven card, the edge Horse exception, the task table with the declared standard H2+3 exception (D22), all 16 check items. Attempt 3 (after the full test run asked for a new item i09l4-07, a new position of i09l1-05 and a G2 prompt of i09l4-04): changes requested for i09l4-07 only, because both possible moves were right. Limited round 4, approved by the owner for this item: approve, new position with one right move. Open for a later version: the boards of i09-c02 / i09-c09 and i09-c15 / i09-c16 show each other's move; the continuation in i09-c10.key (not shown in assessments) depends on Red."
+        }
+      ]
+    },
+    {
+      "id": "i09l4-05",
+      "version": 1,
+      "contentHash": "bd7c374eedf00a035ff8ac3b1b04ede944519ba355334c1166f55a3910c8ddb6",
+      "author": "implementer-S3.7.b",
+      "checks": [
+        {
+          "name": "content validator + pool validator + release test + pilot-i09-unit + pilot-i09-lessons + pilot-i09-pool + pilot-i09-task + pilot-i09-texts",
+          "tool": "npx vitest run src/content",
+          "result": "pass",
+          "at": "2026-12-24"
+        }
+      ],
+      "reviews": [
+        {
+          "role": "wording-reviewer",
+          "by": "codex-wording-reviewer-S3.7.b",
+          "at": "2026-12-24",
+          "verdict": "approve",
+          "scope": [
+            "en",
+            "vi"
+          ],
+          "notes": "Codex wording review, independent of the Codex copywriter. Round 1: changes requested (13 texts), applied and confirmed. After the chess review replaced positions, round 2: changes requested (6 of 40 changed texts), applied. Round 3 (seven texts with the minor remarks of the chess review): approve. The texts of the late changes (i09l1-05, i09l4-04, i09l4-07) were written by a Codex copywriter and approved by another Codex reviewer."
+        },
+        {
+          "role": "content-reviewer",
+          "by": "content-reviewer-S3.7.b",
+          "at": "2026-12-24",
+          "verdict": "approve",
+          "scope": [
+            "chess",
+            "en",
+            "vi",
+            "assessment"
+          ],
+          "notes": "Attempt 1 changes requested (a false prompt, a wrong reason, texts about a Horse that is not there, a pool item too close to a lesson, misconception tags). Attempt 2: approve; the text remarks were applied and checked again by the wording reviewer. Checked: guard points of both Horses, tables, lines and named continuations on the boards, the Five-Seven card, the edge Horse exception, the task table with the declared standard H2+3 exception (D22), all 16 check items. Attempt 3 (after the full test run asked for a new item i09l4-07, a new position of i09l1-05 and a G2 prompt of i09l4-04): changes requested for i09l4-07 only, because both possible moves were right. Limited round 4, approved by the owner for this item: approve, new position with one right move. Open for a later version: the boards of i09-c02 / i09-c09 and i09-c15 / i09-c16 show each other's move; the continuation in i09-c10.key (not shown in assessments) depends on Red."
+        }
+      ]
+    },
+    {
+      "id": "i09l4-06",
+      "version": 1,
+      "contentHash": "10c8d222f297d9ecec479ead821771b275757a4d9a98583030d970170fda7efe",
+      "author": "implementer-S3.7.b",
+      "checks": [
+        {
+          "name": "content validator + pool validator + release test + pilot-i09-unit + pilot-i09-lessons + pilot-i09-pool + pilot-i09-task + pilot-i09-texts",
+          "tool": "npx vitest run src/content",
+          "result": "pass",
+          "at": "2026-12-24"
+        }
+      ],
+      "reviews": [
+        {
+          "role": "wording-reviewer",
+          "by": "codex-wording-reviewer-S3.7.b",
+          "at": "2026-12-24",
+          "verdict": "approve",
+          "scope": [
+            "en",
+            "vi"
+          ],
+          "notes": "Codex wording review, independent of the Codex copywriter. Round 1: changes requested (13 texts), applied and confirmed. After the chess review replaced positions, round 2: changes requested (6 of 40 changed texts), applied. Round 3 (seven texts with the minor remarks of the chess review): approve. The texts of the late changes (i09l1-05, i09l4-04, i09l4-07) were written by a Codex copywriter and approved by another Codex reviewer."
+        },
+        {
+          "role": "content-reviewer",
+          "by": "content-reviewer-S3.7.b",
+          "at": "2026-12-24",
+          "verdict": "approve",
+          "scope": [
+            "chess",
+            "en",
+            "vi",
+            "assessment"
+          ],
+          "notes": "Attempt 1 changes requested (a false prompt, a wrong reason, texts about a Horse that is not there, a pool item too close to a lesson, misconception tags). Attempt 2: approve; the text remarks were applied and checked again by the wording reviewer. Checked: guard points of both Horses, tables, lines and named continuations on the boards, the Five-Seven card, the edge Horse exception, the task table with the declared standard H2+3 exception (D22), all 16 check items. Attempt 3 (after the full test run asked for a new item i09l4-07, a new position of i09l1-05 and a G2 prompt of i09l4-04): changes requested for i09l4-07 only, because both possible moves were right. Limited round 4, approved by the owner for this item: approve, new position with one right move. Open for a later version: the boards of i09-c02 / i09-c09 and i09-c15 / i09-c16 show each other's move; the continuation in i09-c10.key (not shown in assessments) depends on Red."
+        }
+      ]
+    },
+    {
+      "id": "i09l4-07",
+      "version": 1,
+      "contentHash": "023f908b3e79b1598e25ba9632c8951dbc62a97320994e8e3814f9d3e9c0cd46",
+      "author": "implementer-S3.7.b",
+      "checks": [
+        {
+          "name": "content validator + pool validator + release test + pilot-i09-unit + pilot-i09-lessons + pilot-i09-pool + pilot-i09-task + pilot-i09-texts",
+          "tool": "npx vitest run src/content",
+          "result": "pass",
+          "at": "2026-12-24"
+        }
+      ],
+      "reviews": [
+        {
+          "role": "wording-reviewer",
+          "by": "codex-wording-reviewer-S3.7.b",
+          "at": "2026-12-24",
+          "verdict": "approve",
+          "scope": [
+            "en",
+            "vi"
+          ],
+          "notes": "Codex wording review, independent of the Codex copywriter. Round 1: changes requested (13 texts), applied and confirmed. After the chess review replaced positions, round 2: changes requested (6 of 40 changed texts), applied. Round 3 (seven texts with the minor remarks of the chess review): approve. The texts of the late changes (i09l1-05, i09l4-04, i09l4-07) were written by a Codex copywriter and approved by another Codex reviewer."
+        },
+        {
+          "role": "content-reviewer",
+          "by": "content-reviewer-S3.7.b",
+          "at": "2026-12-24",
+          "verdict": "approve",
+          "scope": [
+            "chess",
+            "en",
+            "vi",
+            "assessment"
+          ],
+          "notes": "Attempt 1 changes requested (a false prompt, a wrong reason, texts about a Horse that is not there, a pool item too close to a lesson, misconception tags). Attempt 2: approve; the text remarks were applied and checked again by the wording reviewer. Checked: guard points of both Horses, tables, lines and named continuations on the boards, the Five-Seven card, the edge Horse exception, the task table with the declared standard H2+3 exception (D22), all 16 check items. Attempt 3 (after the full test run asked for a new item i09l4-07, a new position of i09l1-05 and a G2 prompt of i09l4-04): changes requested for i09l4-07 only, because both possible moves were right. Limited round 4, approved by the owner for this item: approve, new position with one right move. Open for a later version: the boards of i09-c02 / i09-c09 and i09-c15 / i09-c16 show each other's move; the continuation in i09-c10.key (not shown in assessments) depends on Red."
+        }
+      ]
+    },
+    {
+      "id": "i09-g1",
+      "version": 1,
+      "contentHash": "d434dd03e1bf4f82d94cabb56dadb0ddcfe9f499054a3385bf9f659abf6a45e7",
+      "author": "implementer-S3.7.b",
+      "checks": [
+        {
+          "name": "content validator + pool validator + release test + pilot-i09-unit + pilot-i09-lessons + pilot-i09-pool + pilot-i09-task + pilot-i09-texts",
+          "tool": "npx vitest run src/content",
+          "result": "pass",
+          "at": "2026-12-24"
+        }
+      ],
+      "reviews": [
+        {
+          "role": "wording-reviewer",
+          "by": "codex-wording-reviewer-S3.7.b",
+          "at": "2026-12-24",
+          "verdict": "approve",
+          "scope": [
+            "en",
+            "vi"
+          ],
+          "notes": "Codex wording review, independent of the Codex copywriter. Round 1: changes requested (13 texts), applied and confirmed. After the chess review replaced positions, round 2: changes requested (6 of 40 changed texts), applied. Round 3 (seven texts with the minor remarks of the chess review): approve. The texts of the late changes (i09l1-05, i09l4-04, i09l4-07) were written by a Codex copywriter and approved by another Codex reviewer."
+        },
+        {
+          "role": "content-reviewer",
+          "by": "content-reviewer-S3.7.b",
+          "at": "2026-12-24",
+          "verdict": "approve",
+          "scope": [
+            "chess",
+            "en",
+            "vi",
+            "assessment"
+          ],
+          "notes": "Attempt 1 changes requested (a false prompt, a wrong reason, texts about a Horse that is not there, a pool item too close to a lesson, misconception tags). Attempt 2: approve; the text remarks were applied and checked again by the wording reviewer. Checked: guard points of both Horses, tables, lines and named continuations on the boards, the Five-Seven card, the edge Horse exception, the task table with the declared standard H2+3 exception (D22), all 16 check items. Attempt 3 (after the full test run asked for a new item i09l4-07, a new position of i09l1-05 and a G2 prompt of i09l4-04): changes requested for i09l4-07 only, because both possible moves were right. Limited round 4, approved by the owner for this item: approve, new position with one right move. Open for a later version: the boards of i09-c02 / i09-c09 and i09-c15 / i09-c16 show each other's move; the continuation in i09-c10.key (not shown in assessments) depends on Red."
+        }
+      ]
+    },
+    {
+      "id": "i09-c01",
+      "version": 1,
+      "contentHash": "a5aa5a743524932cea5f5e4217fb3161a64f6d179a2521106c4288956768a0d6",
+      "author": "implementer-S3.7.b",
+      "checks": [
+        {
+          "name": "content validator + pool validator + release test + pilot-i09-unit + pilot-i09-lessons + pilot-i09-pool + pilot-i09-task + pilot-i09-texts",
+          "tool": "npx vitest run src/content",
+          "result": "pass",
+          "at": "2026-12-24"
+        }
+      ],
+      "reviews": [
+        {
+          "role": "wording-reviewer",
+          "by": "codex-wording-reviewer-S3.7.b",
+          "at": "2026-12-24",
+          "verdict": "approve",
+          "scope": [
+            "en",
+            "vi"
+          ],
+          "notes": "Codex wording review, independent of the Codex copywriter. Round 1: changes requested (13 texts), applied and confirmed. After the chess review replaced positions, round 2: changes requested (6 of 40 changed texts), applied. Round 3 (seven texts with the minor remarks of the chess review): approve. The texts of the late changes (i09l1-05, i09l4-04, i09l4-07) were written by a Codex copywriter and approved by another Codex reviewer."
+        },
+        {
+          "role": "content-reviewer",
+          "by": "content-reviewer-S3.7.b",
+          "at": "2026-12-24",
+          "verdict": "approve",
+          "scope": [
+            "chess",
+            "en",
+            "vi",
+            "assessment"
+          ],
+          "notes": "Attempt 1 changes requested (a false prompt, a wrong reason, texts about a Horse that is not there, a pool item too close to a lesson, misconception tags). Attempt 2: approve; the text remarks were applied and checked again by the wording reviewer. Checked: guard points of both Horses, tables, lines and named continuations on the boards, the Five-Seven card, the edge Horse exception, the task table with the declared standard H2+3 exception (D22), all 16 check items. Attempt 3 (after the full test run asked for a new item i09l4-07, a new position of i09l1-05 and a G2 prompt of i09l4-04): changes requested for i09l4-07 only, because both possible moves were right. Limited round 4, approved by the owner for this item: approve, new position with one right move. Open for a later version: the boards of i09-c02 / i09-c09 and i09-c15 / i09-c16 show each other's move; the continuation in i09-c10.key (not shown in assessments) depends on Red."
+        }
+      ]
+    },
+    {
+      "id": "i09-c02",
+      "version": 1,
+      "contentHash": "034e3060b7e979150dcb0fc6dca9e6467231c502c28c0e104c0ccbe5293fb0c7",
+      "author": "implementer-S3.7.b",
+      "checks": [
+        {
+          "name": "content validator + pool validator + release test + pilot-i09-unit + pilot-i09-lessons + pilot-i09-pool + pilot-i09-task + pilot-i09-texts",
+          "tool": "npx vitest run src/content",
+          "result": "pass",
+          "at": "2026-12-24"
+        }
+      ],
+      "reviews": [
+        {
+          "role": "wording-reviewer",
+          "by": "codex-wording-reviewer-S3.7.b",
+          "at": "2026-12-24",
+          "verdict": "approve",
+          "scope": [
+            "en",
+            "vi"
+          ],
+          "notes": "Codex wording review, independent of the Codex copywriter. Round 1: changes requested (13 texts), applied and confirmed. After the chess review replaced positions, round 2: changes requested (6 of 40 changed texts), applied. Round 3 (seven texts with the minor remarks of the chess review): approve. The texts of the late changes (i09l1-05, i09l4-04, i09l4-07) were written by a Codex copywriter and approved by another Codex reviewer."
+        },
+        {
+          "role": "content-reviewer",
+          "by": "content-reviewer-S3.7.b",
+          "at": "2026-12-24",
+          "verdict": "approve",
+          "scope": [
+            "chess",
+            "en",
+            "vi",
+            "assessment"
+          ],
+          "notes": "Attempt 1 changes requested (a false prompt, a wrong reason, texts about a Horse that is not there, a pool item too close to a lesson, misconception tags). Attempt 2: approve; the text remarks were applied and checked again by the wording reviewer. Checked: guard points of both Horses, tables, lines and named continuations on the boards, the Five-Seven card, the edge Horse exception, the task table with the declared standard H2+3 exception (D22), all 16 check items. Attempt 3 (after the full test run asked for a new item i09l4-07, a new position of i09l1-05 and a G2 prompt of i09l4-04): changes requested for i09l4-07 only, because both possible moves were right. Limited round 4, approved by the owner for this item: approve, new position with one right move. Open for a later version: the boards of i09-c02 / i09-c09 and i09-c15 / i09-c16 show each other's move; the continuation in i09-c10.key (not shown in assessments) depends on Red."
+        }
+      ]
+    },
+    {
+      "id": "i09-c03",
+      "version": 1,
+      "contentHash": "7ee3359b56f825185eb79148698615e64917d34bfdeaaa16f0a8584a3946433e",
+      "author": "implementer-S3.7.b",
+      "checks": [
+        {
+          "name": "content validator + pool validator + release test + pilot-i09-unit + pilot-i09-lessons + pilot-i09-pool + pilot-i09-task + pilot-i09-texts",
+          "tool": "npx vitest run src/content",
+          "result": "pass",
+          "at": "2026-12-24"
+        }
+      ],
+      "reviews": [
+        {
+          "role": "wording-reviewer",
+          "by": "codex-wording-reviewer-S3.7.b",
+          "at": "2026-12-24",
+          "verdict": "approve",
+          "scope": [
+            "en",
+            "vi"
+          ],
+          "notes": "Codex wording review, independent of the Codex copywriter. Round 1: changes requested (13 texts), applied and confirmed. After the chess review replaced positions, round 2: changes requested (6 of 40 changed texts), applied. Round 3 (seven texts with the minor remarks of the chess review): approve. The texts of the late changes (i09l1-05, i09l4-04, i09l4-07) were written by a Codex copywriter and approved by another Codex reviewer."
+        },
+        {
+          "role": "content-reviewer",
+          "by": "content-reviewer-S3.7.b",
+          "at": "2026-12-24",
+          "verdict": "approve",
+          "scope": [
+            "chess",
+            "en",
+            "vi",
+            "assessment"
+          ],
+          "notes": "Attempt 1 changes requested (a false prompt, a wrong reason, texts about a Horse that is not there, a pool item too close to a lesson, misconception tags). Attempt 2: approve; the text remarks were applied and checked again by the wording reviewer. Checked: guard points of both Horses, tables, lines and named continuations on the boards, the Five-Seven card, the edge Horse exception, the task table with the declared standard H2+3 exception (D22), all 16 check items. Attempt 3 (after the full test run asked for a new item i09l4-07, a new position of i09l1-05 and a G2 prompt of i09l4-04): changes requested for i09l4-07 only, because both possible moves were right. Limited round 4, approved by the owner for this item: approve, new position with one right move. Open for a later version: the boards of i09-c02 / i09-c09 and i09-c15 / i09-c16 show each other's move; the continuation in i09-c10.key (not shown in assessments) depends on Red."
+        }
+      ]
+    },
+    {
+      "id": "i09-c04",
+      "version": 1,
+      "contentHash": "430db7496e47707ff436e1bdbd5f48dca9749de966a55372664d71a81e6ec0e3",
+      "author": "implementer-S3.7.b",
+      "checks": [
+        {
+          "name": "content validator + pool validator + release test + pilot-i09-unit + pilot-i09-lessons + pilot-i09-pool + pilot-i09-task + pilot-i09-texts",
+          "tool": "npx vitest run src/content",
+          "result": "pass",
+          "at": "2026-12-24"
+        }
+      ],
+      "reviews": [
+        {
+          "role": "wording-reviewer",
+          "by": "codex-wording-reviewer-S3.7.b",
+          "at": "2026-12-24",
+          "verdict": "approve",
+          "scope": [
+            "en",
+            "vi"
+          ],
+          "notes": "Codex wording review, independent of the Codex copywriter. Round 1: changes requested (13 texts), applied and confirmed. After the chess review replaced positions, round 2: changes requested (6 of 40 changed texts), applied. Round 3 (seven texts with the minor remarks of the chess review): approve. The texts of the late changes (i09l1-05, i09l4-04, i09l4-07) were written by a Codex copywriter and approved by another Codex reviewer."
+        },
+        {
+          "role": "content-reviewer",
+          "by": "content-reviewer-S3.7.b",
+          "at": "2026-12-24",
+          "verdict": "approve",
+          "scope": [
+            "chess",
+            "en",
+            "vi",
+            "assessment"
+          ],
+          "notes": "Attempt 1 changes requested (a false prompt, a wrong reason, texts about a Horse that is not there, a pool item too close to a lesson, misconception tags). Attempt 2: approve; the text remarks were applied and checked again by the wording reviewer. Checked: guard points of both Horses, tables, lines and named continuations on the boards, the Five-Seven card, the edge Horse exception, the task table with the declared standard H2+3 exception (D22), all 16 check items. Attempt 3 (after the full test run asked for a new item i09l4-07, a new position of i09l1-05 and a G2 prompt of i09l4-04): changes requested for i09l4-07 only, because both possible moves were right. Limited round 4, approved by the owner for this item: approve, new position with one right move. Open for a later version: the boards of i09-c02 / i09-c09 and i09-c15 / i09-c16 show each other's move; the continuation in i09-c10.key (not shown in assessments) depends on Red."
+        }
+      ]
+    },
+    {
+      "id": "i09-c05",
+      "version": 1,
+      "contentHash": "39e8fee298a57ac465aab2b3e2db34361c78e0b737cca09769c7e31dc216917e",
+      "author": "implementer-S3.7.b",
+      "checks": [
+        {
+          "name": "content validator + pool validator + release test + pilot-i09-unit + pilot-i09-lessons + pilot-i09-pool + pilot-i09-task + pilot-i09-texts",
+          "tool": "npx vitest run src/content",
+          "result": "pass",
+          "at": "2026-12-24"
+        }
+      ],
+      "reviews": [
+        {
+          "role": "wording-reviewer",
+          "by": "codex-wording-reviewer-S3.7.b",
+          "at": "2026-12-24",
+          "verdict": "approve",
+          "scope": [
+            "en",
+            "vi"
+          ],
+          "notes": "Codex wording review, independent of the Codex copywriter. Round 1: changes requested (13 texts), applied and confirmed. After the chess review replaced positions, round 2: changes requested (6 of 40 changed texts), applied. Round 3 (seven texts with the minor remarks of the chess review): approve. The texts of the late changes (i09l1-05, i09l4-04, i09l4-07) were written by a Codex copywriter and approved by another Codex reviewer."
+        },
+        {
+          "role": "content-reviewer",
+          "by": "content-reviewer-S3.7.b",
+          "at": "2026-12-24",
+          "verdict": "approve",
+          "scope": [
+            "chess",
+            "en",
+            "vi",
+            "assessment"
+          ],
+          "notes": "Attempt 1 changes requested (a false prompt, a wrong reason, texts about a Horse that is not there, a pool item too close to a lesson, misconception tags). Attempt 2: approve; the text remarks were applied and checked again by the wording reviewer. Checked: guard points of both Horses, tables, lines and named continuations on the boards, the Five-Seven card, the edge Horse exception, the task table with the declared standard H2+3 exception (D22), all 16 check items. Attempt 3 (after the full test run asked for a new item i09l4-07, a new position of i09l1-05 and a G2 prompt of i09l4-04): changes requested for i09l4-07 only, because both possible moves were right. Limited round 4, approved by the owner for this item: approve, new position with one right move. Open for a later version: the boards of i09-c02 / i09-c09 and i09-c15 / i09-c16 show each other's move; the continuation in i09-c10.key (not shown in assessments) depends on Red."
+        }
+      ]
+    },
+    {
+      "id": "i09-c06",
+      "version": 1,
+      "contentHash": "015ca6a5bdc821af7608c77aed8d35d0129823248e0102559e069053ddee889b",
+      "author": "implementer-S3.7.b",
+      "checks": [
+        {
+          "name": "content validator + pool validator + release test + pilot-i09-unit + pilot-i09-lessons + pilot-i09-pool + pilot-i09-task + pilot-i09-texts",
+          "tool": "npx vitest run src/content",
+          "result": "pass",
+          "at": "2026-12-24"
+        }
+      ],
+      "reviews": [
+        {
+          "role": "wording-reviewer",
+          "by": "codex-wording-reviewer-S3.7.b",
+          "at": "2026-12-24",
+          "verdict": "approve",
+          "scope": [
+            "en",
+            "vi"
+          ],
+          "notes": "Codex wording review, independent of the Codex copywriter. Round 1: changes requested (13 texts), applied and confirmed. After the chess review replaced positions, round 2: changes requested (6 of 40 changed texts), applied. Round 3 (seven texts with the minor remarks of the chess review): approve. The texts of the late changes (i09l1-05, i09l4-04, i09l4-07) were written by a Codex copywriter and approved by another Codex reviewer."
+        },
+        {
+          "role": "content-reviewer",
+          "by": "content-reviewer-S3.7.b",
+          "at": "2026-12-24",
+          "verdict": "approve",
+          "scope": [
+            "chess",
+            "en",
+            "vi",
+            "assessment"
+          ],
+          "notes": "Attempt 1 changes requested (a false prompt, a wrong reason, texts about a Horse that is not there, a pool item too close to a lesson, misconception tags). Attempt 2: approve; the text remarks were applied and checked again by the wording reviewer. Checked: guard points of both Horses, tables, lines and named continuations on the boards, the Five-Seven card, the edge Horse exception, the task table with the declared standard H2+3 exception (D22), all 16 check items. Attempt 3 (after the full test run asked for a new item i09l4-07, a new position of i09l1-05 and a G2 prompt of i09l4-04): changes requested for i09l4-07 only, because both possible moves were right. Limited round 4, approved by the owner for this item: approve, new position with one right move. Open for a later version: the boards of i09-c02 / i09-c09 and i09-c15 / i09-c16 show each other's move; the continuation in i09-c10.key (not shown in assessments) depends on Red."
+        }
+      ]
+    },
+    {
+      "id": "i09-c07",
+      "version": 1,
+      "contentHash": "0118cb2d6934c3bf2d79879d97ad0785b1fb49e0f91f2574cdeb0099cf97cbe0",
+      "author": "implementer-S3.7.b",
+      "checks": [
+        {
+          "name": "content validator + pool validator + release test + pilot-i09-unit + pilot-i09-lessons + pilot-i09-pool + pilot-i09-task + pilot-i09-texts",
+          "tool": "npx vitest run src/content",
+          "result": "pass",
+          "at": "2026-12-24"
+        }
+      ],
+      "reviews": [
+        {
+          "role": "wording-reviewer",
+          "by": "codex-wording-reviewer-S3.7.b",
+          "at": "2026-12-24",
+          "verdict": "approve",
+          "scope": [
+            "en",
+            "vi"
+          ],
+          "notes": "Codex wording review, independent of the Codex copywriter. Round 1: changes requested (13 texts), applied and confirmed. After the chess review replaced positions, round 2: changes requested (6 of 40 changed texts), applied. Round 3 (seven texts with the minor remarks of the chess review): approve. The texts of the late changes (i09l1-05, i09l4-04, i09l4-07) were written by a Codex copywriter and approved by another Codex reviewer."
+        },
+        {
+          "role": "content-reviewer",
+          "by": "content-reviewer-S3.7.b",
+          "at": "2026-12-24",
+          "verdict": "approve",
+          "scope": [
+            "chess",
+            "en",
+            "vi",
+            "assessment"
+          ],
+          "notes": "Attempt 1 changes requested (a false prompt, a wrong reason, texts about a Horse that is not there, a pool item too close to a lesson, misconception tags). Attempt 2: approve; the text remarks were applied and checked again by the wording reviewer. Checked: guard points of both Horses, tables, lines and named continuations on the boards, the Five-Seven card, the edge Horse exception, the task table with the declared standard H2+3 exception (D22), all 16 check items. Attempt 3 (after the full test run asked for a new item i09l4-07, a new position of i09l1-05 and a G2 prompt of i09l4-04): changes requested for i09l4-07 only, because both possible moves were right. Limited round 4, approved by the owner for this item: approve, new position with one right move. Open for a later version: the boards of i09-c02 / i09-c09 and i09-c15 / i09-c16 show each other's move; the continuation in i09-c10.key (not shown in assessments) depends on Red."
+        }
+      ]
+    },
+    {
+      "id": "i09-c08",
+      "version": 1,
+      "contentHash": "e1ca22d1084372b8b115a2ee9bfa06bfa3b1f038685d514217abc096a45c55bc",
+      "author": "implementer-S3.7.b",
+      "checks": [
+        {
+          "name": "content validator + pool validator + release test + pilot-i09-unit + pilot-i09-lessons + pilot-i09-pool + pilot-i09-task + pilot-i09-texts",
+          "tool": "npx vitest run src/content",
+          "result": "pass",
+          "at": "2026-12-24"
+        }
+      ],
+      "reviews": [
+        {
+          "role": "wording-reviewer",
+          "by": "codex-wording-reviewer-S3.7.b",
+          "at": "2026-12-24",
+          "verdict": "approve",
+          "scope": [
+            "en",
+            "vi"
+          ],
+          "notes": "Codex wording review, independent of the Codex copywriter. Round 1: changes requested (13 texts), applied and confirmed. After the chess review replaced positions, round 2: changes requested (6 of 40 changed texts), applied. Round 3 (seven texts with the minor remarks of the chess review): approve. The texts of the late changes (i09l1-05, i09l4-04, i09l4-07) were written by a Codex copywriter and approved by another Codex reviewer."
+        },
+        {
+          "role": "content-reviewer",
+          "by": "content-reviewer-S3.7.b",
+          "at": "2026-12-24",
+          "verdict": "approve",
+          "scope": [
+            "chess",
+            "en",
+            "vi",
+            "assessment"
+          ],
+          "notes": "Attempt 1 changes requested (a false prompt, a wrong reason, texts about a Horse that is not there, a pool item too close to a lesson, misconception tags). Attempt 2: approve; the text remarks were applied and checked again by the wording reviewer. Checked: guard points of both Horses, tables, lines and named continuations on the boards, the Five-Seven card, the edge Horse exception, the task table with the declared standard H2+3 exception (D22), all 16 check items. Attempt 3 (after the full test run asked for a new item i09l4-07, a new position of i09l1-05 and a G2 prompt of i09l4-04): changes requested for i09l4-07 only, because both possible moves were right. Limited round 4, approved by the owner for this item: approve, new position with one right move. Open for a later version: the boards of i09-c02 / i09-c09 and i09-c15 / i09-c16 show each other's move; the continuation in i09-c10.key (not shown in assessments) depends on Red."
+        }
+      ]
+    },
+    {
+      "id": "i09-c09",
+      "version": 1,
+      "contentHash": "9aef94127fa03a41fb0297fddabf0a2dae2d9f0887d966400c8483142d073221",
+      "author": "implementer-S3.7.b",
+      "checks": [
+        {
+          "name": "content validator + pool validator + release test + pilot-i09-unit + pilot-i09-lessons + pilot-i09-pool + pilot-i09-task + pilot-i09-texts",
+          "tool": "npx vitest run src/content",
+          "result": "pass",
+          "at": "2026-12-24"
+        }
+      ],
+      "reviews": [
+        {
+          "role": "wording-reviewer",
+          "by": "codex-wording-reviewer-S3.7.b",
+          "at": "2026-12-24",
+          "verdict": "approve",
+          "scope": [
+            "en",
+            "vi"
+          ],
+          "notes": "Codex wording review, independent of the Codex copywriter. Round 1: changes requested (13 texts), applied and confirmed. After the chess review replaced positions, round 2: changes requested (6 of 40 changed texts), applied. Round 3 (seven texts with the minor remarks of the chess review): approve. The texts of the late changes (i09l1-05, i09l4-04, i09l4-07) were written by a Codex copywriter and approved by another Codex reviewer."
+        },
+        {
+          "role": "content-reviewer",
+          "by": "content-reviewer-S3.7.b",
+          "at": "2026-12-24",
+          "verdict": "approve",
+          "scope": [
+            "chess",
+            "en",
+            "vi",
+            "assessment"
+          ],
+          "notes": "Attempt 1 changes requested (a false prompt, a wrong reason, texts about a Horse that is not there, a pool item too close to a lesson, misconception tags). Attempt 2: approve; the text remarks were applied and checked again by the wording reviewer. Checked: guard points of both Horses, tables, lines and named continuations on the boards, the Five-Seven card, the edge Horse exception, the task table with the declared standard H2+3 exception (D22), all 16 check items. Attempt 3 (after the full test run asked for a new item i09l4-07, a new position of i09l1-05 and a G2 prompt of i09l4-04): changes requested for i09l4-07 only, because both possible moves were right. Limited round 4, approved by the owner for this item: approve, new position with one right move. Open for a later version: the boards of i09-c02 / i09-c09 and i09-c15 / i09-c16 show each other's move; the continuation in i09-c10.key (not shown in assessments) depends on Red."
+        }
+      ]
+    },
+    {
+      "id": "i09-c10",
+      "version": 1,
+      "contentHash": "fe1c1b170d3e7afa841b4e332f94cd8d72720922800e215244df93cee1805861",
+      "author": "implementer-S3.7.b",
+      "checks": [
+        {
+          "name": "content validator + pool validator + release test + pilot-i09-unit + pilot-i09-lessons + pilot-i09-pool + pilot-i09-task + pilot-i09-texts",
+          "tool": "npx vitest run src/content",
+          "result": "pass",
+          "at": "2026-12-24"
+        }
+      ],
+      "reviews": [
+        {
+          "role": "wording-reviewer",
+          "by": "codex-wording-reviewer-S3.7.b",
+          "at": "2026-12-24",
+          "verdict": "approve",
+          "scope": [
+            "en",
+            "vi"
+          ],
+          "notes": "Codex wording review, independent of the Codex copywriter. Round 1: changes requested (13 texts), applied and confirmed. After the chess review replaced positions, round 2: changes requested (6 of 40 changed texts), applied. Round 3 (seven texts with the minor remarks of the chess review): approve. The texts of the late changes (i09l1-05, i09l4-04, i09l4-07) were written by a Codex copywriter and approved by another Codex reviewer."
+        },
+        {
+          "role": "content-reviewer",
+          "by": "content-reviewer-S3.7.b",
+          "at": "2026-12-24",
+          "verdict": "approve",
+          "scope": [
+            "chess",
+            "en",
+            "vi",
+            "assessment"
+          ],
+          "notes": "Attempt 1 changes requested (a false prompt, a wrong reason, texts about a Horse that is not there, a pool item too close to a lesson, misconception tags). Attempt 2: approve; the text remarks were applied and checked again by the wording reviewer. Checked: guard points of both Horses, tables, lines and named continuations on the boards, the Five-Seven card, the edge Horse exception, the task table with the declared standard H2+3 exception (D22), all 16 check items. Attempt 3 (after the full test run asked for a new item i09l4-07, a new position of i09l1-05 and a G2 prompt of i09l4-04): changes requested for i09l4-07 only, because both possible moves were right. Limited round 4, approved by the owner for this item: approve, new position with one right move. Open for a later version: the boards of i09-c02 / i09-c09 and i09-c15 / i09-c16 show each other's move; the continuation in i09-c10.key (not shown in assessments) depends on Red."
+        }
+      ]
+    },
+    {
+      "id": "i09-c11",
+      "version": 1,
+      "contentHash": "30568afc83f9c7d296d4a3990f8e0a4a58a8807d7dca1f3b9841f631f7c98ac7",
+      "author": "implementer-S3.7.b",
+      "checks": [
+        {
+          "name": "content validator + pool validator + release test + pilot-i09-unit + pilot-i09-lessons + pilot-i09-pool + pilot-i09-task + pilot-i09-texts",
+          "tool": "npx vitest run src/content",
+          "result": "pass",
+          "at": "2026-12-24"
+        }
+      ],
+      "reviews": [
+        {
+          "role": "wording-reviewer",
+          "by": "codex-wording-reviewer-S3.7.b",
+          "at": "2026-12-24",
+          "verdict": "approve",
+          "scope": [
+            "en",
+            "vi"
+          ],
+          "notes": "Codex wording review, independent of the Codex copywriter. Round 1: changes requested (13 texts), applied and confirmed. After the chess review replaced positions, round 2: changes requested (6 of 40 changed texts), applied. Round 3 (seven texts with the minor remarks of the chess review): approve. The texts of the late changes (i09l1-05, i09l4-04, i09l4-07) were written by a Codex copywriter and approved by another Codex reviewer."
+        },
+        {
+          "role": "content-reviewer",
+          "by": "content-reviewer-S3.7.b",
+          "at": "2026-12-24",
+          "verdict": "approve",
+          "scope": [
+            "chess",
+            "en",
+            "vi",
+            "assessment"
+          ],
+          "notes": "Attempt 1 changes requested (a false prompt, a wrong reason, texts about a Horse that is not there, a pool item too close to a lesson, misconception tags). Attempt 2: approve; the text remarks were applied and checked again by the wording reviewer. Checked: guard points of both Horses, tables, lines and named continuations on the boards, the Five-Seven card, the edge Horse exception, the task table with the declared standard H2+3 exception (D22), all 16 check items. Attempt 3 (after the full test run asked for a new item i09l4-07, a new position of i09l1-05 and a G2 prompt of i09l4-04): changes requested for i09l4-07 only, because both possible moves were right. Limited round 4, approved by the owner for this item: approve, new position with one right move. Open for a later version: the boards of i09-c02 / i09-c09 and i09-c15 / i09-c16 show each other's move; the continuation in i09-c10.key (not shown in assessments) depends on Red."
+        }
+      ]
+    },
+    {
+      "id": "i09-c12",
+      "version": 1,
+      "contentHash": "61df3526ca0a8308facac7eb0298b89d93463f3318aa89a9895609457114ff4f",
+      "author": "implementer-S3.7.b",
+      "checks": [
+        {
+          "name": "content validator + pool validator + release test + pilot-i09-unit + pilot-i09-lessons + pilot-i09-pool + pilot-i09-task + pilot-i09-texts",
+          "tool": "npx vitest run src/content",
+          "result": "pass",
+          "at": "2026-12-24"
+        }
+      ],
+      "reviews": [
+        {
+          "role": "wording-reviewer",
+          "by": "codex-wording-reviewer-S3.7.b",
+          "at": "2026-12-24",
+          "verdict": "approve",
+          "scope": [
+            "en",
+            "vi"
+          ],
+          "notes": "Codex wording review, independent of the Codex copywriter. Round 1: changes requested (13 texts), applied and confirmed. After the chess review replaced positions, round 2: changes requested (6 of 40 changed texts), applied. Round 3 (seven texts with the minor remarks of the chess review): approve. The texts of the late changes (i09l1-05, i09l4-04, i09l4-07) were written by a Codex copywriter and approved by another Codex reviewer."
+        },
+        {
+          "role": "content-reviewer",
+          "by": "content-reviewer-S3.7.b",
+          "at": "2026-12-24",
+          "verdict": "approve",
+          "scope": [
+            "chess",
+            "en",
+            "vi",
+            "assessment"
+          ],
+          "notes": "Attempt 1 changes requested (a false prompt, a wrong reason, texts about a Horse that is not there, a pool item too close to a lesson, misconception tags). Attempt 2: approve; the text remarks were applied and checked again by the wording reviewer. Checked: guard points of both Horses, tables, lines and named continuations on the boards, the Five-Seven card, the edge Horse exception, the task table with the declared standard H2+3 exception (D22), all 16 check items. Attempt 3 (after the full test run asked for a new item i09l4-07, a new position of i09l1-05 and a G2 prompt of i09l4-04): changes requested for i09l4-07 only, because both possible moves were right. Limited round 4, approved by the owner for this item: approve, new position with one right move. Open for a later version: the boards of i09-c02 / i09-c09 and i09-c15 / i09-c16 show each other's move; the continuation in i09-c10.key (not shown in assessments) depends on Red."
+        }
+      ]
+    },
+    {
+      "id": "i09-c13",
+      "version": 1,
+      "contentHash": "e653b02a21e53c929752b95019b60ba5e0c178bbef9225d989e2322dec5dce8f",
+      "author": "implementer-S3.7.b",
+      "checks": [
+        {
+          "name": "content validator + pool validator + release test + pilot-i09-unit + pilot-i09-lessons + pilot-i09-pool + pilot-i09-task + pilot-i09-texts",
+          "tool": "npx vitest run src/content",
+          "result": "pass",
+          "at": "2026-12-24"
+        }
+      ],
+      "reviews": [
+        {
+          "role": "wording-reviewer",
+          "by": "codex-wording-reviewer-S3.7.b",
+          "at": "2026-12-24",
+          "verdict": "approve",
+          "scope": [
+            "en",
+            "vi"
+          ],
+          "notes": "Codex wording review, independent of the Codex copywriter. Round 1: changes requested (13 texts), applied and confirmed. After the chess review replaced positions, round 2: changes requested (6 of 40 changed texts), applied. Round 3 (seven texts with the minor remarks of the chess review): approve. The texts of the late changes (i09l1-05, i09l4-04, i09l4-07) were written by a Codex copywriter and approved by another Codex reviewer."
+        },
+        {
+          "role": "content-reviewer",
+          "by": "content-reviewer-S3.7.b",
+          "at": "2026-12-24",
+          "verdict": "approve",
+          "scope": [
+            "chess",
+            "en",
+            "vi",
+            "assessment"
+          ],
+          "notes": "Attempt 1 changes requested (a false prompt, a wrong reason, texts about a Horse that is not there, a pool item too close to a lesson, misconception tags). Attempt 2: approve; the text remarks were applied and checked again by the wording reviewer. Checked: guard points of both Horses, tables, lines and named continuations on the boards, the Five-Seven card, the edge Horse exception, the task table with the declared standard H2+3 exception (D22), all 16 check items. Attempt 3 (after the full test run asked for a new item i09l4-07, a new position of i09l1-05 and a G2 prompt of i09l4-04): changes requested for i09l4-07 only, because both possible moves were right. Limited round 4, approved by the owner for this item: approve, new position with one right move. Open for a later version: the boards of i09-c02 / i09-c09 and i09-c15 / i09-c16 show each other's move; the continuation in i09-c10.key (not shown in assessments) depends on Red."
+        }
+      ]
+    },
+    {
+      "id": "i09-c14",
+      "version": 1,
+      "contentHash": "6207cace9ef5fe2ac52381c175e1bd7277d0c0961cd76af6746692084c49eda8",
+      "author": "implementer-S3.7.b",
+      "checks": [
+        {
+          "name": "content validator + pool validator + release test + pilot-i09-unit + pilot-i09-lessons + pilot-i09-pool + pilot-i09-task + pilot-i09-texts",
+          "tool": "npx vitest run src/content",
+          "result": "pass",
+          "at": "2026-12-24"
+        }
+      ],
+      "reviews": [
+        {
+          "role": "wording-reviewer",
+          "by": "codex-wording-reviewer-S3.7.b",
+          "at": "2026-12-24",
+          "verdict": "approve",
+          "scope": [
+            "en",
+            "vi"
+          ],
+          "notes": "Codex wording review, independent of the Codex copywriter. Round 1: changes requested (13 texts), applied and confirmed. After the chess review replaced positions, round 2: changes requested (6 of 40 changed texts), applied. Round 3 (seven texts with the minor remarks of the chess review): approve. The texts of the late changes (i09l1-05, i09l4-04, i09l4-07) were written by a Codex copywriter and approved by another Codex reviewer."
+        },
+        {
+          "role": "content-reviewer",
+          "by": "content-reviewer-S3.7.b",
+          "at": "2026-12-24",
+          "verdict": "approve",
+          "scope": [
+            "chess",
+            "en",
+            "vi",
+            "assessment"
+          ],
+          "notes": "Attempt 1 changes requested (a false prompt, a wrong reason, texts about a Horse that is not there, a pool item too close to a lesson, misconception tags). Attempt 2: approve; the text remarks were applied and checked again by the wording reviewer. Checked: guard points of both Horses, tables, lines and named continuations on the boards, the Five-Seven card, the edge Horse exception, the task table with the declared standard H2+3 exception (D22), all 16 check items. Attempt 3 (after the full test run asked for a new item i09l4-07, a new position of i09l1-05 and a G2 prompt of i09l4-04): changes requested for i09l4-07 only, because both possible moves were right. Limited round 4, approved by the owner for this item: approve, new position with one right move. Open for a later version: the boards of i09-c02 / i09-c09 and i09-c15 / i09-c16 show each other's move; the continuation in i09-c10.key (not shown in assessments) depends on Red."
+        }
+      ]
+    },
+    {
+      "id": "i09-c15",
+      "version": 1,
+      "contentHash": "4c15bd02d2d1b0f127810a1126f03c5e5f0bb71d66404b4132963d0d4eaf9f55",
+      "author": "implementer-S3.7.b",
+      "checks": [
+        {
+          "name": "content validator + pool validator + release test + pilot-i09-unit + pilot-i09-lessons + pilot-i09-pool + pilot-i09-task + pilot-i09-texts",
+          "tool": "npx vitest run src/content",
+          "result": "pass",
+          "at": "2026-12-24"
+        }
+      ],
+      "reviews": [
+        {
+          "role": "wording-reviewer",
+          "by": "codex-wording-reviewer-S3.7.b",
+          "at": "2026-12-24",
+          "verdict": "approve",
+          "scope": [
+            "en",
+            "vi"
+          ],
+          "notes": "Codex wording review, independent of the Codex copywriter. Round 1: changes requested (13 texts), applied and confirmed. After the chess review replaced positions, round 2: changes requested (6 of 40 changed texts), applied. Round 3 (seven texts with the minor remarks of the chess review): approve. The texts of the late changes (i09l1-05, i09l4-04, i09l4-07) were written by a Codex copywriter and approved by another Codex reviewer."
+        },
+        {
+          "role": "content-reviewer",
+          "by": "content-reviewer-S3.7.b",
+          "at": "2026-12-24",
+          "verdict": "approve",
+          "scope": [
+            "chess",
+            "en",
+            "vi",
+            "assessment"
+          ],
+          "notes": "Attempt 1 changes requested (a false prompt, a wrong reason, texts about a Horse that is not there, a pool item too close to a lesson, misconception tags). Attempt 2: approve; the text remarks were applied and checked again by the wording reviewer. Checked: guard points of both Horses, tables, lines and named continuations on the boards, the Five-Seven card, the edge Horse exception, the task table with the declared standard H2+3 exception (D22), all 16 check items. Attempt 3 (after the full test run asked for a new item i09l4-07, a new position of i09l1-05 and a G2 prompt of i09l4-04): changes requested for i09l4-07 only, because both possible moves were right. Limited round 4, approved by the owner for this item: approve, new position with one right move. Open for a later version: the boards of i09-c02 / i09-c09 and i09-c15 / i09-c16 show each other's move; the continuation in i09-c10.key (not shown in assessments) depends on Red."
+        }
+      ]
+    },
+    {
+      "id": "i09-c16",
+      "version": 1,
+      "contentHash": "7b0a8de22444aaf652f170fe725d23a8a83d2d48e9c1e25f1cb27bf20c4acc4c",
+      "author": "implementer-S3.7.b",
+      "checks": [
+        {
+          "name": "content validator + pool validator + release test + pilot-i09-unit + pilot-i09-lessons + pilot-i09-pool + pilot-i09-task + pilot-i09-texts",
+          "tool": "npx vitest run src/content",
+          "result": "pass",
+          "at": "2026-12-24"
+        }
+      ],
+      "reviews": [
+        {
+          "role": "wording-reviewer",
+          "by": "codex-wording-reviewer-S3.7.b",
+          "at": "2026-12-24",
+          "verdict": "approve",
+          "scope": [
+            "en",
+            "vi"
+          ],
+          "notes": "Codex wording review, independent of the Codex copywriter. Round 1: changes requested (13 texts), applied and confirmed. After the chess review replaced positions, round 2: changes requested (6 of 40 changed texts), applied. Round 3 (seven texts with the minor remarks of the chess review): approve. The texts of the late changes (i09l1-05, i09l4-04, i09l4-07) were written by a Codex copywriter and approved by another Codex reviewer."
+        },
+        {
+          "role": "content-reviewer",
+          "by": "content-reviewer-S3.7.b",
+          "at": "2026-12-24",
+          "verdict": "approve",
+          "scope": [
+            "chess",
+            "en",
+            "vi",
+            "assessment"
+          ],
+          "notes": "Attempt 1 changes requested (a false prompt, a wrong reason, texts about a Horse that is not there, a pool item too close to a lesson, misconception tags). Attempt 2: approve; the text remarks were applied and checked again by the wording reviewer. Checked: guard points of both Horses, tables, lines and named continuations on the boards, the Five-Seven card, the edge Horse exception, the task table with the declared standard H2+3 exception (D22), all 16 check items. Attempt 3 (after the full test run asked for a new item i09l4-07, a new position of i09l1-05 and a G2 prompt of i09l4-04): changes requested for i09l4-07 only, because both possible moves were right. Limited round 4, approved by the owner for this item: approve, new position with one right move. Open for a later version: the boards of i09-c02 / i09-c09 and i09-c15 / i09-c16 show each other's move; the continuation in i09-c10.key (not shown in assessments) depends on Red."
+        }
+      ]
+    }
+  ]
+}
