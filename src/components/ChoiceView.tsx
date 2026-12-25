@@ -1,13 +1,13 @@
 import { useEffect, useMemo, useState, type CSSProperties } from 'react';
 import type { ChoiceExercise, ChoiceOption } from '../content/types';
-import { findGeneral, isInCheck, type Move } from '../engine';
+import { findGeneral, isInCheck, parseSquare, type Move } from '../engine';
 import { useI18n } from '../i18n/I18nProvider';
 import { positionOf } from '../lessons/answers';
 import { checkChoice, shuffleOptions, type ChoiceResult } from '../lessons/choice';
 import { parseMoveKey } from '../lessons/decision';
 import { formatMove } from '../notation/format';
 import { useSound } from '../sound';
-import { Board } from './Board';
+import { Board, type MarkTone } from './Board';
 import type { ItemViewProps } from './DecisionView';
 import { FeedbackLine, FeedbackPanel, PrimaryButton, useOnwardKey, type HeartNote } from './FeedbackPanel';
 import { useElementHeight } from './useElementHeight';
@@ -84,6 +84,7 @@ export function ChoiceView({ exercise: ex, onFinished, onMistake, onAnswer, onOu
   const shownOption = [...picked].reverse().map((id) => options.find((o) => o.id === id)!).find((o) => o.move);
   const shownMove = shownOption ? moveOf(shownOption) : null;
   const checked = isInCheck(start) ? findGeneral(start.board, start.turn) : null;
+  const marks = useMemo(() => new Map((ex.highlight ?? []).map((s) => [parseSquare(s), 'zone' as MarkTone])), [ex]);
 
   // Feedback is shown for picked options only: a wrong answer never reveals the key before the retry, and a
   // correct answer has picked every correct option.
@@ -98,7 +99,7 @@ export function ChoiceView({ exercise: ex, onFinished, onMistake, onAnswer, onOu
         </h2>
         <p className="mb-3 text-sm font-semibold text-stone-500">{t('side.toMove', { side: t(`color.${side}`) })}</p>
         <div className="board-fit overflow-hidden rounded-xl shadow-md">
-          <Board position={start} lastMove={shownMove} checkedGeneral={checked} orientation={side} fileNumbers />
+          <Board position={start} marks={marks} lastMove={shownMove} checkedGeneral={checked} orientation={side} fileNumbers />
         </div>
         <p className="mt-3 text-sm font-semibold text-stone-600" id="choice-instructions">
           {t(multi ? 'choice.pickAll' : 'choice.pickOne')} <span className="text-stone-500">{t('choice.keys', { n: options.length })}</span>

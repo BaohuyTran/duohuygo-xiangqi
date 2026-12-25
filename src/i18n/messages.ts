@@ -8132,6 +8132,648 @@ export const messages = {
     vi: 'Đến lượt Đỏ. Thắng trong hai nước.',
   },
 
+  // ---------- New course: i11 "From opening to middlegame" (S3.7.d; lessons, tasks i11-g1 and i11-g2, check pool i11-check) ----------
+  'i11-c01.a.t': {
+    en: 'All three points are settled, so Black can choose a target.',
+    vi: 'Đen đã đạt cả ba mục và có thể chọn mục tiêu.',
+  },
+  'i11-c01.b.t': {
+    en: 'One point remains because an Elephant still has to reach the centre.',
+    vi: 'Còn thiếu một mục vì Đen vẫn phải đưa Tượng vào giữa.',
+  },
+  'i11-c01.c.t': {
+    en: 'One point remains, but two pieces are enough to attack.',
+    vi: 'Còn thiếu một mục, nhưng hai quân đã đủ để tấn công.',
+  },
+  'i11-c01.p': {
+    en: 'Go through Black’s checklist. Which statement is right?',
+    vi: 'Rà lại bảng kiểm của Đen. Nhận định nào đúng?',
+  },
+  'i11-c05.a.t': {
+    en: 'The Soldier on file 7.',
+    vi: 'Tốt lộ 7.',
+  },
+  'i11-c05.b.t': {
+    en: 'The central Soldier.',
+    vi: 'Tốt đầu.',
+  },
+  'i11-c05.c.t': {
+    en: 'The Chariot on file 2.',
+    vi: 'Xe lộ 2.',
+  },
+  'i11-c05.p': {
+    en: 'Which of these three Black pieces is the best target now?',
+    vi: 'Trong ba quân Đen này, quân nào là mục tiêu tốt nhất lúc này?',
+  },
+  'i11-g1.p': {
+    en: 'As Red after the opening, you have 8 moves. Keep your pieces safe. At the end, at least two of your pieces must attack the same enemy piece. If you take your target early, choose a new one. After the prepared moves, your partner only avoids losing material: it adds no pressure of its own.',
+    vi: 'Bạn cầm Đỏ sau khai cuộc và có 8 nước. Hãy giữ an toàn cho các quân. Khi ván đấu kết thúc, ít nhất hai quân của bạn phải cùng đánh một quân đối phương. Nếu ăn được mục tiêu sớm, hãy chọn mục tiêu mới. Sau các nước đã chuẩn bị, bạn tập chỉ tránh mất quân: nó không tự tạo thêm sức ép.',
+  },
+  'i11-g2.p': {
+    en: 'As Black after the opening, you have 8 moves. Keep your pieces safe. At the end, at least two of your pieces must attack the same enemy piece. If you take your target early, choose a new one. After the prepared moves, your partner only avoids losing material: it adds no pressure of its own.',
+    vi: 'Bạn cầm Đen sau khai cuộc và có 8 nước. Hãy giữ an toàn cho các quân. Khi ván đấu kết thúc, ít nhất hai quân của bạn phải cùng đánh một quân đối phương. Nếu ăn được mục tiêu sớm, hãy chọn mục tiêu mới. Sau các nước đã chuẩn bị, bạn tập chỉ tránh mất quân: nó không tự tạo thêm sức ép.',
+  },
+  'i11.desc': {
+    en: 'Play both Red and Black as you check your development, choose a target and follow a plan.',
+    vi: 'Cầm Đỏ rồi cầm Đen, bạn kiểm tra xem đã triển khai quân xong chưa, chọn mục tiêu và đi tiếp theo kế hoạch.',
+  },
+  'i11.done.other': {
+    en: 'This move also fits the plan. The exercise ends here.',
+    vi: 'Nước này cũng hợp với kế hoạch. Bài tập kết thúc ở đây.',
+  },
+  'i11.fb.check.error': {
+    en: 'Go through the checklist and find the missing point. What can your opponent take after your move?',
+    vi: 'Rà lại bảng kiểm xem còn thiếu mục nào. Sau nước bạn đi, đối phương có thể ăn quân nào?',
+  },
+  'i11.fb.check.key': {
+    en: 'Check what your opponent can take in reply.',
+    vi: 'Xem đối phương có thể đáp lại bằng cách ăn quân nào.',
+  },
+  'i11.fb.check.purpose': {
+    en: 'The checklist covers both Chariots, both Horses and the General’s safety.',
+    vi: 'Bảng kiểm gồm hai Xe, hai Mã và việc che chắn cho Tướng.',
+  },
+  'i11.fb.m1': {
+    en: 'Check your development before rushing to attack.',
+    vi: 'Kiểm tra việc triển khai quân trước khi vội tấn công.',
+  },
+  'i11.fb.m2': {
+    en: 'Keep the target in mind and adapt your moves to the reply.',
+    vi: 'Hãy nhớ mục tiêu và điều chỉnh nước đi theo cách đối phương đáp lại.',
+  },
+  'i11.fb.m3': {
+    en: 'Even a valuable piece can be a poor target if it can easily escape.',
+    vi: 'Quân có giá trị cao vẫn có thể là mục tiêu khó đánh nếu dễ thoát thân.',
+  },
+  'i11.fb.target.error': {
+    en: 'Name your target and count your attackers. What can your opponent take after your move?',
+    vi: 'Xác định mục tiêu rồi đếm số quân đang tấn công. Sau nước bạn đi, đối phương có thể ăn quân nào?',
+  },
+  'i11.fb.target.key': {
+    en: 'Check how the reply changes the attack.',
+    vi: 'Xem nước đáp trả làm thay đổi thế tấn công ra sao.',
+  },
+  'i11.fb.target.purpose': {
+    en: 'Count the attackers and guards around your target.',
+    vi: 'Đếm số quân tấn công và quân bảo vệ mục tiêu.',
+  },
+  'i11.p.check': {
+    en: 'One point on the checklist is still open. Settle it without losing anything.',
+    vi: 'Còn một mục trong bảng kiểm chưa đạt. Hãy hoàn thành mục đó mà không mất quân.',
+  },
+  'i11.p.line': {
+    en: 'Bring up a second piece to attack the same target. After the reply, add another attacker or bring out a Chariot or Horse still at home, without losing anything.',
+    vi: 'Đưa quân thứ hai vào đánh cùng mục tiêu. Sau khi đối phương đáp lại, hãy thêm quân tấn công hoặc đưa Xe hay Mã còn ở vị trí ban đầu ra mà không mất quân.',
+  },
+  'i11.p.second': {
+    en: 'Bring up one more piece so two of yours attack the same target, and lose nothing.',
+    vi: 'Hãy đưa thêm một quân vào để hai quân cùng đánh một mục tiêu mà không mất quân.',
+  },
+  'i11.p.weak': {
+    en: 'Attack a Soldier that nothing guards, and lose nothing.',
+    vi: 'Hãy tấn công một Tốt không có quân bảo vệ mà không mất quân.',
+  },
+  'i11.r.chariot': {
+    en: 'Your Chariot leaves its corner.',
+    vi: 'Xe của bạn đã rời góc.',
+  },
+  'i11.r.cover': {
+    en: 'An Advisor or Elephant now covers your General in the centre.',
+    vi: 'Sĩ hoặc Tượng đã che cho Tướng ở giữa.',
+  },
+  'i11.r.hangs': {
+    en: 'Your opponent can take a piece at once and you can’t make up the loss.',
+    vi: 'Đối phương có thể ăn quân ngay mà bạn không gỡ lại được.',
+  },
+  'i11.r.horse': {
+    en: 'Your Horse comes off the back rank.',
+    vi: 'Mã của bạn đã rời hàng cuối.',
+  },
+  'i11.r.later': {
+    en: 'Nothing falls at once, but a few moves later you’re down material for good.',
+    vi: 'Bạn chưa mất quân ngay, nhưng vài nước sau sẽ bị thiệt quân mà không gỡ lại được.',
+  },
+  'i11.r.loses': {
+    en: 'You capture or give check, but lose more than you gain.',
+    vi: 'Bạn ăn quân hoặc chiếu Tướng nhưng thiệt nhiều hơn lợi.',
+  },
+  'i11.r.plan.a1d1': {
+    en: 'Your Chariot takes a file with no Soldier of yours on it.',
+    vi: 'Xe chiếm một lộ không có Tốt bên bạn.',
+  },
+  'i11.r.plan.a1f1': {
+    en: 'Your Chariot takes a file with no Soldier of yours on it.',
+    vi: 'Xe chiếm một lộ không có Tốt bên bạn.',
+  },
+  'i11.r.plan.a8d8': {
+    en: 'Your Chariot takes a file with no Soldier of yours on it.',
+    vi: 'Xe chiếm một lộ không có Tốt bên bạn.',
+  },
+  'i11.r.plan.a8f8': {
+    en: 'Your Chariot takes a file with no Soldier of yours on it.',
+    vi: 'Xe chiếm một lộ không có Tốt bên bạn.',
+  },
+  'i11.r.plan.c3c4': {
+    en: 'Your Soldier makes room for the Horse behind it.',
+    vi: 'Tốt mở đường cho Mã phía sau.',
+  },
+  'i11.r.plan.c6c5': {
+    en: 'Your Soldier makes room for the Horse behind it.',
+    vi: 'Tốt mở đường cho Mã phía sau.',
+  },
+  'i11.r.plan.c7d5': {
+    en: 'Your Horse reaches the river and eyes Red’s Soldiers.',
+    vi: 'Mã lên bờ sông, nhắm vào Tốt Đỏ.',
+  },
+  'i11.r.plan.c9e7': {
+    en: 'Your Elephant covers the centre.',
+    vi: 'Tượng che chắn trung lộ.',
+  },
+  'i11.r.plan.d0e1': {
+    en: 'Your Advisor covers the General.',
+    vi: 'Sĩ che cho Tướng.',
+  },
+  'i11.r.plan.d9e8': {
+    en: 'Your Advisor covers the General.',
+    vi: 'Sĩ che cho Tướng.',
+  },
+  'i11.r.plan.f0e1': {
+    en: 'Your Advisor covers the General.',
+    vi: 'Sĩ che cho Tướng.',
+  },
+  'i11.r.plan.f9e8': {
+    en: 'Your Advisor covers the General.',
+    vi: 'Sĩ che cho Tướng.',
+  },
+  'i11.r.plan.g3g4': {
+    en: 'Your Soldier makes room for the Horse behind it.',
+    vi: 'Tốt mở đường cho Mã phía sau.',
+  },
+  'i11.r.plan.g7f5': {
+    en: 'Your Horse reaches the river and eyes Red’s Soldiers.',
+    vi: 'Mã lên bờ sông, nhắm vào Tốt Đỏ.',
+  },
+  'i11.r.plan.g9e7': {
+    en: 'Your Elephant covers the centre.',
+    vi: 'Tượng che chắn trung lộ.',
+  },
+  'i11.r.plan.h0h4': {
+    en: 'Your Chariot reaches your bank of the river.',
+    vi: 'Xe lên sát bờ sông bên bạn.',
+  },
+  'i11.r.plan.h7i7': {
+    en: 'Your Cannon clears the file for the Chariot behind it.',
+    vi: 'Pháo nhường lộ cho Xe phía sau.',
+  },
+  'i11.r.second': {
+    en: 'Two of your pieces now attack the same target.',
+    vi: 'Hai quân của bạn đang cùng đánh một mục tiêu.',
+  },
+  'i11.r.third': {
+    en: 'Three of your pieces now attack the same target.',
+    vi: 'Ba quân của bạn đang cùng đánh một mục tiêu.',
+  },
+  'i11.r.trade': {
+    en: 'The capture is safe, but the task is still undone.',
+    vi: 'Ăn quân như vậy an toàn, nhưng bạn vẫn chưa làm theo yêu cầu.',
+  },
+  'i11.r.weak': {
+    en: 'You attack a Soldier that nothing guards.',
+    vi: 'Bạn tấn công một Tốt không có quân bảo vệ.',
+  },
+  'i11.title': {
+    en: 'From opening to middlegame',
+    vi: 'Từ khai cuộc đến trung cuộc',
+  },
+  'i11l1-01.text': {
+    en: 'Use this checklist to finish the opening. Both Chariots have left their corners and both Horses the back rank. An Advisor in the middle of the palace or a central Elephant covers the General. Red meets all three, so choose a target.',
+    vi: 'Hãy dùng bảng kiểm này để hoàn tất khai cuộc. Hai Xe đã rời góc, hai Mã đã rời hàng cuối. Sĩ ở tâm cung hoặc Tượng ở trung lộ che cho Tướng. Đỏ đã đủ cả ba, giờ hãy chọn mục tiêu.',
+  },
+  'i11l1-02.text': {
+    en: 'Red attacks too soon. C5+4 or R2=5 takes the central Soldier, but Black can take the Cannon or Chariot with H3+5. The Chariot on file 9 is still in its corner and the General lacks cover. Settle those points first.',
+    vi: 'Đỏ tấn công quá sớm. P5.4 hoặc X2-5 ăn Tốt đầu, nhưng Đen có thể đi M3.5 ăn lại Pháo hoặc Xe. Xe lộ 9 còn trong góc và Tướng chưa được che chắn. Hãy lo hai việc đó trước.',
+  },
+  'i11l1-03.a': {
+    en: 'Both Chariots are out and the Advisor covers your General, leaving just one Horse to develop.',
+    vi: 'Hai Xe đã ra, Sĩ đã che cho Tướng, chỉ còn một Mã chưa ra.',
+  },
+  'i11l1-03.a.t': {
+    en: 'One point remains because the Horse on file 8 is still at home.',
+    vi: 'Còn thiếu một mục vì Mã lộ 8 vẫn ở vị trí ban đầu.',
+  },
+  'i11l1-03.b': {
+    en: 'Counting three pieces misses the Horse still on the back rank.',
+    vi: 'Chỉ đếm ba quân đã ra thì bạn bỏ sót Mã còn ở hàng cuối.',
+  },
+  'i11l1-03.b.t': {
+    en: 'Three pieces are out, so Red can start attacking now.',
+    vi: 'Đỏ đã đưa ba quân ra nên có thể tấn công ngay.',
+  },
+  'i11l1-03.c': {
+    en: 'Both Chariots have already left their corners, so the checklist asks for no further Chariot move.',
+    vi: 'Hai Xe đã rời góc nên bảng kiểm không yêu cầu đi Xe thêm nữa.',
+  },
+  'i11l1-03.c.t': {
+    en: 'In every game both Chariots must now move once more.',
+    vi: 'Ván nào đến đây Đỏ cũng phải đi mỗi Xe thêm một nước.',
+  },
+  'i11l1-03.p': {
+    en: 'Go through Red’s checklist, looking at both Chariots, both Horses and the Advisor in the middle of the palace. Which statement is right?',
+    vi: 'Rà lại bảng kiểm của Đỏ, chú ý đến hai Xe, hai Mã và Sĩ ở tâm cung. Nhận định nào đúng?',
+  },
+  'i11l1-04.a': {
+    en: 'Both Chariots and both Horses are out, and the central Elephant covers your General.',
+    vi: 'Hai Xe và hai Mã đã ra, Tượng ở trung lộ che cho Tướng.',
+  },
+  'i11l1-04.a.t': {
+    en: 'All three points are settled, so it’s time to choose a target.',
+    vi: 'Đã đủ cả ba mục, giờ là lúc chọn mục tiêu.',
+  },
+  'i11l1-04.b': {
+    en: 'The checklist doesn’t require a move from every piece.',
+    vi: 'Bảng kiểm không yêu cầu quân nào cũng phải đi.',
+  },
+  'i11l1-04.b.t': {
+    en: 'Every piece must move once first, including both Cannons.',
+    vi: 'Mỗi quân phải đi ít nhất một lần, kể cả hai Pháo.',
+  },
+  'i11l1-04.c': {
+    en: 'The Horses are just one point on the checklist, alongside the Chariots and cover for the General.',
+    vi: 'Ngoài mục về Mã, bảng kiểm còn có mục về Xe và mục che chắn cho Tướng.',
+  },
+  'i11l1-04.c.t': {
+    en: 'The Horses alone were enough to attack, so the rest could wait.',
+    vi: 'Chỉ hai Mã đã đủ tấn công, các mục khác có thể để sau.',
+  },
+  'i11l1-04.p': {
+    en: 'Go through Black’s checklist, looking at both Chariots, both Horses and the central Elephant. Which statement is right?',
+    vi: 'Rà lại bảng kiểm của Đen, chú ý đến hai Xe, hai Mã và Tượng ở trung lộ. Nhận định nào đúng?',
+  },
+  'i11l1-05.hint': {
+    en: 'Which Chariot is still in its corner, and which nearby points can Black’s Cannon reach?',
+    vi: 'Xe nào còn ở góc và Pháo Đen có thể đánh tới những điểm nào gần đó?',
+  },
+  'i11l1-05.key': {
+    en: 'H3+4, for example, then you can play R2+6.',
+    vi: 'M3.4 chẳng hạn, rồi bạn có thể đi X2.6.',
+  },
+  'i11l1-05.purpose': {
+    en: 'R9+1 brings out your last Chariot beyond the reach of Black’s Cannon.',
+    vi: 'X9.1 đưa Xe cuối cùng ra khỏi góc mà vẫn tránh được tầm Pháo Đen.',
+  },
+  'i11l1-05.tempt': {
+    en: 'After R9=8 Black can take your Chariot with C2+7. H7-8 only gets a Cannon back.',
+    vi: 'Sau X9-8, Đen có thể đi P2.7 ăn Xe. M7/8 chỉ ăn lại được Pháo.',
+  },
+  'i11l1-06.hint': {
+    en: 'Both Chariots and both Horses are out. What about your General?',
+    vi: 'Hai Xe và hai Mã đã ra. Còn Tướng của bạn thì sao?',
+  },
+  'i11l1-06.key': {
+    en: 'E7+9, for example, then you can advance a Soldier with P1+1.',
+    vi: 'T7.9 chẳng hạn, rồi bạn có thể tiến Tốt bằng B1.1.',
+  },
+  'i11l1-06.purpose': {
+    en: 'Either Advisor or either Elephant can move to the middle to cover your General.',
+    vi: 'Cả hai Sĩ và hai Tượng đều có thể vào giữa để che cho Tướng.',
+  },
+  'i11l1-06.tempt': {
+    en: 'If you rush to attack with R1=2, Red can take your Chariot with C8+6.',
+    vi: 'Nếu bạn vội tấn công bằng X1-2, Đỏ có thể đi P8.6 ăn Xe.',
+  },
+  'i11l1-07.key': {
+    en: 'E7+9, for example, then you can advance a Soldier with P1+1.',
+    vi: 'T7.9 chẳng hạn, rồi bạn có thể tiến Tốt bằng B1.1.',
+  },
+  'i11l1-07.purpose': {
+    en: 'H2+3 or H2+4 brings your last Horse off the back rank and out of danger.',
+    vi: 'M2.3 hoặc M2.4 đưa Mã cuối cùng rời hàng cuối, tránh được Pháo Đỏ.',
+  },
+  'i11l1-07.tempt': {
+    en: 'After R1=4 Red can play C8+7, taking your Horse on file 2 with check.',
+    vi: 'Sau X1-4, Đỏ có thể đi P8.7 ăn Mã lộ 2 của bạn, đồng thời chiếu Tướng.',
+  },
+  'i11l1.title': {
+    en: 'Is development finished?',
+    vi: 'Đã triển khai quân xong chưa?',
+  },
+  'i11l2-01.text': {
+    en: 'Look for a target that has few or no guards and can’t easily escape. Can two of your pieces attack it? Nothing guards Black’s Soldier on file 3, and a Soldier can’t step back. H7+6 attacks it.',
+    vi: 'Hãy tìm mục tiêu khó thoát, có ít hoặc không có quân bảo vệ. Hai quân của bạn có thể cùng đánh nó không? Tốt Đen lộ 3 không có quân bảo vệ và Tốt không thể lùi. M7.6 tấn công Tốt này.',
+  },
+  'i11l2-02.text': {
+    en: 'The most valuable piece can be a poor target. H3+4 attacks the Chariot, but Black can play R4=6 and attack your Horse in turn. Your Horse has to move again. You’ve gained nothing.',
+    vi: 'Quân giá trị nhất chưa chắc là mục tiêu tốt nhất. M3.4 đánh Xe, nhưng Đen có thể đi X4-6 vừa tránh vừa đánh lại Mã. Bạn phải đi Mã lần nữa mà chẳng được gì.',
+  },
+  'i11l2-03.a': {
+    en: 'Nothing guards this Soldier and it can’t step back.',
+    vi: 'Tốt này không có quân bảo vệ và không thể lùi.',
+  },
+  'i11l2-03.a.t': {
+    en: 'The Soldier on file 3.',
+    vi: 'Tốt lộ 3.',
+  },
+  'i11l2-03.b': {
+    en: 'Black’s Elephant guards this Soldier.',
+    vi: 'Tượng Đen bảo vệ Tốt này.',
+  },
+  'i11l2-03.b.t': {
+    en: 'The advanced Soldier on file 7.',
+    vi: 'Tốt lộ 7 đã tiến lên.',
+  },
+  'i11l2-03.c': {
+    en: 'The Chariot can simply move away.',
+    vi: 'Xe có thể đi chỗ khác để tránh.',
+  },
+  'i11l2-03.c.t': {
+    en: 'The Chariot on file 8.',
+    vi: 'Xe lộ 8.',
+  },
+  'i11l2-03.p': {
+    en: 'Which marked piece is the best target now?',
+    vi: 'Trong các quân được đánh dấu, quân nào là mục tiêu tốt nhất lúc này?',
+  },
+  'i11l2-04.p': {
+    en: 'Tap the Black Soldier that nothing guards.',
+    vi: 'Chạm vào Tốt Đen không có quân bảo vệ.',
+  },
+  'i11l2-04.x': {
+    en: 'The Soldier on file 7 has no guard. A Chariot guards the Soldier on file 1, an Elephant guards the one on file 3, and Horses guard the central Soldier and the one on file 9.',
+    vi: 'Tốt lộ 7 không có quân bảo vệ. Xe bảo vệ Tốt lộ 1, Tượng bảo vệ Tốt lộ 3, còn Mã bảo vệ Tốt đầu và Tốt lộ 9.',
+  },
+  'i11l2-05.hint': {
+    en: 'Which Black Soldier has no guard, and which of your pieces can reach it?',
+    vi: 'Tốt Đen nào không có quân bảo vệ và quân nào của bạn có thể đánh tới đó?',
+  },
+  'i11l2-05.key': {
+    en: 'P3+1, for example, then P7+1 takes that Soldier.',
+    vi: 'B3.1 chẳng hạn, rồi bạn đi B7.1 ăn Tốt đó.',
+  },
+  'i11l2-05.purpose': {
+    en: 'H7+6 attacks Black’s Soldier on file 3, the only one without a guard.',
+    vi: 'M7.6 đánh Tốt lộ 3, quân Tốt duy nhất của Đen không có quân bảo vệ.',
+  },
+  'i11l2-05.tempt': {
+    en: 'After P7+1 Black can take your Soldier with P3+1 and keep the gain.',
+    vi: 'Sau B7.1, Đen có thể đi B3.1 ăn Tốt của bạn mà bạn không ăn lại được.',
+  },
+  'i11l2-06.hint': {
+    en: 'One piece already attacks the central Soldier. Which piece can safely join it?',
+    vi: 'Một quân đã đánh Tốt đầu. Quân nào có thể cùng đánh mà vẫn an toàn?',
+  },
+  'i11l2-06.key': {
+    en: 'C5+4, for example, takes a Soldier with check. H7+5 takes the Cannon.',
+    vi: 'P5.4 chẳng hạn, Đỏ ăn Tốt và chiếu Tướng. Bạn đi M7.5 ăn Pháo.',
+  },
+  'i11l2-06.purpose': {
+    en: 'C8+4 brings your second Cannon against the central Soldier, which only one Horse guards.',
+    vi: 'P8.4 đưa Pháo thứ hai vào đánh Tốt đầu chỉ có một Mã bảo vệ.',
+  },
+  'i11l2-06.tempt': {
+    en: 'After H7+6 Red can play C8=5, taking a Soldier with check.',
+    vi: 'Sau M7.6, Đỏ có thể đi P8-5 ăn Tốt và chiếu Tướng.',
+  },
+  'i11l2-07.key': {
+    en: 'R2+9, for example, takes your Chariot. H7-8 takes the other Chariot in return.',
+    vi: 'X2.9 chẳng hạn, Đỏ ăn Xe của bạn. Bạn đi M7/8 ăn lại Xe.',
+  },
+  'i11l2-07.purpose': {
+    en: 'C2+4 targets Red’s Soldier on file 3, which has no guard.',
+    vi: 'P2.4 nhắm vào Tốt Đỏ lộ 3 không có quân bảo vệ.',
+  },
+  'i11l2-07.tempt': {
+    en: 'After P3+1 Red can trade Chariots with R2+9 H7-8 and then take your Soldier with P7+1.',
+    vi: 'Sau B3.1, Đỏ có thể đổi Xe qua X2.9 M7/8 rồi ăn Tốt của bạn bằng B7.1.',
+  },
+  'i11l2.title': {
+    en: 'Choosing a target',
+    vi: 'Chọn mục tiêu',
+  },
+  'i11l3-01.text': {
+    en: 'Your Cannon attacks the central Soldier. Two Horses guard it. If either Horse moves away, count the guards again. R6+5 or H7+6 adds a second attacker.',
+    vi: 'Pháo của bạn đang đánh Tốt đầu. Hai Mã bảo vệ Tốt này. Nếu một trong hai Mã rời đi, hãy đếm lại số quân bảo vệ. X6.5 hoặc M7.6 đưa quân thứ hai vào đánh.',
+  },
+  'i11l3-02.text': {
+    en: 'Keep the target and adapt your moves. Black just played H7+6. If you also play H7+6, Black can take your Horse with H6+4. R2+6 or C8+4 attacks the same central Soldier.',
+    vi: 'Giữ mục tiêu nhưng linh hoạt đổi nước đi. Đen vừa đi M7.6. Nếu bạn cũng đi M7.6, Đen có thể ăn Mã bằng M6.4. X2.6 hoặc P8.4 vẫn đánh được Tốt đầu.',
+  },
+  'i11l3-03.a8d8': {
+    en: 'Black’s Chariot takes the open file 4.',
+    vi: 'Xe Đen chiếm lộ 4 đang trống.',
+  },
+  'i11l3-03.b7b3': {
+    en: 'Black’s Cannon crosses the river.',
+    vi: 'Pháo Đen qua sông.',
+  },
+  'i11l3-03.c6c5': {
+    en: 'Black advances the Soldier on file 3 to attack yours.',
+    vi: 'Đen tiến Tốt lộ 3 để đánh Tốt của bạn.',
+  },
+  'i11l3-03.done': {
+    en: 'Three of your pieces now attack the same target.',
+    vi: 'Ba quân của bạn đang cùng đánh một mục tiêu.',
+  },
+  'i11l3-03.g7f5': {
+    en: 'Black’s Horse comes to the river.',
+    vi: 'Mã Đen lên bờ sông.',
+  },
+  'i11l3-03.hint': {
+    en: 'Your Cannon already attacks the Soldier. Which other piece can move into range?',
+    vi: 'Pháo của bạn đã đánh Tốt này. Quân nào khác có thể vào tầm tấn công?',
+  },
+  'i11l3-03.hint2': {
+    en: 'Which piece can still join the attack? Is it safe to move there now?',
+    vi: 'Quân nào còn có thể tham gia tấn công? Đi đến đó lúc này có an toàn không?',
+  },
+  'i11l3-03.key': {
+    en: 'Black’s reply determines which piece can safely join as the third attacker. For example, if you start with C8+4 and Black replies R1=4, bring in your Chariot with R2+6.',
+    vi: 'Tùy nước đáp của Đen, bạn chọn quân thứ ba có thể vào đánh an toàn. Chẳng hạn, nếu bạn đi P8.4 và Đen đáp X1-4, hãy đưa Xe vào bằng X2.6.',
+  },
+  'i11l3-03.p': {
+    en: 'Your target is the central Soldier. Add a second attacker, then a third after Black replies.',
+    vi: 'Mục tiêu là Tốt đầu. Đưa quân thứ hai vào đánh, rồi thêm quân thứ ba sau khi Đen đáp lại.',
+  },
+  'i11l3-03.purpose': {
+    en: 'Your Cannon already attacks the central Soldier. Your Chariot (R2+6), other Cannon (C8+4) or Horse (H7+6) can join it.',
+    vi: 'Pháo của bạn đang đánh Tốt đầu. Bạn có thể đưa Xe (X2.6), Pháo còn lại (P8.4) hoặc Mã (M7.6) vào cùng đánh.',
+  },
+  'i11l3-03.tempt': {
+    en: 'C5+4 takes the Soldier with check, but Black can take your Cannon with H3+5.',
+    vi: 'P5.4 ăn Tốt và chiếu Tướng, nhưng Đen có thể đi M3.5 ăn lại Pháo.',
+  },
+  'i11l3-04.a': {
+    en: 'H7+6 adds your Horse. If Black takes a Soldier with C2=7, you can take one with H6+7.',
+    vi: 'M7.6 đưa Mã vào đánh. Nếu Đen đi P2-7 ăn Tốt, bạn có thể đi M6.7 ăn Tốt.',
+  },
+  'i11l3-04.b': {
+    en: 'After R2+6 Black can take a Soldier with C2=7 and stay a Soldier ahead even after the Chariot trade.',
+    vi: 'Sau X2.6, Đen có thể ăn Tốt bằng P2-7 và vẫn hơn một Tốt sau khi đổi Xe.',
+  },
+  'i11l3-04.c': {
+    en: 'C5+4 takes the Soldier with check, but Black can take your Cannon with H3+5.',
+    vi: 'P5.4 ăn Tốt và chiếu Tướng, nhưng Đen có thể đi M3.5 ăn lại Pháo.',
+  },
+  'i11l3-04.p': {
+    en: 'Your Cannon attacks the central Soldier and Black’s Cannon just crossed the river. Which move adds a second attacker against that Soldier without losing anything?',
+    vi: 'Pháo của bạn đang đánh Tốt đầu và Pháo Đen vừa qua sông. Nước nào đưa quân thứ hai vào đánh Tốt đó mà không mất quân?',
+  },
+  'i11l3-05.hint': {
+    en: 'Black’s Chariot faces your right Chariot on an open file. Which other piece can join the attack?',
+    vi: 'Xe Đen đối mặt với Xe cánh phải của bạn trên lộ trống. Quân nào khác có thể cùng tấn công?',
+  },
+  'i11l3-05.key': {
+    en: 'R8+9, for example, takes your Chariot. H3-2 takes Black’s Chariot in return.',
+    vi: 'X8.9 chẳng hạn, Đen ăn Xe của bạn. Bạn đi M3/2 ăn lại Xe.',
+  },
+  'i11l3-05.purpose': {
+    en: 'H7+6 lets your Horse join the Cannon against the central Soldier while your Chariot stays put.',
+    vi: 'M7.6 đưa Mã vào cùng Pháo đánh Tốt đầu mà vẫn giữ Xe tại chỗ.',
+  },
+  'i11l3-05.tempt': {
+    en: 'After R2+6 Black can take your Chariot outright with R8+3.',
+    vi: 'Sau X2.6, Đen có thể đi X8.3 ăn không Xe của bạn.',
+  },
+  'i11l3-06.hint': {
+    en: 'Black’s Soldier on file 3 has advanced and can take yours on file 7. Which piece can join from the other wing?',
+    vi: 'Tốt Đen lộ 3 đã tiến lên và có thể ăn Tốt lộ 7 của bạn. Quân nào ở cánh kia có thể cùng đánh?',
+  },
+  'i11l3-06.key': {
+    en: 'P3+1, for example, takes your Soldier. R2=1 takes Black’s Soldier on file 9.',
+    vi: 'B3.1 chẳng hạn, Đen ăn Tốt của bạn. Bạn đi X2-1 ăn Tốt Đen lộ 9.',
+  },
+  'i11l3-06.purpose': {
+    en: 'R2+6 adds your Chariot to the attack on the central Soldier and also threatens Black’s Soldier on file 9.',
+    vi: 'X2.6 đưa Xe vào đánh Tốt đầu, đồng thời dọa ăn Tốt Đen lộ 9.',
+  },
+  'i11l3-06.tempt': {
+    en: 'After H7+6 Black can take your Soldier with P3+1. For example, after R9=7 Black takes your Horse with P3=4.',
+    vi: 'Sau M7.6, Đen có thể đi B3.1 ăn Tốt. Chẳng hạn, nếu bạn đi X9-7, Đen đi B3-4 ăn Mã.',
+  },
+  'i11l3-07.key': {
+    en: 'H6+7, for example, takes a Soldier. If you started with C8+4, you can now take the central Soldier with C5+4.',
+    vi: 'M6.7 chẳng hạn, Đen ăn Tốt. Nếu đã đi P8.4, giờ bạn có thể ăn Tốt đầu bằng P5.4.',
+  },
+  'i11l3-07.purpose': {
+    en: 'C8+4 or H7+6 brings a second attacker against the central Soldier, which just one Horse guards.',
+    vi: 'P8.4 hoặc M7.6 đưa quân thứ hai vào đánh Tốt đầu chỉ có một Mã bảo vệ.',
+  },
+  'i11l3-07.tempt': {
+    en: 'After R6+5 Black can retreat the Horse with H6-4 and take your Chariot.',
+    vi: 'Sau X6.5, Đen có thể lùi Mã ăn Xe bằng M6/4.',
+  },
+  'i11l3.title': {
+    en: 'Into the middlegame as Red',
+    vi: 'Cầm Đỏ vào trung cuộc',
+  },
+  'i11l4-01.text': {
+    en: 'Your Horse at the river attacks two Soldiers at once. C2+4 aims at Red’s Soldier on file 3 and C8+4 at the central Soldier. Choose one target and bring the second attacker there.',
+    vi: 'Mã bên bờ sông đang đánh hai Tốt cùng lúc. P2.4 nhắm vào Tốt Đỏ lộ 3, còn P8.4 nhắm vào Tốt đầu. Chọn một mục tiêu rồi đưa quân thứ hai vào đánh.',
+  },
+  'i11l4-02.text': {
+    en: 'H6+5 takes the central Soldier, but two Horses guard it and either can take back. One attacker isn’t enough. Try C8+4 to add a second attacker or R1+1 to bring out your Chariot.',
+    vi: 'M6.5 ăn Tốt đầu, nhưng cả hai Mã bảo vệ Tốt này đều có thể ăn lại. Một quân tấn công chưa đủ. Hãy thử P8.4 để thêm quân tấn công hoặc X1.1 để đưa Xe ra khỏi góc.',
+  },
+  'i11l4-03.b2b6': {
+    en: 'Red’s Cannon crosses the river.',
+    vi: 'Pháo Đỏ qua sông.',
+  },
+  'i11l4-03.c2b4': {
+    en: 'Red’s Horse reaches the river.',
+    vi: 'Mã Đỏ lên bờ sông.',
+  },
+  'i11l4-03.done': {
+    en: 'Two pieces attack one target, and you’ve brought another piece into play.',
+    vi: 'Hai quân cùng đánh một mục tiêu và bạn đã đưa thêm một quân vào cuộc.',
+  },
+  'i11l4-03.hint': {
+    en: 'Which Cannon can aim at a Soldier your Horse already attacks?',
+    vi: 'Pháo nào có thể nhắm vào một Tốt mà Mã đang đánh?',
+  },
+  'i11l4-03.hint2': {
+    en: 'Which of your pieces still has no part in the play?',
+    vi: 'Quân nào của bạn vẫn chưa tham gia vào thế trận?',
+  },
+  'i11l4-03.key': {
+    en: 'H7+8 after C2+4, for example, lets you continue with C8+4. If you start with C8+4 and Red replies C8+4, try R1+1.',
+    vi: 'M7.8 sau P2.4 chẳng hạn, bạn có thể đi tiếp P8.4. Nếu bạn đi P8.4 và Đỏ cũng đáp P8.4, hãy thử X1.1.',
+  },
+  'i11l4-03.p': {
+    en: 'Your Horse attacks two Soldiers. Add a second attacker, then after Red replies, add another attacker or bring out your last Chariot.',
+    vi: 'Mã của bạn đang đánh hai Tốt. Đưa quân thứ hai vào đánh, rồi sau khi Đỏ đáp lại, hãy thêm quân tấn công hoặc đưa Xe cuối cùng ra.',
+  },
+  'i11l4-03.purpose': {
+    en: 'Each Cannon can join your Horse against one Soldier. C2+4 targets Red’s Soldier on file 3 and C8+4 targets the central Soldier.',
+    vi: 'Mỗi Pháo có thể cùng Mã đánh một Tốt. P2.4 nhắm vào Tốt Đỏ lộ 3, còn P8.4 nhắm vào Tốt đầu.',
+  },
+  'i11l4-03.tempt': {
+    en: 'After P7+1 Red can take your Soldier with P3+1 and keep the gain.',
+    vi: 'Sau B7.1, Đỏ có thể đi B3.1 ăn Tốt mà bạn không ăn lại được.',
+  },
+  'i11l4-04.a': {
+    en: 'C2+4 lets your Cannon join your Horse against Red’s central Soldier.',
+    vi: 'P2.4 đưa Pháo vào cùng Mã đánh Tốt đầu của Đỏ.',
+  },
+  'i11l4-04.b': {
+    en: 'C8=7 lets your Cannon and Horse attack Red’s Soldier on file 3 together, but it opens file 8. Red can take your Chariot with R2+3.',
+    vi: 'P8-7 đưa Pháo vào cùng Mã đánh Tốt Đỏ lộ 3 nhưng để trống lộ 8. Đỏ có thể đi X2.3 ăn Xe của bạn.',
+  },
+  'i11l4-04.c': {
+    en: 'H6+5 takes the central Soldier, but Red can take your Horse with H7+5.',
+    vi: 'M6.5 ăn Tốt đầu, nhưng Đỏ có thể đi M7.5 ăn lại Mã.',
+  },
+  'i11l4-04.p': {
+    en: 'Your Horse attacks two Soldiers and Red just advanced a Chariot. Which move adds a second attacker against one of those Soldiers without losing anything?',
+    vi: 'Mã của bạn đang đánh hai Tốt và Đỏ vừa tiến Xe. Nước nào đưa quân thứ hai vào đánh một trong hai Tốt đó mà không mất quân?',
+  },
+  'i11l4-05.hint': {
+    en: 'Red’s Cannon blocks your Cannon on file 2. Which Soldier can your other Cannon aim at?',
+    vi: 'Pháo Đỏ chặn đường Pháo lộ 2 của bạn. Pháo còn lại có thể nhắm vào Tốt nào?',
+  },
+  'i11l4-05.key': {
+    en: 'C8-3, for example, then you can pull your Cannon back with C8-1.',
+    vi: 'P8/3 chẳng hạn, rồi bạn có thể lùi Pháo bằng P8/1.',
+  },
+  'i11l4-05.purpose': {
+    en: 'C8+4 lets your Cannon join your Horse against the central Soldier.',
+    vi: 'P8.4 đưa Pháo vào cùng Mã đánh Tốt đầu.',
+  },
+  'i11l4-05.tempt': {
+    en: 'After P7+1 Red can take your Soldier with P3+1 and keep the gain.',
+    vi: 'Sau B7.1, Đỏ có thể đi B3.1 ăn Tốt mà bạn không ăn lại được.',
+  },
+  'i11l4-06.hint': {
+    en: 'Your Soldier on file 3 already attacks a Soldier. Which piece can aim at the same target along that file?',
+    vi: 'Tốt lộ 3 của bạn đang đánh một Tốt Đỏ. Quân nào có thể nhắm vào cùng mục tiêu dọc theo lộ đó?',
+  },
+  'i11l4-06.key': {
+    en: 'H7+6, for example, then C3+3 takes the Soldier.',
+    vi: 'M7.6 chẳng hạn, rồi bạn đi P3.3 ăn Tốt.',
+  },
+  'i11l4-06.purpose': {
+    en: 'C2=3 uses your Soldier as a screen so both pieces attack Red’s Soldier on file 7.',
+    vi: 'P2-3 dùng Tốt của bạn làm ngòi để cả Pháo và Tốt cùng đánh Tốt Đỏ lộ 7.',
+  },
+  'i11l4-06.tempt': {
+    en: 'After H7+8 Red can take a Soldier with check by playing C5+4. For example, after E5-7 Red takes your Horse with R2-1.',
+    vi: 'Sau M7.8, Đỏ có thể đi P5.4 ăn Tốt và chiếu Tướng. Chẳng hạn, nếu bạn đi T5/7, Đỏ đi X2/1 ăn Mã.',
+  },
+  'i11l4-07.key': {
+    en: 'R2=4, for example, then P7+1 takes Red’s Soldier.',
+    vi: 'X2-4 chẳng hạn, rồi bạn đi B7.1 ăn Tốt Đỏ.',
+  },
+  'i11l4-07.purpose': {
+    en: 'P7+1 brings your Soldier up to help your Horse attack Red’s Soldier on file 3.',
+    vi: 'B7.1 đưa Tốt lên cùng Mã đánh Tốt Đỏ lộ 3.',
+  },
+  'i11l4-07.tempt': {
+    en: 'After C8=7 Red can take your Chariot with check by playing R2+3.',
+    vi: 'Sau P8-7, Đỏ có thể đi X2.3 ăn Xe và chiếu Tướng.',
+  },
+  'i11l4.title': {
+    en: 'Into the middlegame as Black',
+    vi: 'Cầm Đen vào trung cuộc',
+  },
+
   // ---------- New course: a03 "Improving poorly placed pieces" + interleaved i01 / b08 check items (S2.16) ----------
   'a03.title': {
     en: 'Improving poorly placed pieces',

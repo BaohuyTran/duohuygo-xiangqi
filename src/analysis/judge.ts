@@ -507,8 +507,12 @@ export type Predicate =
   | { readonly kind: 'general-file'; readonly against: 'chariot' | 'cannon' | 'both' }
   /** No own piece attacked and undefended. */
   | { readonly kind: 'no-hanging' }
-  /** The named enemy piece can be legally captured by an own piece (if it were own turn). */
-  | { readonly kind: 'attacks'; readonly target: string }
+  /**
+   * An enemy piece can be legally captured by ≥ `min` (default 1) own pieces at once (if it were own turn), and by
+   * ≥ `increaseBy` more of them than in `before`. With `target`: the named piece. Without it (`min` is then required):
+   * some enemy piece other than the General, so the learner chooses the target (02 i11).
+   */
+  | { readonly kind: 'attacks'; readonly target?: string; readonly min?: number; readonly increaseBy?: number }
   /** The named enemy piece's mobility reduced by ≥ reduceBy and/or ≤ max (captured = 0). */
   | { readonly kind: 'restricts'; readonly target: string; readonly reduceBy?: number; readonly max?: number }
   /** Own soldiers across the river ≥ min. */
@@ -654,8 +658,14 @@ function evaluateOn(pred: Predicate, ctx: PredicateContext, after: Position): bo
     case 'no-hanging':
       return hangingPieces(after.board, side).length === 0;
     case 'attacks': {
-      const cur = track(pred.target);
-      return cur !== null && legalAttackers(after.board, cur, side).length > 0;
+      const attacked = (from: Square) => {
+        const cur = trackPiece(from, ctx.moves);
+        const now = cur === null ? 0 : legalAttackers(after.board, cur, side).length;
+        if (now < (pred.min ?? 1)) return false;
+        return pred.increaseBy === undefined || now - legalAttackers(ctx.before.board, from, side).length >= pred.increaseBy;
+      };
+      if (pred.target !== undefined) return attacked(parseSquare(pred.target));
+      return ctx.before.board.some((p, sq) => p !== null && p.color !== side && p.type !== 'general' && attacked(sq));
     }
     case 'restricts': {
       const cur = track(pred.target);
@@ -775,7 +785,10 @@ export function predicateErrors(value: unknown, before?: Position, path = 'predi
     case 'no-hanging':
       break;
     case 'attacks':
-      piece('target', 'enemy');
+      // Only a predicate that asks for a number of attackers may leave the target to the learner.
+      if (value.target !== undefined || value.min === undefined) piece('target', 'enemy');
+      num('min', false, 1);
+      num('increaseBy', false, 1);
       break;
     case 'restricts':
       piece('target', 'enemy');

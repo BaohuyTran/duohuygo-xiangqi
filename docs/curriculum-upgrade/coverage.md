@@ -351,9 +351,9 @@ or without the Black game the exam is not reachable (pilot-xb.test.ts). `xb-r1`'
 
 ## Intermediate (`intermediate`)
 
-Updated through S3.7.c (`i10`). Counts come from `i01-piece-activity.json`, `i02-forks-and-pins.json`, `i03-discovered-attacks.json`,
-`i04-removing-defenders.json`, `i05-cannon-mates.json`, `i06-horse-and-chariot-mates.json`, `i07-tactical-defence.json`, `i08-central-cannon.json`, `i09-screen-horses.json` and `i10-elementary-endgames.json` in `src/content/lessons` and the matching
-check pools `i01-check.json` to `i10-check.json` in `src/content/assessment`.
+Updated through S3.7.d (`i11`, the last unit of the level). Counts come from `i01-piece-activity.json`, `i02-forks-and-pins.json`, `i03-discovered-attacks.json`,
+`i04-removing-defenders.json`, `i05-cannon-mates.json`, `i06-horse-and-chariot-mates.json`, `i07-tactical-defence.json`, `i08-central-cannon.json`, `i09-screen-horses.json`, `i10-elementary-endgames.json` and `i11-into-the-middlegame.json` in `src/content/lessons` and the matching
+check pools `i01-check.json` to `i11-check.json` in `src/content/assessment`.
 
 ### Practice items per unit
 
@@ -369,6 +369,7 @@ check pools `i01-check.json` to `i10-check.json` in `src/content/assessment`.
 | i08 | reviewed (S2.15 + S3.7.a) | 4 | 9 | 22 | 1 | 4 | 0 | 0 | 0 | 8 | 8 | 1 | 0 (Red only, 02 i08) | 19 (86 %) | 8 | 9 | 4 | 1 (task `i08-g1`) | OD 16, PA 6 |
 | i09 | reviewed (S3.7.b) | 4 | 8 | 21 | 1 | 3 | 0 | 0 | 0 | 11 | 5 | 1 | 21 (100 %, Black only, 02 i09) | 21 (100 %) | 8 | 8 | 4 | 1 (task `i09-g1`) | OD 16, DE 5 |
 | i10 | reviewed (S3.7.c) | 4 | 9 | 26 | 1 | 2 | 0 | 0 | 13 | 8 | 1 | 1 | 13 (50 %) | 11 (42 %) | 9 | 8 | 8 | 1 (task `i10-g1`) | DE 21, PA 5 |
+| i11 | reviewed (S3.7.d) | 4 | 8 | 22 | 1 | 5 | 0 | 0 | 0 | 12 | 2 | 2 | 11 (50 %) | 22 (100 %) | 8 | 8 | 4 | 2 (tasks `i11-g1`, `i11-g2`) | PA 17, OD 5 |
 
 ### Per lesson
 
@@ -657,6 +658,19 @@ where no General step is right; in `i06l5-04` and `i06l5-09` one is.
 right contrast options say that every reply allows the mate, no text before a retry gives away a right move, and the prompts of the
 check pool, the transfer items and the G0 decisions do not say that there is a mate or a threat.
 
+### Per lesson (i11)
+
+| Lesson | Learn | Practice | Types | Ladder (non-learn, in order) | Black | Quiet | Reuse (05 §4) |
+| --- | ---: | ---: | --- | --- | ---: | ---: | --- |
+| i11l1 | 2 | 5 | choice 2, decision 3 | G2 G2 G1 G1 G0 | 3 | 5 | — (new) |
+| i11l2 | 2 | 5 | choice 1, select-squares 1, decision 3 | G2 G2 G1 G1 G0 | 2 | 5 | — (new) |
+| i11l3 | 2 | 6 | line 1, choice 1, decision 3, play 1 | G2 G2 G1 G1 G0 TR | 0 | 6 | — (new) |
+| i11l4 | 2 | 6 | line 1, choice 1, decision 3, play 1 | G2 G2 G1 G1 G0 TR | 6 | 6 | — (new) |
+
+i11 follows 02 i11: a checklist that ends the opening, the signs of a good target, then the first plan of the middlegame as Red and as Black. Every item with its moves and answers is in [i11-plan.md](./i11-plan.md); the decisions are in DECISIONS D24.
+
+**Sources and proofs.** All positions are new, each a sequence of moves from the start position. Every accepted move is less than a Soldier down after 8 plies: the generator searches all of them, the tests repeat 4 and 6 plies for all and 8 for those that are down in between. Every refusal is proven by search; where the loss comes late, the refuting reply is stored in `src/content/i11-proofs.ts`. The five G2 choices mark the pieces that the question is about (`highlight`).
+
 ### Per lesson (i10)
 
 | Lesson | Learn | Practice | Types | Ladder (non-learn, in order) | Black | Quiet | Reuse (05 §4) |
@@ -753,6 +767,9 @@ notation, no text for a wrong answer names a right move, and neutral prompts do 
 | i10.m1 | The General must hide in an endgame | i10l1-01, i10l1-10 | 10 table rows and options in 8 items: a quiet move of another piece where only the General wins, or a General that steps back to its home rank and loses |
 | i10.m2 | A check is the fastest way to win | i10l4-01 | 22 table rows and options in 14 items: a check that gives the win away, or (`i10l3-06`) wins later; the right checks of i10l4-08 and i10-c14 show the other side |
 | i10.m3 | The Soldier should always go forward (added, D23 no. 5) | i10l2-02 | 7 table rows and options in 6 items: a step forward that gives the win away |
+| i11.m1 | Attack as soon as possible | i11l1-02, i11l4-02 | 27 table rows and options in 27 items: a capture, check or Soldier push that loses more than it wins |
+| i11.m2 | A plan is a fixed list of moves | i11l3-02 | 15 table rows and options in 15 items: the usual developing or attacking move where the opponent's last move makes it lose something; the lines and both tasks have different replies of the opponent |
+| i11.m3 | The most valuable piece is the best target (added, D24 no. 5) | i11l2-02 | options of i11l2-03 and i11-c05: a Chariot that simply moves away |
 
 ### Check pool
 
@@ -768,6 +785,9 @@ notation, no text for a wrong answer names a right move, and neutral prompts do 
 | i08-check | `reviewed` (16 new) | 16 | 6 own + 2 earlier items per form, two attempts | i08l1 4 · i08l2 4 · i08l3 4 · i08l4 4 | 0 | 4 | 0 | 0 | 8 | 0 | 0 | 14 | 3 |
 | i09-check | `reviewed` (16 new) | 16 | 6 own + 2 earlier items per form, two attempts | i09l1 4 · i09l2 4 · i09l3 4 · i09l4 4 | 1 | 3 | 0 | 0 | 9 | 0 | 16 | 15 | 3 |
 | i10-check | `reviewed` (16 new) | 16 | 6 own + 2 earlier items per form, two attempts | i10l1 4 · i10l2 4 · i10l3 4 · i10l4 4 | 0 | 4 | 0 | 5 | 7 | 0 | 7 | 9 | 3 |
+| i11-check | `reviewed` (16 new) | 16 | 6 own + 2 earlier items per form, two attempts | i11l1 4 · i11l2 4 · i11l3 4 · i11l4 4 | 0 | 4 | 0 | 0 | 10 | 0 | 8 | 16 | 3 |
+
+`i11-check` also has 2 `line` items (`c10`, `c14`), each with two replies of the opponent. Critical are `c02`, `c03` and `c11` (a natural move loses a piece). G0 prompts without hints or marked pieces; no prompt names the target or a danger.
 
 `i10-check`: two holds (`c02`, `c06`), the others wins with an exact answer; no table has a move between right and wrong. Critical are `c06` (the natural block is mate in one) and `c09`, `c12` (the Chariot is attacked). G0 prompts without hints or marked points. They are neutral, but `c10`, `c11` and `c16` give the number of moves (D23 no. 6). The form builder gave a first form and a fresh second form for all 20 seeds of the test.
 
@@ -832,3 +852,6 @@ The tasks `i08-g1` and `i09-g1` are described in [i08-plan.md](./i08-plan.md) an
 
 `i10-g1` (S3.7.c): `play`, task `convert` (F1c under fallback, the first task of this form), Red, cap 12, R4 90 + R1 10, `measured` (five pieces, the partner resists at depth 3). A Chariot wins against two Elephants in five moves, while one of them attacks it. Two reference lines, both won in five; they part at the second move and mate on different files. §5.7 at 20 seeds
 (`npx tsx scripts/verify-practical.ts i10 --runs 20`, 2026-12-25): reference 20/20 (score 100), N1 fails 20/20, N2 fails 20/20, voided 0, item 3 n/a by ruling F, second plan 20/20: all checks passed.
+
+`i11-g1` (Red) and `i11-g2` (Black) (S3.7.d): `play`, task `opening` (F5 under fallback), cap 8, R6 40 + R3 35 + R1 25, line share over 6 counted moves. R3 asks for two own pieces that attack one target at the end (`plan`). Each task has two reference lines with different targets.
+§5.7 at 20 seeds (`npx tsx scripts/verify-practical.ts i11 --runs 20`, 2026-12-25): `i11-g1` reference 20/20 (96 points), N1 fails 17/17 (3 void), N2 fails 16/16 (4 void), second plan 20/20; `i11-g2` reference 20/20 (100 points, one run 96.2), N1 fails 11/11 (9 void), N2 fails 17/17 (3 void), second plan 20/20. Item 3 n/a by ruling D: all checks passed.

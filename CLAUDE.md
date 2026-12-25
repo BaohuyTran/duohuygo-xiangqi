@@ -101,6 +101,10 @@ vite-plugin-pwa (manifest + Workbox service worker, `registerType: 'autoUpdate'`
 │   ├── generate-i10.ts     # Dev-time i10 (S3.7.c): `plan [ids]` proves every item from complete endgame tables (~15 s), `prove [k/N]` checks every table position (~2 min; 4 parts together 35 s), `show "<pieces>"` = the exact result of every move, `list "<pieces>" [n]` = positions with one fastest win
 │   ├── i10-items.ts        # The i10 items as data, the rule of their tables and their drafts (used by generate-i10.ts and build-i10.ts)
 │   ├── build-i10.ts        # Dev-time writer of the i10 lessons and check pool (status `verified`; stops on any problem)
+│   ├── generate-i11.ts     # Dev-time i11 (S3.7.d): `plan [ids] [--fresh]` shows and proves every table (minutes with `--fresh`), `try <goal> "<moves>"` = what the rule says about any position
+│   ├── i11-items.ts        # The i11 items as move sequences and trees, the rule of their tables (`predicateOf`, `rowOf`) and their drafts (used by generate-i11.ts and build-i11.ts)
+│   ├── i11-queue.ts        # Runs the i11 searches in child processes and remembers the answers in ui-check-output/i11/cache (keyed by position, move and rule source, not by the engine)
+│   ├── build-i11.ts        # Dev-time writer of the i11 lessons and check pool (status `verified`; stops on any problem)
 │   ├── review-hash.ts      # Prints id / version / contentHash of a unit's items for review records
 │   ├── ui-check.mjs        # Phone-size Playwright smoke check of the built app (used by the tester)
 │   ├── ui-fixtures/        # Test-only Black-orientation page for ui:check + the S2.19 preview fixture page (own vite configs; never in the app build)
@@ -205,6 +209,13 @@ vite-plugin-pwa (manifest + Workbox service worker, `registerType: 'autoUpdate'`
     │   ├── pilot-i10-lessons.test.ts # The table rule in every position of the i10 lessons and the task, one test each
     │   ├── pilot-i10-pool.test.ts # The table rule in every position of the i10 check pool
     │   ├── pilot-i10-texts.test.ts # The i10 texts: every named move is a line on the board with its claims (`LINES`), claims without a move (`SAYS`), no leaked answer, no unused key
+    │   ├── i11-test-lib.ts # TEST-ONLY helpers shared by the five i11 unit tests: `openPoints` (the checklist), `attackers`, `guards`, `ASK` (what a prompt asks for), `checkSpot` (the table rule and the truth of every reason)
+    │   ├── i11-proofs.ts   # TEST-ONLY lines found by search: `BACK` (accepted, a Soldier down for some plies and level again by the eighth), `LATE` (the reply that refutes a refused move)
+    │   ├── pilot-i11-unit.test.ts # Proofs for lessons/i11-into-the-middlegame.json and assessment/i11-check.json (structure, forms, positions, lines, cards, choices, the two tasks and their plans)
+    │   ├── pilot-i11-lessons.test.ts # The table rule in every position of the i11 lessons, one test each
+    │   ├── pilot-i11-pool.test.ts # The table rule in every position of the i11 check pool
+    │   ├── pilot-i11-task.test.ts # The table rule in every node of the trees of i11-g1 and i11-g2
+    │   ├── pilot-i11-texts.test.ts # The i11 texts: every named move is a line on the board (`LINES`), claims without a move (`SAYS`), the lines hold, no leaked answer, no unused key
     │   ├── retired-legacy/ # TEST-ONLY frozen copies of the retired legacy units u1–u4 (u1.json …); `retired-legacy.ts` loads them (+ `preRel1Units`, the pre-REL-1 course injected by App tests). Never imported by app code
     │   └── index.ts        # EAGER loader (tests/scripts only): `allUnits`, `units` (path Home shows), `COURSE_PREVIEW`, `allLessons`, `findLesson`
     ├── lessons/
@@ -316,6 +327,7 @@ Tests live next to the code as `*.test.ts(x)`. Component tests start with
 - `choice`: 3–4 `options` `{ id, text?, move?, correct, feedback, misconception?, fixed? }`; single-select has
   exactly one correct option, `multi` at least one correct and one wrong; every distractor needs a misconception
   listed in the item's `misconceptions`. Order = `shuffleOptions(options, itemSeed(sessionSeed, itemId))`.
+  Optional `highlight` (S3.7.d, D24): pieces marked on the board. It is help, so only G2 items may have it; the prompt or the options must name the pieces too.
 - `line` (02 §5.1, 04 §5.2; `LineExercise` in types.ts): a move tree from `root`. Learner nodes `{ kind: 'learner',
   table, objective?, alternatives?, claim?, hints?, next: { "h2-e2": opponent node | leaf } }` use the `decision` table
   rules unchanged (validated per node); opponent nodes `{ kind: 'opponent', replies: [{ move, weight?, text?, next }] }`
@@ -501,6 +513,7 @@ Tests live next to the code as `*.test.ts(x)`. Component tests start with
   `general-file {against: 'both'}` for palace safety (`'cannon'` alone is "closed" when nothing stands in front);
   `threat {created: true}` compares with `before`, so callers judging "at some move" pass the position before that
   move; set `h`/`k` on `threat` explicitly below Advanced. Add new kinds in `judge.ts` only, never per-item code.
+  `attacks` without `target` (then `min` is required) means any enemy piece but the General: at least `min` own pieces attack it, `increaseBy` more than before the move (S3.7.d).
 - Run analysis from UI code via `getAnalysisClient().run({ kind, … })` (the lesson player loads it lazily through
   `loadAppAnalysisClient` / `clientJudge` so judge + search stay out of the main chunk), never synchronously in a
   handler. Verdicts depend only on node limits; the wall-clock safety net (default 5 s) gives 'not-checked'.
@@ -531,7 +544,8 @@ Tests live next to the code as `*.test.ts(x)`. Component tests start with
 
 - `play` (`PlayExercise`, 03 §5.1): `task` (drill · opening · plan · hold · convert · game), `cap` (learner moves; games
   use the full-game rules), optional scripted `tree` (line node format, validated like a line), `rubrics` (R0–R6,
-  weights sum to 100), `objective` (R3; also the default class off the tree), `holding { predicate, when: end |
+  weights sum to 100), `objective` (R3; also the default class off the tree),
+  `plan` (S3.7.d: R3's predicate about the last position in a task whose `objective` grades single moves for R6; only with R3 and R6), `holding { predicate, when: end |
   any-move }` (R5), `development { n, target }` (R2/R6/games), `lineShare` (L ≥ 6, R6/F2b), `safetyGate`, `passMark`,
   `measured` (convert only, ≤ 12 pieces: resist mode at 3), `f2b` (games), `resistance`, `reference` (authored learner
   lines for §5.7). Validator: hold/convert start from a verified opponent threat; plan/hold (F1) need a continuation or
@@ -581,7 +595,8 @@ Tests live next to the code as `*.test.ts(x)`. Component tests start with
   `src/content/pilot-b10.test.ts` (table rule of b09; mate tables accept exactly the moves that keep the forced mate).
   §5.7: all four tasks pass at 20 seeds (`b10-g3` item 3 n/a by ruling F). The reference player (`referenceLearner`) is a
   competent learner (`referenceCandidates`): no move that hands the opponent a perpetual-check win, fails the level guard
-  or allows a forced mate in 2, unless every move does (sim only; partners and the learner path are unchanged).
+  or allows a forced mate in 2, unless every move does (sim only; partners and the learner path are unchanged). In a task
+  with a `plan` it also keeps to the safe moves that fulfil the plan, when there are any (S3.7.d).
 - Unit `i01` (S3.5.a, first Intermediate production unit; `reviewed`, record `reviews/i01.json`, in the preview until the level release S3.8) is
   `src/content/lessons/i01-piece-activity.json` + `assessment/i01-check.json` (the two S2.16 items kept `reviewed`, 14 items
   added = 16: i01l1 5 · i01l2 5 · i01l3 6, 6 own + 2 interleaved Basic items per form, two attempts) + the plan task `i01-g1` (Black,
@@ -679,6 +694,13 @@ Tests live next to the code as `*.test.ts(x)`. Component tests start with
   (`checkSpot` in `i10-test-lib.ts`): `target` = the fastest win, or every winning move that leaves at most `max` points (`objective` `restricts`), or for the holder every move after which nobody can force a win; `dubious` = a slower win (never in the pool); `error` = the win is gone or the holder loses. Most games end without a
   legal move and without check: texts then say "no legal move, so you win", never "checkmate", and "the win can no longer be forced", never "draw". `i10.m3` (the Soldier should always go forward) is an addition to 02 i10. A new or changed text that names a move or makes a claim needs its line in `LINES` or `SAYS`
   (`pilot-i10-texts.test.ts`, marks explained there). Decisions: DECISIONS D23. Counts: `docs/curriculum-upgrade/coverage.md` ("Intermediate").
+- Unit `i11` (S3.7.d; `reviewed`, record `reviews/i11.json`, in the preview until the level release S3.8) is
+  `src/content/lessons/i11-into-the-middlegame.json` + `assessment/i11-check.json` (16 items, 4 per lesson, three critical; two forms of 6 own + 2 earlier items). Both colours. Four lessons of 2 cards and 5 or 6 practice items: is development finished
+  (an exact checklist: both Chariots off their corners, both Horses off the back rank, an Advisor in the middle of the palace or an Elephant in the centre), choosing a target, into the middlegame as Red (with the task `i11-g1`) and as Black (`i11-g2`). Both tasks: F5, R6 40 + R3 35 + R1 25, cap 8, L 6;
+  `objective` grades one move, `plan` (`attacks {min: 2}`) the last position; two reference lines with different targets; §5.7 passes at 20 seeds, item 3 n/a by ruling D. No unit pool, no reuse. Items with their tables: `docs/curriculum-upgrade/i11-plan.md`; `npx tsx scripts/generate-i11.ts plan --fresh` proves them
+  again; `npx tsx scripts/build-i11.ts` writes both JSON files with status `verified` (it resets approved statuses). Table rule (`checkSpot` in `i11-test-lib.ts`): the rule of i09 with five jobs (`ASK`: an open point of the checklist, a Soldier without a guard, a second attacker, a third attacker, or a piece
+  from home / a second attacker); known plans (`sound`) only in the tasks. After a change of a position, find `BACK` and `LATE` in `i11-proofs.ts` again. `i11.m3` (the most valuable piece is the best target) is an addition to 02 i11. A new or changed text that names a move needs its line in `LINES`, any other
+  claim its check in `SAYS` (`pilot-i11-texts.test.ts`). Decisions: DECISIONS D24. Counts: `docs/curriculum-upgrade/coverage.md` ("Intermediate").
 - Pilot `a03` (S2.16: `a03l1`–`a03l3` + `a03-g1`, both colours) is `src/content/lessons/a03-improving-pieces.json`, with the
   first assessment pools `assessment/a03-check.json`, `pa.json` (slice), `i01-check.json`, `b08-check.json` (all `verified`);
   `src/content/pilot-a03.test.ts`. A pool `decision` / `line` carries no predicate (its `objective` is the lesson id; every

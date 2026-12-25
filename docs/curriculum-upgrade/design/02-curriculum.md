@@ -841,6 +841,7 @@ end of an opening line into the middlegame as either colour with a consistent pl
   only, 03-assessment.md §5.2), rubrics R6 + R3 + R1.
 - **Misconceptions → feedback:** `i11.m1` attack as soon as possible → show the undeveloped piece that is missing
   from the attack. `i11.m2` a plan is a fixed list of moves → show the plan surviving a different opponent move.
+  **As built (S3.7.d):** the items are in `i11-plan.md`. The checklist is exact (D24 no. 1). `i11.m3` is added: the most valuable piece is the best target (D24 no. 5). The marks of a guided `choice` are the new field `highlight`, the target predicate is `attacks` without a named piece, and the plan of the two tasks (R3) is the new field `plan` (D24 no. 2–4). The lines of the lessons are guided; the independent lines are in the check pool.
 - **Assessment:** unit check; `i11-g1`, `i11-g2`; Intermediate exam `xi`. **Remediation:** default.
 
 ### Advanced level

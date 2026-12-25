@@ -347,6 +347,37 @@ describe('objective predicates (04 §5.4 layer 2)', () => {
     expect(at(horse, { kind: 'restricts', target: 'c7', reduceBy: 3 }, 'c5c6')).toBe(false);
   });
 
+  it('attacks: counts the attackers, and without a target any enemy piece but the General will do', () => {
+    // The Chariot a5 attacks the Horse c5; a Chariot on c1 is the second attacker. Nothing attacks the Soldier g4 yet.
+    const pos = positionFromPieces({ e0: 'K', d9: 'k', a5: 'R', i1: 'R', c5: 'n', g4: 'p' }, 'red');
+    expect(at(pos, { kind: 'attacks', target: 'c5', min: 2 }, 'i1c1')).toBe(true);
+    expect(at(pos, { kind: 'attacks', target: 'c5', min: 2 }, 'i1i2')).toBe(false);
+    expect(at(pos, { kind: 'attacks', target: 'c5', min: 3 }, 'i1c1')).toBe(false);
+    // One attacker before and after: attacked, but not by one more.
+    expect(at(pos, { kind: 'attacks', target: 'c5' }, 'i1g1')).toBe(true);
+    expect(at(pos, { kind: 'attacks', target: 'c5', increaseBy: 1 }, 'i1g1')).toBe(false);
+    expect(at(pos, { kind: 'attacks', target: 'c5', increaseBy: 1 }, 'i1c1')).toBe(true);
+    // The learner chooses the target.
+    expect(at(pos, { kind: 'attacks', min: 2 }, 'i1c1')).toBe(true);
+    expect(at(pos, { kind: 'attacks', min: 2 }, 'i1g1')).toBe(false);
+    expect(at(pos, { kind: 'attacks', min: 1, increaseBy: 1 }, 'i1g1')).toBe(true);
+    // Two attackers already: a move that adds none does not count, and neither does a first attacker of another piece.
+    const both = positionFromPieces({ e0: 'K', d9: 'k', a5: 'R', c1: 'R', c5: 'n', g4: 'p', g0: 'B' }, 'red');
+    expect(at(both, { kind: 'attacks', min: 2 }, 'g0i2')).toBe(true);
+    expect(at(both, { kind: 'attacks', min: 2, increaseBy: 1 }, 'g0i2')).toBe(false);
+    expect(at(both, { kind: 'attacks', min: 2, increaseBy: 1 }, 'c1g1')).toBe(false);
+    // A target that moves is followed; a captured one is gone.
+    expect(at(pos, { kind: 'attacks', target: 'g4', min: 1 }, 'i1g1', 'g4g3')).toBe(true);
+    expect(at(pos, { kind: 'attacks', target: 'c5' }, 'a5c5')).toBe(false);
+    // Two checking pieces attack the General: that is a check, not a target.
+    const check = positionFromPieces({ e0: 'K', d9: 'k', a9: 'R', i1: 'R' }, 'red');
+    expect(at(check, { kind: 'attacks', min: 2 }, 'i1d1')).toBe(false);
+    // The same for Black.
+    const black = positionFromPieces({ e0: 'K', d9: 'k', a4: 'r', i8: 'r', c4: 'N' }, 'black');
+    expect(at(black, { kind: 'attacks', min: 2, increaseBy: 1 }, 'i8c8')).toBe(true);
+    expect(at(black, { kind: 'attacks', min: 2, increaseBy: 1 }, 'i8i7')).toBe(false);
+  });
+
   it('soldier structure', () => {
     const pos = positionFromPieces({ e0: 'K', d9: 'k', d5: 'P', f5: 'P', e7: 'n' }, 'red');
     expect(at(pos, { kind: 'crossed-soldiers', min: 2 })).toBe(true);
@@ -403,6 +434,11 @@ describe('objective predicates (04 §5.4 layer 2)', () => {
       'predicate: needs one of min, increaseBy',
     ]);
     expect(predicateErrors({ kind: 'attacks', target: 'a0' }, start)).toEqual(['predicate.target: a0 is not an enemy piece']);
+    expect(predicateErrors({ kind: 'attacks', min: 2, increaseBy: 1 }, start)).toEqual([]);
+    expect(predicateErrors({ kind: 'attacks', target: 'b9', min: 2 }, start)).toEqual([]);
+    expect(predicateErrors({ kind: 'attacks' }, start)).toEqual(['predicate.target: must be a square name']);
+    expect(predicateErrors({ kind: 'attacks', increaseBy: 1 }, start)).toEqual(['predicate.target: must be a square name']);
+    expect(predicateErrors({ kind: 'attacks', target: 'a0', min: 0 }, start)).toEqual(['predicate.target: a0 is not an enemy piece', 'predicate.min: must be a number ≥ 1']);
     expect(predicateErrors({ kind: 'reach', piece: 'e5', squares: ['e6'] }, start)).toEqual(['predicate.piece: no piece on e5']);
     expect(predicateErrors({ kind: 'soldier-blocked', piece: 'a0' }, start)).toEqual(['predicate.piece: a0 is not a soldier']);
     expect(predicateErrors({ kind: 'any', of: [] })).toEqual(['predicate.of: must be a non-empty array']);

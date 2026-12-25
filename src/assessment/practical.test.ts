@@ -1,4 +1,5 @@
 import { describe, expect, it } from 'vitest';
+import type { Predicate } from '../analysis/judge';
 import type { AnalysisOutcome, AnalysisRequest } from '../analysis/requests';
 import type { PlayExercise } from '../content/types';
 import { hasForcedWin, legalMoves, makeMove, parseFen, positionFromPieces, START_FEN } from '../engine';
@@ -13,6 +14,7 @@ import {
   applicationGrant,
   developmentFacts,
   disclosureKeys,
+  finishTask,
   fallbackOf,
   handsOverRepetitionWin,
   referenceCandidates,
@@ -170,6 +172,20 @@ describe('fixed recorded games (03 §10)', () => {
     expect(ref.state.record.moves.filter((m) => m.partner?.policy === 'scripted')).toHaveLength(5);
     const n1 = await simulateTask(ex, 'fallback', 2, randomLearner, deps);
     expect(n1.result.score.pass).toBe(false);
+  }, 60_000);
+
+  it('a task that scores line share and an objective: R3 judges `plan` at the end, and `objective` only without one (i11)', async () => {
+    const ex: PlayExercise = { ...openingFixture(), rubrics: [{ rubric: 'R6', weight: 40 }, { rubric: 'R3', weight: 35 }, { rubric: 'R1', weight: 25 }] };
+    const { state } = await simulateTask(ex, 'fallback', 1, referenceLearner(ex.reference![0]), deps);
+    const score = async (plan?: Predicate) => (await finishTask({ ...ex, plan }, state, deps)).score;
+    const reached = await score({ kind: 'development', measure: 'chariots-out', min: 2 });
+    const missed = await score({ kind: 'crossed-soldiers', min: 1 });
+    // The objective (50) and its bonus with R1 ≥ 75 (30); the good line share alone does not pass.
+    expect(reached.values.R3! - missed.values.R3!).toBe(80);
+    expect([reached.pass, missed.pass]).toEqual([true, false]);
+    // The line share reads `objective`, one move at a time: `plan` does not change it.
+    expect(missed.values.R6).toBe(reached.values.R6);
+    expect((await score()).values.R3).toBe(reached.values.R3);
   }, 60_000);
 
   it('a seeded N2 simulation on the opening fixture tree fails ≥ 80 % of the assessed runs', async () => {
@@ -403,6 +419,23 @@ describe('reference player: the safety routine of a competent learner (§5.7 ite
     expect(withMate.map(key)).not.toContain(key(c4));
     expect(withMate.length).toBeGreaterThan(0);
     for (const m of withMate) expect(hasForcedWin(makeMove(position, m), 2), key(m)).toBe(false);
+  });
+
+  it('knows the plan of the task: among the safe moves it keeps those after which the plan holds, when there are any', async () => {
+    const plan = { kind: 'attacks', min: 2 } as const;
+    // one Chariot attacks the Soldier already; the other can join it from the h-file
+    const p = positionFromPieces({ e0: 'K', a6: 'R', h0: 'R', d9: 'k', e6: 'p' }, 'red');
+    const rec = createRecord(p, { learner: 'red', seed: 1 });
+    const ex = { ...gameFixture(), id: 'i11-g1' };
+    const all = (await referenceCandidates(ex, rec, p, deps, 2)).map(key);
+    const kept = (await referenceCandidates({ ...ex, plan }, rec, p, deps, 2)).map(key);
+    expect(kept).toEqual([key(parseMoveKey('h0-h6')!)]);
+    expect(all.length).toBeGreaterThan(10);
+    expect(all).toContain(kept[0]);
+    // no move brings a second attacker: nothing is left out
+    const q = positionFromPieces({ e0: 'K', a6: 'R', d9: 'k', e6: 'p' }, 'red');
+    const rq = createRecord(q, { learner: 'red', seed: 1 });
+    expect(await referenceCandidates({ ...ex, plan }, rq, q, deps, 2)).toEqual(await referenceCandidates(ex, rq, q, deps, 2));
   });
 
   it('filters nothing when every move is safe (the policy then sees all legal moves, same seed and choice)', async () => {
